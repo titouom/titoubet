@@ -1,1 +1,375 @@
-<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>TitouBet</title><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png"><style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0f5a38;color:#fff;font:600 20px system-ui;text-align:center}img{width:140px;border-radius:30px}</style></head><body><div><img src="icon-512.png" alt="TitouBet"><p>TitouBet arrive très bientôt…</p></div></body></html>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>TitouBet</title>
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="TitouBet">
+<meta name="theme-color" content="#0f5a38">
+<link rel="preload" href="fonts/barlow-condensed-latin-800-italic.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Barlow Condensed";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/barlow-condensed-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow Condensed";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/barlow-condensed-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow Condensed";font-style:normal;font-weight:700;font-display:swap;src:url(fonts/barlow-condensed-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow Condensed";font-style:normal;font-weight:800;font-display:swap;src:url(fonts/barlow-condensed-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow Condensed";font-style:italic;font-weight:800;font-display:swap;src:url(fonts/barlow-condensed-latin-800-italic.woff2) format("woff2")}
+@font-face{font-family:Inter;font-style:normal;font-weight:400;font-display:swap;src:url(fonts/inter-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Inter;font-style:normal;font-weight:500;font-display:swap;src:url(fonts/inter-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Inter;font-style:normal;font-weight:600;font-display:swap;src:url(fonts/inter-latin-600-normal.woff2) format("woff2")}
+.login input{width:min(100%,17em)}
+.login .msg{margin:0;width:100%;font-size:15px;color:var(--ink)}
+.login .msg.err{color:var(--lose)}
+.acct{display:flex;gap:12px;align-items:center;flex-wrap:wrap;font-size:15px;color:var(--mute);margin:0 0 14px}
+.ls{font-weight:600;color:var(--ink)}
+.fun .ls{color:#fff}
+.legs li .ls{margin-left:6px;font-size:14px}
+
+/* VOICE fun, cheeky brand, but the numbers stay exact and honest
+   IDEA a night-match stadium: the name lit up like a stadium sign, each pick a ticket stub, the bankroll a scoreboard
+   PICTURE giant TITOUBET wordmark under floodlights + bankroll stepped mass on the scoreboard
+   COLOUR pitch green stripes, scoreboard yellow accent, white ink; paper white below
+   TYPE Barlow Condensed 800 italic (stadium lettering) + Inter
+   LAYOUT laptop: wordmark across the top, scoreboard + curve beneath; tickets in a grid. Phone: wordmark, scoreboard, curve, tickets */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1310);--ink:light-dark(#0d1a14,#e9f2ed);--mute:light-dark(#4d5f56,#9fb3a9);--line:light-dark(#d9e3de,#22332b);--card:light-dark(#f4f8f6,#111d18);--pitch:light-dark(#0f5a38,#0a3a25);--pitch2:light-dark(#127044,#0e4a30);--y:#ffd93b;--win:light-dark(#0f7a45,#5fd39a);--lose:light-dark(#c0362c,#ff8a7d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.num{font-family:"Barlow Condensed",Inter,sans-serif;letter-spacing:-.01em;line-height:1.05}
+.top{color:#fff;background:radial-gradient(ellipse 60% 55% at 15% 0,#ffffff30,transparent 60%),radial-gradient(ellipse 60% 55% at 85% 0,#ffffff30,transparent 60%),repeating-linear-gradient(90deg,var(--pitch) 0 80px,var(--pitch2) 80px 160px);padding:clamp(18px,3vw,40px) max(5vw,16px) clamp(22px,3vw,40px)}
+.topin{max-width:1240px;margin:0 auto}
+.brand{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+h1{margin:0;font-weight:800;font-style:italic;font-size:clamp(64px,13vw,150px);line-height:.9;letter-spacing:-.02em;text-shadow:0 0 30px #ffd93b55,0 4px 0 #06130d}
+h1 .bet{color:var(--y)}
+.tag{font:600 clamp(18px,2.4vw,26px)/1.2 "Barlow Condensed",sans-serif;color:#e5f5ec}
+.date{opacity:.85;margin:8px 0 18px}
+.row{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px;align-items:stretch}
+.board{background:#06130d;border:2px solid #1f3a2c;border-radius:12px;padding:14px 16px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.board .big{grid-column:1/-1;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.board .num{color:var(--y);font-size:clamp(52px,7vw,76px);font-weight:700;white-space:nowrap}
+.board small{display:block;color:#b9d2c4;font-size:13px}
+.board b{font-family:"Barlow Condensed",sans-serif;font-size:24px;font-weight:600;white-space:nowrap}
+.delta{font-family:"Barlow Condensed",sans-serif;font-size:22px;white-space:nowrap}
+.fig{position:relative;min-height:200px;background:#06130d88;border-radius:12px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.fig text{font:13px Inter,sans-serif;fill:#d7ebe0}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .in{max-width:1240px;margin:0 auto;display:flex;gap:4px;overflow-x:auto;padding:0 max(5vw,16px)}
+nav a{flex:none;padding:13px 14px;color:var(--mute);text-decoration:none;font-weight:600;border-bottom:3px solid transparent;min-height:44px}
+nav a[aria-current=page]{color:var(--ink);border-color:var(--pitch2)}
+main{max-width:1240px;margin:0 auto;padding:24px max(5vw,16px) 48px}
+h2{font-size:36px;margin:0 0 6px}
+.lead{color:var(--mute);margin:0 0 18px;max-width:72ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,350px),1fr));gap:16px}
+.tk{background:var(--card);border:1px solid var(--line);border-radius:12px;position:relative;overflow:hidden;display:flex;flex-direction:column}
+.tk.combo{border:2px solid var(--y)}
+.tk.val{border:2px solid var(--win)}
+.mode{display:inline-block;font-size:13px;font-weight:600;padding:2px 9px;border-radius:99px;margin:6px 0 0 6px}
+.mode.v{background:var(--win);color:#fff}.mode.p{background:color-mix(in srgb,var(--mute) 22%,transparent);color:var(--ink)}
+.welcome{background:var(--card);border:2px solid var(--y);border-radius:14px;padding:18px;margin:0 0 20px;display:flex;gap:16px;flex-wrap:wrap;align-items:end}
+.welcome h3{font-size:28px;margin:0 0 4px;width:100%}
+.welcome p{margin:0 0 6px;color:var(--mute);width:100%}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.live{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600;margin:0 16px 10px;padding:6px 10px;border-radius:8px;background:color-mix(in srgb,var(--mute) 12%,transparent);color:var(--mute)}
+.fun .live{margin:8px 0;background:#00000033;color:#e6dcfa}
+.live.on{background:color-mix(in srgb,var(--lose) 14%,transparent);color:var(--lose)}
+.live.on::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--lose);animation:blink 1.2s infinite}
+.live.won{background:color-mix(in srgb,var(--win) 16%,transparent);color:var(--win)}
+.live.lost{background:color-mix(in srgb,var(--lose) 12%,transparent);color:var(--lose)}
+@keyframes blink{50%{opacity:.25}}
+@media(prefers-reduced-motion:reduce){.live.on::before{animation:none}}
+.sim{display:inline-block;background:#ffd93b;color:#06130d;font:700 13px Inter,sans-serif;padding:2px 9px;border-radius:99px;margin-left:6px;vertical-align:middle}
+.chk{flex-direction:row;align-items:center;gap:10px;font-size:15px;color:var(--ink);width:100%}
+.chk input{width:22px;min-height:22px;height:22px}
+.danger{border-color:var(--lose);color:var(--lose)}
+.tools{display:flex;gap:10px;flex-wrap:wrap;align-items:end;padding-top:18px}
+.tk .hd{display:flex;justify-content:space-between;gap:8px;padding:12px 56px 0 16px;color:var(--mute);font-size:14px;flex-wrap:wrap}
+.tk .bd{padding:6px 16px 12px}
+.tk h3{font-size:25px;margin:2px 0 4px}
+.sel{font-weight:600;font-size:17px}
+.legs{margin:6px 0 0;padding:0;list-style:none;font-size:15px}
+.legs li{display:flex;justify-content:space-between;gap:10px;padding:5px 0;border-bottom:1px dashed var(--line)}
+.legs li span:last-child{white-space:nowrap;color:var(--mute)}
+.rk{position:absolute;top:8px;right:14px;font:700 34px "Barlow Condensed",sans-serif;color:color-mix(in srgb,var(--mute) 45%,transparent)}
+.vd{display:inline-flex;gap:8px;align-items:center;font-weight:600;font-size:15px;padding:3px 10px;border-radius:99px;margin-top:6px}
+.vd.v3{background:var(--pitch);color:#fff}.vd.v2{background:color-mix(in srgb,var(--y) 55%,transparent);color:var(--ink)}
+.cut{border-top:2px dashed var(--line);margin:0 12px;position:relative}
+.cut::before,.cut::after{content:"";position:absolute;top:-11px;width:20px;height:20px;border-radius:50%;background:var(--bg);border:1px solid var(--line)}
+.cut::before{left:-23px}.cut::after{right:-23px}
+.ft{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:12px 16px}
+.ft small{display:block;color:var(--mute);font-size:13px}
+.ft .num{font-size:28px;font-weight:600;white-space:nowrap}
+.stake{color:var(--pitch2)}
+:root[data-theme=dark] .stake{color:var(--y)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .stake{color:var(--y)}}
+.why{padding:0 16px 12px;font-size:15px;color:var(--mute)}
+.why p{margin:4px 0}
+.act{display:flex;gap:8px;flex-wrap:wrap;padding:0 16px 16px;margin-top:auto;align-items:center}
+button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+button.pri{background:var(--pitch);color:#fff;border-color:var(--pitch)}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+input{font:16px Inter,sans-serif;min-height:44px;padding:0 10px;border:1px solid var(--mute);border-radius:8px;background:var(--bg);color:var(--ink);width:7.5em}
+label{font-size:14px;color:var(--mute);display:flex;flex-direction:column;gap:4px}
+.form[hidden]{display:none}
+.form{display:flex;gap:10px;flex-wrap:wrap;align-items:end;padding:0 16px 16px}
+.ok{color:var(--win);font-weight:600}.ko{color:var(--lose);font-weight:600}
+.note{border-left:4px solid var(--y);background:var(--card);padding:12px 16px;border-radius:0 10px 10px 0;margin:0 0 18px;max-width:80ch}
+.fun{margin:30px 0 0;border-radius:16px;background:linear-gradient(135deg,#1b0f3a,#3a1260 55%,#0f5a38);color:#fff;padding:20px clamp(16px,3vw,28px);display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:20px;align-items:center}
+.fun h2{color:#fff;font-style:italic;font-weight:800}
+.fun .legs li{border-color:#ffffff33}.fun .legs li span:last-child{color:#d8cdf0}
+.fun .pr{text-align:center;background:#00000033;border-radius:14px;padding:16px}
+.fun .pr .num{font-size:clamp(56px,8vw,84px);color:var(--y);font-weight:800}
+.fun .pr small{display:block;color:#e6dcfa}
+.fun button.pri{background:var(--y);color:#1b0f3a;border-color:var(--y)}
+.fun .why{color:#e6dcfa;padding:0}
+.empty{padding:28px;border:2px dashed var(--line);border-radius:12px;color:var(--mute);text-align:center}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--mute);font-weight:600;font-size:14px}
+td.r,th.r{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.src{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:var(--mute);margin-top:18px}
+footer{border-top:1px solid var(--line);padding:20px max(5vw,16px);color:var(--mute);font-size:14px;max-width:1240px;margin:0 auto}
+#fx{position:fixed;inset:0;pointer-events:none;z-index:50;width:100%;height:100%}
+.pop{position:fixed;left:50%;top:38%;width:min(90vw,440px);transform:translate(-50%,-50%) scale(.6);z-index:51;background:#06130d;color:var(--y);border:3px solid var(--y);border-radius:16px;padding:18px 28px;text-align:center;opacity:0;pointer-events:none;font-family:"Barlow Condensed",sans-serif}
+.pop b{display:block;font-size:clamp(44px,9vw,72px);font-weight:800;font-style:italic;line-height:1}
+.pop span{font-size:22px;color:#fff}
+.pop.show{animation:pop 2.6s ease forwards}
+.pop.lost{color:var(--lose);border-color:var(--lose)}
+@keyframes pop{0%{opacity:0;transform:translate(-50%,-50%) scale(.6)}12%{opacity:1;transform:translate(-50%,-50%) scale(1.08)}20%{transform:translate(-50%,-50%) scale(1)}80%{opacity:1}100%{opacity:0;transform:translate(-50%,-60%) scale(1)}}
+.grid.anim .tk{animation:rise .5s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.grid.anim .tk,.pop.show{animation:none}.pop.show{opacity:1}}
+@media(max-width:820px){.row,.fun{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--mute)}}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="topin">
+    <div class="brand"><h1>Titou<span class="bet">Bet</span></h1><div class="tag">C'est Titou Bet : les paris du jour, expliqués.</div></div>
+    <div class="date" id="date">Chargement…</div>
+    <div class="row">
+      <div class="board" aria-live="polite">
+        <div class="big"><span class="num" id="bank">10,00 €</span><span class="delta" id="delta"></span><span class="sim" id="simtag" hidden>Simulation</span></div>
+        <div><small>Départ</small><b id="start">10,00 €</b></div>
+        <div><small>En jeu</small><b id="pend">0,00 €</b></div>
+        <div><small>Disponible</small><b id="avail">10,00 €</b></div>
+      </div>
+      <div class="fig"><svg id="curve" role="img" aria-label="Évolution de ma bankroll"></svg></div>
+    </div>
+  </div>
+</header>
+<nav><div class="in" id="tabs"><a href="#jour">Aujourd'hui</a><a href="#mes-paris">Mes paris</a><a href="#methode">Méthode</a></div></nav>
+<main>
+  <section id="v-jour">
+    <h2 id="headline">Top du jour</h2>
+    <p class="lead">Uniquement les matchs du jour, classés par confiance. Les paris « Prudence » sont écartés : s'il y en a moins de 10 qui méritent ta mise, il y en a moins de 10.</p>
+    <p class="lead" style="font-size:15px;margin-top:-8px">Scores en direct pendant les matchs (foot et NBA). Un pari est réglé dès la fin du match quand le score final est connu, et confirmé le lendemain vers 13 h avec les résultats officiels.</p>
+    <div class="note" id="keynote" hidden>Cotes Winamax pas encore connues : chaque pari affiche la cote minimale à obtenir.</div>
+    <form class="welcome login" id="login" hidden>
+      <h3>Connecte-toi pour suivre ta bankroll</h3>
+      <p>Un compte par personne : tes paris et ta bankroll restent privés et se synchronisent entre ton téléphone et ton ordi. Première fois ? Choisis un e-mail et un mot de passe, puis « Créer mon compte ».</p>
+      <label for="lemail">E-mail<input id="lemail" type="email" autocomplete="email" required></label>
+      <label for="lpass">Mot de passe (6 caractères minimum)<input id="lpass" type="password" autocomplete="current-password" minlength="6" required></label>
+      <button class="pri" type="submit">Me connecter</button>
+      <button type="button" id="signup">Créer mon compte</button>
+      <p class="msg" id="lmsg" role="status"></p>
+    </form>
+    <form class="welcome" id="welcome" hidden><h3>Bienvenue sur TitouBet !</h3><p>Avec combien tu démarres ? Ta bankroll et tes paris ne sont visibles que par toi.</p><div class="chips"><button type="button" data-amt="5">5 €</button><button type="button" data-amt="10">10 €</button><button type="button" data-amt="20">20 €</button><button type="button" data-amt="50">50 €</button></div><label for="wamt">Autre montant (€)<input id="wamt" type="number" step="0.01" min="1" inputmode="decimal"></label><button class="pri" type="submit">C'est parti</button><label class="chk" for="wsim"><input id="wsim" type="checkbox" checked> Je teste d'abord en simulation (argent fictif : je note mes paris sans les jouer sur Winamax)</label></form>
+    <div class="grid" id="picks"></div>
+    <section class="fun" id="fun" hidden></section>
+    <section id="f1box"></section>
+    <div class="src" id="sources"></div>
+  </section>
+  <section id="v-mes-paris" hidden>
+    <h2>Mes paris</h2>
+    <div class="acct" id="acct"></div>
+    <p class="lead" id="mysum">Aucun pari enregistré pour l'instant.</p>
+    <div class="scroll"><table class="stack"><thead><tr><th>Jour</th><th>Pari</th><th class="r">Cote</th><th class="r">Mise</th><th>Résultat</th><th class="r">Gain</th></tr></thead><tbody id="bets"></tbody></table></div>
+    <div id="mytools">
+    <form class="form" id="setf" style="padding:18px 0 0"><label for="bstart">Ma bankroll de départ (€)<input id="bstart" type="number" step="0.01" min="0" inputmode="decimal"></label><button type="submit">Enregistrer</button></form>
+    <div class="tools"><button type="button" id="simbtn">Passer en simulation</button><button type="button" class="danger" id="resetbtn">Tout remettre à zéro</button><button type="button" class="danger pri" id="resetok" hidden style="background:var(--lose);color:#fff">Oui, tout effacer</button><button type="button" id="resetno" hidden>Annuler</button></div>
+    <p class="lead" id="resetmsg" style="font-size:14px;margin-top:8px">La remise à zéro efface tes paris et ta bankroll, rien d'autre, et uniquement les tiens.</p>
+    </div>
+    <p class="lead" style="font-size:14px;margin-top:14px">Tes paris et ta bankroll ne sont visibles que par toi. Un pari est réglé dès que le score final est connu, puis confirmé avec les résultats officiels le lendemain vers 13 h ; « Gagné » / « Perdu » permet de le régler toi-même tout de suite.</p>
+  </section>
+  <section id="v-methode" hidden>
+    <h2>Ce que disent 15 ans de données</h2>
+    <p class="lead">Chaque saison a été prédite sans connaître la suite, puis comparée aux cotes. Aucun sport ne bat de façon fiable la marge d'un seul bookmaker : TitouBet cherche les rares cotes Winamax au-dessus du juste prix, et mise petit.</p>
+    <div class="scroll"><table class="stack"><thead><tr><th>Sport</th><th>Testé sur</th><th class="r">Bon vainqueur</th><th>Face aux cotes</th></tr></thead><tbody>
+      <tr><td data-l="Sport">Foot (8 championnats)</td><td data-l="Testé sur">41 822 matchs, 2010-2026</td><td class="r" data-l="Bon vainqueur">≈ 52 % (1N2)</td><td data-l="Face aux cotes">Stats + marché ≈ équilibre à Bet365, −2 à −5 % avec la marge Winamax</td></tr>
+      <tr><td data-l="Sport">NBA</td><td data-l="Testé sur">19 663 matchs</td><td class="r" data-l="Bon vainqueur">≈ 68 %</td><td data-l="Face aux cotes">Le marché reste un peu plus précis</td></tr>
+      <tr><td data-l="Sport">Tennis ATP/WTA</td><td data-l="Testé sur">≈ 740 000 matchs</td><td class="r" data-l="Bon vainqueur">70 %</td><td data-l="Face aux cotes">Cotes plus précises sur les Grands Chelems</td></tr>
+      <tr><td data-l="Sport">Rugby</td><td data-l="Testé sur">7 425 matchs</td><td class="r" data-l="Bon vainqueur">72,9 %</td><td data-l="Face aux cotes">Pas de cotes historiques : non mesurable</td></tr>
+      <tr><td data-l="Sport">F1</td><td data-l="Testé sur">312 GP</td><td class="r" data-l="Bon vainqueur">55,8 % après qualifs</td><td data-l="Face aux cotes">Pas de cotes historiques : non mesurable</td></tr>
+    </tbody></table></div>
+    <h3 style="font-size:26px;margin:28px 0 6px">Règles</h3>
+    <p class="lead" style="margin:0">Mise seulement si l'avantage estimé est entre 2 % et 8 % et la cote ≤ 4 (Kelly au quart, 5 % de la bankroll maximum par pari, 15 % par jour, 0,10 € minimum). Combiné dans le Top seulement si chaque match est lui-même un pari à valeur (2 % de la bankroll maximum). Le combiné fun est un jeu : 1 % de la bankroll, sa vraie probabilité est affichée. Mode plaisir : quand un « Je la sens bien » ou « Jouable » n'a pas de valeur chez Winamax, l'app répartit au plus 8 % de la bankroll par jour, davantage sur les « Je la sens bien » dont la perte moyenne attendue est la plus faible (3 % maximum par pari). Toutes les mises sont calculées automatiquement : un appui sur le bouton suffit.</p>
+    <p class="lead" style="margin-top:14px;font-size:14px">Scores en direct : données publiques ESPN, indicatives. Le règlement officiel se fait avec les résultats publiés chaque jour vers 13 h.</p>
+  </section>
+</main>
+<footer>TitouBet est un outil d'aide à la décision, sans garantie de gain : sur le long terme, la plupart des parieurs perdent. Joueurs Info Service : 09 74 75 13 13 (appel non surtaxé). Interdit aux moins de 18 ans.</footer>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div class="pop" id="pop" role="status"><b id="popt">Gagné !</b><span id="pops"></span></div>
+<script src="vendor/supabase.js"></script>
+<script>
+{
+const SB_URL="https://apzhkpyhvhmotvffkgoy.supabase.co";
+const SB_KEY="sb_publishable_NUmXn2gYd67icrHMLxwhGg_6UGo0dZA";
+const sb=window.supabase&&SB_KEY?window.supabase.createClient(SB_URL,SB_KEY,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}}):null;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const eur=x=>(Math.round(x*100)/100).toLocaleString("fr-FR",{minimumFractionDigits:2,maximumFractionDigits:2})+" €";
+const pct=x=>(x*100).toLocaleString("fr-FR",{maximumFractionDigits:1})+" %";
+const odd=x=>Number(x).toLocaleString("fr-FR",{minimumFractionDigits:2,maximumFractionDigits:2});
+const R={EDGE_MIN:.02,EDGE_MAX:.08,ODD_MAX:4,KELLY:.25,MAX_BET:.05,MAX_COMBO:.02,MAX_DAY:.15,FUN:.01,MIN:.10};
+const S={start:10,day:null,bets:[],results:{},uid:null,email:null,sources:[],live:{},profileLoaded:false,uidStart:false,sim:false};
+const pnl=b=>b.status==="gagné"?b.stake*(b.odd-1):b.status==="perdu"?-b.stake:0;
+function money(){let bank=S.start,pend=0;for(const b of S.bets){bank+=pnl(b);if(b.status==="en cours")pend+=b.stake}return{st:S.start,bank,pend,avail:bank-pend}}
+function stakeFor(p,o,cap){const m=money();const e=p*o-1;if(!(e>R.EDGE_MIN&&o<=(cap?6:R.ODD_MAX)&&(cap||e<R.EDGE_MAX)))return 0;let s=Math.min(R.KELLY*e/(o-1),cap||R.MAX_BET)*m.avail;s=Math.min(s,R.MAX_DAY*m.bank);s=Math.round(s*100)/100;return s<R.MIN?(m.avail>=R.MIN&&R.KELLY*e/(o-1)*m.avail>=.05?R.MIN:0):s}
+function plan(picks){const m=money();const out={};let used=0;const day=R.MAX_DAY*m.bank;
+for(const p of picks){if(!p.odd)continue;const st=stakeFor(p.prob,p.odd,p.type==="combo"?R.MAX_COMBO:0);if(st&&used+st<=day+1e-9){out[p.id]={stake:st,kind:"v"};used+=st}}
+const pl=picks.filter(p=>p.odd&&!out[p.id]&&(p.confidence||0)>=2);if(pl.length&&m.avail>=R.MIN){const w=pl.map(p=>(p.confidence>=3?1.6:1)*Math.max(.2,1+5*(p.prob*p.odd-1)));const tw=w.reduce((a,b)=>a+b,0);const budget=Math.max(0,Math.min(.08*m.bank,day-used,pl.length*.03*m.bank));
+pl.forEach((p,i)=>{let st=budget*w[i]/tw;st=Math.min(st,.03*m.bank);st=Math.round(st*20)/20;if(st<R.MIN)st=budget>=R.MIN*(i+1)?R.MIN:0;if(st)out[p.id]={stake:st,kind:"p"}})}
+return out}
+const funStake=()=>{const m=money();return m.avail<R.MIN?0:Math.min(.5,Math.max(R.MIN,Math.round(R.FUN*m.bank*100)/100))};
+
+/* ---------- données du jour (publiées chaque jour vers 13 h dans le dépôt) ---------- */
+async function getJSON(u){const r=await fetch(u+"?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw new Error(r.status);return r.json()}
+async function loadDay(){try{const [d,st,res]=await Promise.all([getJSON("data/day.json"),getJSON("data/state.json").catch(()=>({})),getJSON("data/results.json").catch(()=>({}))]);S.day=d&&d.date?d:null;S.sources=st.sources||[];S.results=res||{};render();pollLive();settle()}catch(e){$("date").textContent="Analyse du jour pas encore disponible";render()}}
+
+/* ---------- compte et synchronisation (Supabase, chacun ne voit que ses données) ---------- */
+async function loadUser(){if(!sb||!S.uid){S.bets=[];S.profileLoaded=false;S.uidStart=false;S.sim=false;S.start=10;render();return}
+const {data,error}=await sb.from("user_data").select("key,value");if(error){$("acct").textContent="Synchronisation impossible pour l'instant, réessaie dans un moment.";return}
+const prof=data.find(r=>r.key==="profile");S.profileLoaded=true;if(prof){S.start=Number(prof.value.bankroll_start)||0;S.uidStart=true;S.sim=!!prof.value.sim}else{S.uidStart=false;S.sim=false;S.start=10}
+S.bets=data.filter(r=>r.key.startsWith("bet-")).map(r=>r.value);render();celebrate();settle()}
+async function put(key,value){const {error}=await sb.from("user_data").upsert({user_id:S.uid,key,value,updated_at:new Date().toISOString()},{onConflict:"user_id,key"});if(error)throw error}
+async function patch(key,fields){const cur=key==="profile"?{kind:"profile",bankroll_start:S.start,sim:S.sim}:S.bets.find(b=>b.id===key);if(!cur)return;await put(key,Object.assign({},cur,fields))}
+const FR={"Invalid login credentials":"E-mail ou mot de passe incorrect.","User already registered":"Ce compte existe déjà : clique sur « Me connecter ».","Email not confirmed":"Adresse pas encore confirmée : ouvre l'e-mail reçu."};
+function authMsg(t,err){const el=$("lmsg");el.textContent=t;el.className="msg"+(err?" err":"")}
+function authErr(e){const m=String(e&&e.message||e);if(FR[m])return FR[m];if(/at least 6/i.test(m))return "Mot de passe : 6 caractères minimum.";if(/rate limit|too many/i.test(m))return "Trop d'essais, réessaie dans quelques minutes.";if(/valid email|invalid.*email/i.test(m))return "Adresse e-mail invalide.";return "Erreur : "+m}
+
+/* ---------- affichage ---------- */
+function head(){const m=money();$("bank").textContent=eur(m.bank);$("start").textContent=eur(m.st);$("pend").textContent=eur(m.pend);$("avail").textContent=eur(m.avail);const d=m.bank-m.st;$("delta").textContent=(d>=0?"+":"")+eur(d);$("delta").style.color=d>=0?"#9ff0c4":"#ffb3a8";$("bstart").value=m.st;$("simtag").hidden=!S.sim;$("simbtn").textContent=S.sim?"Passer en argent réel":"Passer en simulation";draw()}
+const s=$("curve");
+function draw(){const W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;const st=S.start;const done=S.bets.filter(b=>b.status==="gagné"||b.status==="perdu").sort((a,b)=>String(a.settled_at||a.day).localeCompare(String(b.settled_at||b.day)));const pts=[st];let v=st;for(const b of done){v+=pnl(b);pts.push(v)}const n=Math.max(pts.length,8);const lo=Math.min(0,...pts),hi=Math.max(st*1.6,...pts,1)*1.05;const L=12,Rm=76,T=16,B=26;const x=i=>L+(W-L-Rm)*i/(n-1),y=v=>T+(H-T-B)*(1-(v-lo)/(hi-lo));let d=`M${x(0)},${y(lo)}`;pts.forEach((p,i)=>{d+=` L${x(i)},${y(p)}`;if(i<pts.length-1)d+=` L${x(i+1)},${y(p)}`});const last=pts.length-1;d+=` L${x(last)+14},${y(pts[last])} L${x(last)+14},${y(lo)} Z`;const base=y(st);s.innerHTML=`<line x1="${L}" x2="${W-8}" y1="${base}" y2="${base}" stroke="#ffffff55" stroke-dasharray="4 5"/><text x="${W-8}" y="${base-6}" text-anchor="end">départ ${esc(eur(st))}</text><path d="${d}" fill="${pts[last]>=st?"#ffd93b":"#ff8a7d"}" fill-opacity=".92"/><text x="${Math.min(x(last)+20,W-66)}" y="${y(pts[last])+5}" style="font-weight:600;fill:#fff">${esc(eur(pts[last]))}</text><text x="${L}" y="${H-7}">${done.length?esc(done.length+" pari"+(done.length>1?"s":"")+" réglé"+(done.length>1?"s":"")):"Aucun pari réglé : la courbe partira d'ici"}</text>`}
+new ResizeObserver(draw).observe(s);
+const placed=id=>S.bets.find(b=>b.pick===id);
+function betForm(id,o,st){return `<form class="form" data-form="${esc(id)}" hidden><label for="o-${esc(id)}">Cote prise<input id="o-${esc(id)}" type="number" step="0.01" min="1.01" inputmode="decimal" value="${o??""}"></label><label for="m-${esc(id)}">Mise (€)<input id="m-${esc(id)}" type="number" step="0.01" min="0.1" inputmode="decimal" value="${st||""}"></label><button class="pri" type="submit">Valider</button></form>`}
+function actions(id,o,st){const b=placed(id);if(b)return `<div class="act"><span class="${b.status==="perdu"?"ko":"ok"}">${b.status==="en cours"?"Pari enregistré":esc(b.status==="gagné"?"Gagné":b.status==="perdu"?"Perdu":"Annulé")}</span></div>`;if(!S.uid)return "";return `<div class="act"><button class="pri" data-bet="${esc(id)}" data-odd="${o??""}" data-stake="${st||""}">${S.sim?"Je simule":"J'ai parié"}${st&&o?" "+esc(eur(st)):""}</button></div>${betForm(id,o,st)}`}
+
+/* ---------- résultats : officiels (13 h) puis scores en direct ---------- */
+const DUR={foot:115,rugby:110,nba:150,tennis:180,f1:120};
+const offRes=id=>{const d=S.results[String(id).slice(0,10)];return d&&d.outcomes?d.outcomes[id]||null:null};
+const offScore=id=>{const d=S.results[String(id).slice(0,10)];return d&&d.scores?d.scores[id]||"":""};
+const outcomeOf=id=>offRes(id)||(S.live[id]&&S.live[id].outcome)||null;
+const scoreOf=id=>offScore(id)||(S.live[id]&&S.live[id].state!=="pre"?S.live[id].score:"");
+function matchStatus(p){const legs=p.legs&&p.legs.length?p.legs:[p];const st=legs.map(l=>l.start?Date.parse(l.start):NaN).filter(x=>!isNaN(x));const outs=legs.map(l=>outcomeOf(l.id));const hm=t=>new Date(t).toLocaleTimeString("fr-FR",{hour:"2-digit",minute:"2-digit"});
+if(outs.every(Boolean)){const lost=outs.includes("perdu");const allv=outs.every(o=>o==="annulé");const sc=legs.length===1&&scoreOf(p.id)?" · "+scoreOf(p.id):"";return{cls:allv?"":lost?"lost":"won",txt:allv?"Terminé · match annulé, pari remboursé":lost?`Terminé${sc} · perdu`:`Terminé${sc} · gagné`}}
+if(legs.length>1&&outs.includes("perdu"))return{cls:"lost",txt:"Combiné perdu : un des matchs est raté"};
+const lv=legs.map(l=>S.live[l.id]).filter(Boolean);
+if(legs.length===1&&lv[0]&&lv[0].state==="in")return{cls:"on",txt:`En direct · ${lv[0].score}${lv[0].detail?" · "+lv[0].detail:""}`};
+if(legs.length>1&&lv.some(x=>x.state==="in")){const w=outs.filter(o=>o==="gagné").length;return{cls:"on",txt:`En cours · ${w} sur ${legs.length} déjà gagné${w>1?"s":""}`}}
+if(!st.length)return null;const now=Date.now();const first=Math.min(...st);const last=Math.max(...legs.map(l=>l.start?Date.parse(l.start)+(DUR[l.sport||p.sport]||120)*60000:0));
+if(now<first)return{cls:"",txt:legs.length>1?`Pas encore commencé · premier match à ${hm(first)}`:`Pas encore commencé · début à ${hm(first)}`};
+if(now<last)return{cls:"on",txt:legs.length>1?"En cours · des matchs du combiné sont en jeu":"Match en cours"};
+return{cls:"",txt:"Terminé · résultat en attente (au plus tard demain vers 13 h, ou règle-le toi-même dans Mes paris)"}}
+function legTxt(l){const o=outcomeOf(l.id),sc=scoreOf(l.id),lv=S.live[l.id];if(o)return (sc?sc+" ":"")+(o==="gagné"?"✓":o==="perdu"?"✗":"annulé");if(lv&&lv.state==="in")return `${lv.score} · ${lv.detail}`;return ""}
+function liveHtml(p){const m=matchStatus(p);return m?`<div class="live ${m.cls}" data-live="${esc(p.id)}">${esc(m.txt)}</div>`:""}
+function items(){const d=S.day;return d?[...(d.top||[]),...(d.fun?[d.fun]:[])]:[]}
+function refreshLive(){for(const p of items()){const el=document.querySelector(`[data-live="${CSS.escape(p.id)}"]`);const m=matchStatus(p);if(el&&m){el.className="live "+m.cls;el.textContent=m.txt}for(const l of p.legs||[])for(const e of document.querySelectorAll(`[data-ls="${CSS.escape(l.id)}"]`))e.textContent=legTxt(l)}}
+setInterval(refreshLive,30000);
+
+/* scores en direct : tableau public ESPN, appelé directement par le navigateur */
+const ESPN={"Ligue 1":"soccer/fra.1","Premier League":"soccer/eng.1","LaLiga":"soccer/esp.1","Serie A":"soccer/ita.1","Bundesliga":"soccer/ger.1","Liga Portugal":"soccer/por.1","Süper Lig":"soccer/tur.1","Super League Grèce":"soccer/gre.1","Saudi Pro League":"soccer/ksa.1","Ligue des champions":"soccer/uefa.champions","Ligue Europa":"soccer/uefa.europa","Ligue Conférence":"soccer/uefa.europa.conf","NBA":"basketball/nba"};
+const STOP=new Set(["fc","cf","ac","as","sc","sv","afc","club","de","la","le","the","fk","sk","calcio","ssc","rc","ogc","cd","ud"]);
+const toks=s=>new Set(String(s||"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim().split(" ").filter(w=>w&&!STOP.has(w)));
+const names=c=>{const t=c.team||{};return [t.displayName,t.shortDisplayName,t.name,t.location].filter(Boolean)};
+function sim(a,ns){const A=toks(a);let best=0;for(const n of ns){const B=toks(n);if(!A.size||!B.size)continue;let k=0;for(const x of A)if(B.has(x))k++;best=Math.max(best,k===A.size||k===B.size?1:k/Math.max(A.size,B.size))}return best}
+const etDate=iso=>new Intl.DateTimeFormat("en-CA",{timeZone:"America/New_York",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date(iso)).replace(/-/g,"");
+function legsAll(){const m=new Map();for(const p of items())for(const l of (p.legs&&p.legs.length?p.legs:[p]))if(!m.has(l.id))m.set(l.id,Object.assign({league:p.league,sport:p.sport},l));return [...m.values()]}
+function matchEvent(l,events){const parts=String(l.match).split(" – ");if(parts.length!==2)return null;const [home,away]=parts;let best=null;
+for(const ev of events){const comp=(ev.competitions||[])[0];if(!comp||!comp.competitors||comp.competitors.length!==2)continue;const [c0,c1]=comp.competitors;
+const a1=sim(home,names(c0)),a2=sim(away,names(c1)),b1=sim(home,names(c1)),b2=sim(away,names(c0));
+const o=a1+a2>=b1+b2?{sc:a1+a2,mn:Math.min(a1,a2),h:c0,a:c1}:{sc:b1+b2,mn:Math.min(b1,b2),h:c1,a:c0};if(o.mn>=.5&&(!best||o.sc>best.sc))best=Object.assign(o,{ev,comp})}
+if(!best)return null;const ty=((best.comp.status||best.ev.status||{}).type)||{};const hs=parseInt(best.h.score,10),as=parseInt(best.a.score,10);const has=!isNaN(hs)&&!isNaN(as);const nm=ty.name||"";
+const final=ty.state==="post"&&!!ty.completed&&/FINAL|FULL_TIME/.test(nm)&&!(l.sport==="foot"&&/AET|PEN|EXTRA/.test(nm));
+let outcome=null;if(final&&has){const code=String(l.id).split("-").pop();const r=hs>as?"1":hs<as?"2":"N";outcome=code===r?"gagné":"perdu"}
+return{state:ty.state||"pre",final,detail:ty.shortDetail||ty.detail||"",score:has?`${hs}-${as}`:"",outcome}}
+let liveBusy=false;
+async function pollLive(){if(liveBusy||!S.day)return;liveBusy=true;try{const now=Date.now(),groups={};
+for(const l of legsAll()){const slug=ESPN[l.league];if(!slug||!l.start||offRes(l.id))continue;const t=Date.parse(l.start);if((S.live[l.id]||{}).final)continue;if(now<t-10*60000||now>t+18*3600000)continue;const k=slug+"|"+etDate(l.start);(groups[k]=groups[k]||[]).push(l)}
+for(const k in groups){const [slug,dt]=k.split("|");let js;try{const r=await fetch(`https://site.api.espn.com/apis/site/v2/sports/${slug}/scoreboard?dates=${dt}`);if(!r.ok)continue;js=await r.json()}catch(e){continue}for(const l of groups[k]){const m=matchEvent(l,js.events||[]);if(m)S.live[l.id]=m}}
+}finally{liveBusy=false}refreshLive();settle()}
+setInterval(pollLive,60000);
+
+function ticket(p,i,P){const combo=p.type==="combo";const o=p.odd;const x=P[p.id]||{};const vst=x.kind==="v"?x.stake:0;const plaisir=x.kind==="p";const st=x.stake||0;const ev=o?p.prob*o-1:null;const c=Math.max(0,Math.min(3,p.confidence||0));const stars="★".repeat(c)+"☆".repeat(3-c);
+return `<article class="tk${combo?" combo":vst?" val":""}" style="animation-delay:${i*60}ms"><span class="rk">${esc(p.rank??"")}</span><div class="hd"><span>${esc(p.sport_label)} · ${esc(p.league)}</span><span>${esc(p.kickoff)}</span></div><div class="bd">${combo?`<h3>Combiné à valeur</h3><ul class="legs">${(p.legs||[]).map(l=>`<li><span>${esc(l.selection)}<span class="ls" data-ls="${esc(l.id)}">${esc(legTxt(l))}</span></span><span>${esc(odd(l.odd))}</span></li>`).join("")}</ul>`:`<h3>${esc(p.match)}</h3><div class="sel">${esc(p.selection)}</div>`}${p.verdict?`<span class="vd v${c}">${esc(p.verdict)} <span aria-label="confiance ${c} sur 3">${stars}</span></span>`:""}${vst?`<span class="mode v">Pari à valeur</span>`:plaisir?`<span class="mode p">Mode plaisir</span>`:""}</div>${liveHtml(p)}<div class="cut"></div>
+<div class="ft"><div><small>${o?"Cote Winamax":"Cote mini"}</small><span class="num">${esc(odd(o||p.min_odd))}</span></div><div><small>Chance estimée</small><span class="num">${esc(pct(p.prob))}</span></div><div><small>Mise conseillée</small><span class="num stake">${st?esc(eur(st)):"—"}</span></div></div>
+<div class="why">${p.analysis?`<p>${esc(p.analysis)}</p>`:""}${p.press?`<p>Presse : ${esc(p.press)}</p>`:""}<p>${o?(vst?`Pari à valeur : avantage estimé ${esc(pct(ev))} sur la cote Winamax. Mise calculée sur ta bankroll.`:plaisir?`Mode plaisir : la cote Winamax est sous le juste prix (il faudrait ${esc(odd(p.min_odd))}). Perte moyenne attendue ${esc(pct(ev))} de la mise : la mise est calculée pour limiter la casse, plus forte sur les « Je la sens bien » les moins chers, 8 % de ta bankroll maximum par jour en mode plaisir.`:`Cote Winamax trop basse (il faudrait ${esc(odd(p.min_odd))}).`):`Cote Winamax pas encore connue : à jouer si elle atteint ${esc(odd(p.min_odd))}.`}</p></div>${actions(p.id,o,st)}</article>`}
+function funCard(f){const st=funStake();const chance=f.prob>0?Math.round(1/f.prob):0;return `<div><h2>Le combiné fun du jour</h2>${liveHtml(f)}<ul class="legs">${f.legs.map(l=>`<li><span>${esc(l.selection)} <small style="opacity:.7">${esc(l.kickoff)}</small><span class="ls" data-ls="${esc(l.id)}">${esc(legTxt(l))}</span></span><span>${esc(pct(l.prob))}</span></li>`).join("")}</ul><div class="why"><p>${f.odd?`Cote Winamax du combiné : ${esc(odd(f.odd))}. ${f.edge>0?"Espérance positive, rare pour un combiné !":"Espérance "+esc(pct(f.edge))+" : c'est pour le plaisir, pas pour gagner sur la durée."}`:`Cote juste : ${esc(odd(f.fair_odd))}. Sur Winamax, la cote du combiné sera probablement un peu en dessous.`} Mise fun conseillée : ${esc(eur(st))}.</p></div>${actions(f.id,f.odd,st)}</div><div class="pr"><small>Vraie probabilité</small><span class="num">${esc(pct(f.prob))}</span><small>soit environ 1 chance sur ${esc(chance)}</small></div>`}
+function render(){head();
+$("login").hidden=!!S.uid;$("welcome").hidden=!(S.uid&&S.profileLoaded&&!S.uidStart);
+$("acct").innerHTML=S.uid?`<span>Connecté : ${esc(S.email||"")}</span><button type="button" id="logout">Se déconnecter</button>`:`<span>Tu n'es pas connecté.</span><a href="#jour">Se connecter</a>`;$("mytools").hidden=!S.uid;
+if(!sb){$("lmsg").textContent="Connexion indisponible pour l'instant.";}
+const bs=[...S.bets].sort((a,b)=>String(b.day).localeCompare(String(a.day)));const settled=bs.filter(b=>b.status==="gagné"||b.status==="perdu");const staked=settled.reduce((a,b)=>a+b.stake,0),gain=settled.reduce((a,b)=>a+pnl(b),0);
+$("mysum").textContent=(S.sim?"Mode simulation (argent fictif). ":"")+(bs.length?`${bs.length} pari${bs.length>1?"s":""}, ${settled.filter(b=>b.status==="gagné").length} gagné(s) sur ${settled.length} réglé(s). Misé ${eur(staked)}, résultat ${gain>=0?"+":""}${eur(gain)}${staked?" ("+pct(gain/staked)+")":""}.`:(S.uid?"Aucun pari enregistré pour l'instant.":"Connecte-toi (onglet Aujourd'hui) pour enregistrer tes paris."));
+$("bets").innerHTML=bs.map(b=>`<tr><td data-l="Jour">${esc(b.day)}</td><td data-l="Pari">${esc(b.label)}${b.sim?' <span class="sim">Simulation</span>':""}</td><td class="r" data-l="Cote">${esc(odd(b.odd))}</td><td class="r" data-l="Mise">${esc(eur(b.stake))}</td><td data-l="Résultat">${b.status==="en cours"?`<button data-st="gagné" data-id="${esc(b.id)}">Gagné</button> <button data-st="perdu" data-id="${esc(b.id)}">Perdu</button>`:`<span class="${b.status==="gagné"?"ok":b.status==="perdu"?"ko":""}">${esc(b.status)}</span>`}</td><td class="r" data-l="Gain">${b.status==="en cours"?"—":esc((pnl(b)>=0?"+":"")+eur(pnl(b)))}</td></tr>`).join("");
+const d=S.day;if(!d){$("picks").innerHTML=`<div class="empty">Pas encore d'analyse publiée. La prochaine arrive vers 13 h.</div>`;$("fun").hidden=true;return}
+$("date").textContent=new Date(d.date+"T12:00").toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long",year:"numeric"})+(d.generated_at?" · mis à jour à "+new Date(d.generated_at).toLocaleTimeString("fr-FR",{hour:"2-digit",minute:"2-digit"}):"");
+$("headline").textContent=d.headline||"Top du jour";
+const picks=d.top||[];$("keynote").hidden=!picks.length||picks.some(p=>p.odd);const g=$("picks");if(S.animDay!==d.date){g.classList.add("anim");S.animDay=d.date;setTimeout(()=>g.classList.remove("anim"),1500)}const P=plan(picks);g.innerHTML=picks.length?picks.map((p,i)=>ticket(p,i,P)).join(""):`<div class="empty">Aucun match du jour ne mérite ta mise. Repos !</div>`;
+if(d.fun&&d.fun.legs){$("fun").hidden=false;$("fun").innerHTML=funCard(d.fun)}else $("fun").hidden=true;
+const f=d.f1;$("f1box").innerHTML=f?`<h2 style="margin-top:32px">F1 · ${esc(f.race)}</h2><p class="lead">${f.after_qualifying?"Après les qualifications.":"Avant les qualifications."} À jouer seulement si Winamax dépasse la cote mini.</p><div class="scroll"><table class="stack"><thead><tr><th>Pilote</th><th class="r">Victoire</th><th class="r">Cote mini</th><th class="r">Podium</th><th class="r">Cote mini</th></tr></thead><tbody>${(f.drivers||[]).map(r=>`<tr><td data-l="Pilote">${esc(r.driver)} <span style="color:var(--mute)">${esc(r.team)}</span></td><td class="r" data-l="Victoire">${esc(pct(r.p_win))}</td><td class="r" data-l="Cote mini">${esc(odd(r.min_odd_win))}</td><td class="r" data-l="Podium">${esc(pct(r.p_podium))}</td><td class="r" data-l="Cote mini podium">${esc(odd(r.min_odd_podium))}</td></tr>`).join("")}</tbody></table></div>`:"";
+$("sources").innerHTML=(S.sources||[]).map(x=>`<span>${esc(x.sport)} : données au ${esc(x.until)}${x.note?" · "+esc(x.note):""}</span>`).join("")}
+function route(){const h=(location.hash||"#jour").slice(1);const ok=["jour","mes-paris","methode"].includes(h)?h:"jour";for(const v of ["jour","mes-paris","methode"])$("v-"+v).hidden=v!==ok;for(const a of $("tabs").querySelectorAll("a")){if(a.getAttribute("href")==="#"+ok)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")}draw()}
+addEventListener("hashchange",route);route();
+
+/* ---------- animations ---------- */
+const cv=$("fx"),cx=cv.getContext("2d");let parts=[],raf=0;const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+function confetti(){if(still)return;cv.width=innerWidth;cv.height=innerHeight;const cols=["#ffd93b","#ffffff","#5fd39a","#127044","#ff8a7d"];for(let i=0;i<160;i++)parts.push({x:innerWidth/2+(Math.random()-.5)*120,y:innerHeight*.38,vx:(Math.random()-.5)*14,vy:-Math.random()*13-4,s:6+Math.random()*6,r:Math.random()*6,vr:(Math.random()-.5)*.3,c:cols[i%5],t:0});if(!raf)tick()}
+function tick(){cx.clearRect(0,0,cv.width,cv.height);parts=parts.filter(p=>p.t<160&&p.y<cv.height+20);for(const p of parts){p.t++;p.vy+=.35;p.vx*=.99;p.x+=p.vx;p.y+=p.vy;p.r+=p.vr;cx.save();cx.translate(p.x,p.y);cx.rotate(p.r);cx.fillStyle=p.c;cx.fillRect(-p.s/2,-p.s/4,p.s,p.s/2);cx.restore()}raf=parts.length?requestAnimationFrame(tick):(cx.clearRect(0,0,cv.width,cv.height),0)}
+function pop(win,b){const el=$("pop");el.classList.remove("show","lost");void el.offsetWidth;$("popt").textContent=win?"Gagné !":"Perdu";$("pops").textContent=win?`+${eur(b.stake*(b.odd-1))} · ${b.label}`:`−${eur(b.stake)} · ${b.label}`;if(!win)el.classList.add("lost");el.classList.add("show");if(win)confetti()}
+function celebrate(){if(!S.uid)return;const key="tb-seen-"+S.uid;let seen,first=false;try{const raw=localStorage.getItem(key);first=!raw;seen=new Set(JSON.parse(raw||"[]"))}catch(e){seen=new Set()}const fresh=S.bets.filter(b=>(b.status==="gagné"||b.status==="perdu")&&!seen.has(b.id));if(!fresh.length)return;fresh.forEach(b=>seen.add(b.id));try{localStorage.setItem(key,JSON.stringify([...seen]))}catch(e){}if(first&&fresh.length>3)return;const w=fresh.filter(b=>b.status==="gagné");const tot=w.reduce((a,b)=>a+b.stake*(b.odd-1),0);if(w.length)pop(true,w.length===1?w[0]:{stake:tot,odd:2,label:w.length+" paris gagnés"});else pop(false,fresh[0])}
+
+/* ---------- règlement automatique : score final en direct, puis résultats officiels ---------- */
+function betOutcome(b,officialOnly){const ids=b.legs&&b.legs.length?b.legs:[b.pick];const st=ids.map(id=>officialOnly?offRes(id):outcomeOf(id));if(st.includes("perdu"))return "perdu";if(st.some(x=>!x))return null;return st.every(x=>x==="annulé")?"annulé":"gagné"}
+let settling=false;async function settle(){if(!sb||!S.uid||settling||!S.profileLoaded)return;settling=true;let changed=false;try{for(const b of S.bets){const off=betOutcome(b,true);const now=new Date().toISOString();if(b.status==="en cours"){const r=betOutcome(b,false);if(r){await patch(b.id,{status:r,settled_at:now,settled_by:off?"auto":"direct"});changed=true}}else if(b.settled_by==="direct"&&off&&off!==b.status){await patch(b.id,{status:off,settled_at:now,settled_by:"auto"});changed=true}}}catch(e){}settling=false;if(changed)await loadUser()}
+
+async function recordBet(id,o,m){const d=S.day||{};const p=items().find(x=>x.id===id);if(!p||!(o>1)||!(m>0)||!sb||!S.uid)return false;const legs=p.legs?p.legs.map(l=>l.id):[];const label=p.legs?(p.type==="fun"?"Combiné fun : ":"Combiné : ")+p.legs.map(l=>l.selection).join(" + "):`${p.match} · ${p.selection}`;const bid="bet-"+id;await put(bid,{kind:"bet",id:bid,pick:id,legs,day:d.date,label,odd:o,stake:m,prob:p.prob,sim:!!S.sim,status:"en cours",placed_at:new Date().toISOString()});await loadUser();return true}
+async function setStart(v){if(!sb||!S.uid||!(v>0))return;await put("profile",{kind:"profile",bankroll_start:v,sim:$("wsim").checked,created_at:new Date().toISOString()});await loadUser()}
+async function resetAll(){if(!sb||!S.uid)return;await sb.from("user_data").delete().eq("user_id",S.uid);try{localStorage.removeItem("tb-seen-"+S.uid)}catch(e){}await loadUser();location.hash="#jour"}
+
+document.addEventListener("click",async ev=>{const b=ev.target.closest("button");if(!b)return;
+if(b.id==="signup"){const e=$("lemail").value.trim(),pw=$("lpass").value;if(!e||pw.length<6){authMsg("Entre ton e-mail et un mot de passe de 6 caractères minimum.",true);return}b.disabled=true;authMsg("Création du compte…");const {data,error}=await sb.auth.signUp({email:e,password:pw});b.disabled=false;if(error)authMsg(authErr(error),true);else if(!data.session)authMsg("Compte créé : ouvre l'e-mail de confirmation reçu, puis reviens te connecter.");else authMsg("");return}
+if(b.id==="logout"){await sb.auth.signOut();location.hash="#jour";return}
+if(b.id==="resetbtn"){$("resetok").hidden=false;$("resetno").hidden=false;b.hidden=true;$("resetmsg").textContent="Sûr ? Tes paris et ta bankroll seront effacés définitivement (uniquement les tiens).";return}
+if(b.id==="resetno"){$("resetok").hidden=true;b.hidden=true;$("resetbtn").hidden=false;$("resetmsg").textContent="La remise à zéro efface tes paris et ta bankroll, rien d'autre, et uniquement les tiens.";return}
+if(b.id==="resetok"){b.disabled=true;try{await resetAll()}catch(e){}b.disabled=false;b.hidden=true;$("resetno").hidden=true;$("resetbtn").hidden=false;$("resetmsg").textContent="C'est fait : tu repars de zéro.";return}
+if(b.id==="simbtn"&&S.uid&&S.uidStart){b.disabled=true;try{await patch("profile",{sim:!S.sim});await loadUser()}catch(e){}b.disabled=false;return}
+if(b.dataset.amt){b.disabled=true;await setStart(parseFloat(b.dataset.amt)).catch(()=>{});b.disabled=false;return}
+if(b.dataset.bet){const o=parseFloat(b.dataset.odd),m=parseFloat(b.dataset.stake);if(o>1&&m>0){b.disabled=true;try{if(!await recordBet(b.dataset.bet,o,m))b.disabled=false}catch(e){b.disabled=false}return}const f=document.querySelector(`[data-form="${CSS.escape(b.dataset.bet)}"]`);if(f)f.hidden=!f.hidden;return}
+if(b.dataset.st&&S.uid){b.disabled=true;try{await patch(b.dataset.id,{status:b.dataset.st,settled_at:new Date().toISOString(),settled_by:"moi"});await loadUser()}catch(e){b.disabled=false}}});
+document.addEventListener("submit",async ev=>{ev.preventDefault();const f=ev.target;
+if(f.id==="login"){if(!sb)return;const btn=f.querySelector("button.pri");btn.disabled=true;authMsg("Connexion…");const {error}=await sb.auth.signInWithPassword({email:$("lemail").value.trim(),password:$("lpass").value});btn.disabled=false;authMsg(error?authErr(error):"",!!error);return}
+if(!sb||!S.uid)return;
+if(f.id==="welcome"){await setStart(parseFloat($("wamt").value)).catch(()=>{});return}
+if(f.id==="setf"){const v=parseFloat($("bstart").value);if(v>=0){await patch("profile",{bankroll_start:v}).catch(()=>{});await loadUser()}return}
+const id=f.dataset.form;if(!id)return;const o=parseFloat($("o-"+id).value),m=parseFloat($("m-"+id).value);f.querySelector("button").disabled=true;try{if(!await recordBet(id,o,m))f.querySelector("button").disabled=false}catch(e){f.querySelector("button").disabled=false}});
+
+/* ---------- démarrage ---------- */
+render();loadDay();setInterval(loadDay,5*60000);
+if(sb){sb.auth.onAuthStateChange((evt,session)=>{const uid=session&&session.user?session.user.id:null;S.email=session&&session.user?session.user.email:null;if(uid!==S.uid){S.uid=uid;setTimeout(loadUser,0)}else render()});
+document.addEventListener("visibilitychange",()=>{if(!document.hidden){loadUser();loadDay()}});setInterval(()=>{if(!document.hidden)loadUser()},120000)}
+}
+</script>
+</body>
+</html>
