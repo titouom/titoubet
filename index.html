@@ -172,7 +172,7 @@ footer{border-top:1px solid var(--line);padding:20px max(5vw,16px);color:var(--m
   <section id="v-jour">
     <h2 id="headline">Top du jour</h2>
     <p class="lead">Uniquement les matchs du jour, classés par confiance. Les paris « Prudence » sont écartés : s'il y en a moins de 10 qui méritent ta mise, il y en a moins de 10.</p>
-    <p class="lead" style="font-size:15px;margin-top:-8px">Scores en direct pendant les matchs (foot et NBA). Un pari est réglé dès la fin du match quand le score final est connu, et confirmé le lendemain vers 13 h avec les résultats officiels.</p>
+    <p class="lead" style="font-size:15px;margin-top:-8px">Scores en direct pendant les matchs (foot, NBA, rugby et tennis). Un pari est réglé dès la fin du match quand le score final est connu, et confirmé le lendemain vers 13 h avec les résultats officiels.</p>
     <div class="note" id="keynote" hidden>Cotes Winamax pas encore connues : chaque pari affiche la cote minimale à obtenir.</div>
     <form class="welcome login" id="login" hidden>
       <h3>Connecte-toi pour suivre ta bankroll</h3>
@@ -289,25 +289,30 @@ function refreshLive(){for(const p of items()){const el=document.querySelector(`
 setInterval(refreshLive,30000);
 
 /* scores en direct : tableau public ESPN, appelé directement par le navigateur */
-const ESPN={"Ligue 1":"soccer/fra.1","Premier League":"soccer/eng.1","LaLiga":"soccer/esp.1","Serie A":"soccer/ita.1","Bundesliga":"soccer/ger.1","Liga Portugal":"soccer/por.1","Süper Lig":"soccer/tur.1","Super League Grèce":"soccer/gre.1","Saudi Pro League":"soccer/ksa.1","Ligue des champions":"soccer/uefa.champions","Ligue Europa":"soccer/uefa.europa","Ligue Conférence":"soccer/uefa.europa.conf","NBA":"basketball/nba"};
-const STOP=new Set(["fc","cf","ac","as","sc","sv","afc","club","de","la","le","the","fk","sk","calcio","ssc","rc","ogc","cd","ud"]);
-const toks=s=>new Set(String(s||"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim().split(" ").filter(w=>w&&!STOP.has(w)));
-const names=c=>{const t=c.team||{};return [t.displayName,t.shortDisplayName,t.name,t.location].filter(Boolean)};
+const ESPN={"Ligue 1":"soccer/fra.1","Premier League":"soccer/eng.1","LaLiga":"soccer/esp.1","Serie A":"soccer/ita.1","Bundesliga":"soccer/ger.1","Liga Portugal":"soccer/por.1","Süper Lig":"soccer/tur.1","Super League Grèce":"soccer/gre.1","Saudi Pro League":"soccer/ksa.1","Ligue des champions":"soccer/uefa.champions","Ligue Europa":"soccer/uefa.europa","Ligue Conférence":"soccer/uefa.europa.conf","NBA":"basketball/nba","Top 14":"rugby/270559","Premiership":"rugby/267979","URC":"rugby/270557","Champions Cup":"rugby/271937","Challenge Cup":"rugby/272073","Six Nations":"rugby/180659"};
+const slugFor=l=>l.sport==="tennis"?(/^WTA/i.test(l.league||"")?"tennis/wta":"tennis/atp"):ESPN[l.league]||null;
+const STOP=new Set(["fc","cf","ac","as","sc","sv","afc","club","de","la","le","the","fk","sk","calcio","ssc","rc","ogc","cd","ud","rugby","rfc"]);
+const toks=s=>new Set(String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim().split(" ").filter(w=>w&&!STOP.has(w)));
+const names=c=>{const t=c.team||{},a=c.athlete||{},r=c.roster||{};return [t.displayName,t.shortDisplayName,t.name,t.location,a.displayName,a.fullName,a.shortName,r.displayName].filter(Boolean)};
 function sim(a,ns){const A=toks(a);let best=0;for(const n of ns){const B=toks(n);if(!A.size||!B.size)continue;let k=0;for(const x of A)if(B.has(x))k++;best=Math.max(best,k===A.size||k===B.size?1:k/Math.max(A.size,B.size))}return best}
 const etDate=iso=>new Intl.DateTimeFormat("en-CA",{timeZone:"America/New_York",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date(iso)).replace(/-/g,"");
 function legsAll(){const m=new Map();for(const p of items())for(const l of (p.legs&&p.legs.length?p.legs:[p]))if(!m.has(l.id))m.set(l.id,Object.assign({league:p.league,sport:p.sport},l));return [...m.values()]}
-function matchEvent(l,events){const parts=String(l.match).split(" – ");if(parts.length!==2)return null;const [home,away]=parts;let best=null;
-for(const ev of events){const comp=(ev.competitions||[])[0];if(!comp||!comp.competitors||comp.competitors.length!==2)continue;const [c0,c1]=comp.competitors;
+function comps(js){const out=[];for(const ev of js.events||[]){if(ev.groupings){for(const g of ev.groupings)for(const c of g.competitions||[])out.push(c)}else if(ev.competitions&&ev.competitions[0])out.push(Object.assign({_ev:ev},ev.competitions[0]))}return out}
+function matchEvent(l,list){const parts=String(l.match).split(" – ");if(parts.length!==2)return null;const [home,away]=parts;let best=null;
+for(const comp of list){if(!comp.competitors||comp.competitors.length!==2)continue;const [c0,c1]=comp.competitors;
 const a1=sim(home,names(c0)),a2=sim(away,names(c1)),b1=sim(home,names(c1)),b2=sim(away,names(c0));
-const o=a1+a2>=b1+b2?{sc:a1+a2,mn:Math.min(a1,a2),h:c0,a:c1}:{sc:b1+b2,mn:Math.min(b1,b2),h:c1,a:c0};if(o.mn>=.5&&(!best||o.sc>best.sc))best=Object.assign(o,{ev,comp})}
-if(!best)return null;const ty=((best.comp.status||best.ev.status||{}).type)||{};const hs=parseInt(best.h.score,10),as=parseInt(best.a.score,10);const has=!isNaN(hs)&&!isNaN(as);const nm=ty.name||"";
+const o=a1+a2>=b1+b2?{sc:a1+a2,mn:Math.min(a1,a2),h:c0,a:c1}:{sc:b1+b2,mn:Math.min(b1,b2),h:c1,a:c0};if(o.mn>=.5&&(!best||o.sc>best.sc))best=Object.assign(o,{comp})}
+if(!best)return null;const ty=((best.comp.status||(best.comp._ev||{}).status||{}).type)||{};const nm=ty.name||"";const code=String(l.id).split("-").pop();
+if(l.sport==="tennis"){const hl=best.h.linescores||[],al=best.a.linescores||[];const score=hl.map((x,i)=>`${x.value??""}-${(al[i]||{}).value??""}`).join(" ");const final=ty.state==="post"&&!!ty.completed&&nm==="STATUS_FINAL"&&(best.h.winner===true||best.a.winner===true);
+return{state:ty.state||"pre",final,detail:ty.shortDetail||"",score,outcome:final?((code==="1")===(best.h.winner===true)?"gagné":"perdu"):null}}
+const hs=parseInt(best.h.score,10),as=parseInt(best.a.score,10);const has=!isNaN(hs)&&!isNaN(as);
 const final=ty.state==="post"&&!!ty.completed&&/FINAL|FULL_TIME/.test(nm)&&!(l.sport==="foot"&&/AET|PEN|EXTRA/.test(nm));
-let outcome=null;if(final&&has){const code=String(l.id).split("-").pop();const r=hs>as?"1":hs<as?"2":"N";outcome=code===r?"gagné":"perdu"}
+let outcome=null;if(final&&has){const r=hs>as?"1":hs<as?"2":"N";outcome=code===r?"gagné":"perdu"}
 return{state:ty.state||"pre",final,detail:ty.shortDetail||ty.detail||"",score:has?`${hs}-${as}`:"",outcome}}
 let liveBusy=false;
 async function pollLive(){if(liveBusy||!S.day)return;liveBusy=true;try{const now=Date.now(),groups={};
-for(const l of legsAll()){const slug=ESPN[l.league];if(!slug||!l.start||offRes(l.id))continue;const t=Date.parse(l.start);if((S.live[l.id]||{}).final)continue;if(now<t-10*60000||now>t+18*3600000)continue;const k=slug+"|"+etDate(l.start);(groups[k]=groups[k]||[]).push(l)}
-for(const k in groups){const [slug,dt]=k.split("|");let js;try{const r=await fetch(`https://site.api.espn.com/apis/site/v2/sports/${slug}/scoreboard?dates=${dt}`);if(!r.ok)continue;js=await r.json()}catch(e){continue}for(const l of groups[k]){const m=matchEvent(l,js.events||[]);if(m)S.live[l.id]=m}}
+for(const l of legsAll()){const slug=slugFor(l);if(!slug||!l.start||offRes(l.id))continue;const t=Date.parse(l.start);if((S.live[l.id]||{}).final)continue;if(now<t-10*60000||now>t+18*3600000)continue;const k=slug+"|"+(l.sport==="tennis"?"":etDate(l.start));(groups[k]=groups[k]||[]).push(l)}
+for(const k in groups){const [slug,dt]=k.split("|");let js;try{const r=await fetch(`https://site.api.espn.com/apis/site/v2/sports/${slug}/scoreboard${dt?"?dates="+dt:""}`);if(!r.ok)continue;js=await r.json()}catch(e){continue}const list=comps(js);for(const l of groups[k]){const m=matchEvent(l,list);if(m)S.live[l.id]=m}}
 }finally{liveBusy=false}refreshLive();settle()}
 setInterval(pollLive,60000);
 
