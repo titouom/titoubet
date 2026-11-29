@@ -1,1 +1,71 @@
-{"date": "2026-11-29", "generated_at": "2026-11-29T11:25:19+00:00", "headline": "Pas de Top aujourd'hui : sources de cotes et de résultats inaccessibles", "top": [], "fun": null, "f1": {"race": "Qatar Grand Prix", "date": "2026-11-29", "after_qualifying": false, "drivers": [{"driver": "Max Verstappen", "team": "Red Bull", "grid": null, "p_win": 0.3133, "min_odd_win": 3.29, "p_podium": 0.5557, "min_odd_podium": 1.85}, {"driver": "Andrea Kimi Antonelli", "team": "Mercedes", "grid": null, "p_win": 0.2366, "min_odd_win": 4.35, "p_podium": 0.5381, "min_odd_podium": 1.91}, {"driver": "Charles Leclerc", "team": "Ferrari", "grid": null, "p_win": 0.0965, "min_odd_win": 10.68, "p_podium": 0.3657, "min_odd_podium": 2.82}, {"driver": "George Russell", "team": "Mercedes", "grid": null, "p_win": 0.0855, "min_odd_win": 12.05, "p_podium": 0.3604, "min_odd_podium": 2.86}, {"driver": "Lando Norris", "team": "McLaren", "grid": null, "p_win": 0.0851, "min_odd_win": 12.1, "p_podium": 0.2933, "min_odd_podium": 3.51}, {"driver": "Lewis Hamilton", "team": "Ferrari", "grid": null, "p_win": 0.078, "min_odd_win": 13.21, "p_podium": 0.31, "min_odd_podium": 3.32}]}, "notice": "La mise à jour automatique n'a pas pu lire les cotes Winamax ni les résultats d'hier ce matin. Plutôt que d'inventer des chiffres, aucun pari n'est proposé aujourd'hui. Le pronostic F1 ci-dessous est calculé avant les qualifs (grille non disponible) : prends-le comme une simple indication."}
+{
+ "date": "2026-11-29",
+ "generated_at": "2026-11-29T12:10:11+00:00",
+ "headline": "Pas de Top aujourd'hui : aucune cote lisible (cotes Winamax et du marché inaccessibles ce midi), donc pas de pari ni de combiné fun. Seul le pronostic F1 du GP du Qatar (avant qualifs) est publié.",
+ "top": [],
+ "fun": null,
+ "f1": {
+  "race": "Qatar Grand Prix",
+  "date": "2026-11-29",
+  "after_qualifying": false,
+  "drivers": [
+   {
+    "driver": "Max Verstappen",
+    "team": "Red Bull",
+    "grid": null,
+    "p_win": 0.3133,
+    "min_odd_win": 3.29,
+    "p_podium": 0.5557,
+    "min_odd_podium": 1.85
+   },
+   {
+    "driver": "Andrea Kimi Antonelli",
+    "team": "Mercedes",
+    "grid": null,
+    "p_win": 0.2366,
+    "min_odd_win": 4.35,
+    "p_podium": 0.5381,
+    "min_odd_podium": 1.91
+   },
+   {
+    "driver": "Charles Leclerc",
+    "team": "Ferrari",
+    "grid": null,
+    "p_win": 0.0965,
+    "min_odd_win": 10.68,
+    "p_podium": 0.3657,
+    "min_odd_podium": 2.82
+   },
+   {
+    "driver": "George Russell",
+    "team": "Mercedes",
+    "grid": null,
+    "p_win": 0.0855,
+    "min_odd_win": 12.05,
+    "p_podium": 0.3604,
+    "min_odd_podium": 2.86
+   },
+   {
+    "driver": "Lando Norris",
+    "team": "McLaren",
+    "grid": null,
+    "p_win": 0.0851,
+    "min_odd_win": 12.1,
+    "p_podium": 0.2933,
+    "min_odd_podium": 3.51
+   },
+   {
+    "driver": "Lewis Hamilton",
+    "team": "Ferrari",
+    "grid": null,
+    "p_win": 0.078,
+    "min_odd_win": 13.21,
+    "p_podium": 0.31,
+    "min_odd_podium": 3.32
+   }
+  ]
+ },
+ "notes": [
+  "Pole position au Qatar : George Russell, devant Kimi Antonelli et Lando Norris (formula1.com, 28/11). Le pronostic F1 ci-dessous est calculé avant qualifs, sans la grille complète."
+ ]
+}

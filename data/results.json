@@ -1,1 +1,38 @@
-{"2026-11-27":{"date":"2026-11-27","outcomes":{"2026-11-27-foot-brest-2":"perdu","2026-11-27-nba-bostoncelt-1":"perdu","2026-11-27-nba-indianapac-2":"gagné","2026-11-27-nba-utahjazz-2":"gagné"},"scores":{"2026-11-27-foot-brest-2":"1-0","2026-11-27-nba-bostoncelt-1":"86-87","2026-11-27-nba-indianapac-2":"87-111","2026-11-27-nba-utahjazz-2":"107-120"}}}
+{
+ "2026-11-27": {
+  "date": "2026-11-27",
+  "outcomes": {
+   "2026-11-27-foot-brest-2": "perdu",
+   "2026-11-27-nba-bostoncelt-1": "perdu",
+   "2026-11-27-nba-indianapac-2": "gagné",
+   "2026-11-27-nba-utahjazz-2": "gagné"
+  },
+  "scores": {
+   "2026-11-27-foot-brest-2": "1-0",
+   "2026-11-27-nba-bostoncelt-1": "86-87",
+   "2026-11-27-nba-indianapac-2": "87-111",
+   "2026-11-27-nba-utahjazz-2": "107-120"
+  }
+ },
+ "2026-11-28": {
+  "date": "2026-11-28",
+  "outcomes": {
+   "2026-11-28-foot-paderborn-N": "perdu",
+   "2026-11-28-foot-elche-2": "gagné",
+   "2026-11-28-foot-parissg-1": "gagné",
+   "2026-11-28-foot-realmadrid-1": "perdu",
+   "2026-11-28-foot-guimaraes-1": "perdu",
+   "2026-11-28-foot-inter-1": "gagné",
+   "2026-11-28-foot-malaga-2": "gagné"
+  },
+  "scores": {
+   "2026-11-28-foot-paderborn-N": "8-1",
+   "2026-11-28-foot-elche-2": "2-3",
+   "2026-11-28-foot-parissg-1": "2-0",
+   "2026-11-28-foot-realmadrid-1": "1-2",
+   "2026-11-28-foot-guimaraes-1": "1-1",
+   "2026-11-28-foot-inter-1": "4-0",
+   "2026-11-28-foot-malaga-2": "3-4"
+  }
+ }
+}
