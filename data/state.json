@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T12:10:19+00:00",
+ "updated_at": "2026-11-29T12:11:35+00:00",
  "sources": [
   {
    "sport": "Foot",
@@ -9,7 +9,7 @@
   {
    "sport": "Cotes Winamax",
    "until": "",
-   "note": "The Odds API et OddsPapi inaccessibles aujourd'hui (requête bloquée avant envoi) : aucune cote Winamax, aucun crédit consommé"
+   "note": "The Odds API appelée deux fois (Ligue 1, Premier League) lors de la relance : requêtes bloquées avant envoi (lecture de page non autorisée en passage planifié). OddsPapi idem. Secours WebSearch : aucune cote écrite dans les résultats. Aucun crédit consommé."
   },
   {
    "sport": "NBA",
