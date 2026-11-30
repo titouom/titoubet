@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-11-29T12:11:35+00:00",
+ "updated_at": "2026-11-30T11:30:00+00:00",
  "sources": [
   {
    "sport": "Foot",
    "until": "28/11/2026",
-   "note": "football-data.co.uk et oddsportal inaccessibles (lecture de page bloquée, réessai échoué) ; secours WebSearch : résultats du 28/11 retrouvés, mais aucune cote lisible pour le 29/11 : pas de Top"
+   "note": "football-data.co.uk et oddsportal inaccessibles (lecture de page non autorisée en passage planifié, 2e tentative bloquée de la même façon) ; secours WebSearch : aucune cote ni affiche lisible dans les résultats ; moteurs sans cote de marché : pas de Top"
   },
   {
    "sport": "Cotes Winamax",
    "until": "",
-   "note": "The Odds API appelée deux fois (Ligue 1, Premier League) lors de la relance : requêtes bloquées avant envoi (lecture de page non autorisée en passage planifié). OddsPapi idem. Secours WebSearch : aucune cote écrite dans les résultats. Aucun crédit consommé."
+   "note": "The Odds API (Serie A) bloquée avant envoi, comme les autres lectures de page ; OddsPapi non tenté (même blocage). Aucun crédit consommé."
   },
   {
    "sport": "NBA",
    "until": "27/11/2026",
-   "note": "basketball-reference inaccessible ; pas de cote lisible pour la nuit NBA : non publié"
+   "note": "basketball-reference et oddsportal inaccessibles ; aucune cote lisible pour la nuit NBA : non publié"
   },
   {
    "sport": "Rugby",
    "until": "08/11/2026",
-   "note": "non analysé aujourd'hui (cotes inaccessibles)"
+   "note": "pas de match du jour analysé (cotes inaccessibles)"
   },
   {
    "sport": "F1",
    "until": "22/11/2026",
-   "note": "GP du Qatar : pronostic avant qualifs (grille complète non lisible ; pole Russell selon formula1.com)"
+   "note": "pas de GP aujourd'hui ; prochain : Abou Dhabi"
   },
   {
    "sport": "Tennis",
