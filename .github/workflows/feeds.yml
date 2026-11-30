@@ -1,0 +1,78 @@
+name: Données du jour (feeds)
+
+# Récupère chaque matin vers 11 h 20 (heure de Paris) les CSV football-data, les cotes Winamax (The Odds API)
+# et les résultats (ESPN, basketball-reference), puis les pousse sur la branche « feeds » (hors du site).
+# Les clés viennent des secrets GitHub ODDS_API_KEY / ODDSPAPI_KEY : elles ne sont jamais écrites ni affichées.
+on:
+  schedule:
+    - cron: "20 9,10 * * *"   # 9:20 et 10:20 UTC ; seul le passage qui tombe à 11 h à Paris continue (été comme hiver)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/feeds-request"]   # relance possible par simple commit de ce fichier
+
+permissions:
+  contents: write
+
+concurrency:
+  group: feeds
+  cancel-in-progress: false
+
+jobs:
+  feeds:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Heure de Paris
+        id: when
+        run: |
+          echo "date=$(TZ=Europe/Paris date +%F)" >> "$GITHUB_OUTPUT"
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(TZ=Europe/Paris date +%H)" != "11" ]; then
+            echo "run=no" >> "$GITHUB_OUTPUT"; echo "Pas l'heure de Paris prévue : rien à faire."
+          else
+            echo "run=yes" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.when.outputs.run == 'yes'
+        with:
+          fetch-depth: 1
+
+      - name: Préparer la branche feeds
+        if: steps.when.outputs.run == 'yes'
+        run: |
+          if git fetch -q --depth 1 origin feeds; then
+            git worktree add -q out FETCH_HEAD
+          else
+            git worktree add -q --detach out
+            git -C out rm -rqf . || true
+          fi
+          D="${{ steps.when.outputs.date }}"
+          mkdir -p "out/feeds/$D"
+          [ -f "out/feeds/$D/meta.json" ] && cp "out/feeds/$D/meta.json" "out/feeds/$D/meta.json.prev" || true
+
+      - name: Récupérer les données
+        if: steps.when.outputs.run == 'yes'
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+          ODDS_DAILY_CREDITS: "15"
+        run: python3 scripts/fetch_feeds.py "out/feeds/${{ steps.when.outputs.date }}"
+
+      - name: Vérifier qu'aucune clé n'est écrite puis publier
+        if: steps.when.outputs.run == 'yes'
+        env:
+          K1: ${{ secrets.ODDS_API_KEY }}
+          K2: ${{ secrets.ODDSPAPI_KEY }}
+        run: |
+          cd out
+          rm -f feeds/*/meta.json.prev
+          for k in "$K1" "$K2"; do
+            if [ -n "$k" ] && grep -rqF -- "$k" .; then echo "Une clé a été trouvée dans les fichiers : publication annulée."; exit 1; fi
+          done
+          # garde les 7 derniers jours
+          ls -1d feeds/*/ 2>/dev/null | sort | head -n -7 | xargs -r rm -rf
+          git checkout -q --orphan feeds-new
+          git add -A feeds
+          git -c user.name="TitouBet" -c user.email="titoubet-bot@users.noreply.github.com" commit -qm "Données du ${{ steps.when.outputs.date }}"
+          git push -q -f origin feeds-new:feeds
+          echo "Publié sur la branche feeds."
