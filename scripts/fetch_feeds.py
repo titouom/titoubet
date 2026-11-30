@@ -95,7 +95,7 @@ def err(src, msg):
 season = f"{today.year % 100:02d}{(today.year + 1) % 100:02d}" if today.month >= 7 else f"{(today.year - 1) % 100:02d}{today.year % 100:02d}"
 for code in FD_CODES:
     st, body, _ = get(f"https://www.football-data.co.uk/mmz4281/{season}/{code}.csv")
-    if st == 200 and body[:3].lstrip(b"\xef\xbb\xbf").startswith(b"Div"):
+    if st == 200 and body.lstrip(b"\xef\xbb\xbf")[:3] == b"Div":
         save(f"football-data/{code}.csv", body)
         n = body.count(b"\n") - 1
         meta["ok"].append(f"football-data {code} ({n} matchs)")
