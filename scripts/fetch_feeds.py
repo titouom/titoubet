@@ -143,7 +143,7 @@ else:
     else:
         active = [s["key"] for s in json.loads(body) if s.get("active") and not s.get("has_outrights")]
         meta["odds_api"]["remaining_month"] = h.get("x-requests-remaining")
-    wanted = [k for k in SOCCER_KEYS if k in active] + (["basketball_nba"] if "basketball_nba" in active else [])
+    wanted = [k for k in SOCCER_KEYS if k in active]  # NBA retirée du Top le 01/12/2026 : plus de crédits dépensés pour elle
     wanted += sorted(k for k in active if k.startswith("rugbyunion_"))
     wanted += sorted(k for k in active if k.startswith(("tennis_atp_", "tennis_wta_")))
     todo = []
