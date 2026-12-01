@@ -1,1 +1,30 @@
-{"updated_at":"2026-11-30T16:50:00+00:00","sources":[{"sport":"Foot","until":"29/11/2026","note":"football-data + cotes Winamax : OK"},{"sport":"NBA","until":"29/11/2026","note":"résultats + cotes Winamax : OK"},{"sport":"Rugby","until":"08/11/2026","note":"pas de match aujourd'hui"},{"sport":"F1","until":"22/11/2026","note":"prochain GP : Abou Dhabi"},{"sport":"Tennis","until":"02/06/2026","note":"intersaison, reprise fin décembre"}]}
+{
+ "updated_at": "2026-12-01T11:45:00+00:00",
+ "sources": [
+  {
+   "sport": "Foot",
+   "until": "30/11/2026",
+   "note": "feeds GitHub (football-data + The Odds API) : OK, workflow relancé à 12 h 18 (le passage de 11 h 20 n'avait pas tourné)"
+  },
+  {
+   "sport": "NBA",
+   "until": "30/11/2026",
+   "note": "feeds GitHub (basketball-reference + ESPN + The Odds API) : OK, 8 matchs cotés Winamax"
+  },
+  {
+   "sport": "Rugby",
+   "until": "08/11/2026",
+   "note": "pas de match coté aujourd'hui"
+  },
+  {
+   "sport": "F1",
+   "until": "22/11/2026",
+   "note": "prochain GP : Abou Dhabi"
+  },
+  {
+   "sport": "Tennis",
+   "until": "02/06/2026",
+   "note": "intersaison, reprise fin décembre"
+  }
+ ]
+}

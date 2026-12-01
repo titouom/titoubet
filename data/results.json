@@ -39,5 +39,28 @@
   "date": "2026-11-29",
   "outcomes": {},
   "scores": {}
+ },
+ "2026-11-30": {
+  "date": "2026-11-30",
+  "outcomes": {
+   "2026-11-30-foot-casapia-2": "perdu",
+   "2026-11-30-foot-benfica-1": "gagné",
+   "2026-11-30-foot-cagliari-2": "gagné",
+   "2026-11-30-foot-espanol-N": "gagné",
+   "2026-11-30-foot-lecce-2": "gagné",
+   "2026-11-30-nba-milwaukeeb-2": "perdu",
+   "2026-11-30-nba-brooklynne-2": "gagné",
+   "2026-11-30-nba-detroitpis-1": "gagné"
+  },
+  "scores": {
+   "2026-11-30-foot-casapia-2": "1-1",
+   "2026-11-30-foot-benfica-1": "4-0",
+   "2026-11-30-foot-cagliari-2": "0-1",
+   "2026-11-30-foot-espanol-N": "0-0",
+   "2026-11-30-foot-lecce-2": "1-2",
+   "2026-11-30-nba-milwaukeeb-2": "132-125",
+   "2026-11-30-nba-brooklynne-2": "101-109",
+   "2026-11-30-nba-detroitpis-1": "112-99"
+  }
  }
 }
