@@ -62,5 +62,20 @@
    "2026-11-30-nba-brooklynne-2": "101-109",
    "2026-11-30-nba-detroitpis-1": "112-99"
   }
+ },
+ "2026-12-01": {
+  "date": "2026-12-01",
+  "outcomes": {
+   "2026-12-01-nba-houstonroc-1": "gagné",
+   "2026-12-01-nba-goldenstat-1": "perdu",
+   "2026-12-01-nba-clevelandc-1": "perdu",
+   "2026-12-01-nba-phoenixsun-1": "perdu"
+  },
+  "scores": {
+   "2026-12-01-nba-houstonroc-1": "119-114",
+   "2026-12-01-nba-goldenstat-1": "110-114",
+   "2026-12-01-nba-clevelandc-1": "107-124",
+   "2026-12-01-nba-phoenixsun-1": "94-104"
+  }
  }
 }

@@ -1,15 +1,20 @@
 {
- "updated_at": "2026-12-01T11:45:00+00:00",
+ "updated_at": "2026-12-02T11:40:00+00:00",
  "sources": [
   {
    "sport": "Foot",
    "until": "30/11/2026",
-   "note": "feeds GitHub (football-data + The Odds API) : OK, workflow relancé à 12 h 18 (le passage de 11 h 20 n'avait pas tourné)"
+   "note": "feeds GitHub (football-data + The Odds API) : OK, workflow relancé à 12 h 18 (le passage de 11 h 20 n'avait pas tourné) ; 10 matchs cotés Winamax"
+  },
+  {
+   "sport": "Presse",
+   "until": "02/12/2026",
+   "note": "aucun article daté des 48 dernières heures trouvé par recherche web : analyses sur les chiffres seulement"
   },
   {
    "sport": "NBA",
-   "until": "30/11/2026",
-   "note": "feeds GitHub (basketball-reference + ESPN + The Odds API) : OK, 8 matchs cotés Winamax"
+   "until": "01/12/2026",
+   "note": "retirée du Top ; résultats d'hier réglés via ESPN + basketball-reference"
   },
   {
    "sport": "Rugby",
