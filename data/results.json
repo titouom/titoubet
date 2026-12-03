@@ -77,5 +77,24 @@
    "2026-12-01-nba-clevelandc-1": "107-124",
    "2026-12-01-nba-phoenixsun-1": "94-104"
   }
+ },
+ "2026-12-02": {
+  "date": "2026-12-02",
+  "outcomes": {
+   "2026-12-02-foot-barcelona-1": "gagné",
+   "2026-12-02-foot-liverpool-1": "gagné",
+   "2026-12-02-foot-brentford-2": "perdu",
+   "2026-12-02-foot-bournemout-1": "perdu",
+   "2026-12-02-foot-chelsea-1": "gagné",
+   "2026-12-02-foot-sociedad-2": "gagné"
+  },
+  "scores": {
+   "2026-12-02-foot-barcelona-1": "2-1",
+   "2026-12-02-foot-liverpool-1": "2-1",
+   "2026-12-02-foot-brentford-2": "1-1",
+   "2026-12-02-foot-bournemout-1": "0-0",
+   "2026-12-02-foot-chelsea-1": "2-1",
+   "2026-12-02-foot-sociedad-2": "0-4"
+  }
  }
 }

@@ -1,20 +1,25 @@
 {
- "updated_at": "2026-12-02T11:40:00+00:00",
+ "updated_at": "2026-12-03T11:40:00+00:00",
  "sources": [
   {
    "sport": "Foot",
-   "until": "30/11/2026",
-   "note": "feeds GitHub (football-data + The Odds API) : OK, workflow relancé à 12 h 18 (le passage de 11 h 20 n'avait pas tourné) ; 10 matchs cotés Winamax"
+   "until": "02/12/2026",
+   "note": "feeds GitHub (football-data + The Odds API) : OK, workflow relancé à 12 h 18 (le passage de 11 h 20 n'avait pas tourné) ; 4 matchs du jour, tous cotés Winamax"
   },
   {
    "sport": "Presse",
-   "until": "02/12/2026",
+   "until": "03/12/2026",
    "note": "aucun article daté des 48 dernières heures trouvé par recherche web : analyses sur les chiffres seulement"
   },
   {
+   "sport": "Saudi Pro League",
+   "until": "03/12/2026",
+   "note": "pas d'historique dans le modèle : probabilités = Pinnacle sans marge, fiabilité faible"
+  },
+  {
    "sport": "NBA",
-   "until": "01/12/2026",
-   "note": "retirée du Top ; résultats d'hier réglés via ESPN + basketball-reference"
+   "until": "02/12/2026",
+   "note": "retirée du Top ; résultats via ESPN + basketball-reference"
   },
   {
    "sport": "Rugby",
@@ -23,8 +28,8 @@
   },
   {
    "sport": "F1",
-   "until": "22/11/2026",
-   "note": "prochain GP : Abou Dhabi"
+   "until": "29/11/2026",
+   "note": "prochain GP : Abou Dhabi (dimanche 6 décembre)"
   },
   {
    "sport": "Tennis",
