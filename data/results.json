@@ -96,5 +96,20 @@
    "2026-12-02-foot-chelsea-1": "2-1",
    "2026-12-02-foot-sociedad-2": "0-4"
   }
+ },
+ "2026-12-03": {
+  "date": "2026-12-03",
+  "outcomes": {
+   "2026-12-03-foot-alhilal-1": "gagné",
+   "2026-12-03-foot-altaawoun-1": "gagné",
+   "2026-12-03-foot-alshabab-1": "gagné",
+   "2026-12-03-foot-tottenham-1": "perdu"
+  },
+  "scores": {
+   "2026-12-03-foot-alhilal-1": "3-0",
+   "2026-12-03-foot-altaawoun-1": "2-1",
+   "2026-12-03-foot-alshabab-1": "1-0",
+   "2026-12-03-foot-tottenham-1": "1-1"
+  }
  }
 }

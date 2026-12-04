@@ -1,24 +1,29 @@
 {
- "updated_at": "2026-12-03T11:40:00+00:00",
+ "updated_at": "2026-12-04T11:19:41+00:00",
  "sources": [
   {
    "sport": "Foot",
    "until": "02/12/2026",
-   "note": "feeds GitHub (football-data + The Odds API) : OK, workflow relancé à 12 h 18 (le passage de 11 h 20 n'avait pas tourné) ; 4 matchs du jour, tous cotés Winamax"
+   "note": "feeds GitHub (football-data + The Odds API) : OK, passage de 11 h 20 ; 10 matchs du jour, tous cotés Winamax, aucun à valeur"
+  },
+  {
+   "sport": "Résultats",
+   "until": "03/12/2026",
+   "note": "résultats d'hier via ESPN ; football-data n'a pas encore le score de Tottenham – Fulham (1-1 selon ESPN)"
   },
   {
    "sport": "Presse",
-   "until": "03/12/2026",
-   "note": "aucun article daté des 48 dernières heures trouvé par recherche web : analyses sur les chiffres seulement"
+   "until": "04/12/2026",
+   "note": "aucun article daté des 48 dernières heures exploitable par recherche web : analyses sur les chiffres seulement"
   },
   {
    "sport": "Saudi Pro League",
-   "until": "03/12/2026",
-   "note": "pas d'historique dans le modèle : probabilités = Pinnacle sans marge, fiabilité faible"
+   "until": "04/12/2026",
+   "note": "pas d'historique dans le modèle : probabilités = Pinnacle sans marge, matchs du jour écartés du Top"
   },
   {
    "sport": "NBA",
-   "until": "02/12/2026",
+   "until": "03/12/2026",
    "note": "retirée du Top ; résultats via ESPN + basketball-reference"
   },
   {
