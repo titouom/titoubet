@@ -1,0 +1,252 @@
+sport_key,event_id,commence_utc,commence_paris,home_team,away_team,bookmaker,outcome,price
+soccer_spain_la_liga,b648a7246af1d3a839b0fcd212849a7c,2026-11-30T20:00:00Z,2026-11-30 21:00,Espanyol,Getafe,pinnacle,Espanyol,2.11
+soccer_spain_la_liga,b648a7246af1d3a839b0fcd212849a7c,2026-11-30T20:00:00Z,2026-11-30 21:00,Espanyol,Getafe,pinnacle,Getafe,4.21
+soccer_spain_la_liga,b648a7246af1d3a839b0fcd212849a7c,2026-11-30T20:00:00Z,2026-11-30 21:00,Espanyol,Getafe,pinnacle,Draw,3.18
+soccer_spain_la_liga,b648a7246af1d3a839b0fcd212849a7c,2026-11-30T20:00:00Z,2026-11-30 21:00,Espanyol,Getafe,unibet_fr,Espanyol,1.95
+soccer_spain_la_liga,b648a7246af1d3a839b0fcd212849a7c,2026-11-30T20:00:00Z,2026-11-30 21:00,Espanyol,Getafe,unibet_fr,Getafe,3.9
+soccer_spain_la_liga,b648a7246af1d3a839b0fcd212849a7c,2026-11-30T20:00:00Z,2026-11-30 21:00,Espanyol,Getafe,unibet_fr,Draw,3.1
+soccer_spain_la_liga,b648a7246af1d3a839b0fcd212849a7c,2026-11-30T20:00:00Z,2026-11-30 21:00,Espanyol,Getafe,williamhill,Espanyol,2.05
+soccer_spain_la_liga,b648a7246af1d3a839b0fcd212849a7c,2026-11-30T20:00:00Z,2026-11-30 21:00,Espanyol,Getafe,williamhill,Getafe,3.75
+soccer_spain_la_liga,b648a7246af1d3a839b0fcd212849a7c,2026-11-30T20:00:00Z,2026-11-30 21:00,Espanyol,Getafe,williamhill,Draw,3.1
+soccer_spain_la_liga,b648a7246af1d3a839b0fcd212849a7c,2026-11-30T20:00:00Z,2026-11-30 21:00,Espanyol,Getafe,onexbet,Espanyol,2.09
+soccer_spain_la_liga,b648a7246af1d3a839b0fcd212849a7c,2026-11-30T20:00:00Z,2026-11-30 21:00,Espanyol,Getafe,onexbet,Getafe,4.21
+soccer_spain_la_liga,b648a7246af1d3a839b0fcd212849a7c,2026-11-30T20:00:00Z,2026-11-30 21:00,Espanyol,Getafe,onexbet,Draw,3.33
+soccer_spain_la_liga,b648a7246af1d3a839b0fcd212849a7c,2026-11-30T20:00:00Z,2026-11-30 21:00,Espanyol,Getafe,winamax_fr,Espanyol,1.96
+soccer_spain_la_liga,b648a7246af1d3a839b0fcd212849a7c,2026-11-30T20:00:00Z,2026-11-30 21:00,Espanyol,Getafe,winamax_fr,Getafe,3.65
+soccer_spain_la_liga,b648a7246af1d3a839b0fcd212849a7c,2026-11-30T20:00:00Z,2026-11-30 21:00,Espanyol,Getafe,winamax_fr,Draw,3.0
+soccer_spain_la_liga,b648a7246af1d3a839b0fcd212849a7c,2026-11-30T20:00:00Z,2026-11-30 21:00,Espanyol,Getafe,betclic_fr,Espanyol,1.98
+soccer_spain_la_liga,b648a7246af1d3a839b0fcd212849a7c,2026-11-30T20:00:00Z,2026-11-30 21:00,Espanyol,Getafe,betclic_fr,Getafe,3.9
+soccer_spain_la_liga,b648a7246af1d3a839b0fcd212849a7c,2026-11-30T20:00:00Z,2026-11-30 21:00,Espanyol,Getafe,betclic_fr,Draw,3.13
+soccer_spain_la_liga,b648a7246af1d3a839b0fcd212849a7c,2026-11-30T20:00:00Z,2026-11-30 21:00,Espanyol,Getafe,marathonbet,Espanyol,2.06
+soccer_spain_la_liga,b648a7246af1d3a839b0fcd212849a7c,2026-11-30T20:00:00Z,2026-11-30 21:00,Espanyol,Getafe,marathonbet,Getafe,4.15
+soccer_spain_la_liga,b648a7246af1d3a839b0fcd212849a7c,2026-11-30T20:00:00Z,2026-11-30 21:00,Espanyol,Getafe,marathonbet,Draw,3.28
+soccer_spain_la_liga,b648a7246af1d3a839b0fcd212849a7c,2026-11-30T20:00:00Z,2026-11-30 21:00,Espanyol,Getafe,betsson,Espanyol,2.1
+soccer_spain_la_liga,b648a7246af1d3a839b0fcd212849a7c,2026-11-30T20:00:00Z,2026-11-30 21:00,Espanyol,Getafe,betsson,Getafe,3.95
+soccer_spain_la_liga,b648a7246af1d3a839b0fcd212849a7c,2026-11-30T20:00:00Z,2026-11-30 21:00,Espanyol,Getafe,betsson,Draw,3.05
+soccer_italy_serie_a,f1d2a6064d1452074570bbc656d36a20,2026-11-30T17:30:00Z,2026-11-30 18:30,Lecce,Atalanta BC,pinnacle,Atalanta BC,1.83
+soccer_italy_serie_a,f1d2a6064d1452074570bbc656d36a20,2026-11-30T17:30:00Z,2026-11-30 18:30,Lecce,Atalanta BC,pinnacle,Lecce,4.31
+soccer_italy_serie_a,f1d2a6064d1452074570bbc656d36a20,2026-11-30T17:30:00Z,2026-11-30 18:30,Lecce,Atalanta BC,pinnacle,Draw,4.04
+soccer_italy_serie_a,f1d2a6064d1452074570bbc656d36a20,2026-11-30T17:30:00Z,2026-11-30 18:30,Lecce,Atalanta BC,winamax_fr,Atalanta BC,1.7
+soccer_italy_serie_a,f1d2a6064d1452074570bbc656d36a20,2026-11-30T17:30:00Z,2026-11-30 18:30,Lecce,Atalanta BC,winamax_fr,Lecce,3.75
+soccer_italy_serie_a,f1d2a6064d1452074570bbc656d36a20,2026-11-30T17:30:00Z,2026-11-30 18:30,Lecce,Atalanta BC,winamax_fr,Draw,3.8
+soccer_italy_serie_a,f1d2a6064d1452074570bbc656d36a20,2026-11-30T17:30:00Z,2026-11-30 18:30,Lecce,Atalanta BC,unibet_fr,Atalanta BC,1.7
+soccer_italy_serie_a,f1d2a6064d1452074570bbc656d36a20,2026-11-30T17:30:00Z,2026-11-30 18:30,Lecce,Atalanta BC,unibet_fr,Lecce,3.7
+soccer_italy_serie_a,f1d2a6064d1452074570bbc656d36a20,2026-11-30T17:30:00Z,2026-11-30 18:30,Lecce,Atalanta BC,unibet_fr,Draw,3.7
+soccer_italy_serie_a,f1d2a6064d1452074570bbc656d36a20,2026-11-30T17:30:00Z,2026-11-30 18:30,Lecce,Atalanta BC,marathonbet,Atalanta BC,1.83
+soccer_italy_serie_a,f1d2a6064d1452074570bbc656d36a20,2026-11-30T17:30:00Z,2026-11-30 18:30,Lecce,Atalanta BC,marathonbet,Lecce,3.92
+soccer_italy_serie_a,f1d2a6064d1452074570bbc656d36a20,2026-11-30T17:30:00Z,2026-11-30 18:30,Lecce,Atalanta BC,marathonbet,Draw,4.1
+soccer_italy_serie_a,f1d2a6064d1452074570bbc656d36a20,2026-11-30T17:30:00Z,2026-11-30 18:30,Lecce,Atalanta BC,betclic_fr,Atalanta BC,1.75
+soccer_italy_serie_a,f1d2a6064d1452074570bbc656d36a20,2026-11-30T17:30:00Z,2026-11-30 18:30,Lecce,Atalanta BC,betclic_fr,Lecce,3.93
+soccer_italy_serie_a,f1d2a6064d1452074570bbc656d36a20,2026-11-30T17:30:00Z,2026-11-30 18:30,Lecce,Atalanta BC,betclic_fr,Draw,3.93
+soccer_italy_serie_a,f1d2a6064d1452074570bbc656d36a20,2026-11-30T17:30:00Z,2026-11-30 18:30,Lecce,Atalanta BC,onexbet,Atalanta BC,1.88
+soccer_italy_serie_a,f1d2a6064d1452074570bbc656d36a20,2026-11-30T17:30:00Z,2026-11-30 18:30,Lecce,Atalanta BC,onexbet,Lecce,4.04
+soccer_italy_serie_a,f1d2a6064d1452074570bbc656d36a20,2026-11-30T17:30:00Z,2026-11-30 18:30,Lecce,Atalanta BC,onexbet,Draw,4.22
+soccer_italy_serie_a,f1d2a6064d1452074570bbc656d36a20,2026-11-30T17:30:00Z,2026-11-30 18:30,Lecce,Atalanta BC,betsson,Atalanta BC,1.8
+soccer_italy_serie_a,f1d2a6064d1452074570bbc656d36a20,2026-11-30T17:30:00Z,2026-11-30 18:30,Lecce,Atalanta BC,betsson,Lecce,4.05
+soccer_italy_serie_a,f1d2a6064d1452074570bbc656d36a20,2026-11-30T17:30:00Z,2026-11-30 18:30,Lecce,Atalanta BC,betsson,Draw,3.95
+soccer_italy_serie_a,f1d2a6064d1452074570bbc656d36a20,2026-11-30T17:30:00Z,2026-11-30 18:30,Lecce,Atalanta BC,williamhill,Atalanta BC,1.75
+soccer_italy_serie_a,f1d2a6064d1452074570bbc656d36a20,2026-11-30T17:30:00Z,2026-11-30 18:30,Lecce,Atalanta BC,williamhill,Lecce,3.9
+soccer_italy_serie_a,f1d2a6064d1452074570bbc656d36a20,2026-11-30T17:30:00Z,2026-11-30 18:30,Lecce,Atalanta BC,williamhill,Draw,3.8
+soccer_italy_serie_a,3d57da6bdb20b65145bc2479ee5f2ae7,2026-11-30T19:45:00Z,2026-11-30 20:45,Cagliari,AC Milan,pinnacle,AC Milan,1.81
+soccer_italy_serie_a,3d57da6bdb20b65145bc2479ee5f2ae7,2026-11-30T19:45:00Z,2026-11-30 20:45,Cagliari,AC Milan,pinnacle,Cagliari,4.89
+soccer_italy_serie_a,3d57da6bdb20b65145bc2479ee5f2ae7,2026-11-30T19:45:00Z,2026-11-30 20:45,Cagliari,AC Milan,pinnacle,Draw,3.7
+soccer_italy_serie_a,3d57da6bdb20b65145bc2479ee5f2ae7,2026-11-30T19:45:00Z,2026-11-30 20:45,Cagliari,AC Milan,winamax_fr,AC Milan,1.68
+soccer_italy_serie_a,3d57da6bdb20b65145bc2479ee5f2ae7,2026-11-30T19:45:00Z,2026-11-30 20:45,Cagliari,AC Milan,winamax_fr,Cagliari,4.1
+soccer_italy_serie_a,3d57da6bdb20b65145bc2479ee5f2ae7,2026-11-30T19:45:00Z,2026-11-30 20:45,Cagliari,AC Milan,winamax_fr,Draw,3.55
+soccer_italy_serie_a,3d57da6bdb20b65145bc2479ee5f2ae7,2026-11-30T19:45:00Z,2026-11-30 20:45,Cagliari,AC Milan,unibet_fr,AC Milan,1.68
+soccer_italy_serie_a,3d57da6bdb20b65145bc2479ee5f2ae7,2026-11-30T19:45:00Z,2026-11-30 20:45,Cagliari,AC Milan,unibet_fr,Cagliari,4.5
+soccer_italy_serie_a,3d57da6bdb20b65145bc2479ee5f2ae7,2026-11-30T19:45:00Z,2026-11-30 20:45,Cagliari,AC Milan,unibet_fr,Draw,3.7
+soccer_italy_serie_a,3d57da6bdb20b65145bc2479ee5f2ae7,2026-11-30T19:45:00Z,2026-11-30 20:45,Cagliari,AC Milan,marathonbet,AC Milan,1.79
+soccer_italy_serie_a,3d57da6bdb20b65145bc2479ee5f2ae7,2026-11-30T19:45:00Z,2026-11-30 20:45,Cagliari,AC Milan,marathonbet,Cagliari,4.65
+soccer_italy_serie_a,3d57da6bdb20b65145bc2479ee5f2ae7,2026-11-30T19:45:00Z,2026-11-30 20:45,Cagliari,AC Milan,marathonbet,Draw,3.88
+soccer_italy_serie_a,3d57da6bdb20b65145bc2479ee5f2ae7,2026-11-30T19:45:00Z,2026-11-30 20:45,Cagliari,AC Milan,betclic_fr,AC Milan,1.7
+soccer_italy_serie_a,3d57da6bdb20b65145bc2479ee5f2ae7,2026-11-30T19:45:00Z,2026-11-30 20:45,Cagliari,AC Milan,betclic_fr,Cagliari,4.5
+soccer_italy_serie_a,3d57da6bdb20b65145bc2479ee5f2ae7,2026-11-30T19:45:00Z,2026-11-30 20:45,Cagliari,AC Milan,betclic_fr,Draw,3.7
+soccer_italy_serie_a,3d57da6bdb20b65145bc2479ee5f2ae7,2026-11-30T19:45:00Z,2026-11-30 20:45,Cagliari,AC Milan,onexbet,AC Milan,1.82
+soccer_italy_serie_a,3d57da6bdb20b65145bc2479ee5f2ae7,2026-11-30T19:45:00Z,2026-11-30 20:45,Cagliari,AC Milan,onexbet,Cagliari,4.72
+soccer_italy_serie_a,3d57da6bdb20b65145bc2479ee5f2ae7,2026-11-30T19:45:00Z,2026-11-30 20:45,Cagliari,AC Milan,onexbet,Draw,3.94
+soccer_italy_serie_a,3d57da6bdb20b65145bc2479ee5f2ae7,2026-11-30T19:45:00Z,2026-11-30 20:45,Cagliari,AC Milan,betsson,AC Milan,1.78
+soccer_italy_serie_a,3d57da6bdb20b65145bc2479ee5f2ae7,2026-11-30T19:45:00Z,2026-11-30 20:45,Cagliari,AC Milan,betsson,Cagliari,4.6
+soccer_italy_serie_a,3d57da6bdb20b65145bc2479ee5f2ae7,2026-11-30T19:45:00Z,2026-11-30 20:45,Cagliari,AC Milan,betsson,Draw,3.7
+soccer_italy_serie_a,3d57da6bdb20b65145bc2479ee5f2ae7,2026-11-30T19:45:00Z,2026-11-30 20:45,Cagliari,AC Milan,williamhill,AC Milan,1.75
+soccer_italy_serie_a,3d57da6bdb20b65145bc2479ee5f2ae7,2026-11-30T19:45:00Z,2026-11-30 20:45,Cagliari,AC Milan,williamhill,Cagliari,4.33
+soccer_italy_serie_a,3d57da6bdb20b65145bc2479ee5f2ae7,2026-11-30T19:45:00Z,2026-11-30 20:45,Cagliari,AC Milan,williamhill,Draw,3.6
+soccer_portugal_primeira_liga,cbe76870424e24c03bf811910914148f,2026-11-30T20:15:00Z,2026-11-30 21:15,Benfica,Famalicão,pinnacle,Benfica,1.17
+soccer_portugal_primeira_liga,cbe76870424e24c03bf811910914148f,2026-11-30T20:15:00Z,2026-11-30 21:15,Benfica,Famalicão,pinnacle,Famalicão,15.01
+soccer_portugal_primeira_liga,cbe76870424e24c03bf811910914148f,2026-11-30T20:15:00Z,2026-11-30 21:15,Benfica,Famalicão,pinnacle,Draw,8.69
+soccer_portugal_primeira_liga,cbe76870424e24c03bf811910914148f,2026-11-30T20:15:00Z,2026-11-30 21:15,Benfica,Famalicão,winamax_fr,Benfica,1.12
+soccer_portugal_primeira_liga,cbe76870424e24c03bf811910914148f,2026-11-30T20:15:00Z,2026-11-30 21:15,Benfica,Famalicão,winamax_fr,Famalicão,11.5
+soccer_portugal_primeira_liga,cbe76870424e24c03bf811910914148f,2026-11-30T20:15:00Z,2026-11-30 21:15,Benfica,Famalicão,winamax_fr,Draw,8.0
+soccer_portugal_primeira_liga,cbe76870424e24c03bf811910914148f,2026-11-30T20:15:00Z,2026-11-30 21:15,Benfica,Famalicão,unibet_fr,Benfica,1.1
+soccer_portugal_primeira_liga,cbe76870424e24c03bf811910914148f,2026-11-30T20:15:00Z,2026-11-30 21:15,Benfica,Famalicão,unibet_fr,Famalicão,13.0
+soccer_portugal_primeira_liga,cbe76870424e24c03bf811910914148f,2026-11-30T20:15:00Z,2026-11-30 21:15,Benfica,Famalicão,unibet_fr,Draw,7.0
+soccer_portugal_primeira_liga,cbe76870424e24c03bf811910914148f,2026-11-30T20:15:00Z,2026-11-30 21:15,Benfica,Famalicão,betclic_fr,Benfica,1.13
+soccer_portugal_primeira_liga,cbe76870424e24c03bf811910914148f,2026-11-30T20:15:00Z,2026-11-30 21:15,Benfica,Famalicão,betclic_fr,Famalicão,12.75
+soccer_portugal_primeira_liga,cbe76870424e24c03bf811910914148f,2026-11-30T20:15:00Z,2026-11-30 21:15,Benfica,Famalicão,betclic_fr,Draw,8.0
+soccer_portugal_primeira_liga,cbe76870424e24c03bf811910914148f,2026-11-30T20:15:00Z,2026-11-30 21:15,Benfica,Famalicão,marathonbet,Benfica,1.13
+soccer_portugal_primeira_liga,cbe76870424e24c03bf811910914148f,2026-11-30T20:15:00Z,2026-11-30 21:15,Benfica,Famalicão,marathonbet,Famalicão,16.5
+soccer_portugal_primeira_liga,cbe76870424e24c03bf811910914148f,2026-11-30T20:15:00Z,2026-11-30 21:15,Benfica,Famalicão,marathonbet,Draw,7.8
+soccer_portugal_primeira_liga,cbe76870424e24c03bf811910914148f,2026-11-30T20:15:00Z,2026-11-30 21:15,Benfica,Famalicão,betsson,Benfica,1.15
+soccer_portugal_primeira_liga,cbe76870424e24c03bf811910914148f,2026-11-30T20:15:00Z,2026-11-30 21:15,Benfica,Famalicão,betsson,Famalicão,14.5
+soccer_portugal_primeira_liga,cbe76870424e24c03bf811910914148f,2026-11-30T20:15:00Z,2026-11-30 21:15,Benfica,Famalicão,betsson,Draw,7.1
+soccer_portugal_primeira_liga,cbe76870424e24c03bf811910914148f,2026-11-30T20:15:00Z,2026-11-30 21:15,Benfica,Famalicão,williamhill,Benfica,1.14
+soccer_portugal_primeira_liga,cbe76870424e24c03bf811910914148f,2026-11-30T20:15:00Z,2026-11-30 21:15,Benfica,Famalicão,williamhill,Famalicão,15.0
+soccer_portugal_primeira_liga,cbe76870424e24c03bf811910914148f,2026-11-30T20:15:00Z,2026-11-30 21:15,Benfica,Famalicão,williamhill,Draw,8.0
+soccer_portugal_primeira_liga,61b7d270b965f9804d2d2ed500f41214,2026-11-30T20:15:00Z,2026-11-30 21:15,Casa Pia,Braga,pinnacle,Braga,1.51
+soccer_portugal_primeira_liga,61b7d270b965f9804d2d2ed500f41214,2026-11-30T20:15:00Z,2026-11-30 21:15,Casa Pia,Braga,pinnacle,Casa Pia,7.06
+soccer_portugal_primeira_liga,61b7d270b965f9804d2d2ed500f41214,2026-11-30T20:15:00Z,2026-11-30 21:15,Casa Pia,Braga,pinnacle,Draw,4.36
+soccer_portugal_primeira_liga,61b7d270b965f9804d2d2ed500f41214,2026-11-30T20:15:00Z,2026-11-30 21:15,Casa Pia,Braga,winamax_fr,Braga,1.41
+soccer_portugal_primeira_liga,61b7d270b965f9804d2d2ed500f41214,2026-11-30T20:15:00Z,2026-11-30 21:15,Casa Pia,Braga,winamax_fr,Casa Pia,5.9
+soccer_portugal_primeira_liga,61b7d270b965f9804d2d2ed500f41214,2026-11-30T20:15:00Z,2026-11-30 21:15,Casa Pia,Braga,winamax_fr,Draw,4.0
+soccer_portugal_primeira_liga,61b7d270b965f9804d2d2ed500f41214,2026-11-30T20:15:00Z,2026-11-30 21:15,Casa Pia,Braga,unibet_fr,Braga,1.37
+soccer_portugal_primeira_liga,61b7d270b965f9804d2d2ed500f41214,2026-11-30T20:15:00Z,2026-11-30 21:15,Casa Pia,Braga,unibet_fr,Casa Pia,6.3
+soccer_portugal_primeira_liga,61b7d270b965f9804d2d2ed500f41214,2026-11-30T20:15:00Z,2026-11-30 21:15,Casa Pia,Braga,unibet_fr,Draw,4.1
+soccer_portugal_primeira_liga,61b7d270b965f9804d2d2ed500f41214,2026-11-30T20:15:00Z,2026-11-30 21:15,Casa Pia,Braga,betclic_fr,Braga,1.45
+soccer_portugal_primeira_liga,61b7d270b965f9804d2d2ed500f41214,2026-11-30T20:15:00Z,2026-11-30 21:15,Casa Pia,Braga,betclic_fr,Casa Pia,6.4
+soccer_portugal_primeira_liga,61b7d270b965f9804d2d2ed500f41214,2026-11-30T20:15:00Z,2026-11-30 21:15,Casa Pia,Braga,betclic_fr,Draw,4.15
+soccer_portugal_primeira_liga,61b7d270b965f9804d2d2ed500f41214,2026-11-30T20:15:00Z,2026-11-30 21:15,Casa Pia,Braga,marathonbet,Braga,1.44
+soccer_portugal_primeira_liga,61b7d270b965f9804d2d2ed500f41214,2026-11-30T20:15:00Z,2026-11-30 21:15,Casa Pia,Braga,marathonbet,Casa Pia,7.1
+soccer_portugal_primeira_liga,61b7d270b965f9804d2d2ed500f41214,2026-11-30T20:15:00Z,2026-11-30 21:15,Casa Pia,Braga,marathonbet,Draw,4.15
+soccer_portugal_primeira_liga,61b7d270b965f9804d2d2ed500f41214,2026-11-30T20:15:00Z,2026-11-30 21:15,Casa Pia,Braga,betsson,Braga,1.45
+soccer_portugal_primeira_liga,61b7d270b965f9804d2d2ed500f41214,2026-11-30T20:15:00Z,2026-11-30 21:15,Casa Pia,Braga,betsson,Casa Pia,6.8
+soccer_portugal_primeira_liga,61b7d270b965f9804d2d2ed500f41214,2026-11-30T20:15:00Z,2026-11-30 21:15,Casa Pia,Braga,betsson,Draw,4.05
+soccer_portugal_primeira_liga,61b7d270b965f9804d2d2ed500f41214,2026-11-30T20:15:00Z,2026-11-30 21:15,Casa Pia,Braga,williamhill,Braga,1.44
+soccer_portugal_primeira_liga,61b7d270b965f9804d2d2ed500f41214,2026-11-30T20:15:00Z,2026-11-30 21:15,Casa Pia,Braga,williamhill,Casa Pia,6.5
+soccer_portugal_primeira_liga,61b7d270b965f9804d2d2ed500f41214,2026-11-30T20:15:00Z,2026-11-30 21:15,Casa Pia,Braga,williamhill,Draw,3.9
+soccer_turkey_super_league,61e4741f21230122441a7a07f53f4341,2026-11-30T16:00:00Z,2026-11-30 17:00,Goztepe,Trabzonspor,betsson,Goztepe,3.4
+soccer_turkey_super_league,61e4741f21230122441a7a07f53f4341,2026-11-30T16:00:00Z,2026-11-30 17:00,Goztepe,Trabzonspor,betsson,Trabzonspor,2.45
+soccer_turkey_super_league,61e4741f21230122441a7a07f53f4341,2026-11-30T16:00:00Z,2026-11-30 17:00,Goztepe,Trabzonspor,betsson,Draw,2.6
+soccer_turkey_super_league,61e4741f21230122441a7a07f53f4341,2026-11-30T16:00:00Z,2026-11-30 17:00,Goztepe,Trabzonspor,unibet_fr,Goztepe,3.0
+soccer_turkey_super_league,61e4741f21230122441a7a07f53f4341,2026-11-30T16:00:00Z,2026-11-30 17:00,Goztepe,Trabzonspor,unibet_fr,Trabzonspor,2.2
+soccer_turkey_super_league,61e4741f21230122441a7a07f53f4341,2026-11-30T16:00:00Z,2026-11-30 17:00,Goztepe,Trabzonspor,unibet_fr,Draw,2.35
+soccer_turkey_super_league,61e4741f21230122441a7a07f53f4341,2026-11-30T16:00:00Z,2026-11-30 17:00,Goztepe,Trabzonspor,betclic_fr,Goztepe,3.2
+soccer_turkey_super_league,61e4741f21230122441a7a07f53f4341,2026-11-30T16:00:00Z,2026-11-30 17:00,Goztepe,Trabzonspor,betclic_fr,Trabzonspor,2.17
+soccer_turkey_super_league,61e4741f21230122441a7a07f53f4341,2026-11-30T16:00:00Z,2026-11-30 17:00,Goztepe,Trabzonspor,betclic_fr,Draw,2.4
+soccer_turkey_super_league,61e4741f21230122441a7a07f53f4341,2026-11-30T16:00:00Z,2026-11-30 17:00,Goztepe,Trabzonspor,winamax_fr,Goztepe,3.2
+soccer_turkey_super_league,61e4741f21230122441a7a07f53f4341,2026-11-30T16:00:00Z,2026-11-30 17:00,Goztepe,Trabzonspor,winamax_fr,Trabzonspor,2.3
+soccer_turkey_super_league,61e4741f21230122441a7a07f53f4341,2026-11-30T16:00:00Z,2026-11-30 17:00,Goztepe,Trabzonspor,winamax_fr,Draw,2.5
+soccer_turkey_super_league,61e4741f21230122441a7a07f53f4341,2026-11-30T16:00:00Z,2026-11-30 17:00,Goztepe,Trabzonspor,marathonbet,Goztepe,3.36
+soccer_turkey_super_league,61e4741f21230122441a7a07f53f4341,2026-11-30T16:00:00Z,2026-11-30 17:00,Goztepe,Trabzonspor,marathonbet,Trabzonspor,2.4
+soccer_turkey_super_league,61e4741f21230122441a7a07f53f4341,2026-11-30T16:00:00Z,2026-11-30 17:00,Goztepe,Trabzonspor,marathonbet,Draw,2.75
+soccer_turkey_super_league,61e4741f21230122441a7a07f53f4341,2026-11-30T16:00:00Z,2026-11-30 17:00,Goztepe,Trabzonspor,pinnacle,Goztepe,3.24
+soccer_turkey_super_league,61e4741f21230122441a7a07f53f4341,2026-11-30T16:00:00Z,2026-11-30 17:00,Goztepe,Trabzonspor,pinnacle,Trabzonspor,2.52
+soccer_turkey_super_league,61e4741f21230122441a7a07f53f4341,2026-11-30T16:00:00Z,2026-11-30 17:00,Goztepe,Trabzonspor,pinnacle,Draw,2.82
+soccer_turkey_super_league,4106cffbfdc215fb99e5a2e60a1f9f80,2026-11-30T18:00:00Z,2026-11-30 19:00,Besiktas JK,Galatasaray,betsson,Besiktas JK,2.35
+soccer_turkey_super_league,4106cffbfdc215fb99e5a2e60a1f9f80,2026-11-30T18:00:00Z,2026-11-30 19:00,Besiktas JK,Galatasaray,betsson,Galatasaray,2.78
+soccer_turkey_super_league,4106cffbfdc215fb99e5a2e60a1f9f80,2026-11-30T18:00:00Z,2026-11-30 19:00,Besiktas JK,Galatasaray,betsson,Draw,3.5
+soccer_turkey_super_league,4106cffbfdc215fb99e5a2e60a1f9f80,2026-11-30T18:00:00Z,2026-11-30 19:00,Besiktas JK,Galatasaray,marathonbet,Besiktas JK,2.27
+soccer_turkey_super_league,4106cffbfdc215fb99e5a2e60a1f9f80,2026-11-30T18:00:00Z,2026-11-30 19:00,Besiktas JK,Galatasaray,marathonbet,Galatasaray,2.84
+soccer_turkey_super_league,4106cffbfdc215fb99e5a2e60a1f9f80,2026-11-30T18:00:00Z,2026-11-30 19:00,Besiktas JK,Galatasaray,marathonbet,Draw,3.54
+soccer_turkey_super_league,4106cffbfdc215fb99e5a2e60a1f9f80,2026-11-30T18:00:00Z,2026-11-30 19:00,Besiktas JK,Galatasaray,winamax_fr,Besiktas JK,2.2
+soccer_turkey_super_league,4106cffbfdc215fb99e5a2e60a1f9f80,2026-11-30T18:00:00Z,2026-11-30 19:00,Besiktas JK,Galatasaray,winamax_fr,Galatasaray,2.55
+soccer_turkey_super_league,4106cffbfdc215fb99e5a2e60a1f9f80,2026-11-30T18:00:00Z,2026-11-30 19:00,Besiktas JK,Galatasaray,winamax_fr,Draw,3.6
+soccer_turkey_super_league,4106cffbfdc215fb99e5a2e60a1f9f80,2026-11-30T18:00:00Z,2026-11-30 19:00,Besiktas JK,Galatasaray,unibet_fr,Besiktas JK,2.15
+soccer_turkey_super_league,4106cffbfdc215fb99e5a2e60a1f9f80,2026-11-30T18:00:00Z,2026-11-30 19:00,Besiktas JK,Galatasaray,unibet_fr,Galatasaray,2.5
+soccer_turkey_super_league,4106cffbfdc215fb99e5a2e60a1f9f80,2026-11-30T18:00:00Z,2026-11-30 19:00,Besiktas JK,Galatasaray,unibet_fr,Draw,3.45
+soccer_turkey_super_league,4106cffbfdc215fb99e5a2e60a1f9f80,2026-11-30T18:00:00Z,2026-11-30 19:00,Besiktas JK,Galatasaray,betclic_fr,Besiktas JK,2.25
+soccer_turkey_super_league,4106cffbfdc215fb99e5a2e60a1f9f80,2026-11-30T18:00:00Z,2026-11-30 19:00,Besiktas JK,Galatasaray,betclic_fr,Galatasaray,2.65
+soccer_turkey_super_league,4106cffbfdc215fb99e5a2e60a1f9f80,2026-11-30T18:00:00Z,2026-11-30 19:00,Besiktas JK,Galatasaray,betclic_fr,Draw,3.58
+soccer_turkey_super_league,4106cffbfdc215fb99e5a2e60a1f9f80,2026-11-30T18:00:00Z,2026-11-30 19:00,Besiktas JK,Galatasaray,onexbet,Besiktas JK,2.37
+soccer_turkey_super_league,4106cffbfdc215fb99e5a2e60a1f9f80,2026-11-30T18:00:00Z,2026-11-30 19:00,Besiktas JK,Galatasaray,onexbet,Galatasaray,2.96
+soccer_turkey_super_league,4106cffbfdc215fb99e5a2e60a1f9f80,2026-11-30T18:00:00Z,2026-11-30 19:00,Besiktas JK,Galatasaray,onexbet,Draw,3.69
+soccer_turkey_super_league,4106cffbfdc215fb99e5a2e60a1f9f80,2026-11-30T18:00:00Z,2026-11-30 19:00,Besiktas JK,Galatasaray,pinnacle,Besiktas JK,2.42
+soccer_turkey_super_league,4106cffbfdc215fb99e5a2e60a1f9f80,2026-11-30T18:00:00Z,2026-11-30 19:00,Besiktas JK,Galatasaray,pinnacle,Galatasaray,2.85
+soccer_turkey_super_league,4106cffbfdc215fb99e5a2e60a1f9f80,2026-11-30T18:00:00Z,2026-11-30 19:00,Besiktas JK,Galatasaray,pinnacle,Draw,3.77
+basketball_nba,162f2ba4faa79fcb40684730850ad756,2026-12-01T00:10:00Z,2026-12-01 01:10,Charlotte Hornets,Washington Wizards,unibet_fr,Charlotte Hornets,1.56
+basketball_nba,162f2ba4faa79fcb40684730850ad756,2026-12-01T00:10:00Z,2026-12-01 01:10,Charlotte Hornets,Washington Wizards,unibet_fr,Washington Wizards,2.15
+basketball_nba,162f2ba4faa79fcb40684730850ad756,2026-12-01T00:10:00Z,2026-12-01 01:10,Charlotte Hornets,Washington Wizards,williamhill,Charlotte Hornets,1.62
+basketball_nba,162f2ba4faa79fcb40684730850ad756,2026-12-01T00:10:00Z,2026-12-01 01:10,Charlotte Hornets,Washington Wizards,williamhill,Washington Wizards,2.3
+basketball_nba,162f2ba4faa79fcb40684730850ad756,2026-12-01T00:10:00Z,2026-12-01 01:10,Charlotte Hornets,Washington Wizards,betsson,Charlotte Hornets,1.6
+basketball_nba,162f2ba4faa79fcb40684730850ad756,2026-12-01T00:10:00Z,2026-12-01 01:10,Charlotte Hornets,Washington Wizards,betsson,Washington Wizards,2.3
+basketball_nba,162f2ba4faa79fcb40684730850ad756,2026-12-01T00:10:00Z,2026-12-01 01:10,Charlotte Hornets,Washington Wizards,onexbet,Charlotte Hornets,1.65
+basketball_nba,162f2ba4faa79fcb40684730850ad756,2026-12-01T00:10:00Z,2026-12-01 01:10,Charlotte Hornets,Washington Wizards,onexbet,Washington Wizards,2.32
+basketball_nba,162f2ba4faa79fcb40684730850ad756,2026-12-01T00:10:00Z,2026-12-01 01:10,Charlotte Hornets,Washington Wizards,winamax_fr,Charlotte Hornets,1.52
+basketball_nba,162f2ba4faa79fcb40684730850ad756,2026-12-01T00:10:00Z,2026-12-01 01:10,Charlotte Hornets,Washington Wizards,winamax_fr,Washington Wizards,2.2
+basketball_nba,162f2ba4faa79fcb40684730850ad756,2026-12-01T00:10:00Z,2026-12-01 01:10,Charlotte Hornets,Washington Wizards,pinnacle,Charlotte Hornets,1.67
+basketball_nba,162f2ba4faa79fcb40684730850ad756,2026-12-01T00:10:00Z,2026-12-01 01:10,Charlotte Hornets,Washington Wizards,pinnacle,Washington Wizards,2.35
+basketball_nba,162f2ba4faa79fcb40684730850ad756,2026-12-01T00:10:00Z,2026-12-01 01:10,Charlotte Hornets,Washington Wizards,marathonbet,Charlotte Hornets,1.57
+basketball_nba,162f2ba4faa79fcb40684730850ad756,2026-12-01T00:10:00Z,2026-12-01 01:10,Charlotte Hornets,Washington Wizards,marathonbet,Washington Wizards,2.39
+basketball_nba,de9f19b83a0f6edafafcecfa5b541362,2026-12-01T00:10:00Z,2026-12-01 01:10,Detroit Pistons,Denver Nuggets,unibet_fr,Denver Nuggets,1.94
+basketball_nba,de9f19b83a0f6edafafcecfa5b541362,2026-12-01T00:10:00Z,2026-12-01 01:10,Detroit Pistons,Denver Nuggets,unibet_fr,Detroit Pistons,1.71
+basketball_nba,de9f19b83a0f6edafafcecfa5b541362,2026-12-01T00:10:00Z,2026-12-01 01:10,Detroit Pistons,Denver Nuggets,williamhill,Denver Nuggets,2.15
+basketball_nba,de9f19b83a0f6edafafcecfa5b541362,2026-12-01T00:10:00Z,2026-12-01 01:10,Detroit Pistons,Denver Nuggets,williamhill,Detroit Pistons,1.7
+basketball_nba,de9f19b83a0f6edafafcecfa5b541362,2026-12-01T00:10:00Z,2026-12-01 01:10,Detroit Pistons,Denver Nuggets,betsson,Denver Nuggets,2.02
+basketball_nba,de9f19b83a0f6edafafcecfa5b541362,2026-12-01T00:10:00Z,2026-12-01 01:10,Detroit Pistons,Denver Nuggets,betsson,Detroit Pistons,1.78
+basketball_nba,de9f19b83a0f6edafafcecfa5b541362,2026-12-01T00:10:00Z,2026-12-01 01:10,Detroit Pistons,Denver Nuggets,onexbet,Denver Nuggets,2.06
+basketball_nba,de9f19b83a0f6edafafcecfa5b541362,2026-12-01T00:10:00Z,2026-12-01 01:10,Detroit Pistons,Denver Nuggets,onexbet,Detroit Pistons,1.81
+basketball_nba,de9f19b83a0f6edafafcecfa5b541362,2026-12-01T00:10:00Z,2026-12-01 01:10,Detroit Pistons,Denver Nuggets,winamax_fr,Denver Nuggets,1.92
+basketball_nba,de9f19b83a0f6edafafcecfa5b541362,2026-12-01T00:10:00Z,2026-12-01 01:10,Detroit Pistons,Denver Nuggets,winamax_fr,Detroit Pistons,1.72
+basketball_nba,de9f19b83a0f6edafafcecfa5b541362,2026-12-01T00:10:00Z,2026-12-01 01:10,Detroit Pistons,Denver Nuggets,marathonbet,Denver Nuggets,2.04
+basketball_nba,de9f19b83a0f6edafafcecfa5b541362,2026-12-01T00:10:00Z,2026-12-01 01:10,Detroit Pistons,Denver Nuggets,marathonbet,Detroit Pistons,1.77
+basketball_nba,de9f19b83a0f6edafafcecfa5b541362,2026-12-01T00:10:00Z,2026-12-01 01:10,Detroit Pistons,Denver Nuggets,pinnacle,Denver Nuggets,2.07
+basketball_nba,de9f19b83a0f6edafafcecfa5b541362,2026-12-01T00:10:00Z,2026-12-01 01:10,Detroit Pistons,Denver Nuggets,pinnacle,Detroit Pistons,1.83
+basketball_nba,c0731b6c03ea0b01b78ee4293d1f0b9c,2026-12-01T00:40:00Z,2026-12-01 01:40,Brooklyn Nets,Oklahoma City Thunder,onexbet,Brooklyn Nets,3.73
+basketball_nba,c0731b6c03ea0b01b78ee4293d1f0b9c,2026-12-01T00:40:00Z,2026-12-01 01:40,Brooklyn Nets,Oklahoma City Thunder,onexbet,Oklahoma City Thunder,1.3
+basketball_nba,c0731b6c03ea0b01b78ee4293d1f0b9c,2026-12-01T00:40:00Z,2026-12-01 01:40,Brooklyn Nets,Oklahoma City Thunder,unibet_fr,Brooklyn Nets,3.2
+basketball_nba,c0731b6c03ea0b01b78ee4293d1f0b9c,2026-12-01T00:40:00Z,2026-12-01 01:40,Brooklyn Nets,Oklahoma City Thunder,unibet_fr,Oklahoma City Thunder,1.25
+basketball_nba,c0731b6c03ea0b01b78ee4293d1f0b9c,2026-12-01T00:40:00Z,2026-12-01 01:40,Brooklyn Nets,Oklahoma City Thunder,winamax_fr,Brooklyn Nets,3.25
+basketball_nba,c0731b6c03ea0b01b78ee4293d1f0b9c,2026-12-01T00:40:00Z,2026-12-01 01:40,Brooklyn Nets,Oklahoma City Thunder,winamax_fr,Oklahoma City Thunder,1.25
+basketball_nba,c0731b6c03ea0b01b78ee4293d1f0b9c,2026-12-01T00:40:00Z,2026-12-01 01:40,Brooklyn Nets,Oklahoma City Thunder,williamhill,Brooklyn Nets,3.6
+basketball_nba,c0731b6c03ea0b01b78ee4293d1f0b9c,2026-12-01T00:40:00Z,2026-12-01 01:40,Brooklyn Nets,Oklahoma City Thunder,williamhill,Oklahoma City Thunder,1.29
+basketball_nba,c0731b6c03ea0b01b78ee4293d1f0b9c,2026-12-01T00:40:00Z,2026-12-01 01:40,Brooklyn Nets,Oklahoma City Thunder,betsson,Brooklyn Nets,3.5
+basketball_nba,c0731b6c03ea0b01b78ee4293d1f0b9c,2026-12-01T00:40:00Z,2026-12-01 01:40,Brooklyn Nets,Oklahoma City Thunder,betsson,Oklahoma City Thunder,1.26
+basketball_nba,c0731b6c03ea0b01b78ee4293d1f0b9c,2026-12-01T00:40:00Z,2026-12-01 01:40,Brooklyn Nets,Oklahoma City Thunder,marathonbet,Brooklyn Nets,3.65
+basketball_nba,c0731b6c03ea0b01b78ee4293d1f0b9c,2026-12-01T00:40:00Z,2026-12-01 01:40,Brooklyn Nets,Oklahoma City Thunder,marathonbet,Oklahoma City Thunder,1.28
+basketball_nba,c0731b6c03ea0b01b78ee4293d1f0b9c,2026-12-01T00:40:00Z,2026-12-01 01:40,Brooklyn Nets,Oklahoma City Thunder,pinnacle,Brooklyn Nets,3.73
+basketball_nba,c0731b6c03ea0b01b78ee4293d1f0b9c,2026-12-01T00:40:00Z,2026-12-01 01:40,Brooklyn Nets,Oklahoma City Thunder,pinnacle,Oklahoma City Thunder,1.31
+basketball_nba,d9f21ab3a43255f67dd938ca8cb7fed9,2026-12-01T00:40:00Z,2026-12-01 01:40,Houston Rockets,Los Angeles Lakers,unibet_fr,Houston Rockets,1.36
+basketball_nba,d9f21ab3a43255f67dd938ca8cb7fed9,2026-12-01T00:40:00Z,2026-12-01 01:40,Houston Rockets,Los Angeles Lakers,unibet_fr,Los Angeles Lakers,2.75
+basketball_nba,d9f21ab3a43255f67dd938ca8cb7fed9,2026-12-01T00:40:00Z,2026-12-01 01:40,Houston Rockets,Los Angeles Lakers,williamhill,Houston Rockets,1.36
+basketball_nba,d9f21ab3a43255f67dd938ca8cb7fed9,2026-12-01T00:40:00Z,2026-12-01 01:40,Houston Rockets,Los Angeles Lakers,williamhill,Los Angeles Lakers,3.1
+basketball_nba,d9f21ab3a43255f67dd938ca8cb7fed9,2026-12-01T00:40:00Z,2026-12-01 01:40,Houston Rockets,Los Angeles Lakers,betsson,Houston Rockets,1.38
+basketball_nba,d9f21ab3a43255f67dd938ca8cb7fed9,2026-12-01T00:40:00Z,2026-12-01 01:40,Houston Rockets,Los Angeles Lakers,betsson,Los Angeles Lakers,2.9
+basketball_nba,d9f21ab3a43255f67dd938ca8cb7fed9,2026-12-01T00:40:00Z,2026-12-01 01:40,Houston Rockets,Los Angeles Lakers,onexbet,Houston Rockets,1.41
+basketball_nba,d9f21ab3a43255f67dd938ca8cb7fed9,2026-12-01T00:40:00Z,2026-12-01 01:40,Houston Rockets,Los Angeles Lakers,onexbet,Los Angeles Lakers,3.04
+basketball_nba,d9f21ab3a43255f67dd938ca8cb7fed9,2026-12-01T00:40:00Z,2026-12-01 01:40,Houston Rockets,Los Angeles Lakers,winamax_fr,Houston Rockets,1.35
+basketball_nba,d9f21ab3a43255f67dd938ca8cb7fed9,2026-12-01T00:40:00Z,2026-12-01 01:40,Houston Rockets,Los Angeles Lakers,winamax_fr,Los Angeles Lakers,2.75
+basketball_nba,d9f21ab3a43255f67dd938ca8cb7fed9,2026-12-01T00:40:00Z,2026-12-01 01:40,Houston Rockets,Los Angeles Lakers,marathonbet,Houston Rockets,1.33
+basketball_nba,d9f21ab3a43255f67dd938ca8cb7fed9,2026-12-01T00:40:00Z,2026-12-01 01:40,Houston Rockets,Los Angeles Lakers,marathonbet,Los Angeles Lakers,3.28
+basketball_nba,d9f21ab3a43255f67dd938ca8cb7fed9,2026-12-01T00:40:00Z,2026-12-01 01:40,Houston Rockets,Los Angeles Lakers,pinnacle,Houston Rockets,1.42
+basketball_nba,d9f21ab3a43255f67dd938ca8cb7fed9,2026-12-01T00:40:00Z,2026-12-01 01:40,Houston Rockets,Los Angeles Lakers,pinnacle,Los Angeles Lakers,3.02
+basketball_nba,31e81e4a50181633553a1cc4f91472de,2026-12-01T01:10:00Z,2026-12-01 02:10,Dallas Mavericks,Boston Celtics,unibet_fr,Boston Celtics,1.62
+basketball_nba,31e81e4a50181633553a1cc4f91472de,2026-12-01T01:10:00Z,2026-12-01 02:10,Dallas Mavericks,Boston Celtics,unibet_fr,Dallas Mavericks,2.05
+basketball_nba,31e81e4a50181633553a1cc4f91472de,2026-12-01T01:10:00Z,2026-12-01 02:10,Dallas Mavericks,Boston Celtics,williamhill,Boston Celtics,1.7
+basketball_nba,31e81e4a50181633553a1cc4f91472de,2026-12-01T01:10:00Z,2026-12-01 02:10,Dallas Mavericks,Boston Celtics,williamhill,Dallas Mavericks,2.15
+basketball_nba,31e81e4a50181633553a1cc4f91472de,2026-12-01T01:10:00Z,2026-12-01 02:10,Dallas Mavericks,Boston Celtics,betsson,Boston Celtics,1.68
+basketball_nba,31e81e4a50181633553a1cc4f91472de,2026-12-01T01:10:00Z,2026-12-01 02:10,Dallas Mavericks,Boston Celtics,betsson,Dallas Mavericks,2.15
+basketball_nba,31e81e4a50181633553a1cc4f91472de,2026-12-01T01:10:00Z,2026-12-01 02:10,Dallas Mavericks,Boston Celtics,marathonbet,Boston Celtics,1.65
+basketball_nba,31e81e4a50181633553a1cc4f91472de,2026-12-01T01:10:00Z,2026-12-01 02:10,Dallas Mavericks,Boston Celtics,marathonbet,Dallas Mavericks,2.23
+basketball_nba,31e81e4a50181633553a1cc4f91472de,2026-12-01T01:10:00Z,2026-12-01 02:10,Dallas Mavericks,Boston Celtics,onexbet,Boston Celtics,1.71
+basketball_nba,31e81e4a50181633553a1cc4f91472de,2026-12-01T01:10:00Z,2026-12-01 02:10,Dallas Mavericks,Boston Celtics,onexbet,Dallas Mavericks,2.21
+basketball_nba,31e81e4a50181633553a1cc4f91472de,2026-12-01T01:10:00Z,2026-12-01 02:10,Dallas Mavericks,Boston Celtics,pinnacle,Boston Celtics,1.74
+basketball_nba,31e81e4a50181633553a1cc4f91472de,2026-12-01T01:10:00Z,2026-12-01 02:10,Dallas Mavericks,Boston Celtics,pinnacle,Dallas Mavericks,2.21
+basketball_nba,31e81e4a50181633553a1cc4f91472de,2026-12-01T01:10:00Z,2026-12-01 02:10,Dallas Mavericks,Boston Celtics,winamax_fr,Boston Celtics,1.62
+basketball_nba,31e81e4a50181633553a1cc4f91472de,2026-12-01T01:10:00Z,2026-12-01 02:10,Dallas Mavericks,Boston Celtics,winamax_fr,Dallas Mavericks,2.05
+basketball_nba,8d7d3f1801bfae92801ef12a01683623,2026-12-01T01:10:00Z,2026-12-01 02:10,Milwaukee Bucks,San Antonio Spurs,unibet_fr,Milwaukee Bucks,4.75
+basketball_nba,8d7d3f1801bfae92801ef12a01683623,2026-12-01T01:10:00Z,2026-12-01 02:10,Milwaukee Bucks,San Antonio Spurs,unibet_fr,San Antonio Spurs,1.11
+basketball_nba,8d7d3f1801bfae92801ef12a01683623,2026-12-01T01:10:00Z,2026-12-01 02:10,Milwaukee Bucks,San Antonio Spurs,williamhill,Milwaukee Bucks,6.0
+basketball_nba,8d7d3f1801bfae92801ef12a01683623,2026-12-01T01:10:00Z,2026-12-01 02:10,Milwaukee Bucks,San Antonio Spurs,williamhill,San Antonio Spurs,1.12
+basketball_nba,8d7d3f1801bfae92801ef12a01683623,2026-12-01T01:10:00Z,2026-12-01 02:10,Milwaukee Bucks,San Antonio Spurs,betsson,Milwaukee Bucks,5.5
+basketball_nba,8d7d3f1801bfae92801ef12a01683623,2026-12-01T01:10:00Z,2026-12-01 02:10,Milwaukee Bucks,San Antonio Spurs,betsson,San Antonio Spurs,1.13
+basketball_nba,8d7d3f1801bfae92801ef12a01683623,2026-12-01T01:10:00Z,2026-12-01 02:10,Milwaukee Bucks,San Antonio Spurs,onexbet,Milwaukee Bucks,6.08
+basketball_nba,8d7d3f1801bfae92801ef12a01683623,2026-12-01T01:10:00Z,2026-12-01 02:10,Milwaukee Bucks,San Antonio Spurs,onexbet,San Antonio Spurs,1.15
+basketball_nba,8d7d3f1801bfae92801ef12a01683623,2026-12-01T01:10:00Z,2026-12-01 02:10,Milwaukee Bucks,San Antonio Spurs,marathonbet,Milwaukee Bucks,6.05
+basketball_nba,8d7d3f1801bfae92801ef12a01683623,2026-12-01T01:10:00Z,2026-12-01 02:10,Milwaukee Bucks,San Antonio Spurs,marathonbet,San Antonio Spurs,1.12
+basketball_nba,8d7d3f1801bfae92801ef12a01683623,2026-12-01T01:10:00Z,2026-12-01 02:10,Milwaukee Bucks,San Antonio Spurs,pinnacle,Milwaukee Bucks,5.91
+basketball_nba,8d7d3f1801bfae92801ef12a01683623,2026-12-01T01:10:00Z,2026-12-01 02:10,Milwaukee Bucks,San Antonio Spurs,pinnacle,San Antonio Spurs,1.15
+basketball_nba,8d7d3f1801bfae92801ef12a01683623,2026-12-01T01:10:00Z,2026-12-01 02:10,Milwaukee Bucks,San Antonio Spurs,winamax_fr,Milwaukee Bucks,4.9
+basketball_nba,8d7d3f1801bfae92801ef12a01683623,2026-12-01T01:10:00Z,2026-12-01 02:10,Milwaukee Bucks,San Antonio Spurs,winamax_fr,San Antonio Spurs,1.11
+basketball_nba,6f9f1ab05990653e8c9b6dc806d9ecae,2026-12-01T03:10:00Z,2026-12-01 04:10,Sacramento Kings,New Orleans Pelicans,unibet_fr,New Orleans Pelicans,1.62
+basketball_nba,6f9f1ab05990653e8c9b6dc806d9ecae,2026-12-01T03:10:00Z,2026-12-01 04:10,Sacramento Kings,New Orleans Pelicans,unibet_fr,Sacramento Kings,2.05
+basketball_nba,6f9f1ab05990653e8c9b6dc806d9ecae,2026-12-01T03:10:00Z,2026-12-01 04:10,Sacramento Kings,New Orleans Pelicans,betsson,New Orleans Pelicans,1.68
+basketball_nba,6f9f1ab05990653e8c9b6dc806d9ecae,2026-12-01T03:10:00Z,2026-12-01 04:10,Sacramento Kings,New Orleans Pelicans,betsson,Sacramento Kings,2.15
+basketball_nba,6f9f1ab05990653e8c9b6dc806d9ecae,2026-12-01T03:10:00Z,2026-12-01 04:10,Sacramento Kings,New Orleans Pelicans,williamhill,New Orleans Pelicans,1.7
+basketball_nba,6f9f1ab05990653e8c9b6dc806d9ecae,2026-12-01T03:10:00Z,2026-12-01 04:10,Sacramento Kings,New Orleans Pelicans,williamhill,Sacramento Kings,2.15
+basketball_nba,6f9f1ab05990653e8c9b6dc806d9ecae,2026-12-01T03:10:00Z,2026-12-01 04:10,Sacramento Kings,New Orleans Pelicans,onexbet,New Orleans Pelicans,1.71
+basketball_nba,6f9f1ab05990653e8c9b6dc806d9ecae,2026-12-01T03:10:00Z,2026-12-01 04:10,Sacramento Kings,New Orleans Pelicans,onexbet,Sacramento Kings,2.21
+basketball_nba,6f9f1ab05990653e8c9b6dc806d9ecae,2026-12-01T03:10:00Z,2026-12-01 04:10,Sacramento Kings,New Orleans Pelicans,marathonbet,New Orleans Pelicans,1.65
+basketball_nba,6f9f1ab05990653e8c9b6dc806d9ecae,2026-12-01T03:10:00Z,2026-12-01 04:10,Sacramento Kings,New Orleans Pelicans,marathonbet,Sacramento Kings,2.23
+basketball_nba,6f9f1ab05990653e8c9b6dc806d9ecae,2026-12-01T03:10:00Z,2026-12-01 04:10,Sacramento Kings,New Orleans Pelicans,pinnacle,New Orleans Pelicans,1.7
+basketball_nba,6f9f1ab05990653e8c9b6dc806d9ecae,2026-12-01T03:10:00Z,2026-12-01 04:10,Sacramento Kings,New Orleans Pelicans,pinnacle,Sacramento Kings,2.26
+basketball_nba,6f9f1ab05990653e8c9b6dc806d9ecae,2026-12-01T03:10:00Z,2026-12-01 04:10,Sacramento Kings,New Orleans Pelicans,winamax_fr,New Orleans Pelicans,1.6
+basketball_nba,6f9f1ab05990653e8c9b6dc806d9ecae,2026-12-01T03:10:00Z,2026-12-01 04:10,Sacramento Kings,New Orleans Pelicans,winamax_fr,Sacramento Kings,2.05

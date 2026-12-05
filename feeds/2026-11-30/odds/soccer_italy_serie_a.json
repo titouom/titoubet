@@ -1,0 +1,422 @@
+[
+{
+"id": "f1d2a6064d1452074570bbc656d36a20",
+"sport_key": "soccer_italy_serie_a",
+"sport_title": "Serie A - Italy",
+"commence_time": "2026-11-30T17:30:00Z",
+"home_team": "Lecce",
+"away_team": "Atalanta BC",
+"bookmakers": [
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-11-30T16:46:31Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:31Z",
+"outcomes": [
+{
+"name": "Atalanta BC",
+"price": 1.83
+},
+{
+"name": "Lecce",
+"price": 4.31
+},
+{
+"name": "Draw",
+"price": 4.04
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-11-30T16:46:03Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:03Z",
+"outcomes": [
+{
+"name": "Atalanta BC",
+"price": 1.7
+},
+{
+"name": "Lecce",
+"price": 3.75
+},
+{
+"name": "Draw",
+"price": 3.8
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-11-30T16:45:46Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:45:46Z",
+"outcomes": [
+{
+"name": "Atalanta BC",
+"price": 1.7
+},
+{
+"name": "Lecce",
+"price": 3.7
+},
+{
+"name": "Draw",
+"price": 3.7
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-11-30T16:46:44Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:44Z",
+"outcomes": [
+{
+"name": "Atalanta BC",
+"price": 1.83
+},
+{
+"name": "Lecce",
+"price": 3.92
+},
+{
+"name": "Draw",
+"price": 4.1
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-11-30T16:46:43Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:43Z",
+"outcomes": [
+{
+"name": "Atalanta BC",
+"price": 1.75
+},
+{
+"name": "Lecce",
+"price": 3.93
+},
+{
+"name": "Draw",
+"price": 3.93
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-11-30T16:46:12Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:12Z",
+"outcomes": [
+{
+"name": "Atalanta BC",
+"price": 1.88
+},
+{
+"name": "Lecce",
+"price": 4.04
+},
+{
+"name": "Draw",
+"price": 4.22
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-11-30T16:46:04Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:04Z",
+"outcomes": [
+{
+"name": "Atalanta BC",
+"price": 1.8
+},
+{
+"name": "Lecce",
+"price": 4.05
+},
+{
+"name": "Draw",
+"price": 3.95
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-11-30T16:45:46Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:45:46Z",
+"outcomes": [
+{
+"name": "Atalanta BC",
+"price": 1.75
+},
+{
+"name": "Lecce",
+"price": 3.9
+},
+{
+"name": "Draw",
+"price": 3.8
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "3d57da6bdb20b65145bc2479ee5f2ae7",
+"sport_key": "soccer_italy_serie_a",
+"sport_title": "Serie A - Italy",
+"commence_time": "2026-11-30T19:45:00Z",
+"home_team": "Cagliari",
+"away_team": "AC Milan",
+"bookmakers": [
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-11-30T16:46:31Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:31Z",
+"outcomes": [
+{
+"name": "AC Milan",
+"price": 1.81
+},
+{
+"name": "Cagliari",
+"price": 4.89
+},
+{
+"name": "Draw",
+"price": 3.7
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-11-30T16:46:03Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:03Z",
+"outcomes": [
+{
+"name": "AC Milan",
+"price": 1.68
+},
+{
+"name": "Cagliari",
+"price": 4.1
+},
+{
+"name": "Draw",
+"price": 3.55
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-11-30T16:45:46Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:45:46Z",
+"outcomes": [
+{
+"name": "AC Milan",
+"price": 1.68
+},
+{
+"name": "Cagliari",
+"price": 4.5
+},
+{
+"name": "Draw",
+"price": 3.7
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-11-30T16:46:44Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:44Z",
+"outcomes": [
+{
+"name": "AC Milan",
+"price": 1.79
+},
+{
+"name": "Cagliari",
+"price": 4.65
+},
+{
+"name": "Draw",
+"price": 3.88
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-11-30T16:46:43Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:43Z",
+"outcomes": [
+{
+"name": "AC Milan",
+"price": 1.7
+},
+{
+"name": "Cagliari",
+"price": 4.5
+},
+{
+"name": "Draw",
+"price": 3.7
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-11-30T16:46:12Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:12Z",
+"outcomes": [
+{
+"name": "AC Milan",
+"price": 1.82
+},
+{
+"name": "Cagliari",
+"price": 4.72
+},
+{
+"name": "Draw",
+"price": 3.94
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-11-30T16:46:04Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:04Z",
+"outcomes": [
+{
+"name": "AC Milan",
+"price": 1.78
+},
+{
+"name": "Cagliari",
+"price": 4.6
+},
+{
+"name": "Draw",
+"price": 3.7
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-11-30T16:45:46Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:45:46Z",
+"outcomes": [
+{
+"name": "AC Milan",
+"price": 1.75
+},
+{
+"name": "Cagliari",
+"price": 4.33
+},
+{
+"name": "Draw",
+"price": 3.6
+}
+]
+}
+]
+}
+]
+}
+]

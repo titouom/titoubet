@@ -1,0 +1,76 @@
+sport_key,event_id,commence_utc,commence_paris,home_team,away_team,bookmaker,outcome,price
+soccer_epl,0c1ccc010b185ada698661a21316696c,2026-12-03T20:00:00Z,2026-12-03 21:00,Tottenham Hotspur,Fulham,winamax_fr,Fulham,4.2
+soccer_epl,0c1ccc010b185ada698661a21316696c,2026-12-03T20:00:00Z,2026-12-03 21:00,Tottenham Hotspur,Fulham,winamax_fr,Tottenham Hotspur,1.66
+soccer_epl,0c1ccc010b185ada698661a21316696c,2026-12-03T20:00:00Z,2026-12-03 21:00,Tottenham Hotspur,Fulham,winamax_fr,Draw,3.55
+soccer_epl,0c1ccc010b185ada698661a21316696c,2026-12-03T20:00:00Z,2026-12-03 21:00,Tottenham Hotspur,Fulham,betclic_fr,Fulham,4.55
+soccer_epl,0c1ccc010b185ada698661a21316696c,2026-12-03T20:00:00Z,2026-12-03 21:00,Tottenham Hotspur,Fulham,betclic_fr,Tottenham Hotspur,1.7
+soccer_epl,0c1ccc010b185ada698661a21316696c,2026-12-03T20:00:00Z,2026-12-03 21:00,Tottenham Hotspur,Fulham,betclic_fr,Draw,3.68
+soccer_epl,0c1ccc010b185ada698661a21316696c,2026-12-03T20:00:00Z,2026-12-03 21:00,Tottenham Hotspur,Fulham,onexbet,Fulham,4.88
+soccer_epl,0c1ccc010b185ada698661a21316696c,2026-12-03T20:00:00Z,2026-12-03 21:00,Tottenham Hotspur,Fulham,onexbet,Tottenham Hotspur,1.81
+soccer_epl,0c1ccc010b185ada698661a21316696c,2026-12-03T20:00:00Z,2026-12-03 21:00,Tottenham Hotspur,Fulham,onexbet,Draw,3.88
+soccer_epl,0c1ccc010b185ada698661a21316696c,2026-12-03T20:00:00Z,2026-12-03 21:00,Tottenham Hotspur,Fulham,unibet_fr,Fulham,4.55
+soccer_epl,0c1ccc010b185ada698661a21316696c,2026-12-03T20:00:00Z,2026-12-03 21:00,Tottenham Hotspur,Fulham,unibet_fr,Tottenham Hotspur,1.65
+soccer_epl,0c1ccc010b185ada698661a21316696c,2026-12-03T20:00:00Z,2026-12-03 21:00,Tottenham Hotspur,Fulham,unibet_fr,Draw,3.7
+soccer_epl,0c1ccc010b185ada698661a21316696c,2026-12-03T20:00:00Z,2026-12-03 21:00,Tottenham Hotspur,Fulham,marathonbet,Fulham,4.8
+soccer_epl,0c1ccc010b185ada698661a21316696c,2026-12-03T20:00:00Z,2026-12-03 21:00,Tottenham Hotspur,Fulham,marathonbet,Tottenham Hotspur,1.78
+soccer_epl,0c1ccc010b185ada698661a21316696c,2026-12-03T20:00:00Z,2026-12-03 21:00,Tottenham Hotspur,Fulham,marathonbet,Draw,3.82
+soccer_epl,0c1ccc010b185ada698661a21316696c,2026-12-03T20:00:00Z,2026-12-03 21:00,Tottenham Hotspur,Fulham,pinnacle,Fulham,4.75
+soccer_epl,0c1ccc010b185ada698661a21316696c,2026-12-03T20:00:00Z,2026-12-03 21:00,Tottenham Hotspur,Fulham,pinnacle,Tottenham Hotspur,1.79
+soccer_epl,0c1ccc010b185ada698661a21316696c,2026-12-03T20:00:00Z,2026-12-03 21:00,Tottenham Hotspur,Fulham,pinnacle,Draw,3.81
+soccer_epl,0c1ccc010b185ada698661a21316696c,2026-12-03T20:00:00Z,2026-12-03 21:00,Tottenham Hotspur,Fulham,betsson,Fulham,4.64
+soccer_epl,0c1ccc010b185ada698661a21316696c,2026-12-03T20:00:00Z,2026-12-03 21:00,Tottenham Hotspur,Fulham,betsson,Tottenham Hotspur,1.77
+soccer_epl,0c1ccc010b185ada698661a21316696c,2026-12-03T20:00:00Z,2026-12-03 21:00,Tottenham Hotspur,Fulham,betsson,Draw,3.66
+soccer_saudi_arabia_pro_league,a8ddd8ea1a2ef2bac6ca6bae934e61a9,2026-12-03T14:40:00Z,2026-12-03 15:40,Al-Shabab,Al-Ettifaq,unibet_fr,Al-Ettifaq,3.4
+soccer_saudi_arabia_pro_league,a8ddd8ea1a2ef2bac6ca6bae934e61a9,2026-12-03T14:40:00Z,2026-12-03 15:40,Al-Shabab,Al-Ettifaq,unibet_fr,Al-Shabab,1.71
+soccer_saudi_arabia_pro_league,a8ddd8ea1a2ef2bac6ca6bae934e61a9,2026-12-03T14:40:00Z,2026-12-03 15:40,Al-Shabab,Al-Ettifaq,unibet_fr,Draw,3.6
+soccer_saudi_arabia_pro_league,a8ddd8ea1a2ef2bac6ca6bae934e61a9,2026-12-03T14:40:00Z,2026-12-03 15:40,Al-Shabab,Al-Ettifaq,winamax_fr,Al-Ettifaq,3.35
+soccer_saudi_arabia_pro_league,a8ddd8ea1a2ef2bac6ca6bae934e61a9,2026-12-03T14:40:00Z,2026-12-03 15:40,Al-Shabab,Al-Ettifaq,winamax_fr,Al-Shabab,1.82
+soccer_saudi_arabia_pro_league,a8ddd8ea1a2ef2bac6ca6bae934e61a9,2026-12-03T14:40:00Z,2026-12-03 15:40,Al-Shabab,Al-Ettifaq,winamax_fr,Draw,3.75
+soccer_saudi_arabia_pro_league,a8ddd8ea1a2ef2bac6ca6bae934e61a9,2026-12-03T14:40:00Z,2026-12-03 15:40,Al-Shabab,Al-Ettifaq,onexbet,Al-Ettifaq,3.7
+soccer_saudi_arabia_pro_league,a8ddd8ea1a2ef2bac6ca6bae934e61a9,2026-12-03T14:40:00Z,2026-12-03 15:40,Al-Shabab,Al-Ettifaq,onexbet,Al-Shabab,1.85
+soccer_saudi_arabia_pro_league,a8ddd8ea1a2ef2bac6ca6bae934e61a9,2026-12-03T14:40:00Z,2026-12-03 15:40,Al-Shabab,Al-Ettifaq,onexbet,Draw,3.87
+soccer_saudi_arabia_pro_league,a8ddd8ea1a2ef2bac6ca6bae934e61a9,2026-12-03T14:40:00Z,2026-12-03 15:40,Al-Shabab,Al-Ettifaq,betclic_fr,Al-Ettifaq,3.5
+soccer_saudi_arabia_pro_league,a8ddd8ea1a2ef2bac6ca6bae934e61a9,2026-12-03T14:40:00Z,2026-12-03 15:40,Al-Shabab,Al-Ettifaq,betclic_fr,Al-Shabab,1.8
+soccer_saudi_arabia_pro_league,a8ddd8ea1a2ef2bac6ca6bae934e61a9,2026-12-03T14:40:00Z,2026-12-03 15:40,Al-Shabab,Al-Ettifaq,betclic_fr,Draw,3.73
+soccer_saudi_arabia_pro_league,a8ddd8ea1a2ef2bac6ca6bae934e61a9,2026-12-03T14:40:00Z,2026-12-03 15:40,Al-Shabab,Al-Ettifaq,pinnacle,Al-Ettifaq,3.61
+soccer_saudi_arabia_pro_league,a8ddd8ea1a2ef2bac6ca6bae934e61a9,2026-12-03T14:40:00Z,2026-12-03 15:40,Al-Shabab,Al-Ettifaq,pinnacle,Al-Shabab,1.89
+soccer_saudi_arabia_pro_league,a8ddd8ea1a2ef2bac6ca6bae934e61a9,2026-12-03T14:40:00Z,2026-12-03 15:40,Al-Shabab,Al-Ettifaq,pinnacle,Draw,4.08
+soccer_saudi_arabia_pro_league,a8ddd8ea1a2ef2bac6ca6bae934e61a9,2026-12-03T14:40:00Z,2026-12-03 15:40,Al-Shabab,Al-Ettifaq,williamhill,Al-Ettifaq,3.3
+soccer_saudi_arabia_pro_league,a8ddd8ea1a2ef2bac6ca6bae934e61a9,2026-12-03T14:40:00Z,2026-12-03 15:40,Al-Shabab,Al-Ettifaq,williamhill,Al-Shabab,1.8
+soccer_saudi_arabia_pro_league,a8ddd8ea1a2ef2bac6ca6bae934e61a9,2026-12-03T14:40:00Z,2026-12-03 15:40,Al-Shabab,Al-Ettifaq,williamhill,Draw,3.6
+soccer_saudi_arabia_pro_league,b830563e091ad5d2e3799ec51202825a,2026-12-03T14:45:00Z,2026-12-03 15:45,Al-Taawoun,Abha Club,onexbet,Abha Club,4.33
+soccer_saudi_arabia_pro_league,b830563e091ad5d2e3799ec51202825a,2026-12-03T14:45:00Z,2026-12-03 15:45,Al-Taawoun,Abha Club,onexbet,Al-Taawoun,1.76
+soccer_saudi_arabia_pro_league,b830563e091ad5d2e3799ec51202825a,2026-12-03T14:45:00Z,2026-12-03 15:45,Al-Taawoun,Abha Club,onexbet,Draw,3.67
+soccer_saudi_arabia_pro_league,b830563e091ad5d2e3799ec51202825a,2026-12-03T14:45:00Z,2026-12-03 15:45,Al-Taawoun,Abha Club,winamax_fr,Abha Club,3.8
+soccer_saudi_arabia_pro_league,b830563e091ad5d2e3799ec51202825a,2026-12-03T14:45:00Z,2026-12-03 15:45,Al-Taawoun,Abha Club,winamax_fr,Al-Taawoun,1.74
+soccer_saudi_arabia_pro_league,b830563e091ad5d2e3799ec51202825a,2026-12-03T14:45:00Z,2026-12-03 15:45,Al-Taawoun,Abha Club,winamax_fr,Draw,3.55
+soccer_saudi_arabia_pro_league,b830563e091ad5d2e3799ec51202825a,2026-12-03T14:45:00Z,2026-12-03 15:45,Al-Taawoun,Abha Club,betclic_fr,Abha Club,4.0
+soccer_saudi_arabia_pro_league,b830563e091ad5d2e3799ec51202825a,2026-12-03T14:45:00Z,2026-12-03 15:45,Al-Taawoun,Abha Club,betclic_fr,Al-Taawoun,1.73
+soccer_saudi_arabia_pro_league,b830563e091ad5d2e3799ec51202825a,2026-12-03T14:45:00Z,2026-12-03 15:45,Al-Taawoun,Abha Club,betclic_fr,Draw,3.53
+soccer_saudi_arabia_pro_league,b830563e091ad5d2e3799ec51202825a,2026-12-03T14:45:00Z,2026-12-03 15:45,Al-Taawoun,Abha Club,unibet_fr,Abha Club,3.85
+soccer_saudi_arabia_pro_league,b830563e091ad5d2e3799ec51202825a,2026-12-03T14:45:00Z,2026-12-03 15:45,Al-Taawoun,Abha Club,unibet_fr,Al-Taawoun,1.65
+soccer_saudi_arabia_pro_league,b830563e091ad5d2e3799ec51202825a,2026-12-03T14:45:00Z,2026-12-03 15:45,Al-Taawoun,Abha Club,unibet_fr,Draw,3.4
+soccer_saudi_arabia_pro_league,b830563e091ad5d2e3799ec51202825a,2026-12-03T14:45:00Z,2026-12-03 15:45,Al-Taawoun,Abha Club,pinnacle,Abha Club,4.38
+soccer_saudi_arabia_pro_league,b830563e091ad5d2e3799ec51202825a,2026-12-03T14:45:00Z,2026-12-03 15:45,Al-Taawoun,Abha Club,pinnacle,Al-Taawoun,1.81
+soccer_saudi_arabia_pro_league,b830563e091ad5d2e3799ec51202825a,2026-12-03T14:45:00Z,2026-12-03 15:45,Al-Taawoun,Abha Club,pinnacle,Draw,3.73
+soccer_saudi_arabia_pro_league,b830563e091ad5d2e3799ec51202825a,2026-12-03T14:45:00Z,2026-12-03 15:45,Al-Taawoun,Abha Club,williamhill,Abha Club,4.0
+soccer_saudi_arabia_pro_league,b830563e091ad5d2e3799ec51202825a,2026-12-03T14:45:00Z,2026-12-03 15:45,Al-Taawoun,Abha Club,williamhill,Al-Taawoun,1.73
+soccer_saudi_arabia_pro_league,b830563e091ad5d2e3799ec51202825a,2026-12-03T14:45:00Z,2026-12-03 15:45,Al-Taawoun,Abha Club,williamhill,Draw,3.3
+soccer_saudi_arabia_pro_league,c985f1de7582c30c0c957430ad806502,2026-12-03T17:30:00Z,2026-12-03 18:30,Al-Hilal,Diriyah Club,onexbet,Al-Hilal,1.19
+soccer_saudi_arabia_pro_league,c985f1de7582c30c0c957430ad806502,2026-12-03T17:30:00Z,2026-12-03 18:30,Al-Hilal,Diriyah Club,onexbet,Diriyah Club,11.9
+soccer_saudi_arabia_pro_league,c985f1de7582c30c0c957430ad806502,2026-12-03T17:30:00Z,2026-12-03 18:30,Al-Hilal,Diriyah Club,onexbet,Draw,7.05
+soccer_saudi_arabia_pro_league,c985f1de7582c30c0c957430ad806502,2026-12-03T17:30:00Z,2026-12-03 18:30,Al-Hilal,Diriyah Club,unibet_fr,Al-Hilal,1.14
+soccer_saudi_arabia_pro_league,c985f1de7582c30c0c957430ad806502,2026-12-03T17:30:00Z,2026-12-03 18:30,Al-Hilal,Diriyah Club,unibet_fr,Diriyah Club,9.0
+soccer_saudi_arabia_pro_league,c985f1de7582c30c0c957430ad806502,2026-12-03T17:30:00Z,2026-12-03 18:30,Al-Hilal,Diriyah Club,unibet_fr,Draw,5.9
+soccer_saudi_arabia_pro_league,c985f1de7582c30c0c957430ad806502,2026-12-03T17:30:00Z,2026-12-03 18:30,Al-Hilal,Diriyah Club,betclic_fr,Al-Hilal,1.17
+soccer_saudi_arabia_pro_league,c985f1de7582c30c0c957430ad806502,2026-12-03T17:30:00Z,2026-12-03 18:30,Al-Hilal,Diriyah Club,betclic_fr,Diriyah Club,9.75
+soccer_saudi_arabia_pro_league,c985f1de7582c30c0c957430ad806502,2026-12-03T17:30:00Z,2026-12-03 18:30,Al-Hilal,Diriyah Club,betclic_fr,Draw,6.4
+soccer_saudi_arabia_pro_league,c985f1de7582c30c0c957430ad806502,2026-12-03T17:30:00Z,2026-12-03 18:30,Al-Hilal,Diriyah Club,winamax_fr,Al-Hilal,1.15
+soccer_saudi_arabia_pro_league,c985f1de7582c30c0c957430ad806502,2026-12-03T17:30:00Z,2026-12-03 18:30,Al-Hilal,Diriyah Club,winamax_fr,Diriyah Club,9.5
+soccer_saudi_arabia_pro_league,c985f1de7582c30c0c957430ad806502,2026-12-03T17:30:00Z,2026-12-03 18:30,Al-Hilal,Diriyah Club,winamax_fr,Draw,7.25
+soccer_saudi_arabia_pro_league,c985f1de7582c30c0c957430ad806502,2026-12-03T17:30:00Z,2026-12-03 18:30,Al-Hilal,Diriyah Club,pinnacle,Al-Hilal,1.2
+soccer_saudi_arabia_pro_league,c985f1de7582c30c0c957430ad806502,2026-12-03T17:30:00Z,2026-12-03 18:30,Al-Hilal,Diriyah Club,pinnacle,Diriyah Club,11.41
+soccer_saudi_arabia_pro_league,c985f1de7582c30c0c957430ad806502,2026-12-03T17:30:00Z,2026-12-03 18:30,Al-Hilal,Diriyah Club,pinnacle,Draw,7.94
+soccer_saudi_arabia_pro_league,c985f1de7582c30c0c957430ad806502,2026-12-03T17:30:00Z,2026-12-03 18:30,Al-Hilal,Diriyah Club,williamhill,Al-Hilal,1.18
+soccer_saudi_arabia_pro_league,c985f1de7582c30c0c957430ad806502,2026-12-03T17:30:00Z,2026-12-03 18:30,Al-Hilal,Diriyah Club,williamhill,Diriyah Club,9.5
+soccer_saudi_arabia_pro_league,c985f1de7582c30c0c957430ad806502,2026-12-03T17:30:00Z,2026-12-03 18:30,Al-Hilal,Diriyah Club,williamhill,Draw,6.5

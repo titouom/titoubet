@@ -1,0 +1,86 @@
+espn,date_us,start_utc,home,away,home_score,away_score,state,status,detail
+soccer/eng.1,2026-12-01,2026-12-01T20:00Z,Coventry City,Ipswich Town,2,0,post,STATUS_FULL_TIME,FT
+soccer/eng.1,2026-12-02,2026-12-02T19:30Z,Chelsea,Crystal Palace,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/eng.1,2026-12-02,2026-12-02T19:30Z,Hull City,Nottingham Forest,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/eng.1,2026-12-02,2026-12-02T19:30Z,Liverpool,Sunderland,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/eng.1,2026-12-02,2026-12-02T19:30Z,Manchester City,Leeds United,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/eng.1,2026-12-02,2026-12-02T20:15Z,AFC Bournemouth,Brighton & Hove Albion,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/eng.1,2026-12-02,2026-12-02T20:15Z,Aston Villa,Everton,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/eng.1,2026-12-02,2026-12-02T20:15Z,Brentford,Arsenal,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/eng.1,2026-12-02,2026-12-02T20:15Z,Newcastle United,Manchester United,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/esp.1,2026-12-02,2026-12-02T18:00Z,Real Sociedad,Real Madrid,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/esp.1,2026-12-02,2026-12-02T20:30Z,Barcelona,Atlético Madrid,0,0,pre,STATUS_SCHEDULED,Scheduled
+basketball/nba,2026-12-02,2026-12-03T00:00Z,Detroit Pistons,Memphis Grizzlies,0,0,pre,STATUS_SCHEDULED,12/2 - 7:00 PM EST
+basketball/nba,2026-12-02,2026-12-03T00:00Z,Philadelphia 76ers,Denver Nuggets,0,0,pre,STATUS_SCHEDULED,12/2 - 7:00 PM EST
+basketball/nba,2026-12-02,2026-12-03T00:30Z,Boston Celtics,Charlotte Hornets,0,0,pre,STATUS_SCHEDULED,12/2 - 7:30 PM EST
+basketball/nba,2026-12-02,2026-12-03T01:00Z,Dallas Mavericks,Orlando Magic,0,0,pre,STATUS_SCHEDULED,12/2 - 8:00 PM EST
+basketball/nba,2026-12-02,2026-12-03T01:00Z,Milwaukee Bucks,New York Knicks,0,0,pre,STATUS_SCHEDULED,12/2 - 8:00 PM EST
+basketball/nba,2026-12-02,2026-12-03T01:00Z,New Orleans Pelicans,Los Angeles Lakers,0,0,pre,STATUS_SCHEDULED,12/2 - 8:00 PM EST
+basketball/nba,2026-12-02,2026-12-03T01:00Z,Oklahoma City Thunder,Brooklyn Nets,0,0,pre,STATUS_SCHEDULED,12/2 - 8:00 PM EST
+basketball/nba,2026-12-02,2026-12-03T01:00Z,Atlanta Hawks,Indiana Pacers,0,0,pre,STATUS_SCHEDULED,12/2 - 8:00 PM EST
+basketball/nba,2026-12-02,2026-12-03T01:00Z,San Antonio Spurs,Toronto Raptors,0,0,pre,STATUS_SCHEDULED,12/2 - 8:00 PM EST
+basketball/nba,2026-12-02,2026-12-03T02:00Z,Phoenix Suns,Sacramento Kings,0,0,pre,STATUS_SCHEDULED,12/2 - 9:00 PM EST
+basketball/nba,2026-12-02,2026-12-03T03:30Z,LA Clippers,Minnesota Timberwolves,0,0,pre,STATUS_SCHEDULED,12/2 - 10:30 PM EST
+basketball/nba,2026-12-01,2026-12-02T00:00Z,Cleveland Cavaliers,Indiana Pacers,107,124,post,STATUS_FINAL,Final
+basketball/nba,2026-12-01,2026-12-02T00:00Z,Philadelphia 76ers,Memphis Grizzlies,103,97,post,STATUS_FINAL,Final
+basketball/nba,2026-12-01,2026-12-02T00:30Z,Miami Heat,Atlanta Hawks,105,100,post,STATUS_FINAL,Final
+basketball/nba,2026-12-01,2026-12-02T01:00Z,Chicago Bulls,New York Knicks,123,117,post,STATUS_FINAL,Final
+basketball/nba,2026-12-01,2026-12-02T01:30Z,Houston Rockets,Toronto Raptors,119,114,post,STATUS_FINAL,Final
+basketball/nba,2026-12-01,2026-12-02T02:00Z,Phoenix Suns,LA Clippers,94,104,post,STATUS_FINAL,Final
+basketball/nba,2026-12-01,2026-12-02T03:00Z,Golden State Warriors,Utah Jazz,110,114,post,STATUS_FINAL,Final
+basketball/nba,2026-12-01,2026-12-02T04:00Z,Portland Trail Blazers,Minnesota Timberwolves,104,113,post,STATUS_FINAL,Final
+basketball/nba,2026-11-30,2026-12-01T00:00Z,Charlotte Hornets,Washington Wizards,115,103,post,STATUS_FINAL,Final
+basketball/nba,2026-11-30,2026-12-01T00:00Z,Detroit Pistons,Denver Nuggets,112,99,post,STATUS_FINAL,Final
+basketball/nba,2026-11-30,2026-12-01T00:30Z,Brooklyn Nets,Oklahoma City Thunder,101,109,post,STATUS_FINAL,Final
+basketball/nba,2026-11-30,2026-12-01T00:30Z,Houston Rockets,Los Angeles Lakers,110,105,post,STATUS_FINAL,Final
+basketball/nba,2026-11-30,2026-12-01T01:00Z,Dallas Mavericks,Boston Celtics,101,125,post,STATUS_FINAL,Final
+basketball/nba,2026-11-30,2026-12-01T01:00Z,Milwaukee Bucks,San Antonio Spurs,132,125,post,STATUS_FINAL,Final
+basketball/nba,2026-11-30,2026-12-01T03:00Z,Sacramento Kings,New Orleans Pelicans,105,113,post,STATUS_FINAL,Final
+basketball/nba,2026-11-29,2026-11-29T20:30Z,Cleveland Cavaliers,Miami Heat,119,124,post,STATUS_FINAL,Final
+basketball/nba,2026-11-29,2026-11-29T21:00Z,Memphis Grizzlies,Los Angeles Lakers,95,103,post,STATUS_FINAL,Final
+basketball/nba,2026-11-29,2026-11-29T21:00Z,San Antonio Spurs,Boston Celtics,126,105,post,STATUS_FINAL,Final
+basketball/nba,2026-11-29,2026-11-29T22:00Z,Utah Jazz,Phoenix Suns,112,105,post,STATUS_FINAL,Final
+basketball/nba,2026-11-29,2026-11-29T23:00Z,Detroit Pistons,Orlando Magic,101,108,post,STATUS_FINAL,Final
+basketball/nba,2026-11-29,2026-11-29T23:00Z,New York Knicks,Atlanta Hawks,108,132,post,STATUS_FINAL,Final
+basketball/nba,2026-11-29,2026-11-29T23:00Z,Toronto Raptors,Denver Nuggets,118,105,post,STATUS_FINAL,Final
+basketball/nba,2026-11-29,2026-11-29T23:00Z,Portland Trail Blazers,New Orleans Pelicans,112,109,post,STATUS_FINAL,Final
+basketball/nba,2026-11-29,2026-11-30T01:30Z,Golden State Warriors,LA Clippers,105,103,post,STATUS_FINAL,Final
+basketball/nba,2026-11-29,2026-11-30T02:00Z,Sacramento Kings,Minnesota Timberwolves,98,116,post,STATUS_FINAL,Final
+basketball/nba,2026-11-28,2026-11-28T22:00Z,Washington Wizards,Orlando Magic,91,116,post,STATUS_FINAL,Final
+basketball/nba,2026-11-28,2026-11-28T23:00Z,Charlotte Hornets,Brooklyn Nets,116,118,post,STATUS_FINAL,Final
+basketball/nba,2026-11-28,2026-11-29T01:00Z,Chicago Bulls,Indiana Pacers,108,107,post,STATUS_FINAL,Final
+basketball/nba,2026-11-28,2026-11-29T01:00Z,Milwaukee Bucks,Oklahoma City Thunder,119,111,post,STATUS_FINAL,Final
+basketball/nba,2026-11-28,2026-11-29T01:30Z,Houston Rockets,Philadelphia 76ers,131,93,post,STATUS_FINAL,Final
+basketball/nba,2026-11-27,2026-11-28T00:00Z,New York Knicks,Miami Heat,105,108,post,STATUS_FINAL,Final
+basketball/nba,2026-11-27,2026-11-28T00:30Z,Detroit Pistons,Milwaukee Bucks,113,98,post,STATUS_FINAL,Final
+basketball/nba,2026-11-27,2026-11-28T00:30Z,Indiana Pacers,Philadelphia 76ers,87,111,post,STATUS_FINAL,Final
+basketball/nba,2026-11-27,2026-11-28T00:30Z,Toronto Raptors,Brooklyn Nets,124,100,post,STATUS_FINAL,Final
+basketball/nba,2026-11-27,2026-11-28T01:00Z,Boston Celtics,Atlanta Hawks,86,87,post,STATUS_FINAL,Final
+basketball/nba,2026-11-27,2026-11-28T01:30Z,Minnesota Timberwolves,Memphis Grizzlies,109,114,post,STATUS_FINAL,Final
+basketball/nba,2026-11-27,2026-11-28T02:00Z,Phoenix Suns,Dallas Mavericks,109,113,post,STATUS_FINAL,Final
+basketball/nba,2026-11-27,2026-11-28T02:30Z,San Antonio Spurs,Los Angeles Lakers,99,96,post,STATUS_FINAL,Final
+basketball/nba,2026-11-27,2026-11-28T02:30Z,Utah Jazz,Denver Nuggets,107,120,post,STATUS_FINAL,Final
+basketball/nba,2026-11-27,2026-11-28T02:30Z,LA Clippers,New Orleans Pelicans,104,105,post,STATUS_FINAL,Final
+basketball/nba,2026-11-27,2026-11-28T02:30Z,Portland Trail Blazers,Golden State Warriors,116,94,post,STATUS_FINAL,Final
+basketball/nba,2026-11-25,2026-11-25T22:00Z,Philadelphia 76ers,Miami Heat,111,104,post,STATUS_FINAL,Final
+basketball/nba,2026-11-25,2026-11-26T00:00Z,Charlotte Hornets,Chicago Bulls,105,107,post,STATUS_FINAL,Final
+basketball/nba,2026-11-25,2026-11-26T00:30Z,New York Knicks,Cleveland Cavaliers,121,102,post,STATUS_FINAL,Final
+basketball/nba,2026-11-25,2026-11-26T00:30Z,Oklahoma City Thunder,Minnesota Timberwolves,106,113,post,STATUS_FINAL,Final
+basketball/nba,2026-11-25,2026-11-26T01:00Z,Memphis Grizzlies,LA Clippers,115,97,post,STATUS_FINAL,Final
+basketball/nba,2026-11-25,2026-11-26T01:00Z,Milwaukee Bucks,Brooklyn Nets,97,104,post,STATUS_FINAL,Final
+basketball/nba,2026-11-25,2026-11-26T01:30Z,Houston Rockets,Phoenix Suns,116,104,post,STATUS_FINAL,Final
+basketball/nba,2026-11-25,2026-11-26T03:00Z,Golden State Warriors,Sacramento Kings,129,110,post,STATUS_FINAL,Final
+basketball/nba,2026-11-25,2026-11-26T03:00Z,Portland Trail Blazers,San Antonio Spurs,116,111,post,STATUS_FINAL,Final
+basketball/nba,2026-11-24,2026-11-25T00:00Z,Orlando Magic,Detroit Pistons,86,104,post,STATUS_FINAL,Final
+basketball/nba,2026-11-24,2026-11-25T01:00Z,Washington Wizards,Boston Celtics,116,131,post,STATUS_FINAL,Final
+basketball/nba,2026-11-24,2026-11-25T03:00Z,Denver Nuggets,Dallas Mavericks,101,120,post,STATUS_FINAL,Final
+basketball/nba,2026-11-23,2026-11-24T00:00Z,Charlotte Hornets,Memphis Grizzlies,111,117,post,STATUS_FINAL,Final
+basketball/nba,2026-11-23,2026-11-24T00:00Z,Philadelphia 76ers,Portland Trail Blazers,111,128,post,STATUS_FINAL,Final
+basketball/nba,2026-11-23,2026-11-24T00:30Z,Indiana Pacers,Oklahoma City Thunder,125,120,post,STATUS_FINAL,Final
+basketball/nba,2026-11-23,2026-11-24T00:30Z,Toronto Raptors,Milwaukee Bucks,111,116,post,STATUS_FINAL,Final
+basketball/nba,2026-11-23,2026-11-24T00:30Z,Minnesota Timberwolves,Brooklyn Nets,142,116,post,STATUS_FINAL,Final
+basketball/nba,2026-11-23,2026-11-24T01:00Z,Chicago Bulls,Cleveland Cavaliers,122,108,post,STATUS_FINAL,Final
+basketball/nba,2026-11-23,2026-11-24T01:00Z,New Orleans Pelicans,Phoenix Suns,119,123,post,STATUS_FINAL,Final/OT
+basketball/nba,2026-11-23,2026-11-24T01:30Z,Houston Rockets,LA Clippers,116,104,post,STATUS_FINAL,Final
+basketball/nba,2026-11-23,2026-11-24T03:00Z,Los Angeles Lakers,Utah Jazz,109,94,post,STATUS_FINAL,Final
+basketball/nba,2026-11-23,2026-11-24T03:00Z,Sacramento Kings,San Antonio Spurs,107,123,post,STATUS_FINAL,Final

@@ -1,0 +1,216 @@
+{
+ "soccer_france_ligue_one": [
+  {
+   "id": "0664eb46841c1e73a465bfca504b9b54",
+   "commence_time": "2026-12-05T16:15:00Z",
+   "home_team": "Lille",
+   "away_team": "Auxerre"
+  },
+  {
+   "id": "2d7cee4a6e6a6632dd46f252c9e379f2",
+   "commence_time": "2026-12-05T19:45:00Z",
+   "home_team": "AS Monaco",
+   "away_team": "Angers"
+  },
+  {
+   "id": "162927041eba2297840966c6f7955053",
+   "commence_time": "2026-12-05T19:45:00Z",
+   "home_team": "RC Lens",
+   "away_team": "Le Havre"
+  },
+  {
+   "id": "ebe354c9e9e99226e30939d97baeca99",
+   "commence_time": "2026-12-05T19:45:00Z",
+   "home_team": "Paris FC",
+   "away_team": "Le Mans FC"
+  },
+  {
+   "id": "219b1f7a6a968c14cb9777d7b994cdb9",
+   "commence_time": "2026-12-05T19:45:00Z",
+   "home_team": "Strasbourg",
+   "away_team": "Lorient"
+  }
+ ],
+ "soccer_epl": [
+  {
+   "id": "04d179c8e39e54b01cb2a4477a92b5f5",
+   "commence_time": "2026-12-05T12:30:00Z",
+   "home_team": "Chelsea",
+   "away_team": "Liverpool"
+  },
+  {
+   "id": "c1b32a69a95876364c09e6c6fbae8a18",
+   "commence_time": "2026-12-05T15:00:00Z",
+   "home_team": "Aston Villa",
+   "away_team": "Crystal Palace"
+  },
+  {
+   "id": "88d35821624d281c227d9e8d6aa4e2b8",
+   "commence_time": "2026-12-05T15:00:00Z",
+   "home_team": "Bournemouth",
+   "away_team": "Hull City"
+  },
+  {
+   "id": "fead8c029f933d58e55e0bd36236e87e",
+   "commence_time": "2026-12-05T15:00:00Z",
+   "home_team": "Manchester United",
+   "away_team": "Coventry City"
+  },
+  {
+   "id": "d9b748c2294aa4a1c25edef3545c3dc1",
+   "commence_time": "2026-12-05T15:00:00Z",
+   "home_team": "Leeds United",
+   "away_team": "Ipswich Town"
+  },
+  {
+   "id": "dfaf905afe62b3d0dbfe1757da362f21",
+   "commence_time": "2026-12-05T17:30:00Z",
+   "home_team": "Nottingham Forest",
+   "away_team": "Brighton and Hove Albion"
+  },
+  {
+   "id": "0914c4bf6d6a0d17ddd946b34b4e8912",
+   "commence_time": "2026-12-05T20:00:00Z",
+   "home_team": "Brentford",
+   "away_team": "Manchester City"
+  }
+ ],
+ "soccer_spain_la_liga": [
+  {
+   "id": "48c892928774ec33befa04f76c52cb4a",
+   "commence_time": "2026-12-05T13:00:00Z",
+   "home_team": "Real Racing Club de Santander",
+   "away_team": "Deportivo La Coruña"
+  },
+  {
+   "id": "188e30796d25595e117480df1cfb19b8",
+   "commence_time": "2026-12-05T15:15:00Z",
+   "home_team": "Rayo Vallecano",
+   "away_team": "Levante"
+  },
+  {
+   "id": "378d4432ce400c83859123281c1189de",
+   "commence_time": "2026-12-05T17:30:00Z",
+   "home_team": "Villarreal",
+   "away_team": "Real Sociedad"
+  },
+  {
+   "id": "a6378d2226c38068085412dcfe6ed2c9",
+   "commence_time": "2026-12-05T20:00:00Z",
+   "home_team": "Barcelona",
+   "away_team": "Celta Vigo"
+  }
+ ],
+ "soccer_italy_serie_a": [
+  {
+   "id": "a57d8cacc423d2a63545b240790dcdba",
+   "commence_time": "2026-12-05T14:00:00Z",
+   "home_team": "Monza",
+   "away_team": "Como"
+  },
+  {
+   "id": "11e1b8546651036ec5c70eb8e91bb622",
+   "commence_time": "2026-12-05T17:00:00Z",
+   "home_team": "Frosinone",
+   "away_team": "Inter Milan"
+  },
+  {
+   "id": "7d32e6e9bbd769e7d505467971c4d7ca",
+   "commence_time": "2026-12-05T19:45:00Z",
+   "home_team": "Napoli",
+   "away_team": "Lecce"
+  }
+ ],
+ "soccer_germany_bundesliga": [
+  {
+   "id": "5089643216359c9456d425930e6c57d9",
+   "commence_time": "2026-12-05T14:30:00Z",
+   "home_team": "Augsburg",
+   "away_team": "1. FC Köln"
+  },
+  {
+   "id": "a7ef7acc0225e0ff03816f515299f248",
+   "commence_time": "2026-12-05T14:30:00Z",
+   "home_team": "Bayer Leverkusen",
+   "away_team": "Borussia Monchengladbach"
+  },
+  {
+   "id": "cd71180a378c01105112f52d2764b922",
+   "commence_time": "2026-12-05T14:30:00Z",
+   "home_team": "RB Leipzig",
+   "away_team": "FSV Mainz 05"
+  },
+  {
+   "id": "08bc048e18105e5b3e41fae5d67a0500",
+   "commence_time": "2026-12-05T14:30:00Z",
+   "home_team": "Union Berlin",
+   "away_team": "Hamburger SV"
+  },
+  {
+   "id": "2d1c66b6eb335336d2dd0739e090ed37",
+   "commence_time": "2026-12-05T14:30:00Z",
+   "home_team": "SC Freiburg",
+   "away_team": "TSG Hoffenheim"
+  },
+  {
+   "id": "550c0c298df8a95f8c64eba817ec8f55",
+   "commence_time": "2026-12-05T17:30:00Z",
+   "home_team": "Eintracht Frankfurt",
+   "away_team": "Werder Bremen"
+  }
+ ],
+ "soccer_portugal_primeira_liga": [
+  {
+   "id": "db356900ca7369849202796ddb2f4de3",
+   "commence_time": "2026-12-05T15:30:00Z",
+   "home_team": "Nacional",
+   "away_team": "Benfica"
+  },
+  {
+   "id": "215201a5d9c8850949b82127fcb6f441",
+   "commence_time": "2026-12-05T18:00:00Z",
+   "home_team": "Santa Clara",
+   "away_team": "FC Porto"
+  },
+  {
+   "id": "d643fda3f3e74054baee44caef13047b",
+   "commence_time": "2026-12-05T20:30:00Z",
+   "home_team": "Braga",
+   "away_team": "Arouca"
+  }
+ ],
+ "soccer_turkey_super_league": [
+  {
+   "id": "56c8e2a62c106a6753d1216205dfe5c9",
+   "commence_time": "2026-12-05T10:30:00Z",
+   "home_team": "Torku Konyaspor",
+   "away_team": "Gazişehir Gaziantep"
+  },
+  {
+   "id": "9db945fb9b6d02d00118e0556979887d",
+   "commence_time": "2026-12-05T13:00:00Z",
+   "home_team": "Amed SK",
+   "away_team": "Alanyaspor"
+  },
+  {
+   "id": "4ba4e54c3b1b8f062b018f0269025dd7",
+   "commence_time": "2026-12-05T16:00:00Z",
+   "home_team": "Basaksehir",
+   "away_team": "Fenerbahce"
+  }
+ ],
+ "soccer_saudi_arabia_pro_league": [
+  {
+   "id": "4d1031653e876314ca14961f81440662",
+   "commence_time": "2026-12-05T12:15:00Z",
+   "home_team": "Al-Fayha",
+   "away_team": "Al-Fateh"
+  },
+  {
+   "id": "4a9bf6befbd0e8fa2211b7ecff16f8af",
+   "commence_time": "2026-12-05T14:40:00Z",
+   "home_team": "Al-Riyadh",
+   "away_team": "Al-Hazem"
+  }
+ ]
+}

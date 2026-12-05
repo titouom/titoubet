@@ -1,0 +1,1101 @@
+[
+{
+"id": "162f2ba4faa79fcb40684730850ad756",
+"sport_key": "basketball_nba",
+"sport_title": "NBA",
+"commence_time": "2026-12-01T00:10:00Z",
+"home_team": "Charlotte Hornets",
+"away_team": "Washington Wizards",
+"bookmakers": [
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-11-30T16:45:50Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:45:50Z",
+"outcomes": [
+{
+"name": "Charlotte Hornets",
+"price": 1.56
+},
+{
+"name": "Washington Wizards",
+"price": 2.15
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-11-30T16:46:29Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:29Z",
+"outcomes": [
+{
+"name": "Charlotte Hornets",
+"price": 1.62
+},
+{
+"name": "Washington Wizards",
+"price": 2.3
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-11-30T16:45:46Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:45:46Z",
+"outcomes": [
+{
+"name": "Charlotte Hornets",
+"price": 1.6
+},
+{
+"name": "Washington Wizards",
+"price": 2.3
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-11-30T16:46:21Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:21Z",
+"outcomes": [
+{
+"name": "Charlotte Hornets",
+"price": 1.65
+},
+{
+"name": "Washington Wizards",
+"price": 2.32
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-11-30T16:46:07Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:07Z",
+"outcomes": [
+{
+"name": "Charlotte Hornets",
+"price": 1.52
+},
+{
+"name": "Washington Wizards",
+"price": 2.2
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-11-30T16:46:35Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:35Z",
+"outcomes": [
+{
+"name": "Charlotte Hornets",
+"price": 1.67
+},
+{
+"name": "Washington Wizards",
+"price": 2.35
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-11-30T16:46:33Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:33Z",
+"outcomes": [
+{
+"name": "Charlotte Hornets",
+"price": 1.57
+},
+{
+"name": "Washington Wizards",
+"price": 2.39
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "de9f19b83a0f6edafafcecfa5b541362",
+"sport_key": "basketball_nba",
+"sport_title": "NBA",
+"commence_time": "2026-12-01T00:10:00Z",
+"home_team": "Detroit Pistons",
+"away_team": "Denver Nuggets",
+"bookmakers": [
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-11-30T16:45:50Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:45:50Z",
+"outcomes": [
+{
+"name": "Denver Nuggets",
+"price": 1.94
+},
+{
+"name": "Detroit Pistons",
+"price": 1.71
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-11-30T16:46:29Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:29Z",
+"outcomes": [
+{
+"name": "Denver Nuggets",
+"price": 2.15
+},
+{
+"name": "Detroit Pistons",
+"price": 1.7
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-11-30T16:45:46Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:45:46Z",
+"outcomes": [
+{
+"name": "Denver Nuggets",
+"price": 2.02
+},
+{
+"name": "Detroit Pistons",
+"price": 1.78
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-11-30T16:46:21Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:21Z",
+"outcomes": [
+{
+"name": "Denver Nuggets",
+"price": 2.06
+},
+{
+"name": "Detroit Pistons",
+"price": 1.81
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-11-30T16:46:07Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:07Z",
+"outcomes": [
+{
+"name": "Denver Nuggets",
+"price": 1.92
+},
+{
+"name": "Detroit Pistons",
+"price": 1.72
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-11-30T16:46:33Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:33Z",
+"outcomes": [
+{
+"name": "Denver Nuggets",
+"price": 2.04
+},
+{
+"name": "Detroit Pistons",
+"price": 1.77
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-11-30T16:46:35Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:35Z",
+"outcomes": [
+{
+"name": "Denver Nuggets",
+"price": 2.07
+},
+{
+"name": "Detroit Pistons",
+"price": 1.83
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "c0731b6c03ea0b01b78ee4293d1f0b9c",
+"sport_key": "basketball_nba",
+"sport_title": "NBA",
+"commence_time": "2026-12-01T00:40:00Z",
+"home_team": "Brooklyn Nets",
+"away_team": "Oklahoma City Thunder",
+"bookmakers": [
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-11-30T16:46:21Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:21Z",
+"outcomes": [
+{
+"name": "Brooklyn Nets",
+"price": 3.73
+},
+{
+"name": "Oklahoma City Thunder",
+"price": 1.3
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-11-30T16:45:50Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:45:50Z",
+"outcomes": [
+{
+"name": "Brooklyn Nets",
+"price": 3.2
+},
+{
+"name": "Oklahoma City Thunder",
+"price": 1.25
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-11-30T16:46:07Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:07Z",
+"outcomes": [
+{
+"name": "Brooklyn Nets",
+"price": 3.25
+},
+{
+"name": "Oklahoma City Thunder",
+"price": 1.25
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-11-30T16:46:29Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:29Z",
+"outcomes": [
+{
+"name": "Brooklyn Nets",
+"price": 3.6
+},
+{
+"name": "Oklahoma City Thunder",
+"price": 1.29
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-11-30T16:45:46Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:45:46Z",
+"outcomes": [
+{
+"name": "Brooklyn Nets",
+"price": 3.5
+},
+{
+"name": "Oklahoma City Thunder",
+"price": 1.26
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-11-30T16:46:33Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:33Z",
+"outcomes": [
+{
+"name": "Brooklyn Nets",
+"price": 3.65
+},
+{
+"name": "Oklahoma City Thunder",
+"price": 1.28
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-11-30T16:46:35Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:35Z",
+"outcomes": [
+{
+"name": "Brooklyn Nets",
+"price": 3.73
+},
+{
+"name": "Oklahoma City Thunder",
+"price": 1.31
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "d9f21ab3a43255f67dd938ca8cb7fed9",
+"sport_key": "basketball_nba",
+"sport_title": "NBA",
+"commence_time": "2026-12-01T00:40:00Z",
+"home_team": "Houston Rockets",
+"away_team": "Los Angeles Lakers",
+"bookmakers": [
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-11-30T16:45:50Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:45:50Z",
+"outcomes": [
+{
+"name": "Houston Rockets",
+"price": 1.36
+},
+{
+"name": "Los Angeles Lakers",
+"price": 2.75
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-11-30T16:46:29Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:29Z",
+"outcomes": [
+{
+"name": "Houston Rockets",
+"price": 1.36
+},
+{
+"name": "Los Angeles Lakers",
+"price": 3.1
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-11-30T16:45:46Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:45:46Z",
+"outcomes": [
+{
+"name": "Houston Rockets",
+"price": 1.38
+},
+{
+"name": "Los Angeles Lakers",
+"price": 2.9
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-11-30T16:46:21Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:21Z",
+"outcomes": [
+{
+"name": "Houston Rockets",
+"price": 1.41
+},
+{
+"name": "Los Angeles Lakers",
+"price": 3.04
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-11-30T16:46:07Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:07Z",
+"outcomes": [
+{
+"name": "Houston Rockets",
+"price": 1.35
+},
+{
+"name": "Los Angeles Lakers",
+"price": 2.75
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-11-30T16:46:33Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:33Z",
+"outcomes": [
+{
+"name": "Houston Rockets",
+"price": 1.33
+},
+{
+"name": "Los Angeles Lakers",
+"price": 3.28
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-11-30T16:46:35Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:35Z",
+"outcomes": [
+{
+"name": "Houston Rockets",
+"price": 1.42
+},
+{
+"name": "Los Angeles Lakers",
+"price": 3.02
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "31e81e4a50181633553a1cc4f91472de",
+"sport_key": "basketball_nba",
+"sport_title": "NBA",
+"commence_time": "2026-12-01T01:10:00Z",
+"home_team": "Dallas Mavericks",
+"away_team": "Boston Celtics",
+"bookmakers": [
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-11-30T16:45:50Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:45:50Z",
+"outcomes": [
+{
+"name": "Boston Celtics",
+"price": 1.62
+},
+{
+"name": "Dallas Mavericks",
+"price": 2.05
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-11-30T16:46:29Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:29Z",
+"outcomes": [
+{
+"name": "Boston Celtics",
+"price": 1.7
+},
+{
+"name": "Dallas Mavericks",
+"price": 2.15
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-11-30T16:45:46Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:45:46Z",
+"outcomes": [
+{
+"name": "Boston Celtics",
+"price": 1.68
+},
+{
+"name": "Dallas Mavericks",
+"price": 2.15
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-11-30T16:46:33Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:33Z",
+"outcomes": [
+{
+"name": "Boston Celtics",
+"price": 1.65
+},
+{
+"name": "Dallas Mavericks",
+"price": 2.23
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-11-30T16:46:21Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:21Z",
+"outcomes": [
+{
+"name": "Boston Celtics",
+"price": 1.71
+},
+{
+"name": "Dallas Mavericks",
+"price": 2.21
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-11-30T16:46:35Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:35Z",
+"outcomes": [
+{
+"name": "Boston Celtics",
+"price": 1.74
+},
+{
+"name": "Dallas Mavericks",
+"price": 2.21
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-11-30T16:46:07Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:07Z",
+"outcomes": [
+{
+"name": "Boston Celtics",
+"price": 1.62
+},
+{
+"name": "Dallas Mavericks",
+"price": 2.05
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "8d7d3f1801bfae92801ef12a01683623",
+"sport_key": "basketball_nba",
+"sport_title": "NBA",
+"commence_time": "2026-12-01T01:10:00Z",
+"home_team": "Milwaukee Bucks",
+"away_team": "San Antonio Spurs",
+"bookmakers": [
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-11-30T16:45:50Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:45:50Z",
+"outcomes": [
+{
+"name": "Milwaukee Bucks",
+"price": 4.75
+},
+{
+"name": "San Antonio Spurs",
+"price": 1.11
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-11-30T16:46:29Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:29Z",
+"outcomes": [
+{
+"name": "Milwaukee Bucks",
+"price": 6.0
+},
+{
+"name": "San Antonio Spurs",
+"price": 1.12
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-11-30T16:45:46Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:45:46Z",
+"outcomes": [
+{
+"name": "Milwaukee Bucks",
+"price": 5.5
+},
+{
+"name": "San Antonio Spurs",
+"price": 1.13
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-11-30T16:46:21Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:21Z",
+"outcomes": [
+{
+"name": "Milwaukee Bucks",
+"price": 6.08
+},
+{
+"name": "San Antonio Spurs",
+"price": 1.15
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-11-30T16:46:33Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:33Z",
+"outcomes": [
+{
+"name": "Milwaukee Bucks",
+"price": 6.05
+},
+{
+"name": "San Antonio Spurs",
+"price": 1.12
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-11-30T16:46:35Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:35Z",
+"outcomes": [
+{
+"name": "Milwaukee Bucks",
+"price": 5.91
+},
+{
+"name": "San Antonio Spurs",
+"price": 1.15
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-11-30T16:46:07Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:07Z",
+"outcomes": [
+{
+"name": "Milwaukee Bucks",
+"price": 4.9
+},
+{
+"name": "San Antonio Spurs",
+"price": 1.11
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "6f9f1ab05990653e8c9b6dc806d9ecae",
+"sport_key": "basketball_nba",
+"sport_title": "NBA",
+"commence_time": "2026-12-01T03:10:00Z",
+"home_team": "Sacramento Kings",
+"away_team": "New Orleans Pelicans",
+"bookmakers": [
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-11-30T16:45:50Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:45:50Z",
+"outcomes": [
+{
+"name": "New Orleans Pelicans",
+"price": 1.62
+},
+{
+"name": "Sacramento Kings",
+"price": 2.05
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-11-30T16:45:46Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:45:46Z",
+"outcomes": [
+{
+"name": "New Orleans Pelicans",
+"price": 1.68
+},
+{
+"name": "Sacramento Kings",
+"price": 2.15
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-11-30T16:46:29Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:29Z",
+"outcomes": [
+{
+"name": "New Orleans Pelicans",
+"price": 1.7
+},
+{
+"name": "Sacramento Kings",
+"price": 2.15
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-11-30T16:46:21Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:21Z",
+"outcomes": [
+{
+"name": "New Orleans Pelicans",
+"price": 1.71
+},
+{
+"name": "Sacramento Kings",
+"price": 2.21
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-11-30T16:46:33Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:33Z",
+"outcomes": [
+{
+"name": "New Orleans Pelicans",
+"price": 1.65
+},
+{
+"name": "Sacramento Kings",
+"price": 2.23
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-11-30T16:46:35Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:35Z",
+"outcomes": [
+{
+"name": "New Orleans Pelicans",
+"price": 1.7
+},
+{
+"name": "Sacramento Kings",
+"price": 2.26
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-11-30T16:46:07Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:07Z",
+"outcomes": [
+{
+"name": "New Orleans Pelicans",
+"price": 1.6
+},
+{
+"name": "Sacramento Kings",
+"price": 2.05
+}
+]
+}
+]
+}
+]
+}
+]

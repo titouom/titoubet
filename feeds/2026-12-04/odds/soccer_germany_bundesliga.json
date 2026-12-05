@@ -1,0 +1,187 @@
+[
+{
+"id": "4535d59d6670cc8342d5e6b40ce76fb4",
+"sport_key": "soccer_germany_bundesliga",
+"sport_title": "Bundesliga - Germany",
+"commence_time": "2026-12-04T19:30:00Z",
+"home_team": "Bayern Munich",
+"away_team": "SC Paderborn",
+"bookmakers": [
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-04T10:27:35Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:27:35Z",
+"outcomes": [
+{
+"name": "Bayern Munich",
+"price": 1.15
+},
+{
+"name": "SC Paderborn",
+"price": 16.54
+},
+{
+"name": "Draw",
+"price": 9.43
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-04T10:27:39Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:27:39Z",
+"outcomes": [
+{
+"name": "Bayern Munich",
+"price": 1.11
+},
+{
+"name": "SC Paderborn",
+"price": 14.0
+},
+{
+"name": "Draw",
+"price": 9.25
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-04T10:26:48Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:26:48Z",
+"outcomes": [
+{
+"name": "Bayern Munich",
+"price": 1.1
+},
+{
+"name": "SC Paderborn",
+"price": 14.0
+},
+{
+"name": "Draw",
+"price": 9.5
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-04T10:26:49Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:26:49Z",
+"outcomes": [
+{
+"name": "Bayern Munich",
+"price": 1.17
+},
+{
+"name": "SC Paderborn",
+"price": 15.0
+},
+{
+"name": "Draw",
+"price": 10.5
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-04T10:27:26Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:27:25Z",
+"outcomes": [
+{
+"name": "Bayern Munich",
+"price": 1.1
+},
+{
+"name": "SC Paderborn",
+"price": 13.0
+},
+{
+"name": "Draw",
+"price": 9.25
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-04T10:27:33Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:27:32Z",
+"outcomes": [
+{
+"name": "Bayern Munich",
+"price": 1.15
+},
+{
+"name": "SC Paderborn",
+"price": 14.75
+},
+{
+"name": "Draw",
+"price": 10.25
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-04T10:27:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:27:25Z",
+"outcomes": [
+{
+"name": "Bayern Munich",
+"price": 1.13
+},
+{
+"name": "SC Paderborn",
+"price": 16.5
+},
+{
+"name": "Draw",
+"price": 8.8
+}
+]
+}
+]
+}
+]
+}
+]

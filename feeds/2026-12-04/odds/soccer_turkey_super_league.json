@@ -1,0 +1,187 @@
+[
+{
+"id": "1a0b104e0d1de4302de2ed3be2e8f9af",
+"sport_key": "soccer_turkey_super_league",
+"sport_title": "Turkey Super League",
+"commence_time": "2026-12-04T17:00:00Z",
+"home_team": "Galatasaray",
+"away_team": "Çaykur Rizespor",
+"bookmakers": [
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-04T10:26:42Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:26:42Z",
+"outcomes": [
+{
+"name": "Galatasaray",
+"price": 1.41
+},
+{
+"name": "Çaykur Rizespor",
+"price": 6.3
+},
+{
+"name": "Draw",
+"price": 4.85
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-04T10:27:19Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:27:19Z",
+"outcomes": [
+{
+"name": "Galatasaray",
+"price": 1.34
+},
+{
+"name": "Çaykur Rizespor",
+"price": 5.5
+},
+{
+"name": "Draw",
+"price": 4.65
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-04T10:26:32Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:26:32Z",
+"outcomes": [
+{
+"name": "Galatasaray",
+"price": 1.36
+},
+{
+"name": "Çaykur Rizespor",
+"price": 5.75
+},
+{
+"name": "Draw",
+"price": 4.8
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-04T10:27:05Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:27:05Z",
+"outcomes": [
+{
+"name": "Galatasaray",
+"price": 1.32
+},
+{
+"name": "Çaykur Rizespor",
+"price": 5.75
+},
+{
+"name": "Draw",
+"price": 5.4
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-04T10:26:56Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:26:56Z",
+"outcomes": [
+{
+"name": "Galatasaray",
+"price": 1.4
+},
+{
+"name": "Çaykur Rizespor",
+"price": 6.2
+},
+{
+"name": "Draw",
+"price": 5.0
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-04T10:27:30Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:27:30Z",
+"outcomes": [
+{
+"name": "Galatasaray",
+"price": 1.45
+},
+{
+"name": "Çaykur Rizespor",
+"price": 6.53
+},
+{
+"name": "Draw",
+"price": 5.26
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-04T10:27:29Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:27:29Z",
+"outcomes": [
+{
+"name": "Galatasaray",
+"price": 1.44
+},
+{
+"name": "Çaykur Rizespor",
+"price": 6.37
+},
+{
+"name": "Draw",
+"price": 5.47
+}
+]
+}
+]
+}
+]
+}
+]

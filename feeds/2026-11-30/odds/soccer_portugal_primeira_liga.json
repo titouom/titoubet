@@ -1,0 +1,372 @@
+[
+{
+"id": "cbe76870424e24c03bf811910914148f",
+"sport_key": "soccer_portugal_primeira_liga",
+"sport_title": "Primeira Liga - Portugal",
+"commence_time": "2026-11-30T20:15:00Z",
+"home_team": "Benfica",
+"away_team": "Famalicão",
+"bookmakers": [
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-11-30T16:46:34Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:34Z",
+"outcomes": [
+{
+"name": "Benfica",
+"price": 1.17
+},
+{
+"name": "Famalicão",
+"price": 15.01
+},
+{
+"name": "Draw",
+"price": 8.69
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-11-30T16:46:43Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:43Z",
+"outcomes": [
+{
+"name": "Benfica",
+"price": 1.12
+},
+{
+"name": "Famalicão",
+"price": 11.5
+},
+{
+"name": "Draw",
+"price": 8.0
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-11-30T16:45:51Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:45:51Z",
+"outcomes": [
+{
+"name": "Benfica",
+"price": 1.1
+},
+{
+"name": "Famalicão",
+"price": 13.0
+},
+{
+"name": "Draw",
+"price": 7.0
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-11-30T16:46:43Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:43Z",
+"outcomes": [
+{
+"name": "Benfica",
+"price": 1.13
+},
+{
+"name": "Famalicão",
+"price": 12.75
+},
+{
+"name": "Draw",
+"price": 8.0
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-11-30T16:45:56Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:45:56Z",
+"outcomes": [
+{
+"name": "Benfica",
+"price": 1.13
+},
+{
+"name": "Famalicão",
+"price": 16.5
+},
+{
+"name": "Draw",
+"price": 7.8
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-11-30T16:45:53Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:45:53Z",
+"outcomes": [
+{
+"name": "Benfica",
+"price": 1.15
+},
+{
+"name": "Famalicão",
+"price": 14.5
+},
+{
+"name": "Draw",
+"price": 7.1
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-11-30T16:46:05Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:05Z",
+"outcomes": [
+{
+"name": "Benfica",
+"price": 1.14
+},
+{
+"name": "Famalicão",
+"price": 15.0
+},
+{
+"name": "Draw",
+"price": 8.0
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "61b7d270b965f9804d2d2ed500f41214",
+"sport_key": "soccer_portugal_primeira_liga",
+"sport_title": "Primeira Liga - Portugal",
+"commence_time": "2026-11-30T20:15:00Z",
+"home_team": "Casa Pia",
+"away_team": "Braga",
+"bookmakers": [
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-11-30T16:46:34Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:34Z",
+"outcomes": [
+{
+"name": "Braga",
+"price": 1.51
+},
+{
+"name": "Casa Pia",
+"price": 7.06
+},
+{
+"name": "Draw",
+"price": 4.36
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-11-30T16:46:43Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:43Z",
+"outcomes": [
+{
+"name": "Braga",
+"price": 1.41
+},
+{
+"name": "Casa Pia",
+"price": 5.9
+},
+{
+"name": "Draw",
+"price": 4.0
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-11-30T16:45:51Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:45:51Z",
+"outcomes": [
+{
+"name": "Braga",
+"price": 1.37
+},
+{
+"name": "Casa Pia",
+"price": 6.3
+},
+{
+"name": "Draw",
+"price": 4.1
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-11-30T16:46:43Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:43Z",
+"outcomes": [
+{
+"name": "Braga",
+"price": 1.45
+},
+{
+"name": "Casa Pia",
+"price": 6.4
+},
+{
+"name": "Draw",
+"price": 4.15
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-11-30T16:45:56Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:45:56Z",
+"outcomes": [
+{
+"name": "Braga",
+"price": 1.44
+},
+{
+"name": "Casa Pia",
+"price": 7.1
+},
+{
+"name": "Draw",
+"price": 4.15
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-11-30T16:45:53Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:45:53Z",
+"outcomes": [
+{
+"name": "Braga",
+"price": 1.45
+},
+{
+"name": "Casa Pia",
+"price": 6.8
+},
+{
+"name": "Draw",
+"price": 4.05
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-11-30T16:46:05Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:05Z",
+"outcomes": [
+{
+"name": "Braga",
+"price": 1.44
+},
+{
+"name": "Casa Pia",
+"price": 6.5
+},
+{
+"name": "Draw",
+"price": 3.9
+}
+]
+}
+]
+}
+]
+}
+]

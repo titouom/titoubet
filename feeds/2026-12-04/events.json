@@ -1,0 +1,76 @@
+{
+ "soccer_france_ligue_one": [
+  {
+   "id": "2d7a5b011f0c4376e6b5ecf66eb23c38",
+   "commence_time": "2026-12-04T19:45:00Z",
+   "home_team": "Toulouse",
+   "away_team": "Paris Saint Germain"
+  }
+ ],
+ "soccer_spain_la_liga": [
+  {
+   "id": "ae879dadcd548f1a496b6751b4d85bff",
+   "commence_time": "2026-12-04T20:00:00Z",
+   "home_team": "Alavés",
+   "away_team": "Espanyol"
+  }
+ ],
+ "soccer_italy_serie_a": [
+  {
+   "id": "7a3763ed676aa657abff78f841bb851c",
+   "commence_time": "2026-12-04T19:45:00Z",
+   "home_team": "Bologna",
+   "away_team": "AS Roma"
+  }
+ ],
+ "soccer_germany_bundesliga": [
+  {
+   "id": "4535d59d6670cc8342d5e6b40ce76fb4",
+   "commence_time": "2026-12-04T19:30:00Z",
+   "home_team": "Bayern Munich",
+   "away_team": "SC Paderborn"
+  }
+ ],
+ "soccer_portugal_primeira_liga": [
+  {
+   "id": "56a02a03982a905c03953d377b5c6fca",
+   "commence_time": "2026-12-04T20:15:00Z",
+   "home_team": "Sporting Lisbon",
+   "away_team": "CS Maritimo"
+  }
+ ],
+ "soccer_turkey_super_league": [
+  {
+   "id": "1a0b104e0d1de4302de2ed3be2e8f9af",
+   "commence_time": "2026-12-04T17:00:00Z",
+   "home_team": "Galatasaray",
+   "away_team": "Çaykur Rizespor"
+  }
+ ],
+ "soccer_saudi_arabia_pro_league": [
+  {
+   "id": "74b65cf63e1898644fa9e4f80b752562",
+   "commence_time": "2026-12-04T12:40:00Z",
+   "home_team": "Neom",
+   "away_team": "Al-Kholood"
+  },
+  {
+   "id": "45622786ca375d98de11e12e76769b21",
+   "commence_time": "2026-12-04T12:55:00Z",
+   "home_team": "Al-Khaleej",
+   "away_team": "Al-Ittihad"
+  },
+  {
+   "id": "31960ea09a441400013b9d62ee3d7925",
+   "commence_time": "2026-12-04T15:15:00Z",
+   "home_team": "Al-Ahli",
+   "away_team": "Al-Faisaly KSA FC"
+  },
+  {
+   "id": "d133fa5b326e55af1529ff6a397b5e76",
+   "commence_time": "2026-12-04T17:30:00Z",
+   "home_team": "Al-Nassr",
+   "away_team": "Al-Qadsiah"
+  }
+ ]
+}

@@ -1,0 +1,347 @@
+[
+{
+"id": "61e4741f21230122441a7a07f53f4341",
+"sport_key": "soccer_turkey_super_league",
+"sport_title": "Turkey Super League",
+"commence_time": "2026-11-30T16:00:00Z",
+"home_team": "Goztepe",
+"away_team": "Trabzonspor",
+"bookmakers": [
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-11-30T16:46:34Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:34Z",
+"outcomes": [
+{
+"name": "Goztepe",
+"price": 3.4
+},
+{
+"name": "Trabzonspor",
+"price": 2.45
+},
+{
+"name": "Draw",
+"price": 2.6
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-11-30T16:45:46Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:45:46Z",
+"outcomes": [
+{
+"name": "Goztepe",
+"price": 3.0
+},
+{
+"name": "Trabzonspor",
+"price": 2.2
+},
+{
+"name": "Draw",
+"price": 2.35
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-11-30T16:46:23Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:23Z",
+"outcomes": [
+{
+"name": "Goztepe",
+"price": 3.2
+},
+{
+"name": "Trabzonspor",
+"price": 2.17
+},
+{
+"name": "Draw",
+"price": 2.4
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-11-30T16:46:33Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:33Z",
+"outcomes": [
+{
+"name": "Goztepe",
+"price": 3.2
+},
+{
+"name": "Trabzonspor",
+"price": 2.3
+},
+{
+"name": "Draw",
+"price": 2.5
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-11-30T16:46:30Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:30Z",
+"outcomes": [
+{
+"name": "Goztepe",
+"price": 3.36
+},
+{
+"name": "Trabzonspor",
+"price": 2.4
+},
+{
+"name": "Draw",
+"price": 2.75
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-11-30T16:46:32Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:32Z",
+"outcomes": [
+{
+"name": "Goztepe",
+"price": 3.24
+},
+{
+"name": "Trabzonspor",
+"price": 2.52
+},
+{
+"name": "Draw",
+"price": 2.82
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "4106cffbfdc215fb99e5a2e60a1f9f80",
+"sport_key": "soccer_turkey_super_league",
+"sport_title": "Turkey Super League",
+"commence_time": "2026-11-30T18:00:00Z",
+"home_team": "Besiktas JK",
+"away_team": "Galatasaray",
+"bookmakers": [
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-11-30T16:46:34Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:34Z",
+"outcomes": [
+{
+"name": "Besiktas JK",
+"price": 2.35
+},
+{
+"name": "Galatasaray",
+"price": 2.78
+},
+{
+"name": "Draw",
+"price": 3.5
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-11-30T16:46:30Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:30Z",
+"outcomes": [
+{
+"name": "Besiktas JK",
+"price": 2.27
+},
+{
+"name": "Galatasaray",
+"price": 2.84
+},
+{
+"name": "Draw",
+"price": 3.54
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-11-30T16:46:33Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:33Z",
+"outcomes": [
+{
+"name": "Besiktas JK",
+"price": 2.2
+},
+{
+"name": "Galatasaray",
+"price": 2.55
+},
+{
+"name": "Draw",
+"price": 3.6
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-11-30T16:45:46Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:45:46Z",
+"outcomes": [
+{
+"name": "Besiktas JK",
+"price": 2.15
+},
+{
+"name": "Galatasaray",
+"price": 2.5
+},
+{
+"name": "Draw",
+"price": 3.45
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-11-30T16:46:23Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:23Z",
+"outcomes": [
+{
+"name": "Besiktas JK",
+"price": 2.25
+},
+{
+"name": "Galatasaray",
+"price": 2.65
+},
+{
+"name": "Draw",
+"price": 3.58
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-11-30T16:46:18Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:18Z",
+"outcomes": [
+{
+"name": "Besiktas JK",
+"price": 2.37
+},
+{
+"name": "Galatasaray",
+"price": 2.96
+},
+{
+"name": "Draw",
+"price": 3.69
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-11-30T16:46:32Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-11-30T16:46:31Z",
+"outcomes": [
+{
+"name": "Besiktas JK",
+"price": 2.42
+},
+{
+"name": "Galatasaray",
+"price": 2.85
+},
+{
+"name": "Draw",
+"price": 3.77
+}
+]
+}
+]
+}
+]
+}
+]

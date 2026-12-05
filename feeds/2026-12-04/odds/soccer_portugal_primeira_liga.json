@@ -1,0 +1,162 @@
+[
+{
+"id": "56a02a03982a905c03953d377b5c6fca",
+"sport_key": "soccer_portugal_primeira_liga",
+"sport_title": "Primeira Liga - Portugal",
+"commence_time": "2026-12-04T20:15:00Z",
+"home_team": "Sporting Lisbon",
+"away_team": "CS Maritimo",
+"bookmakers": [
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-04T10:27:41Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:27:41Z",
+"outcomes": [
+{
+"name": "CS Maritimo",
+"price": 13.0
+},
+{
+"name": "Sporting Lisbon",
+"price": 1.09
+},
+{
+"name": "Draw",
+"price": 6.3
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-04T10:26:48Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:26:48Z",
+"outcomes": [
+{
+"name": "CS Maritimo",
+"price": 15.0
+},
+{
+"name": "Sporting Lisbon",
+"price": 1.09
+},
+{
+"name": "Draw",
+"price": 8.5
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-04T10:27:24Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:27:24Z",
+"outcomes": [
+{
+"name": "CS Maritimo",
+"price": 14.75
+},
+{
+"name": "Sporting Lisbon",
+"price": 1.14
+},
+{
+"name": "Draw",
+"price": 7.0
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-04T10:27:32Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:27:32Z",
+"outcomes": [
+{
+"name": "CS Maritimo",
+"price": 17.65
+},
+{
+"name": "Sporting Lisbon",
+"price": 1.16
+},
+{
+"name": "Draw",
+"price": 8.45
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-04T10:27:38Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:27:38Z",
+"outcomes": [
+{
+"name": "CS Maritimo",
+"price": 16.25
+},
+{
+"name": "Sporting Lisbon",
+"price": 1.14
+},
+{
+"name": "Draw",
+"price": 7.3
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-04T10:26:48Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:26:48Z",
+"outcomes": [
+{
+"name": "CS Maritimo",
+"price": 16.0
+},
+{
+"name": "Sporting Lisbon",
+"price": 1.15
+},
+{
+"name": "Draw",
+"price": 6.6
+}
+]
+}
+]
+}
+]
+}
+]

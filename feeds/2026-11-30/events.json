@@ -1,0 +1,96 @@
+{
+ "soccer_spain_la_liga": [
+  {
+   "id": "b648a7246af1d3a839b0fcd212849a7c",
+   "commence_time": "2026-11-30T20:00:00Z",
+   "home_team": "Espanyol",
+   "away_team": "Getafe"
+  }
+ ],
+ "soccer_italy_serie_a": [
+  {
+   "id": "f1d2a6064d1452074570bbc656d36a20",
+   "commence_time": "2026-11-30T17:30:00Z",
+   "home_team": "Lecce",
+   "away_team": "Atalanta BC"
+  },
+  {
+   "id": "3d57da6bdb20b65145bc2479ee5f2ae7",
+   "commence_time": "2026-11-30T19:45:00Z",
+   "home_team": "Cagliari",
+   "away_team": "AC Milan"
+  }
+ ],
+ "soccer_portugal_primeira_liga": [
+  {
+   "id": "cbe76870424e24c03bf811910914148f",
+   "commence_time": "2026-11-30T20:15:00Z",
+   "home_team": "Benfica",
+   "away_team": "Famalicão"
+  },
+  {
+   "id": "61b7d270b965f9804d2d2ed500f41214",
+   "commence_time": "2026-11-30T20:15:00Z",
+   "home_team": "Casa Pia",
+   "away_team": "Braga"
+  }
+ ],
+ "soccer_turkey_super_league": [
+  {
+   "id": "61e4741f21230122441a7a07f53f4341",
+   "commence_time": "2026-11-30T16:00:00Z",
+   "home_team": "Goztepe",
+   "away_team": "Trabzonspor"
+  },
+  {
+   "id": "4106cffbfdc215fb99e5a2e60a1f9f80",
+   "commence_time": "2026-11-30T18:00:00Z",
+   "home_team": "Besiktas JK",
+   "away_team": "Galatasaray"
+  }
+ ],
+ "basketball_nba": [
+  {
+   "id": "162f2ba4faa79fcb40684730850ad756",
+   "commence_time": "2026-12-01T00:10:00Z",
+   "home_team": "Charlotte Hornets",
+   "away_team": "Washington Wizards"
+  },
+  {
+   "id": "de9f19b83a0f6edafafcecfa5b541362",
+   "commence_time": "2026-12-01T00:10:00Z",
+   "home_team": "Detroit Pistons",
+   "away_team": "Denver Nuggets"
+  },
+  {
+   "id": "c0731b6c03ea0b01b78ee4293d1f0b9c",
+   "commence_time": "2026-12-01T00:40:00Z",
+   "home_team": "Brooklyn Nets",
+   "away_team": "Oklahoma City Thunder"
+  },
+  {
+   "id": "d9f21ab3a43255f67dd938ca8cb7fed9",
+   "commence_time": "2026-12-01T00:40:00Z",
+   "home_team": "Houston Rockets",
+   "away_team": "Los Angeles Lakers"
+  },
+  {
+   "id": "31e81e4a50181633553a1cc4f91472de",
+   "commence_time": "2026-12-01T01:10:00Z",
+   "home_team": "Dallas Mavericks",
+   "away_team": "Boston Celtics"
+  },
+  {
+   "id": "8d7d3f1801bfae92801ef12a01683623",
+   "commence_time": "2026-12-01T01:10:00Z",
+   "home_team": "Milwaukee Bucks",
+   "away_team": "San Antonio Spurs"
+  },
+  {
+   "id": "6f9f1ab05990653e8c9b6dc806d9ecae",
+   "commence_time": "2026-12-01T03:10:00Z",
+   "home_team": "Sacramento Kings",
+   "away_team": "New Orleans Pelicans"
+  }
+ ]
+}

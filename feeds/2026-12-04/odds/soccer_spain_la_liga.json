@@ -1,0 +1,187 @@
+[
+{
+"id": "ae879dadcd548f1a496b6751b4d85bff",
+"sport_key": "soccer_spain_la_liga",
+"sport_title": "La Liga - Spain",
+"commence_time": "2026-12-04T20:00:00Z",
+"home_team": "Alavés",
+"away_team": "Espanyol",
+"bookmakers": [
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-04T10:26:48Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:26:48Z",
+"outcomes": [
+{
+"name": "Alavés",
+"price": 1.99
+},
+{
+"name": "Espanyol",
+"price": 4.32
+},
+{
+"name": "Draw",
+"price": 3.56
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-04T10:26:48Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:26:47Z",
+"outcomes": [
+{
+"name": "Alavés",
+"price": 1.78
+},
+{
+"name": "Espanyol",
+"price": 3.9
+},
+{
+"name": "Draw",
+"price": 3.3
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-04T10:26:56Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:26:56Z",
+"outcomes": [
+{
+"name": "Alavés",
+"price": 1.84
+},
+{
+"name": "Espanyol",
+"price": 3.85
+},
+{
+"name": "Draw",
+"price": 3.2
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-04T10:27:33Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:27:33Z",
+"outcomes": [
+{
+"name": "Alavés",
+"price": 1.97
+},
+{
+"name": "Espanyol",
+"price": 4.33
+},
+{
+"name": "Draw",
+"price": 3.41
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-04T10:27:24Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:27:24Z",
+"outcomes": [
+{
+"name": "Alavés",
+"price": 1.92
+},
+{
+"name": "Espanyol",
+"price": 4.1
+},
+{
+"name": "Draw",
+"price": 3.4
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-04T10:27:39Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:27:39Z",
+"outcomes": [
+{
+"name": "Alavés",
+"price": 1.96
+},
+{
+"name": "Espanyol",
+"price": 4.25
+},
+{
+"name": "Draw",
+"price": 3.5
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-04T10:26:48Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:26:48Z",
+"outcomes": [
+{
+"name": "Alavés",
+"price": 1.86
+},
+{
+"name": "Espanyol",
+"price": 4.05
+},
+{
+"name": "Draw",
+"price": 3.37
+}
+]
+}
+]
+}
+]
+}
+]

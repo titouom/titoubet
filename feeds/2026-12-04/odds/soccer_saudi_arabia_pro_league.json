@@ -1,0 +1,642 @@
+[
+{
+"id": "74b65cf63e1898644fa9e4f80b752562",
+"sport_key": "soccer_saudi_arabia_pro_league",
+"sport_title": "Saudi Pro League",
+"commence_time": "2026-12-04T12:40:00Z",
+"home_team": "Neom",
+"away_team": "Al-Kholood",
+"bookmakers": [
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-04T10:27:24Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:27:24Z",
+"outcomes": [
+{
+"name": "Al-Kholood",
+"price": 4.3
+},
+{
+"name": "Neom",
+"price": 1.64
+},
+{
+"name": "Draw",
+"price": 3.73
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-04T10:27:13Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:27:13Z",
+"outcomes": [
+{
+"name": "Al-Kholood",
+"price": 4.53
+},
+{
+"name": "Neom",
+"price": 1.69
+},
+{
+"name": "Draw",
+"price": 3.89
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-04T10:27:13Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:27:13Z",
+"outcomes": [
+{
+"name": "Al-Kholood",
+"price": 4.1
+},
+{
+"name": "Neom",
+"price": 1.57
+},
+{
+"name": "Draw",
+"price": 3.6
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-04T10:26:57Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:26:57Z",
+"outcomes": [
+{
+"name": "Al-Kholood",
+"price": 4.2
+},
+{
+"name": "Neom",
+"price": 1.6
+},
+{
+"name": "Draw",
+"price": 3.9
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-04T10:27:35Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:27:35Z",
+"outcomes": [
+{
+"name": "Al-Kholood",
+"price": 4.53
+},
+{
+"name": "Neom",
+"price": 1.74
+},
+{
+"name": "Draw",
+"price": 3.89
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-04T10:25:44Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:25:44Z",
+"outcomes": [
+{
+"name": "Al-Kholood",
+"price": 4.2
+},
+{
+"name": "Neom",
+"price": 1.67
+},
+{
+"name": "Draw",
+"price": 3.5
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "45622786ca375d98de11e12e76769b21",
+"sport_key": "soccer_saudi_arabia_pro_league",
+"sport_title": "Saudi Pro League",
+"commence_time": "2026-12-04T12:55:00Z",
+"home_team": "Al-Khaleej",
+"away_team": "Al-Ittihad",
+"bookmakers": [
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-04T10:26:57Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:26:57Z",
+"outcomes": [
+{
+"name": "Al-Ittihad",
+"price": 1.64
+},
+{
+"name": "Al-Khaleej",
+"price": 3.85
+},
+{
+"name": "Draw",
+"price": 4.0
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-04T10:27:13Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:27:13Z",
+"outcomes": [
+{
+"name": "Al-Ittihad",
+"price": 1.74
+},
+{
+"name": "Al-Khaleej",
+"price": 4.05
+},
+{
+"name": "Draw",
+"price": 4.05
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-04T10:27:13Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:27:13Z",
+"outcomes": [
+{
+"name": "Al-Ittihad",
+"price": 1.61
+},
+{
+"name": "Al-Khaleej",
+"price": 3.7
+},
+{
+"name": "Draw",
+"price": 3.7
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-04T10:27:24Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:27:24Z",
+"outcomes": [
+{
+"name": "Al-Ittihad",
+"price": 1.69
+},
+{
+"name": "Al-Khaleej",
+"price": 3.88
+},
+{
+"name": "Draw",
+"price": 3.85
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-04T10:27:35Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:27:35Z",
+"outcomes": [
+{
+"name": "Al-Ittihad",
+"price": 1.86
+},
+{
+"name": "Al-Khaleej",
+"price": 3.78
+},
+{
+"name": "Draw",
+"price": 4.04
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-04T10:25:44Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:25:44Z",
+"outcomes": [
+{
+"name": "Al-Ittihad",
+"price": 1.73
+},
+{
+"name": "Al-Khaleej",
+"price": 3.7
+},
+{
+"name": "Draw",
+"price": 3.6
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "31960ea09a441400013b9d62ee3d7925",
+"sport_key": "soccer_saudi_arabia_pro_league",
+"sport_title": "Saudi Pro League",
+"commence_time": "2026-12-04T15:15:00Z",
+"home_team": "Al-Ahli",
+"away_team": "Al-Faisaly KSA FC",
+"bookmakers": [
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-04T10:27:13Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:27:13Z",
+"outcomes": [
+{
+"name": "Al-Ahli",
+"price": 1.15
+},
+{
+"name": "Al-Faisaly KSA FC",
+"price": 9.1
+},
+{
+"name": "Draw",
+"price": 5.5
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-04T10:26:57Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:26:57Z",
+"outcomes": [
+{
+"name": "Al-Ahli",
+"price": 1.17
+},
+{
+"name": "Al-Faisaly KSA FC",
+"price": 9.5
+},
+{
+"name": "Draw",
+"price": 6.75
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-04T10:27:13Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:27:13Z",
+"outcomes": [
+{
+"name": "Al-Ahli",
+"price": 1.19
+},
+{
+"name": "Al-Faisaly KSA FC",
+"price": 11.3
+},
+{
+"name": "Draw",
+"price": 7.0
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-04T10:27:24Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:27:24Z",
+"outcomes": [
+{
+"name": "Al-Ahli",
+"price": 1.19
+},
+{
+"name": "Al-Faisaly KSA FC",
+"price": 10.0
+},
+{
+"name": "Draw",
+"price": 6.0
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-04T10:27:35Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:27:35Z",
+"outcomes": [
+{
+"name": "Al-Ahli",
+"price": 1.23
+},
+{
+"name": "Al-Faisaly KSA FC",
+"price": 10.27
+},
+{
+"name": "Draw",
+"price": 7.37
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-04T10:25:44Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:25:44Z",
+"outcomes": [
+{
+"name": "Al-Ahli",
+"price": 1.2
+},
+{
+"name": "Al-Faisaly KSA FC",
+"price": 9.0
+},
+{
+"name": "Draw",
+"price": 6.0
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "d133fa5b326e55af1529ff6a397b5e76",
+"sport_key": "soccer_saudi_arabia_pro_league",
+"sport_title": "Saudi Pro League",
+"commence_time": "2026-12-04T17:30:00Z",
+"home_team": "Al-Nassr",
+"away_team": "Al-Qadsiah",
+"bookmakers": [
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-04T10:27:13Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:27:13Z",
+"outcomes": [
+{
+"name": "Al-Nassr",
+"price": 2.29
+},
+{
+"name": "Al-Qadsiah",
+"price": 2.68
+},
+{
+"name": "Draw",
+"price": 3.85
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-04T10:27:13Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:27:13Z",
+"outcomes": [
+{
+"name": "Al-Nassr",
+"price": 2.0
+},
+{
+"name": "Al-Qadsiah",
+"price": 2.6
+},
+{
+"name": "Draw",
+"price": 3.65
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-04T10:26:57Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:26:57Z",
+"outcomes": [
+{
+"name": "Al-Nassr",
+"price": 2.15
+},
+{
+"name": "Al-Qadsiah",
+"price": 2.55
+},
+{
+"name": "Draw",
+"price": 3.8
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-04T10:27:24Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:27:24Z",
+"outcomes": [
+{
+"name": "Al-Nassr",
+"price": 2.13
+},
+{
+"name": "Al-Qadsiah",
+"price": 2.67
+},
+{
+"name": "Draw",
+"price": 3.78
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-04T10:27:35Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:27:35Z",
+"outcomes": [
+{
+"name": "Al-Nassr",
+"price": 2.27
+},
+{
+"name": "Al-Qadsiah",
+"price": 2.79
+},
+{
+"name": "Draw",
+"price": 4.01
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-04T10:25:44Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:25:44Z",
+"outcomes": [
+{
+"name": "Al-Nassr",
+"price": 2.15
+},
+{
+"name": "Al-Qadsiah",
+"price": 2.62
+},
+{
+"name": "Draw",
+"price": 3.5
+}
+]
+}
+]
+}
+]
+}
+]

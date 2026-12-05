@@ -1,0 +1,187 @@
+[
+{
+"id": "7a3763ed676aa657abff78f841bb851c",
+"sport_key": "soccer_italy_serie_a",
+"sport_title": "Serie A - Italy",
+"commence_time": "2026-12-04T19:45:00Z",
+"home_team": "Bologna",
+"away_team": "AS Roma",
+"bookmakers": [
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-04T10:27:28Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:27:28Z",
+"outcomes": [
+{
+"name": "AS Roma",
+"price": 1.81
+},
+{
+"name": "Bologna",
+"price": 4.68
+},
+{
+"name": "Draw",
+"price": 3.75
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-04T10:27:03Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:27:03Z",
+"outcomes": [
+{
+"name": "AS Roma",
+"price": 1.7
+},
+{
+"name": "Bologna",
+"price": 4.3
+},
+{
+"name": "Draw",
+"price": 3.65
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-04T10:27:02Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:27:02Z",
+"outcomes": [
+{
+"name": "AS Roma",
+"price": 1.84
+},
+{
+"name": "Bologna",
+"price": 4.72
+},
+{
+"name": "Draw",
+"price": 3.85
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-04T10:27:02Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:27:02Z",
+"outcomes": [
+{
+"name": "AS Roma",
+"price": 1.64
+},
+{
+"name": "Bologna",
+"price": 4.3
+},
+{
+"name": "Draw",
+"price": 3.6
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-04T10:27:36Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:27:35Z",
+"outcomes": [
+{
+"name": "AS Roma",
+"price": 1.81
+},
+{
+"name": "Bologna",
+"price": 4.65
+},
+{
+"name": "Draw",
+"price": 3.8
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-04T10:25:52Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:25:52Z",
+"outcomes": [
+{
+"name": "AS Roma",
+"price": 1.72
+},
+{
+"name": "Bologna",
+"price": 4.45
+},
+{
+"name": "Draw",
+"price": 3.65
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-04T10:27:03Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-04T10:27:03Z",
+"outcomes": [
+{
+"name": "AS Roma",
+"price": 1.78
+},
+{
+"name": "Bologna",
+"price": 4.6
+},
+{
+"name": "Draw",
+"price": 3.7
+}
+]
+}
+]
+}
+]
+}
+]

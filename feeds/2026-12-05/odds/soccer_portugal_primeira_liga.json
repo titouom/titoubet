@@ -1,0 +1,482 @@
+[
+{
+"id": "db356900ca7369849202796ddb2f4de3",
+"sport_key": "soccer_portugal_primeira_liga",
+"sport_title": "Primeira Liga - Portugal",
+"commence_time": "2026-12-05T15:30:00Z",
+"home_team": "Nacional",
+"away_team": "Benfica",
+"bookmakers": [
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-05T10:16:27Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:27Z",
+"outcomes": [
+{
+"name": "Benfica",
+"price": 1.1
+},
+{
+"name": "Nacional",
+"price": 13.0
+},
+{
+"name": "Draw",
+"price": 7.1
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-05T10:11:32Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:11:31Z",
+"outcomes": [
+{
+"name": "Benfica",
+"price": 1.12
+},
+{
+"name": "Nacional",
+"price": 14.75
+},
+{
+"name": "Draw",
+"price": 7.75
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-05T10:16:40Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:40Z",
+"outcomes": [
+{
+"name": "Benfica",
+"price": 1.14
+},
+{
+"name": "Nacional",
+"price": 16.0
+},
+{
+"name": "Draw",
+"price": 7.1
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-05T10:17:00Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:17:00Z",
+"outcomes": [
+{
+"name": "Benfica",
+"price": 1.13
+},
+{
+"name": "Nacional",
+"price": 16.75
+},
+{
+"name": "Draw",
+"price": 7.7
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-05T10:15:19Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:15:18Z",
+"outcomes": [
+{
+"name": "Benfica",
+"price": 1.11
+},
+{
+"name": "Nacional",
+"price": 11.5
+},
+{
+"name": "Draw",
+"price": 7.5
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-05T10:17:05Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:17:05Z",
+"outcomes": [
+{
+"name": "Benfica",
+"price": 1.16
+},
+{
+"name": "Nacional",
+"price": 15.19
+},
+{
+"name": "Draw",
+"price": 8.98
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "215201a5d9c8850949b82127fcb6f441",
+"sport_key": "soccer_portugal_primeira_liga",
+"sport_title": "Primeira Liga - Portugal",
+"commence_time": "2026-12-05T18:00:00Z",
+"home_team": "Santa Clara",
+"away_team": "FC Porto",
+"bookmakers": [
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-05T10:11:32Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:11:31Z",
+"outcomes": [
+{
+"name": "FC Porto",
+"price": 1.39
+},
+{
+"name": "Santa Clara",
+"price": 7.0
+},
+{
+"name": "Draw",
+"price": 4.35
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-05T10:16:27Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:27Z",
+"outcomes": [
+{
+"name": "FC Porto",
+"price": 1.36
+},
+{
+"name": "Santa Clara",
+"price": 6.6
+},
+{
+"name": "Draw",
+"price": 4.2
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-05T10:15:19Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:15:19Z",
+"outcomes": [
+{
+"name": "FC Porto",
+"price": 1.39
+},
+{
+"name": "Santa Clara",
+"price": 6.75
+},
+{
+"name": "Draw",
+"price": 4.1
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-05T10:17:05Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:17:05Z",
+"outcomes": [
+{
+"name": "FC Porto",
+"price": 1.46
+},
+{
+"name": "Santa Clara",
+"price": 7.99
+},
+{
+"name": "Draw",
+"price": 4.41
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-05T10:17:00Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:17:00Z",
+"outcomes": [
+{
+"name": "FC Porto",
+"price": 1.4
+},
+{
+"name": "Santa Clara",
+"price": 7.6
+},
+{
+"name": "Draw",
+"price": 4.35
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-05T10:16:40Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:40Z",
+"outcomes": [
+{
+"name": "FC Porto",
+"price": 1.45
+},
+{
+"name": "Santa Clara",
+"price": 7.3
+},
+{
+"name": "Draw",
+"price": 4.3
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "d643fda3f3e74054baee44caef13047b",
+"sport_key": "soccer_portugal_primeira_liga",
+"sport_title": "Primeira Liga - Portugal",
+"commence_time": "2026-12-05T20:30:00Z",
+"home_team": "Braga",
+"away_team": "Arouca",
+"bookmakers": [
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-05T10:16:27Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:27Z",
+"outcomes": [
+{
+"name": "Arouca",
+"price": 6.1
+},
+{
+"name": "Braga",
+"price": 1.42
+},
+{
+"name": "Draw",
+"price": 4.0
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-05T10:11:32Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:11:31Z",
+"outcomes": [
+{
+"name": "Arouca",
+"price": 6.5
+},
+{
+"name": "Braga",
+"price": 1.43
+},
+{
+"name": "Draw",
+"price": 4.25
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-05T10:15:19Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:15:18Z",
+"outcomes": [
+{
+"name": "Arouca",
+"price": 5.6
+},
+{
+"name": "Braga",
+"price": 1.4
+},
+{
+"name": "Draw",
+"price": 4.0
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-05T10:16:40Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:40Z",
+"outcomes": [
+{
+"name": "Arouca",
+"price": 6.8
+},
+{
+"name": "Braga",
+"price": 1.43
+},
+{
+"name": "Draw",
+"price": 4.15
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-05T10:17:00Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:17:00Z",
+"outcomes": [
+{
+"name": "Arouca",
+"price": 6.45
+},
+{
+"name": "Braga",
+"price": 1.46
+},
+{
+"name": "Draw",
+"price": 4.25
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-05T10:17:05Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:17:05Z",
+"outcomes": [
+{
+"name": "Arouca",
+"price": 7.37
+},
+{
+"name": "Braga",
+"price": 1.48
+},
+{
+"name": "Draw",
+"price": 4.49
+}
+]
+}
+]
+}
+]
+}
+]

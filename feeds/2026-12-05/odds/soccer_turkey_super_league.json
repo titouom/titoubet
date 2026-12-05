@@ -1,0 +1,557 @@
+[
+{
+"id": "56c8e2a62c106a6753d1216205dfe5c9",
+"sport_key": "soccer_turkey_super_league",
+"sport_title": "Turkey Super League",
+"commence_time": "2026-12-05T10:30:00Z",
+"home_team": "Torku Konyaspor",
+"away_team": "Gazişehir Gaziantep",
+"bookmakers": [
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-05T10:16:33Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:33Z",
+"outcomes": [
+{
+"name": "Gazişehir Gaziantep",
+"price": 3.8
+},
+{
+"name": "Torku Konyaspor",
+"price": 1.71
+},
+{
+"name": "Draw",
+"price": 3.35
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-05T10:16:43Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:42Z",
+"outcomes": [
+{
+"name": "Gazişehir Gaziantep",
+"price": 3.6
+},
+{
+"name": "Torku Konyaspor",
+"price": 1.78
+},
+{
+"name": "Draw",
+"price": 3.35
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-05T10:16:33Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:33Z",
+"outcomes": [
+{
+"name": "Gazişehir Gaziantep",
+"price": 4.0
+},
+{
+"name": "Torku Konyaspor",
+"price": 1.85
+},
+{
+"name": "Draw",
+"price": 3.5
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-05T10:16:24Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:24Z",
+"outcomes": [
+{
+"name": "Gazişehir Gaziantep",
+"price": 3.91
+},
+{
+"name": "Torku Konyaspor",
+"price": 1.98
+},
+{
+"name": "Draw",
+"price": 3.69
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-05T10:16:27Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:27Z",
+"outcomes": [
+{
+"name": "Gazişehir Gaziantep",
+"price": 3.78
+},
+{
+"name": "Torku Konyaspor",
+"price": 1.78
+},
+{
+"name": "Draw",
+"price": 3.32
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-05T10:16:57Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:57Z",
+"outcomes": [
+{
+"name": "Gazişehir Gaziantep",
+"price": 3.75
+},
+{
+"name": "Torku Konyaspor",
+"price": 1.9
+},
+{
+"name": "Draw",
+"price": 3.54
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-05T10:17:02Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:17:02Z",
+"outcomes": [
+{
+"name": "Gazişehir Gaziantep",
+"price": 4.32
+},
+{
+"name": "Torku Konyaspor",
+"price": 1.9
+},
+{
+"name": "Draw",
+"price": 3.64
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "9db945fb9b6d02d00118e0556979887d",
+"sport_key": "soccer_turkey_super_league",
+"sport_title": "Turkey Super League",
+"commence_time": "2026-12-05T13:00:00Z",
+"home_team": "Amed SK",
+"away_team": "Alanyaspor",
+"bookmakers": [
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-05T10:16:33Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:33Z",
+"outcomes": [
+{
+"name": "Alanyaspor",
+"price": 5.5
+},
+{
+"name": "Amed SK",
+"price": 1.55
+},
+{
+"name": "Draw",
+"price": 4.0
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-05T10:16:33Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:33Z",
+"outcomes": [
+{
+"name": "Alanyaspor",
+"price": 4.95
+},
+{
+"name": "Amed SK",
+"price": 1.48
+},
+{
+"name": "Draw",
+"price": 3.85
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-05T10:16:27Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:27Z",
+"outcomes": [
+{
+"name": "Alanyaspor",
+"price": 4.9
+},
+{
+"name": "Amed SK",
+"price": 1.53
+},
+{
+"name": "Draw",
+"price": 3.83
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-05T10:16:43Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:42Z",
+"outcomes": [
+{
+"name": "Alanyaspor",
+"price": 4.6
+},
+{
+"name": "Amed SK",
+"price": 1.52
+},
+{
+"name": "Draw",
+"price": 3.85
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-05T10:16:24Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:24Z",
+"outcomes": [
+{
+"name": "Alanyaspor",
+"price": 5.57
+},
+{
+"name": "Amed SK",
+"price": 1.63
+},
+{
+"name": "Draw",
+"price": 4.22
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-05T10:16:57Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:57Z",
+"outcomes": [
+{
+"name": "Alanyaspor",
+"price": 5.35
+},
+{
+"name": "Amed SK",
+"price": 1.56
+},
+{
+"name": "Draw",
+"price": 4.05
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-05T10:17:02Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:17:02Z",
+"outcomes": [
+{
+"name": "Alanyaspor",
+"price": 5.58
+},
+{
+"name": "Amed SK",
+"price": 1.62
+},
+{
+"name": "Draw",
+"price": 4.2
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "4ba4e54c3b1b8f062b018f0269025dd7",
+"sport_key": "soccer_turkey_super_league",
+"sport_title": "Turkey Super League",
+"commence_time": "2026-12-05T16:00:00Z",
+"home_team": "Basaksehir",
+"away_team": "Fenerbahce",
+"bookmakers": [
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-05T10:16:33Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:33Z",
+"outcomes": [
+{
+"name": "Basaksehir",
+"price": 4.5
+},
+{
+"name": "Fenerbahce",
+"price": 1.62
+},
+{
+"name": "Draw",
+"price": 4.2
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-05T10:16:33Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:33Z",
+"outcomes": [
+{
+"name": "Basaksehir",
+"price": 4.05
+},
+{
+"name": "Fenerbahce",
+"price": 1.57
+},
+{
+"name": "Draw",
+"price": 3.9
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-05T10:16:24Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:24Z",
+"outcomes": [
+{
+"name": "Basaksehir",
+"price": 4.68
+},
+{
+"name": "Fenerbahce",
+"price": 1.68
+},
+{
+"name": "Draw",
+"price": 4.51
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-05T10:16:43Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:42Z",
+"outcomes": [
+{
+"name": "Basaksehir",
+"price": 4.1
+},
+{
+"name": "Fenerbahce",
+"price": 1.56
+},
+{
+"name": "Draw",
+"price": 4.2
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-05T10:16:27Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:27Z",
+"outcomes": [
+{
+"name": "Basaksehir",
+"price": 4.2
+},
+{
+"name": "Fenerbahce",
+"price": 1.58
+},
+{
+"name": "Draw",
+"price": 4.0
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-05T10:16:57Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:57Z",
+"outcomes": [
+{
+"name": "Basaksehir",
+"price": 4.5
+},
+{
+"name": "Fenerbahce",
+"price": 1.61
+},
+{
+"name": "Draw",
+"price": 4.33
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-05T10:17:02Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:17:02Z",
+"outcomes": [
+{
+"name": "Basaksehir",
+"price": 4.44
+},
+{
+"name": "Fenerbahce",
+"price": 1.7
+},
+{
+"name": "Draw",
+"price": 4.54
+}
+]
+}
+]
+}
+]
+}
+]

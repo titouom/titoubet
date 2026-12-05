@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-01",
+ "generated_at": "2026-12-01T12:18:12+01:00",
+ "ok": [
+  "football-data F1 (108 matchs)",
+  "football-data E0 (120 matchs)",
+  "football-data SP1 (139 matchs)",
+  "football-data I1 (130 matchs)",
+  "football-data D1 (99 matchs)",
+  "football-data P1 (107 matchs)",
+  "football-data T1 (117 matchs)",
+  "football-data G1 (83 matchs)",
+  "football-data fixtures",
+  "The Odds API soccer_epl (1 matchs, 1 avec Winamax)",
+  "The Odds API basketball_nba (8 matchs, 8 avec Winamax)",
+  "ESPN soccer/fra.1",
+  "ESPN soccer/eng.1",
+  "ESPN soccer/esp.1",
+  "ESPN soccer/ita.1",
+  "ESPN soccer/ger.1",
+  "ESPN soccer/por.1",
+  "ESPN soccer/tur.1",
+  "ESPN soccer/gre.1",
+  "ESPN soccer/ksa.1",
+  "ESPN soccer/uefa.champions",
+  "ESPN soccer/uefa.europa",
+  "ESPN soccer/uefa.europa.conf",
+  "ESPN basketball/nba",
+  "ESPN rugby/270559",
+  "ESPN rugby/267979",
+  "ESPN rugby/270557",
+  "ESPN rugby/271937",
+  "ESPN rugby/272073",
+  "ESPN rugby/180659",
+  "basketball-reference december (0 matchs)",
+  "basketball-reference november (215 matchs)"
+ ],
+ "errors": [],
+ "odds_api": {
+  "key_present": true,
+  "credits_used_today": 2,
+  "calls": [
+   {
+    "sport_key": "soccer_epl",
+    "status": 200,
+    "cost": 1
+   },
+   {
+    "sport_key": "basketball_nba",
+    "status": 200,
+    "cost": 1
+   }
+  ],
+  "remaining_month": "498"
+ }
+}

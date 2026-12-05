@@ -1,0 +1,557 @@
+[
+{
+"id": "a57d8cacc423d2a63545b240790dcdba",
+"sport_key": "soccer_italy_serie_a",
+"sport_title": "Serie A - Italy",
+"commence_time": "2026-12-05T14:00:00Z",
+"home_team": "Monza",
+"away_team": "Como",
+"bookmakers": [
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-05T10:17:02Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:17:02Z",
+"outcomes": [
+{
+"name": "Como",
+"price": 1.46
+},
+{
+"name": "Monza",
+"price": 7.24
+},
+{
+"name": "Draw",
+"price": 4.82
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-05T10:16:52Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:52Z",
+"outcomes": [
+{
+"name": "Como",
+"price": 1.35
+},
+{
+"name": "Monza",
+"price": 6.5
+},
+{
+"name": "Draw",
+"price": 4.75
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-05T10:16:30Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:30Z",
+"outcomes": [
+{
+"name": "Como",
+"price": 1.49
+},
+{
+"name": "Monza",
+"price": 7.31
+},
+{
+"name": "Draw",
+"price": 4.84
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-05T10:17:03Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:17:03Z",
+"outcomes": [
+{
+"name": "Como",
+"price": 1.32
+},
+{
+"name": "Monza",
+"price": 6.2
+},
+{
+"name": "Draw",
+"price": 5.0
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-05T10:16:53Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:53Z",
+"outcomes": [
+{
+"name": "Como",
+"price": 1.44
+},
+{
+"name": "Monza",
+"price": 7.1
+},
+{
+"name": "Draw",
+"price": 4.7
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-05T10:15:58Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:15:58Z",
+"outcomes": [
+{
+"name": "Como",
+"price": 1.37
+},
+{
+"name": "Monza",
+"price": 7.0
+},
+{
+"name": "Draw",
+"price": 4.85
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-05T10:16:16Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:16Z",
+"outcomes": [
+{
+"name": "Como",
+"price": 1.45
+},
+{
+"name": "Monza",
+"price": 6.7
+},
+{
+"name": "Draw",
+"price": 4.7
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "11e1b8546651036ec5c70eb8e91bb622",
+"sport_key": "soccer_italy_serie_a",
+"sport_title": "Serie A - Italy",
+"commence_time": "2026-12-05T17:00:00Z",
+"home_team": "Frosinone",
+"away_team": "Inter Milan",
+"bookmakers": [
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-05T10:17:02Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:17:02Z",
+"outcomes": [
+{
+"name": "Frosinone",
+"price": 5.79
+},
+{
+"name": "Inter Milan",
+"price": 1.5
+},
+{
+"name": "Draw",
+"price": 5.24
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-05T10:16:52Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:52Z",
+"outcomes": [
+{
+"name": "Frosinone",
+"price": 5.0
+},
+{
+"name": "Inter Milan",
+"price": 1.4
+},
+{
+"name": "Draw",
+"price": 5.2
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-05T10:16:30Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:30Z",
+"outcomes": [
+{
+"name": "Frosinone",
+"price": 5.69
+},
+{
+"name": "Inter Milan",
+"price": 1.51
+},
+{
+"name": "Draw",
+"price": 5.58
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-05T10:17:03Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:17:03Z",
+"outcomes": [
+{
+"name": "Frosinone",
+"price": 5.0
+},
+{
+"name": "Inter Milan",
+"price": 1.38
+},
+{
+"name": "Draw",
+"price": 5.1
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-05T10:16:53Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:53Z",
+"outcomes": [
+{
+"name": "Frosinone",
+"price": 5.6
+},
+{
+"name": "Inter Milan",
+"price": 1.49
+},
+{
+"name": "Draw",
+"price": 5.5
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-05T10:15:58Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:15:58Z",
+"outcomes": [
+{
+"name": "Frosinone",
+"price": 5.5
+},
+{
+"name": "Inter Milan",
+"price": 1.42
+},
+{
+"name": "Draw",
+"price": 5.25
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-05T10:16:16Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:16Z",
+"outcomes": [
+{
+"name": "Frosinone",
+"price": 5.45
+},
+{
+"name": "Inter Milan",
+"price": 1.49
+},
+{
+"name": "Draw",
+"price": 5.05
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "7d32e6e9bbd769e7d505467971c4d7ca",
+"sport_key": "soccer_italy_serie_a",
+"sport_title": "Serie A - Italy",
+"commence_time": "2026-12-05T19:45:00Z",
+"home_team": "Napoli",
+"away_team": "Lecce",
+"bookmakers": [
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-05T10:17:02Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:17:02Z",
+"outcomes": [
+{
+"name": "Lecce",
+"price": 8.56
+},
+{
+"name": "Napoli",
+"price": 1.35
+},
+{
+"name": "Draw",
+"price": 5.65
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-05T10:16:52Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:52Z",
+"outcomes": [
+{
+"name": "Lecce",
+"price": 7.5
+},
+{
+"name": "Napoli",
+"price": 1.25
+},
+{
+"name": "Draw",
+"price": 5.5
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-05T10:16:30Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:30Z",
+"outcomes": [
+{
+"name": "Lecce",
+"price": 8.3
+},
+{
+"name": "Napoli",
+"price": 1.39
+},
+{
+"name": "Draw",
+"price": 5.64
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-05T10:17:03Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:17:03Z",
+"outcomes": [
+{
+"name": "Lecce",
+"price": 7.5
+},
+{
+"name": "Napoli",
+"price": 1.24
+},
+{
+"name": "Draw",
+"price": 5.5
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-05T10:16:53Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:53Z",
+"outcomes": [
+{
+"name": "Lecce",
+"price": 8.2
+},
+{
+"name": "Napoli",
+"price": 1.37
+},
+{
+"name": "Draw",
+"price": 5.55
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-05T10:15:58Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:15:58Z",
+"outcomes": [
+{
+"name": "Lecce",
+"price": 7.75
+},
+{
+"name": "Napoli",
+"price": 1.29
+},
+{
+"name": "Draw",
+"price": 5.75
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-05T10:16:16Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:16Z",
+"outcomes": [
+{
+"name": "Lecce",
+"price": 8.1
+},
+{
+"name": "Napoli",
+"price": 1.35
+},
+{
+"name": "Draw",
+"price": 5.3
+}
+]
+}
+]
+}
+]
+}
+]

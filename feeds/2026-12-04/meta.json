@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-04",
+ "generated_at": "2026-12-04T11:27:32+01:00",
+ "ok": [
+  "football-data F1 (108 matchs)",
+  "football-data E0 (129 matchs)",
+  "football-data SP1 (141 matchs)",
+  "football-data I1 (130 matchs)",
+  "football-data D1 (99 matchs)",
+  "football-data P1 (107 matchs)",
+  "football-data T1 (117 matchs)",
+  "football-data G1 (83 matchs)",
+  "football-data fixtures",
+  "The Odds API soccer_france_ligue_one (1 matchs, 1 avec Winamax)",
+  "The Odds API soccer_spain_la_liga (1 matchs, 1 avec Winamax)",
+  "The Odds API soccer_italy_serie_a (1 matchs, 1 avec Winamax)",
+  "The Odds API soccer_germany_bundesliga (1 matchs, 1 avec Winamax)",
+  "The Odds API soccer_portugal_primeira_liga (1 matchs, 1 avec Winamax)",
+  "The Odds API soccer_turkey_super_league (1 matchs, 1 avec Winamax)",
+  "The Odds API soccer_saudi_arabia_pro_league (4 matchs, 4 avec Winamax)",
+  "ESPN soccer/fra.1",
+  "ESPN soccer/eng.1",
+  "ESPN soccer/esp.1",
+  "ESPN soccer/ita.1",
+  "ESPN soccer/ger.1",
+  "ESPN soccer/por.1",
+  "ESPN soccer/tur.1",
+  "ESPN soccer/gre.1",
+  "ESPN soccer/ksa.1",
+  "ESPN soccer/uefa.champions",
+  "ESPN soccer/uefa.europa",
+  "ESPN soccer/uefa.europa.conf",
+  "ESPN basketball/nba",
+  "ESPN rugby/270559",
+  "ESPN rugby/267979",
+  "ESPN rugby/270557",
+  "ESPN rugby/271937",
+  "ESPN rugby/272073",
+  "ESPN rugby/180659",
+  "basketball-reference december (22 matchs)"
+ ],
+ "errors": [],
+ "odds_api": {
+  "key_present": true,
+  "credits_used_today": 7,
+  "calls": [
+   {
+    "sport_key": "soccer_france_ligue_one",
+    "status": 200,
+    "cost": 1
+   },
+   {
+    "sport_key": "soccer_spain_la_liga",
+    "status": 200,
+    "cost": 1
+   },
+   {
+    "sport_key": "soccer_italy_serie_a",
+    "status": 200,
+    "cost": 1
+   },
+   {
+    "sport_key": "soccer_germany_bundesliga",
+    "status": 200,
+    "cost": 1
+   },
+   {
+    "sport_key": "soccer_portugal_primeira_liga",
+    "status": 200,
+    "cost": 1
+   },
+   {
+    "sport_key": "soccer_turkey_super_league",
+    "status": 200,
+    "cost": 1
+   },
+   {
+    "sport_key": "soccer_saudi_arabia_pro_league",
+    "status": 200,
+    "cost": 1
+   }
+  ],
+  "remaining_month": "487"
+ }
+}

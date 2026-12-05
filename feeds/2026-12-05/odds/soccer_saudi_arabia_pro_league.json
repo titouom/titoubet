@@ -1,0 +1,322 @@
+[
+{
+"id": "4d1031653e876314ca14961f81440662",
+"sport_key": "soccer_saudi_arabia_pro_league",
+"sport_title": "Saudi Pro League",
+"commence_time": "2026-12-05T12:15:00Z",
+"home_team": "Al-Fayha",
+"away_team": "Al-Fateh",
+"bookmakers": [
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-05T10:16:58Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:58Z",
+"outcomes": [
+{
+"name": "Al-Fateh",
+"price": 2.68
+},
+{
+"name": "Al-Fayha",
+"price": 2.48
+},
+{
+"name": "Draw",
+"price": 3.4
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-05T10:16:28Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:28Z",
+"outcomes": [
+{
+"name": "Al-Fateh",
+"price": 2.6
+},
+{
+"name": "Al-Fayha",
+"price": 2.25
+},
+{
+"name": "Draw",
+"price": 3.4
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-05T10:16:10Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:10Z",
+"outcomes": [
+{
+"name": "Al-Fateh",
+"price": 2.65
+},
+{
+"name": "Al-Fayha",
+"price": 2.1
+},
+{
+"name": "Draw",
+"price": 3.25
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-05T10:16:20Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:20Z",
+"outcomes": [
+{
+"name": "Al-Fateh",
+"price": 2.7
+},
+{
+"name": "Al-Fayha",
+"price": 2.25
+},
+{
+"name": "Draw",
+"price": 3.38
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-05T10:17:06Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:17:06Z",
+"outcomes": [
+{
+"name": "Al-Fateh",
+"price": 2.84
+},
+{
+"name": "Al-Fayha",
+"price": 2.4
+},
+{
+"name": "Draw",
+"price": 3.6
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-05T10:16:36Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:36Z",
+"outcomes": [
+{
+"name": "Al-Fateh",
+"price": 2.62
+},
+{
+"name": "Al-Fayha",
+"price": 2.3
+},
+{
+"name": "Draw",
+"price": 3.2
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "4a9bf6befbd0e8fa2211b7ecff16f8af",
+"sport_key": "soccer_saudi_arabia_pro_league",
+"sport_title": "Saudi Pro League",
+"commence_time": "2026-12-05T14:40:00Z",
+"home_team": "Al-Riyadh",
+"away_team": "Al-Hazem",
+"bookmakers": [
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-05T10:16:10Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:10Z",
+"outcomes": [
+{
+"name": "Al-Hazem",
+"price": 2.85
+},
+{
+"name": "Al-Riyadh",
+"price": 2.0
+},
+{
+"name": "Draw",
+"price": 3.2
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-05T10:16:58Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:58Z",
+"outcomes": [
+{
+"name": "Al-Hazem",
+"price": 3.04
+},
+{
+"name": "Al-Riyadh",
+"price": 2.26
+},
+{
+"name": "Draw",
+"price": 3.35
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-05T10:16:28Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:28Z",
+"outcomes": [
+{
+"name": "Al-Hazem",
+"price": 2.8
+},
+{
+"name": "Al-Riyadh",
+"price": 2.15
+},
+{
+"name": "Draw",
+"price": 3.35
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-05T10:16:20Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:20Z",
+"outcomes": [
+{
+"name": "Al-Hazem",
+"price": 2.93
+},
+{
+"name": "Al-Riyadh",
+"price": 2.13
+},
+{
+"name": "Draw",
+"price": 3.33
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-05T10:17:06Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:17:06Z",
+"outcomes": [
+{
+"name": "Al-Hazem",
+"price": 3.18
+},
+{
+"name": "Al-Riyadh",
+"price": 2.24
+},
+{
+"name": "Draw",
+"price": 3.5
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-05T10:16:36Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:36Z",
+"outcomes": [
+{
+"name": "Al-Hazem",
+"price": 2.8
+},
+{
+"name": "Al-Riyadh",
+"price": 2.2
+},
+{
+"name": "Draw",
+"price": 3.0
+}
+]
+}
+]
+}
+]
+}
+]

@@ -1,0 +1,927 @@
+[
+{
+"id": "0664eb46841c1e73a465bfca504b9b54",
+"sport_key": "soccer_france_ligue_one",
+"sport_title": "Ligue 1 - France",
+"commence_time": "2026-12-05T16:15:00Z",
+"home_team": "Lille",
+"away_team": "Auxerre",
+"bookmakers": [
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-05T10:16:56Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:56Z",
+"outcomes": [
+{
+"name": "Auxerre",
+"price": 8.53
+},
+{
+"name": "Lille",
+"price": 1.43
+},
+{
+"name": "Draw",
+"price": 4.77
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-05T10:16:08Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:07Z",
+"outcomes": [
+{
+"name": "Auxerre",
+"price": 8.2
+},
+{
+"name": "Lille",
+"price": 1.45
+},
+{
+"name": "Draw",
+"price": 4.92
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-05T10:16:50Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:50Z",
+"outcomes": [
+{
+"name": "Auxerre",
+"price": 7.5
+},
+{
+"name": "Lille",
+"price": 1.34
+},
+{
+"name": "Draw",
+"price": 4.8
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-05T10:16:34Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:34Z",
+"outcomes": [
+{
+"name": "Auxerre",
+"price": 7.5
+},
+{
+"name": "Lille",
+"price": 1.33
+},
+{
+"name": "Draw",
+"price": 4.7
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-05T10:16:46Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:46Z",
+"outcomes": [
+{
+"name": "Auxerre",
+"price": 7.5
+},
+{
+"name": "Lille",
+"price": 1.36
+},
+{
+"name": "Draw",
+"price": 4.7
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-05T10:15:46Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:15:46Z",
+"outcomes": [
+{
+"name": "Auxerre",
+"price": 8.0
+},
+{
+"name": "Lille",
+"price": 1.41
+},
+{
+"name": "Draw",
+"price": 4.8
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-05T10:16:35Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:35Z",
+"outcomes": [
+{
+"name": "Auxerre",
+"price": 7.9
+},
+{
+"name": "Lille",
+"price": 1.39
+},
+{
+"name": "Draw",
+"price": 4.6
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "2d7cee4a6e6a6632dd46f252c9e379f2",
+"sport_key": "soccer_france_ligue_one",
+"sport_title": "Ligue 1 - France",
+"commence_time": "2026-12-05T19:45:00Z",
+"home_team": "AS Monaco",
+"away_team": "Angers",
+"bookmakers": [
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-05T10:16:56Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:56Z",
+"outcomes": [
+{
+"name": "Angers",
+"price": 11.46
+},
+{
+"name": "AS Monaco",
+"price": 1.26
+},
+{
+"name": "Draw",
+"price": 6.39
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-05T10:16:08Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:07Z",
+"outcomes": [
+{
+"name": "Angers",
+"price": 11.4
+},
+{
+"name": "AS Monaco",
+"price": 1.31
+},
+{
+"name": "Draw",
+"price": 6.15
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-05T10:16:50Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:50Z",
+"outcomes": [
+{
+"name": "Angers",
+"price": 9.5
+},
+{
+"name": "AS Monaco",
+"price": 1.19
+},
+{
+"name": "Draw",
+"price": 5.7
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-05T10:16:34Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:34Z",
+"outcomes": [
+{
+"name": "Angers",
+"price": 9.5
+},
+{
+"name": "AS Monaco",
+"price": 1.2
+},
+{
+"name": "Draw",
+"price": 6.25
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-05T10:15:46Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:15:46Z",
+"outcomes": [
+{
+"name": "Angers",
+"price": 11.25
+},
+{
+"name": "AS Monaco",
+"price": 1.29
+},
+{
+"name": "Draw",
+"price": 6.05
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-05T10:16:46Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:46Z",
+"outcomes": [
+{
+"name": "Angers",
+"price": 10.0
+},
+{
+"name": "AS Monaco",
+"price": 1.22
+},
+{
+"name": "Draw",
+"price": 6.25
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-05T10:16:35Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:35Z",
+"outcomes": [
+{
+"name": "Angers",
+"price": 11.5
+},
+{
+"name": "AS Monaco",
+"price": 1.24
+},
+{
+"name": "Draw",
+"price": 5.95
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "162927041eba2297840966c6f7955053",
+"sport_key": "soccer_france_ligue_one",
+"sport_title": "Ligue 1 - France",
+"commence_time": "2026-12-05T19:45:00Z",
+"home_team": "RC Lens",
+"away_team": "Le Havre",
+"bookmakers": [
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-05T10:16:56Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:56Z",
+"outcomes": [
+{
+"name": "Le Havre",
+"price": 8.6
+},
+{
+"name": "RC Lens",
+"price": 1.34
+},
+{
+"name": "Draw",
+"price": 5.83
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-05T10:16:08Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:07Z",
+"outcomes": [
+{
+"name": "Le Havre",
+"price": 9.05
+},
+{
+"name": "RC Lens",
+"price": 1.37
+},
+{
+"name": "Draw",
+"price": 5.63
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-05T10:16:50Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:50Z",
+"outcomes": [
+{
+"name": "Le Havre",
+"price": 8.0
+},
+{
+"name": "RC Lens",
+"price": 1.26
+},
+{
+"name": "Draw",
+"price": 5.6
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-05T10:16:34Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:34Z",
+"outcomes": [
+{
+"name": "Le Havre",
+"price": 7.75
+},
+{
+"name": "RC Lens",
+"price": 1.25
+},
+{
+"name": "Draw",
+"price": 5.75
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-05T10:15:46Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:15:46Z",
+"outcomes": [
+{
+"name": "Le Havre",
+"price": 8.8
+},
+{
+"name": "RC Lens",
+"price": 1.34
+},
+{
+"name": "Draw",
+"price": 5.45
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-05T10:16:46Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:46Z",
+"outcomes": [
+{
+"name": "Le Havre",
+"price": 8.25
+},
+{
+"name": "RC Lens",
+"price": 1.28
+},
+{
+"name": "Draw",
+"price": 5.6
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-05T10:16:35Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:35Z",
+"outcomes": [
+{
+"name": "Le Havre",
+"price": 9.0
+},
+{
+"name": "RC Lens",
+"price": 1.3
+},
+{
+"name": "Draw",
+"price": 5.45
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "ebe354c9e9e99226e30939d97baeca99",
+"sport_key": "soccer_france_ligue_one",
+"sport_title": "Ligue 1 - France",
+"commence_time": "2026-12-05T19:45:00Z",
+"home_team": "Paris FC",
+"away_team": "Le Mans FC",
+"bookmakers": [
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-05T10:16:56Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:56Z",
+"outcomes": [
+{
+"name": "Le Mans FC",
+"price": 6.81
+},
+{
+"name": "Paris FC",
+"price": 1.47
+},
+{
+"name": "Draw",
+"price": 4.83
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-05T10:16:08Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:07Z",
+"outcomes": [
+{
+"name": "Le Mans FC",
+"price": 7.49
+},
+{
+"name": "Paris FC",
+"price": 1.48
+},
+{
+"name": "Draw",
+"price": 4.83
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-05T10:16:50Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:50Z",
+"outcomes": [
+{
+"name": "Le Mans FC",
+"price": 6.1
+},
+{
+"name": "Paris FC",
+"price": 1.35
+},
+{
+"name": "Draw",
+"price": 4.6
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-05T10:16:34Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:34Z",
+"outcomes": [
+{
+"name": "Le Mans FC",
+"price": 6.25
+},
+{
+"name": "Paris FC",
+"price": 1.38
+},
+{
+"name": "Draw",
+"price": 4.75
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-05T10:15:46Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:15:46Z",
+"outcomes": [
+{
+"name": "Le Mans FC",
+"price": 7.3
+},
+{
+"name": "Paris FC",
+"price": 1.44
+},
+{
+"name": "Draw",
+"price": 4.7
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-05T10:16:46Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:46Z",
+"outcomes": [
+{
+"name": "Le Mans FC",
+"price": 6.25
+},
+{
+"name": "Paris FC",
+"price": 1.41
+},
+{
+"name": "Draw",
+"price": 4.75
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-05T10:16:35Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:35Z",
+"outcomes": [
+{
+"name": "Le Mans FC",
+"price": 6.7
+},
+{
+"name": "Paris FC",
+"price": 1.44
+},
+{
+"name": "Draw",
+"price": 4.55
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "219b1f7a6a968c14cb9777d7b994cdb9",
+"sport_key": "soccer_france_ligue_one",
+"sport_title": "Ligue 1 - France",
+"commence_time": "2026-12-05T19:45:00Z",
+"home_team": "Strasbourg",
+"away_team": "Lorient",
+"bookmakers": [
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-05T10:16:56Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:56Z",
+"outcomes": [
+{
+"name": "Lorient",
+"price": 3.62
+},
+{
+"name": "Strasbourg",
+"price": 2.16
+},
+{
+"name": "Draw",
+"price": 3.5
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-05T10:16:08Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:07Z",
+"outcomes": [
+{
+"name": "Lorient",
+"price": 3.62
+},
+{
+"name": "Strasbourg",
+"price": 2.2
+},
+{
+"name": "Draw",
+"price": 3.52
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-05T10:16:50Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:50Z",
+"outcomes": [
+{
+"name": "Lorient",
+"price": 3.3
+},
+{
+"name": "Strasbourg",
+"price": 1.95
+},
+{
+"name": "Draw",
+"price": 3.3
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-05T10:16:34Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:34Z",
+"outcomes": [
+{
+"name": "Lorient",
+"price": 3.25
+},
+{
+"name": "Strasbourg",
+"price": 2.0
+},
+{
+"name": "Draw",
+"price": 3.25
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-05T10:15:46Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:15:46Z",
+"outcomes": [
+{
+"name": "Lorient",
+"price": 3.52
+},
+{
+"name": "Strasbourg",
+"price": 2.14
+},
+{
+"name": "Draw",
+"price": 3.42
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-05T10:16:46Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:46Z",
+"outcomes": [
+{
+"name": "Lorient",
+"price": 3.43
+},
+{
+"name": "Strasbourg",
+"price": 2.03
+},
+{
+"name": "Draw",
+"price": 3.38
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-05T10:16:35Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-05T10:16:35Z",
+"outcomes": [
+{
+"name": "Lorient",
+"price": 3.5
+},
+{
+"name": "Strasbourg",
+"price": 2.12
+},
+{
+"name": "Draw",
+"price": 3.3
+}
+]
+}
+]
+}
+]
+}
+]

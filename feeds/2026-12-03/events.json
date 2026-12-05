@@ -1,0 +1,30 @@
+{
+ "soccer_epl": [
+  {
+   "id": "0c1ccc010b185ada698661a21316696c",
+   "commence_time": "2026-12-03T20:00:00Z",
+   "home_team": "Tottenham Hotspur",
+   "away_team": "Fulham"
+  }
+ ],
+ "soccer_saudi_arabia_pro_league": [
+  {
+   "id": "a8ddd8ea1a2ef2bac6ca6bae934e61a9",
+   "commence_time": "2026-12-03T14:40:00Z",
+   "home_team": "Al-Shabab",
+   "away_team": "Al-Ettifaq"
+  },
+  {
+   "id": "b830563e091ad5d2e3799ec51202825a",
+   "commence_time": "2026-12-03T14:45:00Z",
+   "home_team": "Al-Taawoun",
+   "away_team": "Abha Club"
+  },
+  {
+   "id": "c985f1de7582c30c0c957430ad806502",
+   "commence_time": "2026-12-03T17:30:00Z",
+   "home_team": "Al-Hilal",
+   "away_team": "Diriyah Club"
+  }
+ ]
+}

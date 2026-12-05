@@ -1,0 +1,66 @@
+{
+ "soccer_epl": [
+  {
+   "id": "836ad618789e171f7357649ce8e62b49",
+   "commence_time": "2026-12-02T19:30:00Z",
+   "home_team": "Chelsea",
+   "away_team": "Crystal Palace"
+  },
+  {
+   "id": "4bd9a6fe4abb6774b3e8700b3dbe8d00",
+   "commence_time": "2026-12-02T19:30:00Z",
+   "home_team": "Hull City",
+   "away_team": "Nottingham Forest"
+  },
+  {
+   "id": "10abd18165c999264777913e42c9f96c",
+   "commence_time": "2026-12-02T19:30:00Z",
+   "home_team": "Manchester City",
+   "away_team": "Leeds United"
+  },
+  {
+   "id": "9629fcc970336d106d144eaa25cec853",
+   "commence_time": "2026-12-02T19:30:00Z",
+   "home_team": "Liverpool",
+   "away_team": "Sunderland"
+  },
+  {
+   "id": "5f5235df01a384e23ff224101ff175e1",
+   "commence_time": "2026-12-02T20:15:00Z",
+   "home_team": "Brentford",
+   "away_team": "Arsenal"
+  },
+  {
+   "id": "2198fb9aab762e9e1c8c6af4113a1d31",
+   "commence_time": "2026-12-02T20:15:00Z",
+   "home_team": "Aston Villa",
+   "away_team": "Everton"
+  },
+  {
+   "id": "28546d4aefd5efb320c2d2ceee11b66d",
+   "commence_time": "2026-12-02T20:15:00Z",
+   "home_team": "Bournemouth",
+   "away_team": "Brighton and Hove Albion"
+  },
+  {
+   "id": "0c405290d0f977236962e55ba90c2c04",
+   "commence_time": "2026-12-02T20:15:00Z",
+   "home_team": "Newcastle United",
+   "away_team": "Manchester United"
+  }
+ ],
+ "soccer_spain_la_liga": [
+  {
+   "id": "dc10f5ff4125d724e0fbfe7efe6d86aa",
+   "commence_time": "2026-12-02T18:00:00Z",
+   "home_team": "Real Sociedad",
+   "away_team": "Real Madrid"
+  },
+  {
+   "id": "b8a455b28ca30fd95640228161c7c5c5",
+   "commence_time": "2026-12-02T20:30:00Z",
+   "home_team": "Barcelona",
+   "away_team": "Atlético Madrid"
+  }
+ ]
+}

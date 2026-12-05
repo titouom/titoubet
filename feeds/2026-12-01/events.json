@@ -1,0 +1,60 @@
+{
+ "soccer_epl": [
+  {
+   "id": "c7aff6bfea3ca1c4b177694977831b85",
+   "commence_time": "2026-12-01T20:00:00Z",
+   "home_team": "Coventry City",
+   "away_team": "Ipswich Town"
+  }
+ ],
+ "basketball_nba": [
+  {
+   "id": "968478b41b6e76e76d67c222a52b2506",
+   "commence_time": "2026-12-02T00:10:00Z",
+   "home_team": "Cleveland Cavaliers",
+   "away_team": "Indiana Pacers"
+  },
+  {
+   "id": "3247d10b995acdf0f33dcc9a9a41b199",
+   "commence_time": "2026-12-02T00:10:00Z",
+   "home_team": "Philadelphia 76ers",
+   "away_team": "Memphis Grizzlies"
+  },
+  {
+   "id": "9624072633d6831ccec878409de3e7f8",
+   "commence_time": "2026-12-02T00:40:00Z",
+   "home_team": "Miami Heat",
+   "away_team": "Atlanta Hawks"
+  },
+  {
+   "id": "0afc051c7af2551d2155356da71536b6",
+   "commence_time": "2026-12-02T01:10:00Z",
+   "home_team": "Chicago Bulls",
+   "away_team": "New York Knicks"
+  },
+  {
+   "id": "53f52d3ce935c2d20ea97b9fa1ee197d",
+   "commence_time": "2026-12-02T01:40:00Z",
+   "home_team": "Houston Rockets",
+   "away_team": "Toronto Raptors"
+  },
+  {
+   "id": "2dbdfa1ac3e7b7800f68b2f5467dfe76",
+   "commence_time": "2026-12-02T02:10:00Z",
+   "home_team": "Phoenix Suns",
+   "away_team": "Los Angeles Clippers"
+  },
+  {
+   "id": "91ed2dba95756398ec7febd3bf857aab",
+   "commence_time": "2026-12-02T03:10:00Z",
+   "home_team": "Golden State Warriors",
+   "away_team": "Utah Jazz"
+  },
+  {
+   "id": "88fb69b40d4a7179985fb13ef4952d2e",
+   "commence_time": "2026-12-02T04:10:00Z",
+   "home_team": "Portland Trail Blazers",
+   "away_team": "Minnesota Timberwolves"
+  }
+ ]
+}
