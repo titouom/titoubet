@@ -1,29 +1,29 @@
 {
- "updated_at": "2026-12-04T11:19:41+00:00",
+ "updated_at": "2026-12-05T11:21:26+00:00",
  "sources": [
   {
    "sport": "Foot",
-   "until": "02/12/2026",
-   "note": "feeds GitHub (football-data + The Odds API) : OK, passage de 11 h 20 ; 10 matchs du jour, tous cotés Winamax, aucun à valeur"
+   "until": "05/12/2026",
+   "note": "feeds GitHub (football-data + The Odds API) : OK, passage de 11 h 17 ; 33 matchs du jour cotés, tous avec Winamax sauf un doublon, aucun à valeur"
   },
   {
    "sport": "Résultats",
-   "until": "03/12/2026",
-   "note": "résultats d'hier via ESPN ; football-data n'a pas encore le score de Tottenham – Fulham (1-1 selon ESPN)"
+   "until": "04/12/2026",
+   "note": "résultats d'hier via ESPN ; les CSV football-data n'ont pas encore les matchs du 4 décembre (historique du modèle à jour au 03/12)"
   },
   {
    "sport": "Presse",
-   "until": "04/12/2026",
-   "note": "aucun article daté des 48 dernières heures exploitable par recherche web : analyses sur les chiffres seulement"
+   "until": "05/12/2026",
+   "note": "infos d'équipe lues (Fantasy Football Scout, The False 9, K24, A Bola, Portal Democrata, TOP Mercato, Yahoo) ; foot-actu et barcablaugranes inaccessibles"
   },
   {
    "sport": "Saudi Pro League",
-   "until": "04/12/2026",
+   "until": "05/12/2026",
    "note": "pas d'historique dans le modèle : probabilités = Pinnacle sans marge, matchs du jour écartés du Top"
   },
   {
    "sport": "NBA",
-   "until": "03/12/2026",
+   "until": "04/12/2026",
    "note": "retirée du Top ; résultats via ESPN + basketball-reference"
   },
   {
@@ -34,7 +34,7 @@
   {
    "sport": "F1",
    "until": "29/11/2026",
-   "note": "prochain GP : Abou Dhabi (dimanche 6 décembre)"
+   "note": "prochain GP : Abou Dhabi (dimanche 6 décembre), qualifs cet après-midi"
   },
   {
    "sport": "Tennis",

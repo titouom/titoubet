@@ -111,5 +111,22 @@
    "2026-12-03-foot-alshabab-1": "1-0",
    "2026-12-03-foot-tottenham-1": "1-1"
   }
+ },
+ "2026-12-04": {
+  "date": "2026-12-04",
+  "outcomes": {
+   "2026-12-04-foot-sportingli-1": "gagné",
+   "2026-12-04-foot-toulouse-2": "gagné",
+   "2026-12-04-foot-bayernmuni-1": "gagné",
+   "2026-12-04-foot-bologna-2": "perdu",
+   "2026-12-04-foot-galatasara-1": "gagné"
+  },
+  "scores": {
+   "2026-12-04-foot-sportingli-1": "3-2",
+   "2026-12-04-foot-toulouse-2": "0-2",
+   "2026-12-04-foot-bayernmuni-1": "1-0",
+   "2026-12-04-foot-bologna-2": "1-0",
+   "2026-12-04-foot-galatasara-1": "3-2"
+  }
  }
 }
