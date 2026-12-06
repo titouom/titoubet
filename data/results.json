@@ -128,5 +128,26 @@
    "2026-12-04-foot-bologna-2": "1-0",
    "2026-12-04-foot-galatasara-1": "3-2"
   }
+ },
+ "2026-12-05": {
+  "date": "2026-12-05",
+  "outcomes": {
+   "2026-12-05-foot-santaclara-2": "perdu",
+   "2026-12-05-foot-bournemout-1": "perdu",
+   "2026-12-05-foot-leeds-1": "gagné",
+   "2026-12-05-foot-monaco-1": "gagné",
+   "2026-12-05-foot-nacional-2": "gagné",
+   "2026-12-05-foot-astonvilla-1": "perdu",
+   "2026-12-05-foot-lens-1": "perdu"
+  },
+  "scores": {
+   "2026-12-05-foot-santaclara-2": "2-2",
+   "2026-12-05-foot-bournemout-1": "0-2",
+   "2026-12-05-foot-leeds-1": "2-1",
+   "2026-12-05-foot-monaco-1": "2-1",
+   "2026-12-05-foot-nacional-2": "0-4",
+   "2026-12-05-foot-astonvilla-1": "3-3",
+   "2026-12-05-foot-lens-1": "0-1"
+  }
  }
 }

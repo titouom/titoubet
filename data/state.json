@@ -1,29 +1,29 @@
 {
- "updated_at": "2026-12-05T11:21:26+00:00",
+ "updated_at": "2026-12-06T12:55:00+01:00",
  "sources": [
   {
    "sport": "Foot",
-   "until": "05/12/2026",
-   "note": "feeds GitHub (football-data + The Odds API) : OK, passage de 11 h 17 ; 33 matchs du jour cotés, tous avec Winamax sauf un doublon, aucun à valeur"
+   "until": "06/12/2026",
+   "note": "feeds GitHub (football-data + The Odds API) : OK, passage de 11 h 14 ; 27 matchs du jour cotés, 21 avec Winamax ; aucun pari à valeur (Winamax 7 à 9 % sous Pinnacle)"
+  },
+  {
+   "sport": "Foot – Winamax",
+   "until": "06/12/2026",
+   "note": "cotes Winamax écartées (marge > 15 %) pour 3 matchs portugais et 3 grecs : cote mini seulement ; doublon Estoril – Guimarães retiré"
   },
   {
    "sport": "Résultats",
-   "until": "04/12/2026",
-   "note": "résultats d'hier via ESPN ; les CSV football-data n'ont pas encore les matchs du 4 décembre (historique du modèle à jour au 03/12)"
+   "until": "05/12/2026",
+   "note": "résultats d'hier via ESPN ; les CSV football-data n'ont pas encore les matchs du 5 décembre (historique du modèle à jour fin novembre / 3 décembre)"
   },
   {
    "sport": "Presse",
-   "until": "05/12/2026",
-   "note": "infos d'équipe lues (Fantasy Football Scout, The False 9, K24, A Bola, Portal Democrata, TOP Mercato, Yahoo) ; foot-actu et barcablaugranes inaccessibles"
-  },
-  {
-   "sport": "Saudi Pro League",
-   "until": "05/12/2026",
-   "note": "pas d'historique dans le modèle : probabilités = Pinnacle sans marge, matchs du jour écartés du Top"
+   "until": "06/12/2026",
+   "note": "infos d'équipe lues (Sports Mole, The Football Faithful) ; pas d'article récent trouvé pour PAOK – Volos ; foresportia inaccessible"
   },
   {
    "sport": "NBA",
-   "until": "04/12/2026",
+   "until": "05/12/2026",
    "note": "retirée du Top ; résultats via ESPN + basketball-reference"
   },
   {
@@ -34,7 +34,7 @@
   {
    "sport": "F1",
    "until": "29/11/2026",
-   "note": "prochain GP : Abou Dhabi (dimanche 6 décembre), qualifs cet après-midi"
+   "note": "GP d'Abou Dhabi aujourd'hui 14 h : pronostic après qualifs (grille The Race / formula1.com du 05/12)"
   },
   {
    "sport": "Tennis",
