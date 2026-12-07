@@ -1,29 +1,29 @@
 {
- "updated_at": "2026-12-06T12:55:00+01:00",
+ "updated_at": "2026-12-07T12:45:00+01:00",
  "sources": [
   {
    "sport": "Foot",
-   "until": "06/12/2026",
-   "note": "feeds GitHub (football-data + The Odds API) : OK, passage de 11 h 14 ; 27 matchs du jour cotés, 21 avec Winamax ; aucun pari à valeur (Winamax 7 à 9 % sous Pinnacle)"
+   "until": "07/12/2026",
+   "note": "feeds GitHub (football-data + The Odds API) : OK, passage de 11 h 41 ; 7 matchs du jour cotés, 6 avec Winamax ; aucun pari à valeur (Winamax 7 à 12 % sous Pinnacle)"
   },
   {
    "sport": "Foot – Winamax",
-   "until": "06/12/2026",
-   "note": "cotes Winamax écartées (marge > 15 %) pour 3 matchs portugais et 3 grecs : cote mini seulement ; doublon Estoril – Guimarães retiré"
+   "until": "07/12/2026",
+   "note": "cote Winamax écartée (marge 15,5 %) pour Panetolikos – Atromitos : cote mini seulement"
   },
   {
    "sport": "Résultats",
-   "until": "05/12/2026",
-   "note": "résultats d'hier via ESPN ; les CSV football-data n'ont pas encore les matchs du 5 décembre (historique du modèle à jour fin novembre / 3 décembre)"
+   "until": "06/12/2026",
+   "note": "résultats d'hier via ESPN (6/6) ; les CSV football-data n'ont toujours pas les matchs des 5 et 6 décembre (historique du modèle à jour 29/11 – 03/12)"
   },
   {
    "sport": "Presse",
-   "until": "06/12/2026",
-   "note": "infos d'équipe lues (Sports Mole, The Football Faithful) ; pas d'article récent trouvé pour PAOK – Volos ; foresportia inaccessible"
+   "until": "07/12/2026",
+   "note": "infos d'équipe lues (Comuniate, FootballPredictions) ; pas d'article récent trouvé pour Fiorentina – Cagliari, Kasımpaşa – Göztepe ni Panetolikos – Atromitos"
   },
   {
    "sport": "NBA",
-   "until": "05/12/2026",
+   "until": "06/12/2026",
    "note": "retirée du Top ; résultats via ESPN + basketball-reference"
   },
   {
@@ -34,7 +34,7 @@
   {
    "sport": "F1",
    "until": "29/11/2026",
-   "note": "GP d'Abou Dhabi aujourd'hui 14 h : pronostic après qualifs (grille The Race / formula1.com du 05/12)"
+   "note": "saison terminée (GP d'Abou Dhabi le 06/12)"
   },
   {
    "sport": "Tennis",
