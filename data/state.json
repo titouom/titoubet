@@ -1,29 +1,29 @@
 {
- "updated_at": "2026-12-07T12:45:00+01:00",
+ "updated_at": "2026-12-08T12:45:00+01:00",
  "sources": [
   {
    "sport": "Foot",
-   "until": "07/12/2026",
-   "note": "feeds GitHub (football-data + The Odds API) : OK, passage de 11 h 41 ; 7 matchs du jour cotés, 6 avec Winamax ; aucun pari à valeur (Winamax 7 à 12 % sous Pinnacle)"
+   "until": "08/12/2026",
+   "note": "feeds GitHub : OK, passage de 11 h 27 ; 9 matchs de Ligue des champions cotés, tous avec Winamax ; aucun pari à valeur (Winamax 7 à 11 % sous Pinnacle)"
   },
   {
-   "sport": "Foot – Winamax",
+   "sport": "Foot – modèle",
    "until": "07/12/2026",
-   "note": "cote Winamax écartée (marge 15,5 %) pour Panetolikos – Atromitos : cote mini seulement"
+   "note": "pas d'historique Ligue des champions dans le moteur : probabilité = juste prix Pinnacle sans marge pour ces matchs ; forme calculée sur les championnats nationaux (CSV football-data à jour au 07/12)"
   },
   {
    "sport": "Résultats",
-   "until": "06/12/2026",
-   "note": "résultats d'hier via ESPN (6/6) ; les CSV football-data n'ont toujours pas les matchs des 5 et 6 décembre (historique du modèle à jour 29/11 – 03/12)"
+   "until": "07/12/2026",
+   "note": "résultats d'hier via ESPN et football-data, concordants (5/5)"
   },
   {
    "sport": "Presse",
-   "until": "07/12/2026",
-   "note": "infos d'équipe lues (Comuniate, FootballPredictions) ; pas d'article récent trouvé pour Fiorentina – Cagliari, Kasımpaşa – Göztepe ni Panetolikos – Atromitos"
+   "until": "08/12/2026",
+   "note": "UEFA.com (07/12), Sports Mole (06/12), FC Bayern (05/12), TOP Mercato (06/12) lus ; Ouest-France refusé (robots)"
   },
   {
    "sport": "NBA",
-   "until": "06/12/2026",
+   "until": "07/12/2026",
    "note": "retirée du Top ; résultats via ESPN + basketball-reference"
   },
   {
