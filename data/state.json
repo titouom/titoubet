@@ -1,29 +1,29 @@
 {
- "updated_at": "2026-12-08T12:45:00+01:00",
+ "updated_at": "2026-12-09T12:55:00+01:00",
  "sources": [
   {
    "sport": "Foot",
-   "until": "08/12/2026",
-   "note": "feeds GitHub : OK, passage de 11 h 27 ; 9 matchs de Ligue des champions cotés, tous avec Winamax ; aucun pari à valeur (Winamax 7 à 11 % sous Pinnacle)"
+   "until": "09/12/2026",
+   "note": "feeds GitHub : passage planifié sauté (lancé après 12 h), relancé par la session, OK à 12 h 18 ; 9 matchs de Ligue des champions cotés, tous avec Winamax ; aucun pari à valeur (Winamax 6 à 11 % sous Pinnacle)"
   },
   {
    "sport": "Foot – modèle",
    "until": "07/12/2026",
-   "note": "pas d'historique Ligue des champions dans le moteur : probabilité = juste prix Pinnacle sans marge pour ces matchs ; forme calculée sur les championnats nationaux (CSV football-data à jour au 07/12)"
+   "note": "pas d'historique Ligue des champions dans le moteur : probabilité = juste prix Pinnacle sans marge ; forme calculée sur les championnats nationaux (CSV football-data à jour au 07/12)"
   },
   {
    "sport": "Résultats",
-   "until": "07/12/2026",
-   "note": "résultats d'hier via ESPN et football-data, concordants (5/5)"
+   "until": "08/12/2026",
+   "note": "résultats d'hier via ESPN (6/6) ; pas de CSV football-data pour la C1, Bayern 3-5 Slavia confirmé par Tuttosport et Sky"
   },
   {
    "sport": "Presse",
-   "until": "08/12/2026",
-   "note": "UEFA.com (07/12), Sports Mole (06/12), FC Bayern (05/12), TOP Mercato (06/12) lus ; Ouest-France refusé (robots)"
+   "until": "09/12/2026",
+   "note": "UEFA.com (04-06/12), Sports Mole (06/12), The Stats Zone (07-08/12), Khel Now (07/12), TopMercato (07/12) lus"
   },
   {
    "sport": "NBA",
-   "until": "07/12/2026",
+   "until": "08/12/2026",
    "note": "retirée du Top ; résultats via ESPN + basketball-reference"
   },
   {

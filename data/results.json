@@ -185,5 +185,24 @@
    "2026-12-07-foot-panetoliko-N": "2-1",
    "2026-12-07-foot-venezia-1": "2-1"
   }
+ },
+ "2026-12-08": {
+  "date": "2026-12-08",
+  "outcomes": {
+   "2026-12-08-foot-bayernmuni-1": "perdu",
+   "2026-12-08-foot-villarreal-1": "gagné",
+   "2026-12-08-foot-manchester-2": "perdu",
+   "2026-12-08-foot-asroma-1": "perdu",
+   "2026-12-08-foot-astonvilla-2": "perdu",
+   "2026-12-08-foot-barcelona-1": "gagné"
+  },
+  "scores": {
+   "2026-12-08-foot-bayernmuni-1": "3-5",
+   "2026-12-08-foot-villarreal-1": "4-2",
+   "2026-12-08-foot-manchester-2": "1-1",
+   "2026-12-08-foot-asroma-1": "0-0",
+   "2026-12-08-foot-astonvilla-2": "1-1",
+   "2026-12-08-foot-barcelona-1": "2-1"
+  }
  }
 }
