@@ -1,45 +1,45 @@
 {
- "updated_at": "2026-12-09T12:55:00+01:00",
+ "updated_at": "2026-12-10T12:50:00+01:00",
  "sources": [
   {
+   "note": "feeds GitHub relancés par la session, OK à 12 h 18 ; Ligue Europa et Saudi Pro League avec Winamax ; Ligue Conférence sans cote Winamax, écartée ; aucun pari à valeur (Winamax 5 à 9 % sous Pinnacle)",
    "sport": "Foot",
-   "until": "09/12/2026",
-   "note": "feeds GitHub : passage planifié sauté (lancé après 12 h), relancé par la session, OK à 12 h 18 ; 9 matchs de Ligue des champions cotés, tous avec Winamax ; aucun pari à valeur (Winamax 6 à 11 % sous Pinnacle)"
+   "until": "10/12/2026"
   },
   {
+   "note": "pas d'historique Ligue Europa dans le moteur : probabilité = juste prix Pinnacle sans marge ; forme calculée sur les championnats nationaux",
    "sport": "Foot – modèle",
-   "until": "07/12/2026",
-   "note": "pas d'historique Ligue des champions dans le moteur : probabilité = juste prix Pinnacle sans marge ; forme calculée sur les championnats nationaux (CSV football-data à jour au 07/12)"
+   "until": "07/12/2026"
   },
   {
+   "note": "résultats d'hier via ESPN (4/4)",
    "sport": "Résultats",
-   "until": "08/12/2026",
-   "note": "résultats d'hier via ESPN (6/6) ; pas de CSV football-data pour la C1, Bayern 3-5 Slavia confirmé par Tuttosport et Sky"
+   "until": "09/12/2026"
   },
   {
+   "note": "Squawka (10/12) et Foresportia (10/12) lus",
    "sport": "Presse",
-   "until": "09/12/2026",
-   "note": "UEFA.com (04-06/12), Sports Mole (06/12), The Stats Zone (07-08/12), Khel Now (07/12), TopMercato (07/12) lus"
+   "until": "10/12/2026"
   },
   {
+   "note": "retirée du Top",
    "sport": "NBA",
-   "until": "08/12/2026",
-   "note": "retirée du Top ; résultats via ESPN + basketball-reference"
+   "until": "09/12/2026"
   },
   {
+   "note": "pas de match coté aujourd'hui",
    "sport": "Rugby",
-   "until": "08/11/2026",
-   "note": "pas de match coté aujourd'hui"
+   "until": "08/11/2026"
   },
   {
+   "note": "saison terminée",
    "sport": "F1",
-   "until": "29/11/2026",
-   "note": "saison terminée (GP d'Abou Dhabi le 06/12)"
+   "until": "29/11/2026"
   },
   {
+   "note": "intersaison, reprise fin décembre",
    "sport": "Tennis",
-   "until": "02/06/2026",
-   "note": "intersaison, reprise fin décembre"
+   "until": "02/06/2026"
   }
  ]
 }

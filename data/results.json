@@ -204,5 +204,20 @@
    "2026-12-08-foot-astonvilla-2": "1-1",
    "2026-12-08-foot-barcelona-1": "2-1"
   }
+ },
+ "2026-12-09": {
+  "date": "2026-12-09",
+  "outcomes": {
+   "2026-12-09-foot-realbetis-2": "perdu",
+   "2026-12-09-foot-psveindhov-2": "perdu",
+   "2026-12-09-foot-škslovanbr-2": "gagné",
+   "2026-12-09-foot-liverpool-1": "perdu"
+  },
+  "scores": {
+   "2026-12-09-foot-realbetis-2": "0-0",
+   "2026-12-09-foot-psveindhov-2": "1-1",
+   "2026-12-09-foot-škslovanbr-2": "0-3",
+   "2026-12-09-foot-liverpool-1": "1-2"
+  }
  }
 }
