@@ -219,5 +219,24 @@
    "2026-12-09-foot-škslovanbr-2": "0-3",
    "2026-12-09-foot-liverpool-1": "1-2"
   }
+ },
+ "2026-12-10": {
+  "date": "2026-12-10",
+  "outcomes": {
+   "2026-12-10-foot-marseille-1": "perdu",
+   "2026-12-10-foot-benfica-1": "gagné",
+   "2026-12-10-foot-bayerlever-1": "gagné",
+   "2026-12-10-foot-nkcelje-2": "perdu",
+   "2026-12-10-foot-bournemout-1": "perdu",
+   "2026-12-10-foot-hapoelbeer-2": "gagné"
+  },
+  "scores": {
+   "2026-12-10-foot-marseille-1": "1-1",
+   "2026-12-10-foot-benfica-1": "6-1",
+   "2026-12-10-foot-bayerlever-1": "4-0",
+   "2026-12-10-foot-nkcelje-2": "1-1",
+   "2026-12-10-foot-bournemout-1": "2-3",
+   "2026-12-10-foot-hapoelbeer-2": "1-5"
+  }
  }
 }
