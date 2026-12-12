@@ -238,5 +238,22 @@
    "2026-12-10-foot-bournemout-1": "2-3",
    "2026-12-10-foot-hapoelbeer-2": "1-5"
   }
+ },
+ "2026-12-11": {
+  "date": "2026-12-11",
+  "outcomes": {
+   "2026-12-11-foot-académicod-N": "gagné",
+   "2026-12-11-foot-auxerre-2": "perdu",
+   "2026-12-11-foot-alkholood-2": "perdu",
+   "2026-12-11-foot-alittihad-2": "perdu",
+   "2026-12-11-foot-elchecf-2": "perdu"
+  },
+  "scores": {
+   "2026-12-11-foot-académicod-N": "1-1",
+   "2026-12-11-foot-auxerre-2": "1-1",
+   "2026-12-11-foot-alkholood-2": "2-2",
+   "2026-12-11-foot-alittihad-2": "1-1",
+   "2026-12-11-foot-elchecf-2": "0-0"
+  }
  }
 }

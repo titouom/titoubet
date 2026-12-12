@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-11T12:45:00+01:00",
+ "updated_at": "2026-12-12T12:22:21+01:00",
  "sources": [
   {
    "sport": "Foot",
-   "until": "11/12/2026",
-   "note": "feeds GitHub OK (généré à 11 h 59) : 8 matchs du jour cotés par Winamax (Ligue 1, LaLiga, Serie A, Bundesliga, Liga Portugal, Süper Lig, Saudi Pro League) ; aucun pari à valeur (Winamax 6 à 13 % sous Pinnacle) ; Al-Qadsiah–Al-Fateh (12 h 40) exclu, commencé avant publication"
+   "until": "12/12/2026",
+   "note": "feeds GitHub OK (générés à 11 h 39) : 31 matchs du jour cotés, 28 avec Winamax ; aucun pari à valeur (Winamax 6 à 8 % sous Pinnacle) ; Erzurumspor–Kasimpasa (11 h 30) exclu car commencé ; cotes Winamax écartées pour Estoril–Santa Clara, Iraklis–Aris et Levadeiakos–Asteras (marge > 15 %)"
   },
   {
    "sport": "Foot – modèle",
@@ -13,23 +13,23 @@
   },
   {
    "sport": "Résultats",
-   "until": "10/12/2026",
-   "note": "résultats d'hier via ESPN (6/6) ; pas de CSV football-data pour la Ligue Europa"
+   "until": "11/12/2026",
+   "note": "résultats d'hier via ESPN (5/5) ; CSV football-data pas encore à jour pour le 11/12, pas de double contrôle"
   },
   {
    "sport": "Presse",
-   "until": "11/12/2026",
-   "note": "Sports Mole, ToffeeWeb, Khel Now, buli-tipphilfe, Fantamaster, Milli Gazete, Foresportia lus (08-10/12) ; pas de presse récente pour Al-Kholood–Al-Hilal"
+   "until": "12/12/2026",
+   "note": "ToffeeWeb, Man City, Squawka, Khel Now, Sports Mole, WorldSoccerTalk lus (09-11/12) ; pas de presse récente pour Eyüpspor–Galatasaray ni Cagliari–Venise"
   },
   {
    "sport": "NBA",
-   "until": "10/12/2026",
+   "until": "11/12/2026",
    "note": "retirée du Top ; résultats via ESPN + basketball-reference"
   },
   {
    "sport": "Rugby",
-   "until": "08/11/2026",
-   "note": "pas de match coté aujourd'hui"
+   "until": "11/12/2026",
+   "note": "pas de match coté aujourd'hui (pas de cote rugby dans les feeds)"
   },
   {
    "sport": "F1",
