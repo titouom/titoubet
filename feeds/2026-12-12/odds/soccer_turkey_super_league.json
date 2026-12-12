@@ -1,0 +1,632 @@
+[
+{
+"id": "3d638be17e2915d1d80ad916bd21aaf3",
+"sport_key": "soccer_turkey_super_league",
+"sport_title": "Turkey Super League",
+"commence_time": "2026-12-12T10:30:00Z",
+"home_team": "Erzurum BB",
+"away_team": "Kasimpasa SK",
+"bookmakers": [
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-12T10:38:50Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:50Z",
+"outcomes": [
+{
+"name": "Erzurum BB",
+"price": 4.85
+},
+{
+"name": "Kasimpasa SK",
+"price": 1.62
+},
+{
+"name": "Draw",
+"price": 3.65
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-12T10:32:10Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:32:10Z",
+"outcomes": [
+{
+"name": "Erzurum BB",
+"price": 2.15
+},
+{
+"name": "Kasimpasa SK",
+"price": 2.7
+},
+{
+"name": "Draw",
+"price": 3.1
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-12T10:29:50Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:29:50Z",
+"outcomes": [
+{
+"name": "Erzurum BB",
+"price": 2.46
+},
+{
+"name": "Kasimpasa SK",
+"price": 2.89
+},
+{
+"name": "Draw",
+"price": 3.32
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-12T10:37:50Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:37:50Z",
+"outcomes": [
+{
+"name": "Erzurum BB",
+"price": 2.3
+},
+{
+"name": "Kasimpasa SK",
+"price": 2.7
+},
+{
+"name": "Draw",
+"price": 3.0
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-12T10:39:04Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:04Z",
+"outcomes": [
+{
+"name": "Erzurum BB",
+"price": 5.2
+},
+{
+"name": "Kasimpasa SK",
+"price": 1.56
+},
+{
+"name": "Draw",
+"price": 4.1
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-12T10:38:48Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:48Z",
+"outcomes": [
+{
+"name": "Erzurum BB",
+"price": 4.4
+},
+{
+"name": "Kasimpasa SK",
+"price": 1.58
+},
+{
+"name": "Draw",
+"price": 3.6
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-12T10:37:08Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:37:08Z",
+"outcomes": [
+{
+"name": "Erzurum BB",
+"price": 2.3
+},
+{
+"name": "Kasimpasa SK",
+"price": 2.8
+},
+{
+"name": "Draw",
+"price": 3.1
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-12T10:39:21Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:21Z",
+"outcomes": [
+{
+"name": "Erzurum BB",
+"price": 2.46
+},
+{
+"name": "Kasimpasa SK",
+"price": 2.98
+},
+{
+"name": "Draw",
+"price": 3.15
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "1ecd00743f9c036a5618d96b3a362bb8",
+"sport_key": "soccer_turkey_super_league",
+"sport_title": "Turkey Super League",
+"commence_time": "2026-12-12T13:00:00Z",
+"home_team": "Alanyaspor",
+"away_team": "Samsunspor",
+"bookmakers": [
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-12T10:38:50Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:50Z",
+"outcomes": [
+{
+"name": "Alanyaspor",
+"price": 2.5
+},
+{
+"name": "Samsunspor",
+"price": 2.62
+},
+{
+"name": "Draw",
+"price": 3.4
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-12T10:39:04Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:04Z",
+"outcomes": [
+{
+"name": "Alanyaspor",
+"price": 2.3
+},
+{
+"name": "Samsunspor",
+"price": 2.5
+},
+{
+"name": "Draw",
+"price": 3.2
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-12T10:38:47Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:47Z",
+"outcomes": [
+{
+"name": "Alanyaspor",
+"price": 2.6
+},
+{
+"name": "Samsunspor",
+"price": 2.71
+},
+{
+"name": "Draw",
+"price": 3.6
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-12T10:37:50Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:37:50Z",
+"outcomes": [
+{
+"name": "Alanyaspor",
+"price": 2.4
+},
+{
+"name": "Samsunspor",
+"price": 2.6
+},
+{
+"name": "Draw",
+"price": 3.33
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-12T10:39:04Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:04Z",
+"outcomes": [
+{
+"name": "Alanyaspor",
+"price": 2.49
+},
+{
+"name": "Samsunspor",
+"price": 2.6
+},
+{
+"name": "Draw",
+"price": 3.46
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-12T10:38:48Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:48Z",
+"outcomes": [
+{
+"name": "Alanyaspor",
+"price": 2.35
+},
+{
+"name": "Samsunspor",
+"price": 2.5
+},
+{
+"name": "Draw",
+"price": 3.35
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-12T10:39:21Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:21Z",
+"outcomes": [
+{
+"name": "Alanyaspor",
+"price": 2.61
+},
+{
+"name": "Samsunspor",
+"price": 2.7
+},
+{
+"name": "Draw",
+"price": 3.61
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-12T10:39:21Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:21Z",
+"outcomes": [
+{
+"name": "Alanyaspor",
+"price": 2.5
+},
+{
+"name": "Samsunspor",
+"price": 2.5
+},
+{
+"name": "Draw",
+"price": 3.3
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "022b0aa470032a22dd22a0c55d67e88a",
+"sport_key": "soccer_turkey_super_league",
+"sport_title": "Turkey Super League",
+"commence_time": "2026-12-12T16:00:00Z",
+"home_team": "Eyüpspor",
+"away_team": "Galatasaray",
+"bookmakers": [
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-12T10:39:04Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:04Z",
+"outcomes": [
+{
+"name": "Eyüpspor",
+"price": 19.0
+},
+{
+"name": "Galatasaray",
+"price": 1.1
+},
+{
+"name": "Draw",
+"price": 8.8
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-12T10:38:48Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:48Z",
+"outcomes": [
+{
+"name": "Eyüpspor",
+"price": 12.5
+},
+{
+"name": "Galatasaray",
+"price": 1.07
+},
+{
+"name": "Draw",
+"price": 8.0
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-12T10:38:47Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:47Z",
+"outcomes": [
+{
+"name": "Eyüpspor",
+"price": 24.0
+},
+{
+"name": "Galatasaray",
+"price": 1.11
+},
+{
+"name": "Draw",
+"price": 11.2
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-12T10:39:04Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:04Z",
+"outcomes": [
+{
+"name": "Eyüpspor",
+"price": 13.0
+},
+{
+"name": "Galatasaray",
+"price": 1.09
+},
+{
+"name": "Draw",
+"price": 6.9
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-12T10:38:50Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:50Z",
+"outcomes": [
+{
+"name": "Eyüpspor",
+"price": 20.0
+},
+{
+"name": "Galatasaray",
+"price": 1.1
+},
+{
+"name": "Draw",
+"price": 8.8
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-12T10:37:50Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:37:50Z",
+"outcomes": [
+{
+"name": "Eyüpspor",
+"price": 14.75
+},
+{
+"name": "Galatasaray",
+"price": 1.11
+},
+{
+"name": "Draw",
+"price": 7.75
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-12T10:39:21Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:21Z",
+"outcomes": [
+{
+"name": "Eyüpspor",
+"price": 20.66
+},
+{
+"name": "Galatasaray",
+"price": 1.12
+},
+{
+"name": "Draw",
+"price": 10.87
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-12T10:39:21Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:21Z",
+"outcomes": [
+{
+"name": "Eyüpspor",
+"price": 17.0
+},
+{
+"name": "Galatasaray",
+"price": 1.11
+},
+{
+"name": "Draw",
+"price": 9.0
+}
+]
+}
+]
+}
+]
+}
+]

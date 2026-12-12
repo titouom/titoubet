@@ -1,0 +1,137 @@
+[
+{
+"id": "87f25622dfe85003e75251c017542c00",
+"sport_key": "soccer_portugal_primeira_liga",
+"sport_title": "Primeira Liga - Portugal",
+"commence_time": "2026-12-07T20:15:00Z",
+"home_team": "Alverca",
+"away_team": "Moreirense FC",
+"bookmakers": [
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-07T10:41:33Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-07T10:41:33Z",
+"outcomes": [
+{
+"name": "Alverca",
+"price": 1.93
+},
+{
+"name": "Moreirense FC",
+"price": 4.47
+},
+{
+"name": "Draw",
+"price": 3.46
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-07T10:40:43Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-07T10:40:43Z",
+"outcomes": [
+{
+"name": "Alverca",
+"price": 1.76
+},
+{
+"name": "Moreirense FC",
+"price": 4.0
+},
+{
+"name": "Draw",
+"price": 3.3
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-07T10:40:35Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-07T10:40:34Z",
+"outcomes": [
+{
+"name": "Alverca",
+"price": 1.78
+},
+{
+"name": "Moreirense FC",
+"price": 3.8
+},
+{
+"name": "Draw",
+"price": 3.25
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-07T10:41:12Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-07T10:41:12Z",
+"outcomes": [
+{
+"name": "Alverca",
+"price": 1.84
+},
+{
+"name": "Moreirense FC",
+"price": 4.15
+},
+{
+"name": "Draw",
+"price": 3.44
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-07T10:40:12Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-07T10:40:12Z",
+"outcomes": [
+{
+"name": "Alverca",
+"price": 1.82
+},
+{
+"name": "Moreirense FC",
+"price": 4.15
+},
+{
+"name": "Draw",
+"price": 3.35
+}
+]
+}
+]
+}
+]
+}
+]

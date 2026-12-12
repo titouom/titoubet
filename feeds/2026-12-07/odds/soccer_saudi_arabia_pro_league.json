@@ -1,0 +1,162 @@
+[
+{
+"id": "d84bf17ca31482b6b20feaa5aa30a394",
+"sport_key": "soccer_saudi_arabia_pro_league",
+"sport_title": "Saudi Pro League",
+"commence_time": "2026-12-07T13:40:00Z",
+"home_team": "Abha Club",
+"away_team": "Al-Kholood",
+"bookmakers": [
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-07T10:41:24Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-07T10:41:24Z",
+"outcomes": [
+{
+"name": "Abha Club",
+"price": 3.28
+},
+{
+"name": "Al-Kholood",
+"price": 2.11
+},
+{
+"name": "Draw",
+"price": 3.43
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-07T10:40:35Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-07T10:40:35Z",
+"outcomes": [
+{
+"name": "Abha Club",
+"price": 3.1
+},
+{
+"name": "Al-Kholood",
+"price": 2.05
+},
+{
+"name": "Draw",
+"price": 3.1
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-07T10:40:41Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-07T10:40:41Z",
+"outcomes": [
+{
+"name": "Abha Club",
+"price": 2.75
+},
+{
+"name": "Al-Kholood",
+"price": 2.1
+},
+{
+"name": "Draw",
+"price": 3.1
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-07T10:40:46Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-07T10:40:46Z",
+"outcomes": [
+{
+"name": "Abha Club",
+"price": 3.17
+},
+{
+"name": "Al-Kholood",
+"price": 2.02
+},
+{
+"name": "Draw",
+"price": 3.33
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-07T10:40:46Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-07T10:40:45Z",
+"outcomes": [
+{
+"name": "Abha Club",
+"price": 3.1
+},
+{
+"name": "Al-Kholood",
+"price": 2.0
+},
+{
+"name": "Draw",
+"price": 3.3
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-07T10:41:34Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-07T10:41:34Z",
+"outcomes": [
+{
+"name": "Abha Club",
+"price": 3.33
+},
+{
+"name": "Al-Kholood",
+"price": 2.18
+},
+{
+"name": "Draw",
+"price": 3.48
+}
+]
+}
+]
+}
+]
+}
+]

@@ -1,0 +1,3782 @@
+[
+{
+"id": "29b7977e60b22e9a6f53559a55d5c4e9",
+"sport_key": "soccer_uefa_europa_league",
+"sport_title": "UEFA Europa League",
+"commence_time": "2026-12-10T17:45:00Z",
+"home_team": "AZ Alkmaar",
+"away_team": "SK Sturm Graz",
+"bookmakers": [
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-10T11:18:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:25Z",
+"outcomes": [
+{
+"name": "AZ Alkmaar",
+"price": 1.4
+},
+{
+"name": "SK Sturm Graz",
+"price": 6.0
+},
+{
+"name": "Draw",
+"price": 4.6
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-10T11:18:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:25Z",
+"outcomes": [
+{
+"name": "AZ Alkmaar",
+"price": 1.43
+},
+{
+"name": "SK Sturm Graz",
+"price": 6.9
+},
+{
+"name": "Draw",
+"price": 4.8
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-10T11:16:57Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:16:57Z",
+"outcomes": [
+{
+"name": "AZ Alkmaar",
+"price": 1.42
+},
+{
+"name": "SK Sturm Graz",
+"price": 6.85
+},
+{
+"name": "Draw",
+"price": 5.1
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-10T11:17:51Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:51Z",
+"outcomes": [
+{
+"name": "AZ Alkmaar",
+"price": 1.46
+},
+{
+"name": "SK Sturm Graz",
+"price": 7.02
+},
+{
+"name": "Draw",
+"price": 5.22
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-10T11:17:52Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:52Z",
+"outcomes": [
+{
+"name": "AZ Alkmaar",
+"price": 1.38
+},
+{
+"name": "SK Sturm Graz",
+"price": 5.8
+},
+{
+"name": "Draw",
+"price": 4.8
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-10T11:17:51Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:51Z",
+"outcomes": [
+{
+"name": "AZ Alkmaar",
+"price": 1.37
+},
+{
+"name": "SK Sturm Graz",
+"price": 6.0
+},
+{
+"name": "Draw",
+"price": 4.8
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-10T11:13:33Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:13:33Z",
+"outcomes": [
+{
+"name": "AZ Alkmaar",
+"price": 1.41
+},
+{
+"name": "SK Sturm Graz",
+"price": 6.25
+},
+{
+"name": "Draw",
+"price": 4.95
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-10T11:18:12Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:12Z",
+"outcomes": [
+{
+"name": "AZ Alkmaar",
+"price": 1.44
+},
+{
+"name": "SK Sturm Graz",
+"price": 6.67
+},
+{
+"name": "Draw",
+"price": 5.28
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "62756acb4634f1b47e135cca1ca7f96e",
+"sport_key": "soccer_uefa_europa_league",
+"sport_title": "UEFA Europa League",
+"commence_time": "2026-12-10T17:45:00Z",
+"home_team": "Anderlecht",
+"away_team": "TSG Hoffenheim",
+"bookmakers": [
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-10T11:18:12Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:12Z",
+"outcomes": [
+{
+"name": "Anderlecht",
+"price": 2.61
+},
+{
+"name": "TSG Hoffenheim",
+"price": 2.64
+},
+{
+"name": "Draw",
+"price": 3.73
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-10T11:18:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:25Z",
+"outcomes": [
+{
+"name": "Anderlecht",
+"price": 2.4
+},
+{
+"name": "TSG Hoffenheim",
+"price": 2.5
+},
+{
+"name": "Draw",
+"price": 3.4
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-10T11:18:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:25Z",
+"outcomes": [
+{
+"name": "Anderlecht",
+"price": 2.52
+},
+{
+"name": "TSG Hoffenheim",
+"price": 2.62
+},
+{
+"name": "Draw",
+"price": 3.65
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-10T11:16:57Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:16:57Z",
+"outcomes": [
+{
+"name": "Anderlecht",
+"price": 2.54
+},
+{
+"name": "TSG Hoffenheim",
+"price": 2.69
+},
+{
+"name": "Draw",
+"price": 3.75
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-10T11:17:51Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:51Z",
+"outcomes": [
+{
+"name": "Anderlecht",
+"price": 2.57
+},
+{
+"name": "TSG Hoffenheim",
+"price": 2.72
+},
+{
+"name": "Draw",
+"price": 3.79
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-10T11:17:52Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:52Z",
+"outcomes": [
+{
+"name": "Anderlecht",
+"price": 2.35
+},
+{
+"name": "TSG Hoffenheim",
+"price": 2.45
+},
+{
+"name": "Draw",
+"price": 3.65
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-10T11:17:51Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:51Z",
+"outcomes": [
+{
+"name": "Anderlecht",
+"price": 2.35
+},
+{
+"name": "TSG Hoffenheim",
+"price": 2.5
+},
+{
+"name": "Draw",
+"price": 3.6
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-10T11:13:33Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:13:32Z",
+"outcomes": [
+{
+"name": "Anderlecht",
+"price": 2.42
+},
+{
+"name": "TSG Hoffenheim",
+"price": 2.58
+},
+{
+"name": "Draw",
+"price": 3.73
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "2e5ea90c709ce99730ba75eede871274",
+"sport_key": "soccer_uefa_europa_league",
+"sport_title": "UEFA Europa League",
+"commence_time": "2026-12-10T17:45:00Z",
+"home_team": "Marseille",
+"away_team": "Celta Vigo",
+"bookmakers": [
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-10T11:18:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:25Z",
+"outcomes": [
+{
+"name": "Celta Vigo",
+"price": 2.9
+},
+{
+"name": "Marseille",
+"price": 2.25
+},
+{
+"name": "Draw",
+"price": 3.3
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-10T11:18:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:25Z",
+"outcomes": [
+{
+"name": "Celta Vigo",
+"price": 3.25
+},
+{
+"name": "Marseille",
+"price": 2.18
+},
+{
+"name": "Draw",
+"price": 3.5
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-10T11:16:57Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:16:57Z",
+"outcomes": [
+{
+"name": "Celta Vigo",
+"price": 3.1
+},
+{
+"name": "Marseille",
+"price": 2.34
+},
+{
+"name": "Draw",
+"price": 3.54
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-10T11:17:51Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:51Z",
+"outcomes": [
+{
+"name": "Celta Vigo",
+"price": 3.13
+},
+{
+"name": "Marseille",
+"price": 2.37
+},
+{
+"name": "Draw",
+"price": 3.58
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-10T11:17:52Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:52Z",
+"outcomes": [
+{
+"name": "Celta Vigo",
+"price": 3.0
+},
+{
+"name": "Marseille",
+"price": 2.2
+},
+{
+"name": "Draw",
+"price": 3.5
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-10T11:17:51Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:51Z",
+"outcomes": [
+{
+"name": "Celta Vigo",
+"price": 3.0
+},
+{
+"name": "Marseille",
+"price": 2.2
+},
+{
+"name": "Draw",
+"price": 3.6
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-10T11:13:33Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:13:32Z",
+"outcomes": [
+{
+"name": "Celta Vigo",
+"price": 3.05
+},
+{
+"name": "Marseille",
+"price": 2.22
+},
+{
+"name": "Draw",
+"price": 3.45
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-10T11:18:12Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:12Z",
+"outcomes": [
+{
+"name": "Celta Vigo",
+"price": 3.24
+},
+{
+"name": "Marseille",
+"price": 2.25
+},
+{
+"name": "Draw",
+"price": 3.6
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "b6223a8630a2bb549b8b0b92db3a673d",
+"sport_key": "soccer_uefa_europa_league",
+"sport_title": "UEFA Europa League",
+"commence_time": "2026-12-10T17:45:00Z",
+"home_team": "Omonoia FC",
+"away_team": "Celtic",
+"bookmakers": [
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-10T11:18:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:25Z",
+"outcomes": [
+{
+"name": "Celtic",
+"price": 2.15
+},
+{
+"name": "Omonoia FC",
+"price": 3.0
+},
+{
+"name": "Draw",
+"price": 3.5
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-10T11:18:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:25Z",
+"outcomes": [
+{
+"name": "Celtic",
+"price": 2.2
+},
+{
+"name": "Omonoia FC",
+"price": 3.1
+},
+{
+"name": "Draw",
+"price": 3.65
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-10T11:16:57Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:16:57Z",
+"outcomes": [
+{
+"name": "Celtic",
+"price": 2.2
+},
+{
+"name": "Omonoia FC",
+"price": 3.14
+},
+{
+"name": "Draw",
+"price": 3.66
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-10T11:17:51Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:51Z",
+"outcomes": [
+{
+"name": "Celtic",
+"price": 2.26
+},
+{
+"name": "Omonoia FC",
+"price": 3.21
+},
+{
+"name": "Draw",
+"price": 3.75
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-10T11:17:52Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:52Z",
+"outcomes": [
+{
+"name": "Celtic",
+"price": 2.05
+},
+{
+"name": "Omonoia FC",
+"price": 2.9
+},
+{
+"name": "Draw",
+"price": 3.6
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-10T11:17:51Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:51Z",
+"outcomes": [
+{
+"name": "Celtic",
+"price": 2.05
+},
+{
+"name": "Omonoia FC",
+"price": 3.0
+},
+{
+"name": "Draw",
+"price": 3.5
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-10T11:13:33Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:13:32Z",
+"outcomes": [
+{
+"name": "Celtic",
+"price": 2.1
+},
+{
+"name": "Omonoia FC",
+"price": 3.1
+},
+{
+"name": "Draw",
+"price": 3.68
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-10T11:18:12Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:12Z",
+"outcomes": [
+{
+"name": "Celtic",
+"price": 2.2
+},
+{
+"name": "Omonoia FC",
+"price": 3.22
+},
+{
+"name": "Draw",
+"price": 3.76
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "7a3ee787c3b9e721e3198a75f1c73f6c",
+"sport_key": "soccer_uefa_europa_league",
+"sport_title": "UEFA Europa League",
+"commence_time": "2026-12-10T17:45:00Z",
+"home_team": "Jagiellonia Białystok",
+"away_team": "Crystal Palace",
+"bookmakers": [
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-10T11:18:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:25Z",
+"outcomes": [
+{
+"name": "Crystal Palace",
+"price": 1.7
+},
+{
+"name": "Jagiellonia Białystok",
+"price": 4.2
+},
+{
+"name": "Draw",
+"price": 3.8
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-10T11:18:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:25Z",
+"outcomes": [
+{
+"name": "Crystal Palace",
+"price": 1.72
+},
+{
+"name": "Jagiellonia Białystok",
+"price": 4.45
+},
+{
+"name": "Draw",
+"price": 4.1
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-10T11:16:57Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:16:57Z",
+"outcomes": [
+{
+"name": "Crystal Palace",
+"price": 1.72
+},
+{
+"name": "Jagiellonia Białystok",
+"price": 4.55
+},
+{
+"name": "Draw",
+"price": 4.1
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-10T11:17:51Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:51Z",
+"outcomes": [
+{
+"name": "Crystal Palace",
+"price": 1.76
+},
+{
+"name": "Jagiellonia Białystok",
+"price": 4.66
+},
+{
+"name": "Draw",
+"price": 4.2
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-10T11:17:52Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:52Z",
+"outcomes": [
+{
+"name": "Crystal Palace",
+"price": 1.66
+},
+{
+"name": "Jagiellonia Białystok",
+"price": 4.1
+},
+{
+"name": "Draw",
+"price": 3.9
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-10T11:17:51Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:51Z",
+"outcomes": [
+{
+"name": "Crystal Palace",
+"price": 1.64
+},
+{
+"name": "Jagiellonia Białystok",
+"price": 4.2
+},
+{
+"name": "Draw",
+"price": 3.8
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-10T11:13:33Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:13:33Z",
+"outcomes": [
+{
+"name": "Crystal Palace",
+"price": 1.69
+},
+{
+"name": "Jagiellonia Białystok",
+"price": 4.45
+},
+{
+"name": "Draw",
+"price": 3.98
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-10T11:18:12Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:12Z",
+"outcomes": [
+{
+"name": "Crystal Palace",
+"price": 1.74
+},
+{
+"name": "Jagiellonia Białystok",
+"price": 4.6
+},
+{
+"name": "Draw",
+"price": 4.15
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "8db8757f07e81f9737b3023f4f23a6c7",
+"sport_key": "soccer_uefa_europa_league",
+"sport_title": "UEFA Europa League",
+"commence_time": "2026-12-10T17:45:00Z",
+"home_team": "Rennes",
+"away_team": "Dinamo Zagreb",
+"bookmakers": [
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-10T11:18:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:25Z",
+"outcomes": [
+{
+"name": "Dinamo Zagreb",
+"price": 4.0
+},
+{
+"name": "Rennes",
+"price": 1.73
+},
+{
+"name": "Draw",
+"price": 3.8
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-10T11:18:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:25Z",
+"outcomes": [
+{
+"name": "Dinamo Zagreb",
+"price": 4.2
+},
+{
+"name": "Rennes",
+"price": 1.8
+},
+{
+"name": "Draw",
+"price": 3.9
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-10T11:16:57Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:16:57Z",
+"outcomes": [
+{
+"name": "Dinamo Zagreb",
+"price": 4.3
+},
+{
+"name": "Rennes",
+"price": 1.75
+},
+{
+"name": "Draw",
+"price": 4.15
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-10T11:17:51Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:51Z",
+"outcomes": [
+{
+"name": "Dinamo Zagreb",
+"price": 4.4
+},
+{
+"name": "Rennes",
+"price": 1.79
+},
+{
+"name": "Draw",
+"price": 4.25
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-10T11:17:52Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:52Z",
+"outcomes": [
+{
+"name": "Dinamo Zagreb",
+"price": 4.0
+},
+{
+"name": "Rennes",
+"price": 1.7
+},
+{
+"name": "Draw",
+"price": 4.1
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-10T11:17:51Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:51Z",
+"outcomes": [
+{
+"name": "Dinamo Zagreb",
+"price": 3.9
+},
+{
+"name": "Rennes",
+"price": 1.68
+},
+{
+"name": "Draw",
+"price": 3.9
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-10T11:13:33Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:13:32Z",
+"outcomes": [
+{
+"name": "Dinamo Zagreb",
+"price": 4.05
+},
+{
+"name": "Rennes",
+"price": 1.72
+},
+{
+"name": "Draw",
+"price": 4.1
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-10T11:18:12Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:12Z",
+"outcomes": [
+{
+"name": "Dinamo Zagreb",
+"price": 4.24
+},
+{
+"name": "Rennes",
+"price": 1.79
+},
+{
+"name": "Draw",
+"price": 4.18
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "edbdd61fe8779811320eb3fccbaa7c04",
+"sport_key": "soccer_uefa_europa_league",
+"sport_title": "UEFA Europa League",
+"commence_time": "2026-12-10T17:45:00Z",
+"home_team": "FC Ararat-Armenia",
+"away_team": "NEC Nijmegen",
+"bookmakers": [
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-10T11:18:12Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:12Z",
+"outcomes": [
+{
+"name": "FC Ararat-Armenia",
+"price": 6.11
+},
+{
+"name": "NEC Nijmegen",
+"price": 1.49
+},
+{
+"name": "Draw",
+"price": 5.0
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-10T11:18:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:25Z",
+"outcomes": [
+{
+"name": "FC Ararat-Armenia",
+"price": 5.5
+},
+{
+"name": "NEC Nijmegen",
+"price": 1.44
+},
+{
+"name": "Draw",
+"price": 4.75
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-10T11:18:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:25Z",
+"outcomes": [
+{
+"name": "FC Ararat-Armenia",
+"price": 5.95
+},
+{
+"name": "NEC Nijmegen",
+"price": 1.47
+},
+{
+"name": "Draw",
+"price": 4.85
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-10T11:16:57Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:16:57Z",
+"outcomes": [
+{
+"name": "FC Ararat-Armenia",
+"price": 6.15
+},
+{
+"name": "NEC Nijmegen",
+"price": 1.45
+},
+{
+"name": "Draw",
+"price": 5.15
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-10T11:17:51Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:51Z",
+"outcomes": [
+{
+"name": "FC Ararat-Armenia",
+"price": 6.3
+},
+{
+"name": "NEC Nijmegen",
+"price": 1.49
+},
+{
+"name": "Draw",
+"price": 5.28
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-10T11:17:52Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:52Z",
+"outcomes": [
+{
+"name": "FC Ararat-Armenia",
+"price": 5.4
+},
+{
+"name": "NEC Nijmegen",
+"price": 1.39
+},
+{
+"name": "Draw",
+"price": 5.0
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-10T11:17:51Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:51Z",
+"outcomes": [
+{
+"name": "FC Ararat-Armenia",
+"price": 5.6
+},
+{
+"name": "NEC Nijmegen",
+"price": 1.39
+},
+{
+"name": "Draw",
+"price": 4.7
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-10T11:13:33Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:13:32Z",
+"outcomes": [
+{
+"name": "FC Ararat-Armenia",
+"price": 5.9
+},
+{
+"name": "NEC Nijmegen",
+"price": 1.43
+},
+{
+"name": "Draw",
+"price": 5.0
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "0a39ca511dc2a00eddcfdbdef9235655",
+"sport_key": "soccer_uefa_europa_league",
+"sport_title": "UEFA Europa League",
+"commence_time": "2026-12-10T17:45:00Z",
+"home_team": "Hapoel Be'er Sheva",
+"away_team": "Juventus",
+"bookmakers": [
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-10T11:18:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:25Z",
+"outcomes": [
+{
+"name": "Hapoel Be'er Sheva",
+"price": 9.0
+},
+{
+"name": "Juventus",
+"price": 1.25
+},
+{
+"name": "Draw",
+"price": 5.8
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-10T11:18:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:25Z",
+"outcomes": [
+{
+"name": "Hapoel Be'er Sheva",
+"price": 11.5
+},
+{
+"name": "Juventus",
+"price": 1.24
+},
+{
+"name": "Draw",
+"price": 6.2
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-10T11:16:57Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:16:57Z",
+"outcomes": [
+{
+"name": "Hapoel Be'er Sheva",
+"price": 9.7
+},
+{
+"name": "Juventus",
+"price": 1.28
+},
+{
+"name": "Draw",
+"price": 6.2
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-10T11:17:51Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:51Z",
+"outcomes": [
+{
+"name": "Hapoel Be'er Sheva",
+"price": 10.0
+},
+{
+"name": "Juventus",
+"price": 1.31
+},
+{
+"name": "Draw",
+"price": 6.4
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-10T11:17:52Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:52Z",
+"outcomes": [
+{
+"name": "Hapoel Be'er Sheva",
+"price": 9.0
+},
+{
+"name": "Juventus",
+"price": 1.2
+},
+{
+"name": "Draw",
+"price": 6.75
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-10T11:17:51Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:51Z",
+"outcomes": [
+{
+"name": "Hapoel Be'er Sheva",
+"price": 8.7
+},
+{
+"name": "Juventus",
+"price": 1.22
+},
+{
+"name": "Draw",
+"price": 5.7
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-10T11:13:33Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:13:32Z",
+"outcomes": [
+{
+"name": "Hapoel Be'er Sheva",
+"price": 9.75
+},
+{
+"name": "Juventus",
+"price": 1.24
+},
+{
+"name": "Draw",
+"price": 6.25
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-10T11:18:12Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:12Z",
+"outcomes": [
+{
+"name": "Hapoel Be'er Sheva",
+"price": 10.4
+},
+{
+"name": "Juventus",
+"price": 1.27
+},
+{
+"name": "Draw",
+"price": 6.67
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "d53edd76832cb10e01dc73412241d3f4",
+"sport_key": "soccer_uefa_europa_league",
+"sport_title": "UEFA Europa League",
+"commence_time": "2026-12-10T17:45:00Z",
+"home_team": "NK Celje",
+"away_team": "Olympiakos Piraeus",
+"bookmakers": [
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-10T11:18:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:25Z",
+"outcomes": [
+{
+"name": "NK Celje",
+"price": 5.5
+},
+{
+"name": "Olympiakos Piraeus",
+"price": 1.5
+},
+{
+"name": "Draw",
+"price": 4.0
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-10T11:18:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:25Z",
+"outcomes": [
+{
+"name": "NK Celje",
+"price": 6.5
+},
+{
+"name": "Olympiakos Piraeus",
+"price": 1.49
+},
+{
+"name": "Draw",
+"price": 4.4
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-10T11:17:51Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:51Z",
+"outcomes": [
+{
+"name": "NK Celje",
+"price": 6.61
+},
+{
+"name": "Olympiakos Piraeus",
+"price": 1.53
+},
+{
+"name": "Draw",
+"price": 4.66
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-10T11:17:52Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:52Z",
+"outcomes": [
+{
+"name": "NK Celje",
+"price": 5.5
+},
+{
+"name": "Olympiakos Piraeus",
+"price": 1.44
+},
+{
+"name": "Draw",
+"price": 4.4
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-10T11:17:51Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:51Z",
+"outcomes": [
+{
+"name": "NK Celje",
+"price": 5.8
+},
+{
+"name": "Olympiakos Piraeus",
+"price": 1.43
+},
+{
+"name": "Draw",
+"price": 4.2
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-10T11:13:33Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:13:32Z",
+"outcomes": [
+{
+"name": "NK Celje",
+"price": 6.1
+},
+{
+"name": "Olympiakos Piraeus",
+"price": 1.46
+},
+{
+"name": "Draw",
+"price": 4.5
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-10T11:18:12Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:12Z",
+"outcomes": [
+{
+"name": "NK Celje",
+"price": 6.59
+},
+{
+"name": "Olympiakos Piraeus",
+"price": 1.5
+},
+{
+"name": "Draw",
+"price": 4.62
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-10T11:16:57Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:16:57Z",
+"outcomes": [
+{
+"name": "NK Celje",
+"price": 6.45
+},
+{
+"name": "Olympiakos Piraeus",
+"price": 1.49
+},
+{
+"name": "Draw",
+"price": 4.55
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "53e8fe5cddc0274fa5b093aa1c31b239",
+"sport_key": "soccer_uefa_europa_league",
+"sport_title": "UEFA Europa League",
+"commence_time": "2026-12-10T20:00:00Z",
+"home_team": "AC Milan",
+"away_team": "Sunderland",
+"bookmakers": [
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-10T11:13:33Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:13:33Z",
+"outcomes": [
+{
+"name": "AC Milan",
+"price": 1.85
+},
+{
+"name": "Sunderland",
+"price": 4.1
+},
+{
+"name": "Draw",
+"price": 3.5
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-10T11:18:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:25Z",
+"outcomes": [
+{
+"name": "AC Milan",
+"price": 1.85
+},
+{
+"name": "Sunderland",
+"price": 3.9
+},
+{
+"name": "Draw",
+"price": 3.4
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-10T11:17:51Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:51Z",
+"outcomes": [
+{
+"name": "AC Milan",
+"price": 1.93
+},
+{
+"name": "Sunderland",
+"price": 4.34
+},
+{
+"name": "Draw",
+"price": 3.67
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-10T11:16:57Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:16:57Z",
+"outcomes": [
+{
+"name": "AC Milan",
+"price": 1.91
+},
+{
+"name": "Sunderland",
+"price": 4.3
+},
+{
+"name": "Draw",
+"price": 3.64
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-10T11:17:51Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:51Z",
+"outcomes": [
+{
+"name": "AC Milan",
+"price": 1.8
+},
+{
+"name": "Sunderland",
+"price": 3.9
+},
+{
+"name": "Draw",
+"price": 3.3
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-10T11:18:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:25Z",
+"outcomes": [
+{
+"name": "AC Milan",
+"price": 1.9
+},
+{
+"name": "Sunderland",
+"price": 4.15
+},
+{
+"name": "Draw",
+"price": 3.5
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-10T11:17:52Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:52Z",
+"outcomes": [
+{
+"name": "AC Milan",
+"price": 1.78
+},
+{
+"name": "Sunderland",
+"price": 3.85
+},
+{
+"name": "Draw",
+"price": 3.5
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-10T11:18:12Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:12Z",
+"outcomes": [
+{
+"name": "AC Milan",
+"price": 1.95
+},
+{
+"name": "Sunderland",
+"price": 4.17
+},
+{
+"name": "Draw",
+"price": 3.59
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "125a811d4892638eccd0ef01051664c9",
+"sport_key": "soccer_uefa_europa_league",
+"sport_title": "UEFA Europa League",
+"commence_time": "2026-12-10T20:00:00Z",
+"home_team": "Bayer Leverkusen",
+"away_team": "Besiktas JK",
+"bookmakers": [
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-10T11:13:33Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:13:33Z",
+"outcomes": [
+{
+"name": "Bayer Leverkusen",
+"price": 1.38
+},
+{
+"name": "Besiktas JK",
+"price": 6.4
+},
+{
+"name": "Draw",
+"price": 5.4
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-10T11:18:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:25Z",
+"outcomes": [
+{
+"name": "Bayer Leverkusen",
+"price": 1.4
+},
+{
+"name": "Besiktas JK",
+"price": 6.0
+},
+{
+"name": "Draw",
+"price": 4.8
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-10T11:17:51Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:51Z",
+"outcomes": [
+{
+"name": "Bayer Leverkusen",
+"price": 1.45
+},
+{
+"name": "Besiktas JK",
+"price": 6.87
+},
+{
+"name": "Draw",
+"price": 5.45
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-10T11:16:57Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:16:57Z",
+"outcomes": [
+{
+"name": "Bayer Leverkusen",
+"price": 1.43
+},
+{
+"name": "Besiktas JK",
+"price": 6.8
+},
+{
+"name": "Draw",
+"price": 5.4
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-10T11:17:51Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:51Z",
+"outcomes": [
+{
+"name": "Bayer Leverkusen",
+"price": 1.35
+},
+{
+"name": "Besiktas JK",
+"price": 6.0
+},
+{
+"name": "Draw",
+"price": 5.0
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-10T11:18:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:25Z",
+"outcomes": [
+{
+"name": "Bayer Leverkusen",
+"price": 1.39
+},
+{
+"name": "Besiktas JK",
+"price": 6.9
+},
+{
+"name": "Draw",
+"price": 5.3
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-10T11:17:52Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:52Z",
+"outcomes": [
+{
+"name": "Bayer Leverkusen",
+"price": 1.36
+},
+{
+"name": "Besiktas JK",
+"price": 5.7
+},
+{
+"name": "Draw",
+"price": 5.1
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-10T11:18:12Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:12Z",
+"outcomes": [
+{
+"name": "Bayer Leverkusen",
+"price": 1.41
+},
+{
+"name": "Besiktas JK",
+"price": 6.85
+},
+{
+"name": "Draw",
+"price": 5.56
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "1d860010d70f018a5ea87b50f00d44de",
+"sport_key": "soccer_uefa_europa_league",
+"sport_title": "UEFA Europa League",
+"commence_time": "2026-12-10T20:00:00Z",
+"home_team": "Benfica",
+"away_team": "OFI Crete",
+"bookmakers": [
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-10T11:13:33Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:13:33Z",
+"outcomes": [
+{
+"name": "Benfica",
+"price": 1.09
+},
+{
+"name": "OFI Crete",
+"price": 19.75
+},
+{
+"name": "Draw",
+"price": 9.75
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-10T11:18:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:25Z",
+"outcomes": [
+{
+"name": "Benfica",
+"price": 1.1
+},
+{
+"name": "OFI Crete",
+"price": 21.0
+},
+{
+"name": "Draw",
+"price": 10.0
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-10T11:17:51Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:51Z",
+"outcomes": [
+{
+"name": "Benfica",
+"price": 1.11
+},
+{
+"name": "OFI Crete",
+"price": 23.0
+},
+{
+"name": "Draw",
+"price": 12.5
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-10T11:16:57Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:16:57Z",
+"outcomes": [
+{
+"name": "Benfica",
+"price": 1.1
+},
+{
+"name": "OFI Crete",
+"price": 20.5
+},
+{
+"name": "Draw",
+"price": 11.0
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-10T11:17:51Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:51Z",
+"outcomes": [
+{
+"name": "Benfica",
+"price": 1.07
+},
+{
+"name": "OFI Crete",
+"price": 18.0
+},
+{
+"name": "Draw",
+"price": 8.7
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-10T11:18:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:25Z",
+"outcomes": [
+{
+"name": "Benfica",
+"price": 1.08
+},
+{
+"name": "OFI Crete",
+"price": 27.0
+},
+{
+"name": "Draw",
+"price": 11.0
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-10T11:17:52Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:52Z",
+"outcomes": [
+{
+"name": "Benfica",
+"price": 1.07
+},
+{
+"name": "OFI Crete",
+"price": 17.0
+},
+{
+"name": "Draw",
+"price": 11.0
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-10T11:18:12Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:12Z",
+"outcomes": [
+{
+"name": "Benfica",
+"price": 1.11
+},
+{
+"name": "OFI Crete",
+"price": 27.63
+},
+{
+"name": "Draw",
+"price": 10.98
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "d62405187df08a62c8248b1e99618f92",
+"sport_key": "soccer_uefa_europa_league",
+"sport_title": "UEFA Europa League",
+"commence_time": "2026-12-10T20:00:00Z",
+"home_team": "Bournemouth",
+"away_team": "Viktoria Plzeň",
+"bookmakers": [
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-10T11:13:33Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:13:33Z",
+"outcomes": [
+{
+"name": "Bournemouth",
+"price": 1.24
+},
+{
+"name": "Viktoria Plzeň",
+"price": 8.75
+},
+{
+"name": "Draw",
+"price": 6.1
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-10T11:18:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:25Z",
+"outcomes": [
+{
+"name": "Bournemouth",
+"price": 1.25
+},
+{
+"name": "Viktoria Plzeň",
+"price": 9.5
+},
+{
+"name": "Draw",
+"price": 5.5
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-10T11:17:51Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:51Z",
+"outcomes": [
+{
+"name": "Bournemouth",
+"price": 1.29
+},
+{
+"name": "Viktoria Plzeň",
+"price": 10.9
+},
+{
+"name": "Draw",
+"price": 6.6
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-10T11:16:57Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:16:57Z",
+"outcomes": [
+{
+"name": "Bournemouth",
+"price": 1.26
+},
+{
+"name": "Viktoria Plzeň",
+"price": 10.5
+},
+{
+"name": "Draw",
+"price": 6.35
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-10T11:17:51Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:51Z",
+"outcomes": [
+{
+"name": "Bournemouth",
+"price": 1.23
+},
+{
+"name": "Viktoria Plzeň",
+"price": 8.4
+},
+{
+"name": "Draw",
+"price": 5.5
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-10T11:18:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:25Z",
+"outcomes": [
+{
+"name": "Bournemouth",
+"price": 1.25
+},
+{
+"name": "Viktoria Plzeň",
+"price": 11.0
+},
+{
+"name": "Draw",
+"price": 6.2
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-10T11:17:52Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:52Z",
+"outcomes": [
+{
+"name": "Bournemouth",
+"price": 1.23
+},
+{
+"name": "Viktoria Plzeň",
+"price": 8.5
+},
+{
+"name": "Draw",
+"price": 5.6
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-10T11:18:12Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:12Z",
+"outcomes": [
+{
+"name": "Bournemouth",
+"price": 1.29
+},
+{
+"name": "Viktoria Plzeň",
+"price": 10.23
+},
+{
+"name": "Draw",
+"price": 6.12
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "6c9201a6b009c1ef18018ccbaf9c8e58",
+"sport_key": "soccer_uefa_europa_league",
+"sport_title": "UEFA Europa League",
+"commence_time": "2026-12-10T20:00:00Z",
+"home_team": "Lech Poznań",
+"away_team": "Ferencváros TC",
+"bookmakers": [
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-10T11:13:33Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:13:33Z",
+"outcomes": [
+{
+"name": "Ferencváros TC",
+"price": 2.38
+},
+{
+"name": "Lech Poznań",
+"price": 2.78
+},
+{
+"name": "Draw",
+"price": 3.45
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-10T11:18:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:25Z",
+"outcomes": [
+{
+"name": "Ferencváros TC",
+"price": 2.4
+},
+{
+"name": "Lech Poznań",
+"price": 2.62
+},
+{
+"name": "Draw",
+"price": 3.3
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-10T11:17:51Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:51Z",
+"outcomes": [
+{
+"name": "Ferencváros TC",
+"price": 2.54
+},
+{
+"name": "Lech Poznań",
+"price": 2.86
+},
+{
+"name": "Draw",
+"price": 3.6
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-10T11:16:57Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:16:57Z",
+"outcomes": [
+{
+"name": "Ferencváros TC",
+"price": 2.48
+},
+{
+"name": "Lech Poznań",
+"price": 2.79
+},
+{
+"name": "Draw",
+"price": 3.52
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-10T11:17:51Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:51Z",
+"outcomes": [
+{
+"name": "Ferencváros TC",
+"price": 2.3
+},
+{
+"name": "Lech Poznań",
+"price": 2.7
+},
+{
+"name": "Draw",
+"price": 3.3
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-10T11:18:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:25Z",
+"outcomes": [
+{
+"name": "Ferencváros TC",
+"price": 2.48
+},
+{
+"name": "Lech Poznań",
+"price": 2.75
+},
+{
+"name": "Draw",
+"price": 3.5
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-10T11:17:52Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:52Z",
+"outcomes": [
+{
+"name": "Ferencváros TC",
+"price": 2.3
+},
+{
+"name": "Lech Poznań",
+"price": 2.6
+},
+{
+"name": "Draw",
+"price": 3.4
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-10T11:18:12Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:12Z",
+"outcomes": [
+{
+"name": "Ferencváros TC",
+"price": 2.53
+},
+{
+"name": "Lech Poznań",
+"price": 2.81
+},
+{
+"name": "Draw",
+"price": 3.57
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "6e75fd0183488ce2a880e4f6d750f38a",
+"sport_key": "soccer_uefa_europa_league",
+"sport_title": "UEFA Europa League",
+"commence_time": "2026-12-10T20:00:00Z",
+"home_team": "PFC Levski Sofia",
+"away_team": "Lillestrom",
+"bookmakers": [
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-10T11:13:33Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:13:33Z",
+"outcomes": [
+{
+"name": "Lillestrom",
+"price": 4.6
+},
+{
+"name": "PFC Levski Sofia",
+"price": 1.7
+},
+{
+"name": "Draw",
+"price": 3.78
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-10T11:18:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:25Z",
+"outcomes": [
+{
+"name": "Lillestrom",
+"price": 4.6
+},
+{
+"name": "PFC Levski Sofia",
+"price": 1.7
+},
+{
+"name": "Draw",
+"price": 3.6
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-10T11:17:51Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:51Z",
+"outcomes": [
+{
+"name": "Lillestrom",
+"price": 4.96
+},
+{
+"name": "PFC Levski Sofia",
+"price": 1.78
+},
+{
+"name": "Draw",
+"price": 3.87
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-10T11:16:57Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:16:57Z",
+"outcomes": [
+{
+"name": "Lillestrom",
+"price": 4.85
+},
+{
+"name": "PFC Levski Sofia",
+"price": 1.74
+},
+{
+"name": "Draw",
+"price": 3.78
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-10T11:17:51Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:51Z",
+"outcomes": [
+{
+"name": "Lillestrom",
+"price": 4.4
+},
+{
+"name": "PFC Levski Sofia",
+"price": 1.65
+},
+{
+"name": "Draw",
+"price": 3.6
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-10T11:18:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:25Z",
+"outcomes": [
+{
+"name": "Lillestrom",
+"price": 4.95
+},
+{
+"name": "PFC Levski Sofia",
+"price": 1.75
+},
+{
+"name": "Draw",
+"price": 3.65
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-10T11:17:52Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:52Z",
+"outcomes": [
+{
+"name": "Lillestrom",
+"price": 4.2
+},
+{
+"name": "PFC Levski Sofia",
+"price": 1.66
+},
+{
+"name": "Draw",
+"price": 3.75
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-10T11:18:12Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:12Z",
+"outcomes": [
+{
+"name": "Lillestrom",
+"price": 4.81
+},
+{
+"name": "PFC Levski Sofia",
+"price": 1.78
+},
+{
+"name": "Draw",
+"price": 3.82
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "41c7087b2fc732932a7f4fb1fbe9c949",
+"sport_key": "soccer_uefa_europa_league",
+"sport_title": "UEFA Europa League",
+"commence_time": "2026-12-10T20:00:00Z",
+"home_team": "Lyon",
+"away_team": "Union Saint-Gilloise",
+"bookmakers": [
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-10T11:13:33Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:13:33Z",
+"outcomes": [
+{
+"name": "Lyon",
+"price": 2.33
+},
+{
+"name": "Union Saint-Gilloise",
+"price": 2.87
+},
+{
+"name": "Draw",
+"price": 3.42
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-10T11:18:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:25Z",
+"outcomes": [
+{
+"name": "Lyon",
+"price": 2.3
+},
+{
+"name": "Union Saint-Gilloise",
+"price": 2.8
+},
+{
+"name": "Draw",
+"price": 3.25
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-10T11:17:51Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:51Z",
+"outcomes": [
+{
+"name": "Lyon",
+"price": 2.51
+},
+{
+"name": "Union Saint-Gilloise",
+"price": 2.95
+},
+{
+"name": "Draw",
+"price": 3.54
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-10T11:16:57Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:16:57Z",
+"outcomes": [
+{
+"name": "Lyon",
+"price": 2.45
+},
+{
+"name": "Union Saint-Gilloise",
+"price": 2.88
+},
+{
+"name": "Draw",
+"price": 3.45
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-10T11:17:51Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:51Z",
+"outcomes": [
+{
+"name": "Lyon",
+"price": 2.3
+},
+{
+"name": "Union Saint-Gilloise",
+"price": 2.9
+},
+{
+"name": "Draw",
+"price": 3.45
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-10T11:18:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:25Z",
+"outcomes": [
+{
+"name": "Lyon",
+"price": 2.48
+},
+{
+"name": "Union Saint-Gilloise",
+"price": 2.82
+},
+{
+"name": "Draw",
+"price": 3.4
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-10T11:17:52Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:52Z",
+"outcomes": [
+{
+"name": "Lyon",
+"price": 2.35
+},
+{
+"name": "Union Saint-Gilloise",
+"price": 2.75
+},
+{
+"name": "Draw",
+"price": 3.45
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-10T11:18:12Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:12Z",
+"outcomes": [
+{
+"name": "Lyon",
+"price": 2.49
+},
+{
+"name": "Union Saint-Gilloise",
+"price": 2.91
+},
+{
+"name": "Draw",
+"price": 3.5
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "e0e928315b7daa85f25d40219a120598",
+"sport_key": "soccer_uefa_europa_league",
+"sport_title": "UEFA Europa League",
+"commence_time": "2026-12-10T20:00:00Z",
+"home_team": "Real Sociedad",
+"away_team": "Torreense",
+"bookmakers": [
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-10T11:13:33Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:13:33Z",
+"outcomes": [
+{
+"name": "Real Sociedad",
+"price": 1.13
+},
+{
+"name": "Torreense",
+"price": 13.5
+},
+{
+"name": "Draw",
+"price": 9.25
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-10T11:18:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:25Z",
+"outcomes": [
+{
+"name": "Real Sociedad",
+"price": 1.12
+},
+{
+"name": "Torreense",
+"price": 17.0
+},
+{
+"name": "Draw",
+"price": 8.0
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-10T11:17:51Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:51Z",
+"outcomes": [
+{
+"name": "Real Sociedad",
+"price": 1.16
+},
+{
+"name": "Torreense",
+"price": 21.0
+},
+{
+"name": "Draw",
+"price": 9.15
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-10T11:16:57Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:16:57Z",
+"outcomes": [
+{
+"name": "Real Sociedad",
+"price": 1.14
+},
+{
+"name": "Torreense",
+"price": 19.25
+},
+{
+"name": "Draw",
+"price": 8.4
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-10T11:17:51Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:51Z",
+"outcomes": [
+{
+"name": "Real Sociedad",
+"price": 1.1
+},
+{
+"name": "Torreense",
+"price": 15.0
+},
+{
+"name": "Draw",
+"price": 7.6
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-10T11:18:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:25Z",
+"outcomes": [
+{
+"name": "Real Sociedad",
+"price": 1.13
+},
+{
+"name": "Torreense",
+"price": 21.0
+},
+{
+"name": "Draw",
+"price": 8.6
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-10T11:17:52Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:52Z",
+"outcomes": [
+{
+"name": "Real Sociedad",
+"price": 1.1
+},
+{
+"name": "Torreense",
+"price": 15.0
+},
+{
+"name": "Draw",
+"price": 9.25
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-10T11:18:12Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:12Z",
+"outcomes": [
+{
+"name": "Real Sociedad",
+"price": 1.14
+},
+{
+"name": "Torreense",
+"price": 19.97
+},
+{
+"name": "Draw",
+"price": 9.49
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "ab3c975c1f43f7ba6b479dc06b2d2394",
+"sport_key": "soccer_uefa_europa_league",
+"sport_title": "UEFA Europa League",
+"commence_time": "2026-12-10T20:00:00Z",
+"home_team": "Salzburg",
+"away_team": "Sparta Prague",
+"bookmakers": [
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-10T11:13:33Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:13:33Z",
+"outcomes": [
+{
+"name": "Salzburg",
+"price": 1.95
+},
+{
+"name": "Sparta Prague",
+"price": 3.38
+},
+{
+"name": "Draw",
+"price": 3.83
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-10T11:18:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:25Z",
+"outcomes": [
+{
+"name": "Salzburg",
+"price": 1.95
+},
+{
+"name": "Sparta Prague",
+"price": 3.3
+},
+{
+"name": "Draw",
+"price": 3.6
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-10T11:17:51Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:51Z",
+"outcomes": [
+{
+"name": "Salzburg",
+"price": 2.04
+},
+{
+"name": "Sparta Prague",
+"price": 3.54
+},
+{
+"name": "Draw",
+"price": 4.04
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-10T11:16:57Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:16:57Z",
+"outcomes": [
+{
+"name": "Salzburg",
+"price": 1.99
+},
+{
+"name": "Sparta Prague",
+"price": 3.45
+},
+{
+"name": "Draw",
+"price": 3.94
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-10T11:17:51Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:51Z",
+"outcomes": [
+{
+"name": "Salzburg",
+"price": 1.9
+},
+{
+"name": "Sparta Prague",
+"price": 3.2
+},
+{
+"name": "Draw",
+"price": 3.7
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-10T11:18:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:25Z",
+"outcomes": [
+{
+"name": "Salzburg",
+"price": 2.05
+},
+{
+"name": "Sparta Prague",
+"price": 3.45
+},
+{
+"name": "Draw",
+"price": 3.65
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-10T11:17:52Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:17:52Z",
+"outcomes": [
+{
+"name": "Salzburg",
+"price": 1.88
+},
+{
+"name": "Sparta Prague",
+"price": 3.2
+},
+{
+"name": "Draw",
+"price": 3.8
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-10T11:18:12Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-10T11:18:12Z",
+"outcomes": [
+{
+"name": "Salzburg",
+"price": 2.03
+},
+{
+"name": "Sparta Prague",
+"price": 3.43
+},
+{
+"name": "Draw",
+"price": 4.03
+}
+]
+}
+]
+}
+]
+}
+]

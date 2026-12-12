@@ -1,0 +1,557 @@
+[
+{
+"id": "67eb42cce580173b2aa477135c74b576",
+"sport_key": "soccer_greece_super_league",
+"sport_title": "Super League - Greece",
+"commence_time": "2026-12-12T15:00:00Z",
+"home_team": "Kalamata FC",
+"away_team": "Panetolikos Agrinio",
+"bookmakers": [
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-12T10:39:09Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:09Z",
+"outcomes": [
+{
+"name": "Kalamata FC",
+"price": 1.94
+},
+{
+"name": "Panetolikos Agrinio",
+"price": 4.25
+},
+{
+"name": "Draw",
+"price": 3.14
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-12T10:39:27Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:27Z",
+"outcomes": [
+{
+"name": "Kalamata FC",
+"price": 2.05
+},
+{
+"name": "Panetolikos Agrinio",
+"price": 3.8
+},
+{
+"name": "Draw",
+"price": 3.25
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-12T10:39:11Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:10Z",
+"outcomes": [
+{
+"name": "Kalamata FC",
+"price": 1.9
+},
+{
+"name": "Panetolikos Agrinio",
+"price": 3.4
+},
+{
+"name": "Draw",
+"price": 3.05
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-12T10:38:36Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:36Z",
+"outcomes": [
+{
+"name": "Kalamata FC",
+"price": 1.85
+},
+{
+"name": "Panetolikos Agrinio",
+"price": 3.5
+},
+{
+"name": "Draw",
+"price": 3.0
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-12T10:38:47Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:47Z",
+"outcomes": [
+{
+"name": "Kalamata FC",
+"price": 1.86
+},
+{
+"name": "Panetolikos Agrinio",
+"price": 3.9
+},
+{
+"name": "Draw",
+"price": 3.07
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-12T10:39:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:25Z",
+"outcomes": [
+{
+"name": "Kalamata FC",
+"price": 2.04
+},
+{
+"name": "Panetolikos Agrinio",
+"price": 4.35
+},
+{
+"name": "Draw",
+"price": 3.16
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-12T10:38:56Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:56Z",
+"outcomes": [
+{
+"name": "Kalamata FC",
+"price": 2.0
+},
+{
+"name": "Panetolikos Agrinio",
+"price": 3.5
+},
+{
+"name": "Draw",
+"price": 3.2
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "c2929499f0a1369e4fafb0a4a4b40a96",
+"sport_key": "soccer_greece_super_league",
+"sport_title": "Super League - Greece",
+"commence_time": "2026-12-12T15:30:00Z",
+"home_team": "Iraklis FC",
+"away_team": "Aris Thessaloniki",
+"bookmakers": [
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-12T10:39:27Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:27Z",
+"outcomes": [
+{
+"name": "Aris Thessaloniki",
+"price": 2.35
+},
+{
+"name": "Iraklis FC",
+"price": 3.2
+},
+{
+"name": "Draw",
+"price": 3.1
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-12T10:39:09Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:09Z",
+"outcomes": [
+{
+"name": "Aris Thessaloniki",
+"price": 2.27
+},
+{
+"name": "Iraklis FC",
+"price": 3.33
+},
+{
+"name": "Draw",
+"price": 3.04
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-12T10:38:47Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:47Z",
+"outcomes": [
+{
+"name": "Aris Thessaloniki",
+"price": 2.22
+},
+{
+"name": "Iraklis FC",
+"price": 3.15
+},
+{
+"name": "Draw",
+"price": 2.85
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-12T10:39:11Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:10Z",
+"outcomes": [
+{
+"name": "Aris Thessaloniki",
+"price": 2.15
+},
+{
+"name": "Iraklis FC",
+"price": 2.85
+},
+{
+"name": "Draw",
+"price": 2.95
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-12T10:38:36Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:36Z",
+"outcomes": [
+{
+"name": "Aris Thessaloniki",
+"price": 2.1
+},
+{
+"name": "Iraklis FC",
+"price": 2.95
+},
+{
+"name": "Draw",
+"price": 2.9
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-12T10:39:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:25Z",
+"outcomes": [
+{
+"name": "Aris Thessaloniki",
+"price": 2.41
+},
+{
+"name": "Iraklis FC",
+"price": 3.42
+},
+{
+"name": "Draw",
+"price": 3.04
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-12T10:38:56Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:56Z",
+"outcomes": [
+{
+"name": "Aris Thessaloniki",
+"price": 2.3
+},
+{
+"name": "Iraklis FC",
+"price": 3.2
+},
+{
+"name": "Draw",
+"price": 2.8
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "42e2dee0855db5c63cf2a3dea57982df",
+"sport_key": "soccer_greece_super_league",
+"sport_title": "Super League - Greece",
+"commence_time": "2026-12-12T16:30:00Z",
+"home_team": "Levadiakos",
+"away_team": "Asteras Tripolis",
+"bookmakers": [
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-12T10:39:27Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:27Z",
+"outcomes": [
+{
+"name": "Asteras Tripolis",
+"price": 3.45
+},
+{
+"name": "Levadiakos",
+"price": 2.25
+},
+{
+"name": "Draw",
+"price": 3.05
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-12T10:39:09Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:09Z",
+"outcomes": [
+{
+"name": "Asteras Tripolis",
+"price": 3.59
+},
+{
+"name": "Levadiakos",
+"price": 2.19
+},
+{
+"name": "Draw",
+"price": 2.99
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-12T10:39:11Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:10Z",
+"outcomes": [
+{
+"name": "Asteras Tripolis",
+"price": 3.1
+},
+{
+"name": "Levadiakos",
+"price": 2.05
+},
+{
+"name": "Draw",
+"price": 2.9
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-12T10:38:36Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:36Z",
+"outcomes": [
+{
+"name": "Asteras Tripolis",
+"price": 3.2
+},
+{
+"name": "Levadiakos",
+"price": 2.0
+},
+{
+"name": "Draw",
+"price": 2.85
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-12T10:38:47Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:47Z",
+"outcomes": [
+{
+"name": "Asteras Tripolis",
+"price": 3.5
+},
+{
+"name": "Levadiakos",
+"price": 2.07
+},
+{
+"name": "Draw",
+"price": 2.85
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-12T10:39:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:25Z",
+"outcomes": [
+{
+"name": "Asteras Tripolis",
+"price": 3.89
+},
+{
+"name": "Levadiakos",
+"price": 2.22
+},
+{
+"name": "Draw",
+"price": 3.04
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-12T10:38:56Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:56Z",
+"outcomes": [
+{
+"name": "Asteras Tripolis",
+"price": 3.4
+},
+{
+"name": "Levadiakos",
+"price": 2.2
+},
+{
+"name": "Draw",
+"price": 2.88
+}
+]
+}
+]
+}
+]
+}
+]

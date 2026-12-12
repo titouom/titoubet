@@ -1,0 +1,632 @@
+[
+{
+"id": "e7d99229906cb5415e41b96f3e1319bc",
+"sport_key": "soccer_italy_serie_a",
+"sport_title": "Serie A - Italy",
+"commence_time": "2026-12-12T14:00:00Z",
+"home_team": "Cagliari",
+"away_team": "Venezia",
+"bookmakers": [
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-12T10:39:21Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:21Z",
+"outcomes": [
+{
+"name": "Cagliari",
+"price": 3.13
+},
+{
+"name": "Venezia",
+"price": 2.57
+},
+{
+"name": "Draw",
+"price": 3.17
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-12T10:36:34Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:36:34Z",
+"outcomes": [
+{
+"name": "Cagliari",
+"price": 3.04
+},
+{
+"name": "Venezia",
+"price": 2.51
+},
+{
+"name": "Draw",
+"price": 3.14
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-12T10:38:28Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:28Z",
+"outcomes": [
+{
+"name": "Cagliari",
+"price": 2.9
+},
+{
+"name": "Venezia",
+"price": 2.45
+},
+{
+"name": "Draw",
+"price": 3.0
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-12T10:39:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:25Z",
+"outcomes": [
+{
+"name": "Cagliari",
+"price": 3.13
+},
+{
+"name": "Venezia",
+"price": 2.59
+},
+{
+"name": "Draw",
+"price": 3.23
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-12T10:39:02Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:02Z",
+"outcomes": [
+{
+"name": "Cagliari",
+"price": 2.93
+},
+{
+"name": "Venezia",
+"price": 2.5
+},
+{
+"name": "Draw",
+"price": 3.15
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-12T10:38:29Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:29Z",
+"outcomes": [
+{
+"name": "Cagliari",
+"price": 2.8
+},
+{
+"name": "Venezia",
+"price": 2.4
+},
+{
+"name": "Draw",
+"price": 3.0
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-12T10:39:05Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:05Z",
+"outcomes": [
+{
+"name": "Cagliari",
+"price": 2.75
+},
+{
+"name": "Venezia",
+"price": 2.4
+},
+{
+"name": "Draw",
+"price": 3.05
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-12T10:39:23Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:23Z",
+"outcomes": [
+{
+"name": "Cagliari",
+"price": 2.95
+},
+{
+"name": "Venezia",
+"price": 2.52
+},
+{
+"name": "Draw",
+"price": 3.15
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "56d607f7a2c1f59158ac8ebddcad0d49",
+"sport_key": "soccer_italy_serie_a",
+"sport_title": "Serie A - Italy",
+"commence_time": "2026-12-12T17:00:00Z",
+"home_team": "Lecce",
+"away_team": "Sassuolo",
+"bookmakers": [
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-12T10:39:21Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:21Z",
+"outcomes": [
+{
+"name": "Lecce",
+"price": 2.89
+},
+{
+"name": "Sassuolo",
+"price": 2.64
+},
+{
+"name": "Draw",
+"price": 3.34
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-12T10:36:34Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:36:34Z",
+"outcomes": [
+{
+"name": "Lecce",
+"price": 2.69
+},
+{
+"name": "Sassuolo",
+"price": 2.58
+},
+{
+"name": "Draw",
+"price": 3.5
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-12T10:38:28Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:28Z",
+"outcomes": [
+{
+"name": "Lecce",
+"price": 2.62
+},
+{
+"name": "Sassuolo",
+"price": 2.45
+},
+{
+"name": "Draw",
+"price": 3.3
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-12T10:39:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:25Z",
+"outcomes": [
+{
+"name": "Lecce",
+"price": 2.77
+},
+{
+"name": "Sassuolo",
+"price": 2.66
+},
+{
+"name": "Draw",
+"price": 3.6
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-12T10:39:02Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:02Z",
+"outcomes": [
+{
+"name": "Lecce",
+"price": 2.75
+},
+{
+"name": "Sassuolo",
+"price": 2.5
+},
+{
+"name": "Draw",
+"price": 3.38
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-12T10:38:29Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:29Z",
+"outcomes": [
+{
+"name": "Lecce",
+"price": 2.6
+},
+{
+"name": "Sassuolo",
+"price": 2.4
+},
+{
+"name": "Draw",
+"price": 3.2
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-12T10:39:05Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:05Z",
+"outcomes": [
+{
+"name": "Lecce",
+"price": 2.7
+},
+{
+"name": "Sassuolo",
+"price": 2.3
+},
+{
+"name": "Draw",
+"price": 3.25
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-12T10:39:23Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:23Z",
+"outcomes": [
+{
+"name": "Lecce",
+"price": 2.8
+},
+{
+"name": "Sassuolo",
+"price": 2.55
+},
+{
+"name": "Draw",
+"price": 3.3
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "2b8890e5bd604e0c0a81a306d2e26db5",
+"sport_key": "soccer_italy_serie_a",
+"sport_title": "Serie A - Italy",
+"commence_time": "2026-12-12T19:45:00Z",
+"home_team": "Como",
+"away_team": "Bologna",
+"bookmakers": [
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-12T10:39:21Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:21Z",
+"outcomes": [
+{
+"name": "Bologna",
+"price": 6.21
+},
+{
+"name": "Como",
+"price": 1.58
+},
+{
+"name": "Draw",
+"price": 4.17
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-12T10:36:34Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:36:34Z",
+"outcomes": [
+{
+"name": "Bologna",
+"price": 6.05
+},
+{
+"name": "Como",
+"price": 1.6
+},
+{
+"name": "Draw",
+"price": 4.15
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-12T10:38:28Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:28Z",
+"outcomes": [
+{
+"name": "Bologna",
+"price": 5.5
+},
+{
+"name": "Como",
+"price": 1.57
+},
+{
+"name": "Draw",
+"price": 3.8
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-12T10:39:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:25Z",
+"outcomes": [
+{
+"name": "Bologna",
+"price": 6.14
+},
+{
+"name": "Como",
+"price": 1.62
+},
+{
+"name": "Draw",
+"price": 4.21
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-12T10:39:02Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:02Z",
+"outcomes": [
+{
+"name": "Bologna",
+"price": 5.75
+},
+{
+"name": "Como",
+"price": 1.55
+},
+{
+"name": "Draw",
+"price": 4.15
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-12T10:38:29Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:29Z",
+"outcomes": [
+{
+"name": "Bologna",
+"price": 5.4
+},
+{
+"name": "Como",
+"price": 1.49
+},
+{
+"name": "Draw",
+"price": 3.9
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-12T10:39:05Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:05Z",
+"outcomes": [
+{
+"name": "Bologna",
+"price": 5.2
+},
+{
+"name": "Como",
+"price": 1.5
+},
+{
+"name": "Draw",
+"price": 4.0
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-12T10:39:23Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:23Z",
+"outcomes": [
+{
+"name": "Bologna",
+"price": 5.9
+},
+{
+"name": "Como",
+"price": 1.58
+},
+{
+"name": "Draw",
+"price": 4.05
+}
+]
+}
+]
+}
+]
+}
+]

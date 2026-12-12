@@ -1,0 +1,212 @@
+[
+{
+"id": "7d708975904b236fd85b683792334805",
+"sport_key": "soccer_turkey_super_league",
+"sport_title": "Turkey Super League",
+"commence_time": "2026-12-11T17:00:00Z",
+"home_team": "Çorum FK",
+"away_team": "Amed SK",
+"bookmakers": [
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-11T10:59:23Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-11T10:59:22Z",
+"outcomes": [
+{
+"name": "Amed SK",
+"price": 2.84
+},
+{
+"name": "Çorum FK",
+"price": 2.49
+},
+{
+"name": "Draw",
+"price": 3.6
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-11T10:59:08Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-11T10:59:08Z",
+"outcomes": [
+{
+"name": "Amed SK",
+"price": 2.55
+},
+{
+"name": "Çorum FK",
+"price": 2.25
+},
+{
+"name": "Draw",
+"price": 3.3
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-11T10:57:57Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-11T10:57:57Z",
+"outcomes": [
+{
+"name": "Amed SK",
+"price": 2.78
+},
+{
+"name": "Çorum FK",
+"price": 2.42
+},
+{
+"name": "Draw",
+"price": 3.3
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-11T10:59:26Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-11T10:59:26Z",
+"outcomes": [
+{
+"name": "Amed SK",
+"price": 2.67
+},
+{
+"name": "Çorum FK",
+"price": 2.27
+},
+{
+"name": "Draw",
+"price": 3.27
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-11T10:58:57Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-11T10:58:57Z",
+"outcomes": [
+{
+"name": "Amed SK",
+"price": 2.65
+},
+{
+"name": "Çorum FK",
+"price": 2.15
+},
+{
+"name": "Draw",
+"price": 3.25
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-11T10:58:53Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-11T10:58:53Z",
+"outcomes": [
+{
+"name": "Amed SK",
+"price": 2.72
+},
+{
+"name": "Çorum FK",
+"price": 2.39
+},
+{
+"name": "Draw",
+"price": 3.46
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-11T10:59:39Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-11T10:59:39Z",
+"outcomes": [
+{
+"name": "Amed SK",
+"price": 2.9
+},
+{
+"name": "Çorum FK",
+"price": 2.5
+},
+{
+"name": "Draw",
+"price": 3.5
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-11T10:59:40Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-11T10:59:40Z",
+"outcomes": [
+{
+"name": "Amed SK",
+"price": 2.75
+},
+{
+"name": "Çorum FK",
+"price": 2.38
+},
+{
+"name": "Draw",
+"price": 3.3
+}
+]
+}
+]
+}
+]
+}
+]

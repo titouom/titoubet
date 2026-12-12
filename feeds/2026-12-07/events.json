@@ -1,0 +1,56 @@
+{
+ "soccer_spain_la_liga": [
+  {
+   "id": "dce7c3c907eb304c1884dc9f87ecda2f",
+   "commence_time": "2026-12-07T20:00:00Z",
+   "home_team": "Sevilla",
+   "away_team": "Málaga"
+  }
+ ],
+ "soccer_italy_serie_a": [
+  {
+   "id": "b179b898dfd55412a2e75dfe42752adc",
+   "commence_time": "2026-12-07T17:30:00Z",
+   "home_team": "Venezia",
+   "away_team": "Sassuolo"
+  },
+  {
+   "id": "e14f8c52d44db0f33abb0c108145fb09",
+   "commence_time": "2026-12-07T19:45:00Z",
+   "home_team": "Fiorentina",
+   "away_team": "Cagliari"
+  }
+ ],
+ "soccer_portugal_primeira_liga": [
+  {
+   "id": "87f25622dfe85003e75251c017542c00",
+   "commence_time": "2026-12-07T20:15:00Z",
+   "home_team": "Alverca",
+   "away_team": "Moreirense FC"
+  }
+ ],
+ "soccer_turkey_super_league": [
+  {
+   "id": "151b28716c53b3d5493e572e3825abb9",
+   "commence_time": "2026-12-07T17:00:00Z",
+   "home_team": "Kasimpasa SK",
+   "away_team": "Goztepe"
+  }
+ ],
+ "soccer_greece_super_league": [
+  {
+   "id": "3462be3b074af1dfbf0e92b6ff4bb411",
+   "commence_time": "2026-12-07T17:00:00Z",
+   "home_team": "Panetolikos Agrinio",
+   "away_team": "Atromitos Athens"
+  }
+ ],
+ "soccer_saudi_arabia_pro_league": [
+  {
+   "id": "d84bf17ca31482b6b20feaa5aa30a394",
+   "commence_time": "2026-12-07T13:40:00Z",
+   "home_team": "Abha Club",
+   "away_team": "Al-Kholood"
+  }
+ ]
+}

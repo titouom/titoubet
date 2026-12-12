@@ -1,0 +1,162 @@
+[
+{
+"id": "151b28716c53b3d5493e572e3825abb9",
+"sport_key": "soccer_turkey_super_league",
+"sport_title": "Turkey Super League",
+"commence_time": "2026-12-07T17:00:00Z",
+"home_team": "Kasimpasa SK",
+"away_team": "Goztepe",
+"bookmakers": [
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-07T10:40:39Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-07T10:40:39Z",
+"outcomes": [
+{
+"name": "Goztepe",
+"price": 2.65
+},
+{
+"name": "Kasimpasa SK",
+"price": 2.25
+},
+{
+"name": "Draw",
+"price": 3.2
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-07T10:41:26Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-07T10:41:26Z",
+"outcomes": [
+{
+"name": "Goztepe",
+"price": 2.5
+},
+{
+"name": "Kasimpasa SK",
+"price": 2.3
+},
+{
+"name": "Draw",
+"price": 3.2
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-07T10:40:48Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-07T10:40:48Z",
+"outcomes": [
+{
+"name": "Goztepe",
+"price": 2.76
+},
+{
+"name": "Kasimpasa SK",
+"price": 2.58
+},
+{
+"name": "Draw",
+"price": 3.56
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-07T10:40:38Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-07T10:40:38Z",
+"outcomes": [
+{
+"name": "Goztepe",
+"price": 2.65
+},
+{
+"name": "Kasimpasa SK",
+"price": 2.47
+},
+{
+"name": "Draw",
+"price": 3.42
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-07T10:39:45Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-07T10:39:45Z",
+"outcomes": [
+{
+"name": "Goztepe",
+"price": 2.62
+},
+{
+"name": "Kasimpasa SK",
+"price": 2.35
+},
+{
+"name": "Draw",
+"price": 3.2
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-07T10:41:17Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-07T10:41:17Z",
+"outcomes": [
+{
+"name": "Goztepe",
+"price": 2.87
+},
+{
+"name": "Kasimpasa SK",
+"price": 2.63
+},
+{
+"name": "Draw",
+"price": 3.32
+}
+]
+}
+]
+}
+]
+}
+]

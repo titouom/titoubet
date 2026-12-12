@@ -1,0 +1,212 @@
+[
+{
+"id": "dd58d91fd38ea068041fc37be366c5eb",
+"sport_key": "soccer_germany_bundesliga",
+"sport_title": "Bundesliga - Germany",
+"commence_time": "2026-12-11T19:30:00Z",
+"home_team": "Hamburger SV",
+"away_team": "FC Schalke 04",
+"bookmakers": [
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-11T10:59:28Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-11T10:59:28Z",
+"outcomes": [
+{
+"name": "FC Schalke 04",
+"price": 3.16
+},
+{
+"name": "Hamburger SV",
+"price": 2.28
+},
+{
+"name": "Draw",
+"price": 3.63
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-11T10:59:36Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-11T10:59:36Z",
+"outcomes": [
+{
+"name": "FC Schalke 04",
+"price": 3.15
+},
+{
+"name": "Hamburger SV",
+"price": 2.36
+},
+{
+"name": "Draw",
+"price": 3.65
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-11T10:59:16Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-11T10:59:16Z",
+"outcomes": [
+{
+"name": "FC Schalke 04",
+"price": 3.05
+},
+{
+"name": "Hamburger SV",
+"price": 2.23
+},
+{
+"name": "Draw",
+"price": 3.53
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-11T10:58:50Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-11T10:58:50Z",
+"outcomes": [
+{
+"name": "FC Schalke 04",
+"price": 2.9
+},
+{
+"name": "Hamburger SV",
+"price": 2.25
+},
+{
+"name": "Draw",
+"price": 3.3
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-11T10:58:54Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-11T10:58:54Z",
+"outcomes": [
+{
+"name": "FC Schalke 04",
+"price": 2.85
+},
+{
+"name": "Hamburger SV",
+"price": 2.15
+},
+{
+"name": "Draw",
+"price": 3.45
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-11T10:59:01Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-11T10:59:01Z",
+"outcomes": [
+{
+"name": "FC Schalke 04",
+"price": 2.9
+},
+{
+"name": "Hamburger SV",
+"price": 2.1
+},
+{
+"name": "Draw",
+"price": 3.3
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-11T10:59:47Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-11T10:59:47Z",
+"outcomes": [
+{
+"name": "FC Schalke 04",
+"price": 3.1
+},
+{
+"name": "Hamburger SV",
+"price": 2.25
+},
+{
+"name": "Draw",
+"price": 3.4
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-11T10:59:21Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-11T10:59:21Z",
+"outcomes": [
+{
+"name": "FC Schalke 04",
+"price": 3.1
+},
+{
+"name": "Hamburger SV",
+"price": 2.32
+},
+{
+"name": "Draw",
+"price": 3.6
+}
+]
+}
+]
+}
+]
+}
+]

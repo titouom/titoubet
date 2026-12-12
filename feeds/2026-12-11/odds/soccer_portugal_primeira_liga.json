@@ -1,0 +1,187 @@
+[
+{
+"id": "e9f3105b7b980e7b800be78818cfd37b",
+"sport_key": "soccer_portugal_primeira_liga",
+"sport_title": "Primeira Liga - Portugal",
+"commence_time": "2026-12-11T20:15:00Z",
+"home_team": "Académico de Viseu",
+"away_team": "Arouca",
+"bookmakers": [
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-11T10:59:38Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-11T10:59:38Z",
+"outcomes": [
+{
+"name": "Académico de Viseu",
+"price": 2.7
+},
+{
+"name": "Arouca",
+"price": 2.25
+},
+{
+"name": "Draw",
+"price": 3.2
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-11T10:58:04Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-11T10:58:04Z",
+"outcomes": [
+{
+"name": "Académico de Viseu",
+"price": 2.75
+},
+{
+"name": "Arouca",
+"price": 2.37
+},
+{
+"name": "Draw",
+"price": 3.27
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-11T10:59:14Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-11T10:59:14Z",
+"outcomes": [
+{
+"name": "Académico de Viseu",
+"price": 2.55
+},
+{
+"name": "Arouca",
+"price": 2.3
+},
+{
+"name": "Draw",
+"price": 3.15
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-11T10:59:49Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-11T10:59:49Z",
+"outcomes": [
+{
+"name": "Académico de Viseu",
+"price": 2.75
+},
+{
+"name": "Arouca",
+"price": 2.45
+},
+{
+"name": "Draw",
+"price": 3.2
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-11T10:59:36Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-11T10:59:36Z",
+"outcomes": [
+{
+"name": "Académico de Viseu",
+"price": 2.91
+},
+{
+"name": "Arouca",
+"price": 2.64
+},
+{
+"name": "Draw",
+"price": 3.26
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-11T10:59:46Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-11T10:59:46Z",
+"outcomes": [
+{
+"name": "Académico de Viseu",
+"price": 2.69
+},
+{
+"name": "Arouca",
+"price": 2.48
+},
+{
+"name": "Draw",
+"price": 3.34
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-11T10:59:37Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-11T10:59:37Z",
+"outcomes": [
+{
+"name": "Académico de Viseu",
+"price": 2.7
+},
+{
+"name": "Arouca",
+"price": 2.5
+},
+{
+"name": "Draw",
+"price": 3.2
+}
+]
+}
+]
+}
+]
+}
+]

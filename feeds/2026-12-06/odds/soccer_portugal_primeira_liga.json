@@ -1,0 +1,642 @@
+[
+{
+"id": "f97add4216333b3819fff33a78c8f938",
+"sport_key": "soccer_portugal_primeira_liga",
+"sport_title": "Primeira Liga - Portugal",
+"commence_time": "2026-12-06T15:30:00Z",
+"home_team": "CF Estrela",
+"away_team": "Gil Vicente",
+"bookmakers": [
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-06T10:13:57Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-06T10:13:57Z",
+"outcomes": [
+{
+"name": "CF Estrela",
+"price": 2.85
+},
+{
+"name": "Gil Vicente",
+"price": 2.2
+},
+{
+"name": "Draw",
+"price": 3.2
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-06T10:12:48Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-06T10:12:48Z",
+"outcomes": [
+{
+"name": "CF Estrela",
+"price": 2.92
+},
+{
+"name": "Gil Vicente",
+"price": 2.3
+},
+{
+"name": "Draw",
+"price": 3.23
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-06T10:14:33Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-06T10:14:33Z",
+"outcomes": [
+{
+"name": "CF Estrela",
+"price": 3.17
+},
+{
+"name": "Gil Vicente",
+"price": 2.45
+},
+{
+"name": "Draw",
+"price": 3.26
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-06T10:14:34Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-06T10:14:34Z",
+"outcomes": [
+{
+"name": "CF Estrela",
+"price": 2.65
+},
+{
+"name": "Gil Vicente",
+"price": 2.2
+},
+{
+"name": "Draw",
+"price": 3.1
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-06T10:14:03Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-06T10:14:03Z",
+"outcomes": [
+{
+"name": "CF Estrela",
+"price": 2.91
+},
+{
+"name": "Gil Vicente",
+"price": 2.33
+},
+{
+"name": "Draw",
+"price": 3.32
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-06T10:14:06Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-06T10:14:06Z",
+"outcomes": [
+{
+"name": "CF Estrela",
+"price": 2.95
+},
+{
+"name": "Gil Vicente",
+"price": 2.32
+},
+{
+"name": "Draw",
+"price": 3.2
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "d851a9687549369d36d5e3faa9dc2961",
+"sport_key": "soccer_portugal_primeira_liga",
+"sport_title": "Primeira Liga - Portugal",
+"commence_time": "2026-12-06T15:30:00Z",
+"home_team": "Rio Ave FC",
+"away_team": "Casa Pia",
+"bookmakers": [
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-06T10:13:57Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-06T10:13:57Z",
+"outcomes": [
+{
+"name": "Casa Pia",
+"price": 2.9
+},
+{
+"name": "Rio Ave FC",
+"price": 2.15
+},
+{
+"name": "Draw",
+"price": 3.2
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-06T10:12:48Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-06T10:12:48Z",
+"outcomes": [
+{
+"name": "Casa Pia",
+"price": 2.92
+},
+{
+"name": "Rio Ave FC",
+"price": 2.3
+},
+{
+"name": "Draw",
+"price": 3.2
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-06T10:14:34Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-06T10:14:34Z",
+"outcomes": [
+{
+"name": "Casa Pia",
+"price": 2.65
+},
+{
+"name": "Rio Ave FC",
+"price": 2.2
+},
+{
+"name": "Draw",
+"price": 3.05
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-06T10:14:06Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-06T10:14:06Z",
+"outcomes": [
+{
+"name": "Casa Pia",
+"price": 2.9
+},
+{
+"name": "Rio Ave FC",
+"price": 2.42
+},
+{
+"name": "Draw",
+"price": 3.1
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-06T10:14:03Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-06T10:14:03Z",
+"outcomes": [
+{
+"name": "Casa Pia",
+"price": 2.94
+},
+{
+"name": "Rio Ave FC",
+"price": 2.31
+},
+{
+"name": "Draw",
+"price": 3.32
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-06T10:14:33Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-06T10:14:33Z",
+"outcomes": [
+{
+"name": "Casa Pia",
+"price": 3.14
+},
+{
+"name": "Rio Ave FC",
+"price": 2.48
+},
+{
+"name": "Draw",
+"price": 3.24
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "65e3e0b887e4d44cd4a1eb7bbaa3c722",
+"sport_key": "soccer_portugal_primeira_liga",
+"sport_title": "Primeira Liga - Portugal",
+"commence_time": "2026-12-06T18:00:00Z",
+"home_team": "Estoril",
+"away_team": "Vitória SC",
+"bookmakers": [
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-06T10:12:48Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-06T10:12:48Z",
+"outcomes": [
+{
+"name": "Estoril",
+"price": 2.65
+},
+{
+"name": "Vitória SC",
+"price": 2.4
+},
+{
+"name": "Draw",
+"price": 3.37
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-06T10:14:33Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-06T10:14:33Z",
+"outcomes": [
+{
+"name": "Estoril",
+"price": 2.73
+},
+{
+"name": "Vitória SC",
+"price": 2.66
+},
+{
+"name": "Draw",
+"price": 3.47
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-06T10:14:03Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-06T10:14:03Z",
+"outcomes": [
+{
+"name": "Estoril",
+"price": 2.65
+},
+{
+"name": "Vitória SC",
+"price": 2.44
+},
+{
+"name": "Draw",
+"price": 3.48
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-06T10:13:57Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-06T10:13:57Z",
+"outcomes": [
+{
+"name": "Estoril",
+"price": 2.65
+},
+{
+"name": "Vitória SC",
+"price": 2.25
+},
+{
+"name": "Draw",
+"price": 3.4
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-06T10:14:34Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-06T10:14:34Z",
+"outcomes": [
+{
+"name": "Estoril",
+"price": 2.45
+},
+{
+"name": "Vitória SC",
+"price": 2.3
+},
+{
+"name": "Draw",
+"price": 3.2
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-06T10:14:06Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-06T10:14:06Z",
+"outcomes": [
+{
+"name": "Estoril",
+"price": 2.65
+},
+{
+"name": "Vitória SC",
+"price": 2.52
+},
+{
+"name": "Draw",
+"price": 3.3
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "68818e5f8db8ba9590e7afd67bf92cf5",
+"sport_key": "soccer_portugal_primeira_liga",
+"sport_title": "Primeira Liga - Portugal",
+"commence_time": "2026-12-06T20:30:00Z",
+"home_team": "Famalicão",
+"away_team": "Académico de Viseu",
+"bookmakers": [
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-06T10:13:57Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-06T10:13:57Z",
+"outcomes": [
+{
+"name": "Académico de Viseu",
+"price": 3.6
+},
+{
+"name": "Famalicão",
+"price": 1.94
+},
+{
+"name": "Draw",
+"price": 3.1
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-06T10:14:34Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-06T10:14:34Z",
+"outcomes": [
+{
+"name": "Académico de Viseu",
+"price": 3.25
+},
+{
+"name": "Famalicão",
+"price": 1.96
+},
+{
+"name": "Draw",
+"price": 3.05
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-06T10:12:48Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-06T10:12:48Z",
+"outcomes": [
+{
+"name": "Académico de Viseu",
+"price": 3.55
+},
+{
+"name": "Famalicão",
+"price": 2.0
+},
+{
+"name": "Draw",
+"price": 3.22
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-06T10:14:06Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-06T10:14:06Z",
+"outcomes": [
+{
+"name": "Académico de Viseu",
+"price": 3.45
+},
+{
+"name": "Famalicão",
+"price": 2.12
+},
+{
+"name": "Draw",
+"price": 3.15
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-06T10:14:03Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-06T10:14:03Z",
+"outcomes": [
+{
+"name": "Académico de Viseu",
+"price": 3.48
+},
+{
+"name": "Famalicão",
+"price": 2.03
+},
+{
+"name": "Draw",
+"price": 3.38
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-06T10:14:33Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-06T10:14:33Z",
+"outcomes": [
+{
+"name": "Académico de Viseu",
+"price": 4.0
+},
+{
+"name": "Famalicão",
+"price": 2.14
+},
+{
+"name": "Draw",
+"price": 3.19
+}
+]
+}
+]
+}
+]
+}
+]

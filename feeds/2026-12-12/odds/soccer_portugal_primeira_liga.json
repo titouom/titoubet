@@ -1,0 +1,557 @@
+[
+{
+"id": "cb69adc7749a33a691b327cc6ee4bb3f",
+"sport_key": "soccer_portugal_primeira_liga",
+"sport_title": "Primeira Liga - Portugal",
+"commence_time": "2026-12-12T15:30:00Z",
+"home_team": "Estoril",
+"away_team": "Santa Clara",
+"bookmakers": [
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-12T10:38:59Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:59Z",
+"outcomes": [
+{
+"name": "Estoril",
+"price": 2.55
+},
+{
+"name": "Santa Clara",
+"price": 2.45
+},
+{
+"name": "Draw",
+"price": 3.2
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-12T10:38:34Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:34Z",
+"outcomes": [
+{
+"name": "Estoril",
+"price": 2.65
+},
+{
+"name": "Santa Clara",
+"price": 2.52
+},
+{
+"name": "Draw",
+"price": 3.28
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-12T10:38:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:25Z",
+"outcomes": [
+{
+"name": "Estoril",
+"price": 2.4
+},
+{
+"name": "Santa Clara",
+"price": 2.4
+},
+{
+"name": "Draw",
+"price": 3.1
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-12T10:39:02Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:02Z",
+"outcomes": [
+{
+"name": "Estoril",
+"price": 2.62
+},
+{
+"name": "Santa Clara",
+"price": 2.62
+},
+{
+"name": "Draw",
+"price": 3.15
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-12T10:38:59Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:59Z",
+"outcomes": [
+{
+"name": "Estoril",
+"price": 2.7
+},
+{
+"name": "Santa Clara",
+"price": 2.79
+},
+{
+"name": "Draw",
+"price": 3.33
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-12T10:38:23Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:23Z",
+"outcomes": [
+{
+"name": "Estoril",
+"price": 2.6
+},
+{
+"name": "Santa Clara",
+"price": 2.57
+},
+{
+"name": "Draw",
+"price": 3.32
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-12T10:38:42Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:42Z",
+"outcomes": [
+{
+"name": "Estoril",
+"price": 2.5
+},
+{
+"name": "Santa Clara",
+"price": 2.62
+},
+{
+"name": "Draw",
+"price": 3.2
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "6cf42e174408365b3794529061e114f8",
+"sport_key": "soccer_portugal_primeira_liga",
+"sport_title": "Primeira Liga - Portugal",
+"commence_time": "2026-12-12T18:00:00Z",
+"home_team": "CS Maritimo",
+"away_team": "Rio Ave FC",
+"bookmakers": [
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-12T10:38:59Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:59Z",
+"outcomes": [
+{
+"name": "CS Maritimo",
+"price": 1.92
+},
+{
+"name": "Rio Ave FC",
+"price": 3.5
+},
+{
+"name": "Draw",
+"price": 3.3
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-12T10:38:34Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:34Z",
+"outcomes": [
+{
+"name": "CS Maritimo",
+"price": 1.95
+},
+{
+"name": "Rio Ave FC",
+"price": 3.68
+},
+{
+"name": "Draw",
+"price": 3.4
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-12T10:38:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:25Z",
+"outcomes": [
+{
+"name": "CS Maritimo",
+"price": 1.88
+},
+{
+"name": "Rio Ave FC",
+"price": 3.3
+},
+{
+"name": "Draw",
+"price": 3.2
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-12T10:39:02Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:02Z",
+"outcomes": [
+{
+"name": "CS Maritimo",
+"price": 2.02
+},
+{
+"name": "Rio Ave FC",
+"price": 3.7
+},
+{
+"name": "Draw",
+"price": 3.2
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-12T10:38:59Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:59Z",
+"outcomes": [
+{
+"name": "CS Maritimo",
+"price": 2.11
+},
+{
+"name": "Rio Ave FC",
+"price": 3.94
+},
+{
+"name": "Draw",
+"price": 3.3
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-12T10:38:23Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:23Z",
+"outcomes": [
+{
+"name": "CS Maritimo",
+"price": 2.01
+},
+{
+"name": "Rio Ave FC",
+"price": 3.62
+},
+{
+"name": "Draw",
+"price": 3.32
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-12T10:38:42Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:42Z",
+"outcomes": [
+{
+"name": "CS Maritimo",
+"price": 2.0
+},
+{
+"name": "Rio Ave FC",
+"price": 3.6
+},
+{
+"name": "Draw",
+"price": 3.25
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "477b0a9ba4b6f391f91e097122a1a0bf",
+"sport_key": "soccer_portugal_primeira_liga",
+"sport_title": "Primeira Liga - Portugal",
+"commence_time": "2026-12-12T20:30:00Z",
+"home_team": "Gil Vicente",
+"away_team": "Sporting Lisbon",
+"bookmakers": [
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-12T10:38:34Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:34Z",
+"outcomes": [
+{
+"name": "Gil Vicente",
+"price": 4.15
+},
+{
+"name": "Sporting Lisbon",
+"price": 1.74
+},
+{
+"name": "Draw",
+"price": 3.8
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-12T10:38:59Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:59Z",
+"outcomes": [
+{
+"name": "Gil Vicente",
+"price": 4.1
+},
+{
+"name": "Sporting Lisbon",
+"price": 1.65
+},
+{
+"name": "Draw",
+"price": 3.8
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-12T10:38:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:25Z",
+"outcomes": [
+{
+"name": "Gil Vicente",
+"price": 3.85
+},
+{
+"name": "Sporting Lisbon",
+"price": 1.72
+},
+{
+"name": "Draw",
+"price": 3.5
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-12T10:39:02Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:02Z",
+"outcomes": [
+{
+"name": "Gil Vicente",
+"price": 4.1
+},
+{
+"name": "Sporting Lisbon",
+"price": 1.8
+},
+{
+"name": "Draw",
+"price": 3.45
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-12T10:38:59Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:59Z",
+"outcomes": [
+{
+"name": "Gil Vicente",
+"price": 4.33
+},
+{
+"name": "Sporting Lisbon",
+"price": 1.83
+},
+{
+"name": "Draw",
+"price": 3.91
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-12T10:38:23Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:23Z",
+"outcomes": [
+{
+"name": "Gil Vicente",
+"price": 4.33
+},
+{
+"name": "Sporting Lisbon",
+"price": 1.74
+},
+{
+"name": "Draw",
+"price": 3.7
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-12T10:38:42Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:42Z",
+"outcomes": [
+{
+"name": "Gil Vicente",
+"price": 4.2
+},
+{
+"name": "Sporting Lisbon",
+"price": 1.75
+},
+{
+"name": "Draw",
+"price": 3.6
+}
+]
+}
+]
+}
+]
+}
+]

@@ -1,0 +1,102 @@
+espn,date_us,start_utc,home,away,home_score,away_score,state,status,detail
+soccer/esp.1,2026-12-09,2026-12-09T19:00Z,Rayo Vallecano,Athletic Club,0,5,post,STATUS_FULL_TIME,FT
+soccer/ksa.1,2026-12-10,2026-12-10T12:30Z,Abha,Al Riyadh,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/ksa.1,2026-12-10,2026-12-10T14:45Z,Al Faisaly,Al Khaleej,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/ksa.1,2026-12-10,2026-12-10T17:30Z,Al Diriyah,Al Fayha,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/uefa.champions,2026-12-09,2026-12-09T17:45Z,Real Betis,Como,0,0,post,STATUS_FULL_TIME,FT
+soccer/uefa.champions,2026-12-09,2026-12-09T17:45Z,Slovan Bratislava,Shakhtar Donetsk,0,3,post,STATUS_FULL_TIME,FT
+soccer/uefa.champions,2026-12-09,2026-12-09T20:00Z,Arsenal,Real Madrid,2,4,post,STATUS_FULL_TIME,FT
+soccer/uefa.champions,2026-12-09,2026-12-09T20:00Z,Borussia Dortmund,Internazionale,2,1,post,STATUS_FULL_TIME,FT
+soccer/uefa.champions,2026-12-09,2026-12-09T20:00Z,LASK Linz,Fenerbahce,2,2,post,STATUS_FULL_TIME,FT
+soccer/uefa.champions,2026-12-09,2026-12-09T20:00Z,Lens,Bodo/Glimt,4,0,post,STATUS_FULL_TIME,FT
+soccer/uefa.champions,2026-12-09,2026-12-09T20:00Z,Liverpool,FC Porto,1,2,post,STATUS_FULL_TIME,FT
+soccer/uefa.champions,2026-12-09,2026-12-09T20:00Z,PSV Eindhoven,Atlético Madrid,1,1,post,STATUS_FULL_TIME,FT
+soccer/uefa.champions,2026-12-09,2026-12-09T20:00Z,VfB Stuttgart,Lille,0,1,post,STATUS_FULL_TIME,FT
+soccer/uefa.europa,2026-12-10,2026-12-10T17:45Z,Anderlecht,TSG Hoffenheim,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/uefa.europa,2026-12-10,2026-12-10T17:45Z,Ararat-Armenia,NEC Nijmegen,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/uefa.europa,2026-12-10,2026-12-10T17:45Z,AZ Alkmaar,SK Sturm Graz,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/uefa.europa,2026-12-10,2026-12-10T17:45Z,Hapoel Be'er,Juventus,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/uefa.europa,2026-12-10,2026-12-10T17:45Z,Jagiellonia Bialystok,Crystal Palace,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/uefa.europa,2026-12-10,2026-12-10T17:45Z,Marseille,Celta Vigo,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/uefa.europa,2026-12-10,2026-12-10T17:45Z,NK Celje,Olympiacos,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/uefa.europa,2026-12-10,2026-12-10T17:45Z,Omonia Nicosia,Celtic,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/uefa.europa,2026-12-10,2026-12-10T17:45Z,Stade Rennais,Dinamo Zagreb,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/uefa.europa,2026-12-10,2026-12-10T20:00Z,AC Milan,Sunderland,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/uefa.europa,2026-12-10,2026-12-10T20:00Z,AFC Bournemouth,Viktoria Plzen,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/uefa.europa,2026-12-10,2026-12-10T20:00Z,Bayer Leverkusen,Besiktas,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/uefa.europa,2026-12-10,2026-12-10T20:00Z,Benfica,OFI Crete,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/uefa.europa,2026-12-10,2026-12-10T20:00Z,Lech Poznan,Ferencvaros,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/uefa.europa,2026-12-10,2026-12-10T20:00Z,Levski Sofia,Lillestrom,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/uefa.europa,2026-12-10,2026-12-10T20:00Z,Lyon,Union St.-Gilloise,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/uefa.europa,2026-12-10,2026-12-10T20:00Z,RB Salzburg,Sparta Prague,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/uefa.europa,2026-12-10,2026-12-10T20:00Z,Real Sociedad,Torreense,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/uefa.europa.conf,2026-12-10,2026-12-10T15:30Z,Kairat Almaty,Universitatea Craiova,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/uefa.europa.conf,2026-12-10,2026-12-10T17:45Z,F.C. København,FC Lugano,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/uefa.europa.conf,2026-12-10,2026-12-10T17:45Z,Getafe,Inter D'Escaldes,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/uefa.europa.conf,2026-12-10,2026-12-10T17:45Z,Iberia 1999,Red Star Belgrade,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/uefa.europa.conf,2026-12-10,2026-12-10T17:45Z,KuPS Kuopio,CSKA Sofia,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/uefa.europa.conf,2026-12-10,2026-12-10T17:45Z,Lincoln Red Imps,FC Midtjylland,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/uefa.europa.conf,2026-12-10,2026-12-10T17:45Z,Riga FC,Atalanta,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/uefa.europa.conf,2026-12-10,2026-12-10T17:45Z,SC Freiburg,Panathinaikos,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/uefa.europa.conf,2026-12-10,2026-12-10T17:45Z,SK Brann,Braga,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/uefa.europa.conf,2026-12-10,2026-12-10T17:45Z,Trabzonspor,Jablonec,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/uefa.europa.conf,2026-12-10,2026-12-10T20:00Z,AGF,FC Twente,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/uefa.europa.conf,2026-12-10,2026-12-10T20:00Z,Brighton & Hove Albion,AS Monaco,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/uefa.europa.conf,2026-12-10,2026-12-10T20:00Z,Egnatia,Kauno Zalgiris,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/uefa.europa.conf,2026-12-10,2026-12-10T20:00Z,FC Thun,KAA Gent,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/uefa.europa.conf,2026-12-10,2026-12-10T20:00Z,Hajduk Split,FC Nordsjælland,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/uefa.europa.conf,2026-12-10,2026-12-10T20:00Z,Heart of Midlothian,Borac Banja Luka,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/uefa.europa.conf,2026-12-10,2026-12-10T20:00Z,Mjällby AIF,Pafos,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/uefa.europa.conf,2026-12-10,2026-12-10T20:00Z,Sint-Truidense,Ajax Amsterdam,0,0,pre,STATUS_SCHEDULED,Scheduled
+basketball/nba,2026-12-10,2026-12-11T00:00Z,Charlotte Hornets,New York Knicks,0,0,pre,STATUS_SCHEDULED,12/10 - 7:00 PM EST
+basketball/nba,2026-12-10,2026-12-11T00:00Z,Orlando Magic,Chicago Bulls,0,0,pre,STATUS_SCHEDULED,12/10 - 7:00 PM EST
+basketball/nba,2026-12-10,2026-12-11T00:00Z,Washington Wizards,Indiana Pacers,0,0,pre,STATUS_SCHEDULED,12/10 - 7:00 PM EST
+basketball/nba,2026-12-10,2026-12-11T00:00Z,Philadelphia 76ers,Detroit Pistons,0,0,pre,STATUS_SCHEDULED,12/10 - 7:00 PM EST
+basketball/nba,2026-12-10,2026-12-11T00:30Z,Brooklyn Nets,New Orleans Pelicans,0,0,pre,STATUS_SCHEDULED,12/10 - 7:30 PM EST
+basketball/nba,2026-12-10,2026-12-11T00:30Z,Miami Heat,Cleveland Cavaliers,0,0,pre,STATUS_SCHEDULED,12/10 - 7:30 PM EST
+basketball/nba,2026-12-10,2026-12-11T01:00Z,Milwaukee Bucks,Toronto Raptors,0,0,pre,STATUS_SCHEDULED,12/10 - 8:00 PM EST
+basketball/nba,2026-12-10,2026-12-11T01:00Z,Dallas Mavericks,Portland Trail Blazers,0,0,pre,STATUS_SCHEDULED,12/10 - 8:00 PM EST
+basketball/nba,2026-12-10,2026-12-11T02:00Z,Phoenix Suns,Oklahoma City Thunder,0,0,pre,STATUS_SCHEDULED,12/10 - 9:00 PM EST
+basketball/nba,2026-12-10,2026-12-11T03:00Z,Golden State Warriors,Denver Nuggets,0,0,pre,STATUS_SCHEDULED,12/10 - 10:00 PM EST
+basketball/nba,2026-12-10,2026-12-11T03:00Z,Los Angeles Lakers,Utah Jazz,0,0,pre,STATUS_SCHEDULED,12/10 - 10:00 PM EST
+basketball/nba,2026-12-10,2026-12-11T03:00Z,Sacramento Kings,Minnesota Timberwolves,0,0,pre,STATUS_SCHEDULED,12/10 - 10:00 PM EST
+basketball/nba,2026-12-10,2026-12-11T03:30Z,LA Clippers,Houston Rockets,0,0,pre,STATUS_SCHEDULED,12/10 - 10:30 PM EST
+basketball/nba,2026-12-08,2026-12-09T00:00Z,Atlanta Hawks,Boston Celtics,97,111,post,STATUS_FINAL,Final
+basketball/nba,2026-12-08,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs,91,109,post,STATUS_FINAL,Final
+basketball/nba,2026-12-07,2026-12-08T00:00Z,Indiana Pacers,Miami Heat,138,110,post,STATUS_FINAL,Final
+basketball/nba,2026-12-07,2026-12-08T00:30Z,Toronto Raptors,Charlotte Hornets,117,111,post,STATUS_FINAL,Final
+basketball/nba,2026-12-07,2026-12-08T01:00Z,Chicago Bulls,Brooklyn Nets,91,118,post,STATUS_FINAL,Final
+basketball/nba,2026-12-07,2026-12-08T01:00Z,New Orleans Pelicans,Golden State Warriors,119,120,post,STATUS_FINAL,Final
+basketball/nba,2026-12-06,2026-12-06T20:30Z,Houston Rockets,Phoenix Suns,121,110,post,STATUS_FINAL,Final
+basketball/nba,2026-12-06,2026-12-06T22:00Z,Utah Jazz,Milwaukee Bucks,136,109,post,STATUS_FINAL,Final
+basketball/nba,2026-12-06,2026-12-06T23:00Z,Cleveland Cavaliers,Orlando Magic,105,118,post,STATUS_FINAL,Final
+basketball/nba,2026-12-06,2026-12-06T23:00Z,New York Knicks,Washington Wizards,112,115,post,STATUS_FINAL,Final
+basketball/nba,2026-12-06,2026-12-07T00:00Z,Minnesota Timberwolves,LA Clippers,105,104,post,STATUS_FINAL,Final
+basketball/nba,2026-12-06,2026-12-07T00:00Z,Oklahoma City Thunder,Los Angeles Lakers,113,117,post,STATUS_FINAL,Final
+basketball/nba,2026-12-06,2026-12-07T02:00Z,Denver Nuggets,Sacramento Kings,115,102,post,STATUS_FINAL,Final
+basketball/nba,2026-12-05,2026-12-06T00:30Z,Detroit Pistons,Boston Celtics,103,117,post,STATUS_FINAL,Final
+basketball/nba,2026-12-05,2026-12-06T03:00Z,Portland Trail Blazers,Memphis Grizzlies,88,102,post,STATUS_FINAL,Final
+basketball/nba,2026-12-04,2026-12-05T00:00Z,Atlanta Hawks,Philadelphia 76ers,107,98,post,STATUS_FINAL,Final
+basketball/nba,2026-12-04,2026-12-05T02:30Z,Dallas Mavericks,San Antonio Spurs,122,129,post,STATUS_FINAL,Final
+basketball/nba,2026-12-03,2026-12-04T00:30Z,Miami Heat,Washington Wizards,125,121,post,STATUS_FINAL,Final
+basketball/nba,2026-12-03,2026-12-04T01:00Z,Chicago Bulls,Cleveland Cavaliers,104,116,post,STATUS_FINAL,Final
+basketball/nba,2026-12-03,2026-12-04T03:00Z,Portland Trail Blazers,Utah Jazz,118,109,post,STATUS_FINAL,Final
+basketball/nba,2026-12-02,2026-12-03T00:00Z,Detroit Pistons,Memphis Grizzlies,97,89,post,STATUS_FINAL,Final
+basketball/nba,2026-12-02,2026-12-03T00:00Z,Philadelphia 76ers,Denver Nuggets,119,103,post,STATUS_FINAL,Final
+basketball/nba,2026-12-02,2026-12-03T00:30Z,Boston Celtics,Charlotte Hornets,105,99,post,STATUS_FINAL,Final
+basketball/nba,2026-12-02,2026-12-03T01:00Z,Dallas Mavericks,Orlando Magic,96,104,post,STATUS_FINAL,Final
+basketball/nba,2026-12-02,2026-12-03T01:00Z,Milwaukee Bucks,New York Knicks,114,103,post,STATUS_FINAL,Final
+basketball/nba,2026-12-02,2026-12-03T01:00Z,New Orleans Pelicans,Los Angeles Lakers,123,129,post,STATUS_FINAL,Final
+basketball/nba,2026-12-02,2026-12-03T01:00Z,Oklahoma City Thunder,Brooklyn Nets,111,119,post,STATUS_FINAL,Final
+basketball/nba,2026-12-02,2026-12-03T01:00Z,Atlanta Hawks,Indiana Pacers,119,127,post,STATUS_FINAL,Final
+basketball/nba,2026-12-02,2026-12-03T01:00Z,San Antonio Spurs,Toronto Raptors,120,109,post,STATUS_FINAL,Final
+basketball/nba,2026-12-02,2026-12-03T02:00Z,Phoenix Suns,Sacramento Kings,116,101,post,STATUS_FINAL,Final
+basketball/nba,2026-12-02,2026-12-03T03:30Z,LA Clippers,Minnesota Timberwolves,122,124,post,STATUS_FINAL,Final
+basketball/nba,2026-12-01,2026-12-02T00:00Z,Cleveland Cavaliers,Indiana Pacers,107,124,post,STATUS_FINAL,Final
+basketball/nba,2026-12-01,2026-12-02T00:00Z,Philadelphia 76ers,Memphis Grizzlies,103,97,post,STATUS_FINAL,Final
+basketball/nba,2026-12-01,2026-12-02T00:30Z,Miami Heat,Atlanta Hawks,105,100,post,STATUS_FINAL,Final
+basketball/nba,2026-12-01,2026-12-02T01:00Z,Chicago Bulls,New York Knicks,123,117,post,STATUS_FINAL,Final
+basketball/nba,2026-12-01,2026-12-02T01:30Z,Houston Rockets,Toronto Raptors,119,114,post,STATUS_FINAL,Final
+basketball/nba,2026-12-01,2026-12-02T02:00Z,Phoenix Suns,LA Clippers,94,104,post,STATUS_FINAL,Final
+basketball/nba,2026-12-01,2026-12-02T03:00Z,Golden State Warriors,Utah Jazz,110,114,post,STATUS_FINAL,Final
+basketball/nba,2026-12-01,2026-12-02T04:00Z,Portland Trail Blazers,Minnesota Timberwolves,104,113,post,STATUS_FINAL,Final

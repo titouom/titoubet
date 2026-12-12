@@ -1,0 +1,842 @@
+[
+{
+"id": "801891db3ea7475f18fd0a6454759397",
+"sport_key": "soccer_epl",
+"sport_title": "EPL",
+"commence_time": "2026-12-12T15:00:00Z",
+"home_team": "Fulham",
+"away_team": "Brentford",
+"bookmakers": [
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-12T10:38:58Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:58Z",
+"outcomes": [
+{
+"name": "Brentford",
+"price": 2.23
+},
+{
+"name": "Fulham",
+"price": 3.38
+},
+{
+"name": "Draw",
+"price": 3.56
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-12T10:38:59Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:59Z",
+"outcomes": [
+{
+"name": "Brentford",
+"price": 2.2
+},
+{
+"name": "Fulham",
+"price": 3.1
+},
+{
+"name": "Draw",
+"price": 3.25
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-12T10:38:24Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:24Z",
+"outcomes": [
+{
+"name": "Brentford",
+"price": 2.05
+},
+{
+"name": "Fulham",
+"price": 3.0
+},
+{
+"name": "Draw",
+"price": 3.4
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-12T10:38:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:25Z",
+"outcomes": [
+{
+"name": "Brentford",
+"price": 2.22
+},
+{
+"name": "Fulham",
+"price": 3.24
+},
+{
+"name": "Draw",
+"price": 3.42
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-12T10:37:28Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:37:28Z",
+"outcomes": [
+{
+"name": "Brentford",
+"price": 2.15
+},
+{
+"name": "Fulham",
+"price": 3.23
+},
+{
+"name": "Draw",
+"price": 3.48
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-12T10:39:16Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:16Z",
+"outcomes": [
+{
+"name": "Brentford",
+"price": 2.32
+},
+{
+"name": "Fulham",
+"price": 3.29
+},
+{
+"name": "Draw",
+"price": 3.57
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-12T10:38:58Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:58Z",
+"outcomes": [
+{
+"name": "Brentford",
+"price": 2.05
+},
+{
+"name": "Fulham",
+"price": 3.0
+},
+{
+"name": "Draw",
+"price": 3.4
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-12T10:38:22Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:22Z",
+"outcomes": [
+{
+"name": "Brentford",
+"price": 2.26
+},
+{
+"name": "Fulham",
+"price": 3.2
+},
+{
+"name": "Draw",
+"price": 3.48
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "719efb642d4e7a8c77f8eb9bd37e0039",
+"sport_key": "soccer_epl",
+"sport_title": "EPL",
+"commence_time": "2026-12-12T15:00:00Z",
+"home_team": "Ipswich Town",
+"away_team": "Newcastle United",
+"bookmakers": [
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-12T10:38:58Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:58Z",
+"outcomes": [
+{
+"name": "Ipswich Town",
+"price": 3.68
+},
+{
+"name": "Newcastle United",
+"price": 2.09
+},
+{
+"name": "Draw",
+"price": 3.62
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-12T10:38:59Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:59Z",
+"outcomes": [
+{
+"name": "Ipswich Town",
+"price": 3.2
+},
+{
+"name": "Newcastle United",
+"price": 2.0
+},
+{
+"name": "Draw",
+"price": 3.6
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-12T10:38:24Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:24Z",
+"outcomes": [
+{
+"name": "Ipswich Town",
+"price": 3.3
+},
+{
+"name": "Newcastle United",
+"price": 1.94
+},
+{
+"name": "Draw",
+"price": 3.5
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-12T10:38:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:25Z",
+"outcomes": [
+{
+"name": "Ipswich Town",
+"price": 3.53
+},
+{
+"name": "Newcastle United",
+"price": 2.05
+},
+{
+"name": "Draw",
+"price": 3.56
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-12T10:37:28Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:37:28Z",
+"outcomes": [
+{
+"name": "Ipswich Town",
+"price": 3.47
+},
+{
+"name": "Newcastle United",
+"price": 2.0
+},
+{
+"name": "Draw",
+"price": 3.65
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-12T10:39:16Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:16Z",
+"outcomes": [
+{
+"name": "Ipswich Town",
+"price": 3.67
+},
+{
+"name": "Newcastle United",
+"price": 2.12
+},
+{
+"name": "Draw",
+"price": 3.69
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-12T10:38:58Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:58Z",
+"outcomes": [
+{
+"name": "Ipswich Town",
+"price": 3.3
+},
+{
+"name": "Newcastle United",
+"price": 1.94
+},
+{
+"name": "Draw",
+"price": 3.5
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-12T10:38:22Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:22Z",
+"outcomes": [
+{
+"name": "Ipswich Town",
+"price": 3.58
+},
+{
+"name": "Newcastle United",
+"price": 2.06
+},
+{
+"name": "Draw",
+"price": 3.6
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "6531f078db2bf0b53d3ea3c067f0ea9d",
+"sport_key": "soccer_epl",
+"sport_title": "EPL",
+"commence_time": "2026-12-12T15:00:00Z",
+"home_team": "Liverpool",
+"away_team": "Leeds United",
+"bookmakers": [
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-12T10:38:58Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:58Z",
+"outcomes": [
+{
+"name": "Leeds United",
+"price": 3.84
+},
+{
+"name": "Liverpool",
+"price": 2.02
+},
+{
+"name": "Draw",
+"price": 3.69
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-12T10:38:59Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:59Z",
+"outcomes": [
+{
+"name": "Leeds United",
+"price": 3.6
+},
+{
+"name": "Liverpool",
+"price": 1.91
+},
+{
+"name": "Draw",
+"price": 3.5
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-12T10:38:24Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:24Z",
+"outcomes": [
+{
+"name": "Leeds United",
+"price": 3.45
+},
+{
+"name": "Liverpool",
+"price": 1.9
+},
+{
+"name": "Draw",
+"price": 3.55
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-12T10:38:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:25Z",
+"outcomes": [
+{
+"name": "Leeds United",
+"price": 3.64
+},
+{
+"name": "Liverpool",
+"price": 1.99
+},
+{
+"name": "Draw",
+"price": 3.62
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-12T10:37:28Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:37:28Z",
+"outcomes": [
+{
+"name": "Leeds United",
+"price": 3.63
+},
+{
+"name": "Liverpool",
+"price": 1.94
+},
+{
+"name": "Draw",
+"price": 3.7
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-12T10:39:16Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:16Z",
+"outcomes": [
+{
+"name": "Leeds United",
+"price": 3.94
+},
+{
+"name": "Liverpool",
+"price": 1.99
+},
+{
+"name": "Draw",
+"price": 3.84
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-12T10:38:58Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:58Z",
+"outcomes": [
+{
+"name": "Leeds United",
+"price": 3.4
+},
+{
+"name": "Liverpool",
+"price": 1.88
+},
+{
+"name": "Draw",
+"price": 3.5
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-12T10:38:22Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:22Z",
+"outcomes": [
+{
+"name": "Leeds United",
+"price": 3.88
+},
+{
+"name": "Liverpool",
+"price": 1.96
+},
+{
+"name": "Draw",
+"price": 3.78
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "6f104e29ae14ebba34d3b1059afbb51b",
+"sport_key": "soccer_epl",
+"sport_title": "EPL",
+"commence_time": "2026-12-12T17:30:00Z",
+"home_team": "Manchester City",
+"away_team": "Chelsea",
+"bookmakers": [
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-12T10:38:58Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:58Z",
+"outcomes": [
+{
+"name": "Chelsea",
+"price": 4.97
+},
+{
+"name": "Manchester City",
+"price": 1.65
+},
+{
+"name": "Draw",
+"price": 4.52
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-12T10:38:59Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:59Z",
+"outcomes": [
+{
+"name": "Chelsea",
+"price": 4.75
+},
+{
+"name": "Manchester City",
+"price": 1.57
+},
+{
+"name": "Draw",
+"price": 4.2
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-12T10:38:24Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:24Z",
+"outcomes": [
+{
+"name": "Chelsea",
+"price": 4.5
+},
+{
+"name": "Manchester City",
+"price": 1.56
+},
+{
+"name": "Draw",
+"price": 4.3
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-12T10:38:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:25Z",
+"outcomes": [
+{
+"name": "Chelsea",
+"price": 4.99
+},
+{
+"name": "Manchester City",
+"price": 1.6
+},
+{
+"name": "Draw",
+"price": 4.41
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-12T10:37:28Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:37:28Z",
+"outcomes": [
+{
+"name": "Chelsea",
+"price": 4.8
+},
+{
+"name": "Manchester City",
+"price": 1.6
+},
+{
+"name": "Draw",
+"price": 4.45
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-12T10:39:16Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:16Z",
+"outcomes": [
+{
+"name": "Chelsea",
+"price": 5.28
+},
+{
+"name": "Manchester City",
+"price": 1.64
+},
+{
+"name": "Draw",
+"price": 4.62
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-12T10:38:58Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:58Z",
+"outcomes": [
+{
+"name": "Chelsea",
+"price": 4.4
+},
+{
+"name": "Manchester City",
+"price": 1.54
+},
+{
+"name": "Draw",
+"price": 4.3
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-12T10:38:22Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:22Z",
+"outcomes": [
+{
+"name": "Chelsea",
+"price": 5.2
+},
+{
+"name": "Manchester City",
+"price": 1.62
+},
+{
+"name": "Draw",
+"price": 4.55
+}
+]
+}
+]
+}
+]
+}
+]

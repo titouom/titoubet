@@ -1,0 +1,58 @@
+{
+ "soccer_uefa_champs_league": [
+  {
+   "id": "85c1782488b30523109ebc391efbd6b0",
+   "commence_time": "2026-12-08T17:45:00Z",
+   "home_team": "Viking FK",
+   "away_team": "Feyenoord"
+  },
+  {
+   "id": "0e4ac9baa85b97d437b08b2f6a66e633",
+   "commence_time": "2026-12-08T17:45:00Z",
+   "home_team": "Villarreal",
+   "away_team": "Sabah FK"
+  },
+  {
+   "id": "9aeb221243f84003c1857479e76c7c09",
+   "commence_time": "2026-12-08T20:00:00Z",
+   "home_team": "AEK Athens",
+   "away_team": "Galatasaray"
+  },
+  {
+   "id": "c9c3058395e023c35505d79c505f7c23",
+   "commence_time": "2026-12-08T20:00:00Z",
+   "home_team": "AS Roma",
+   "away_team": "Sporting Lisbon"
+  },
+  {
+   "id": "c37eddcccf96c6e365db48d92361243e",
+   "commence_time": "2026-12-08T20:00:00Z",
+   "home_team": "Aston Villa",
+   "away_team": "Paris Saint Germain"
+  },
+  {
+   "id": "2f13c5da1a2d2a94e4ceb59feca66992",
+   "commence_time": "2026-12-08T20:00:00Z",
+   "home_team": "Barcelona",
+   "away_team": "Manchester City"
+  },
+  {
+   "id": "87632464088d5ba058a6778feb2dc1a7",
+   "commence_time": "2026-12-08T20:00:00Z",
+   "home_team": "Bayern Munich",
+   "away_team": "Slavia Praha"
+  },
+  {
+   "id": "be2b45def43d95fa2344420b4290e22c",
+   "commence_time": "2026-12-08T20:00:00Z",
+   "home_team": "Napoli",
+   "away_team": "Club Brugge"
+  },
+  {
+   "id": "afc6d69dfe736e86d3cab235f91c2c27",
+   "commence_time": "2026-12-08T20:00:00Z",
+   "home_team": "Manchester United",
+   "away_team": "RB Leipzig"
+  }
+ ]
+}

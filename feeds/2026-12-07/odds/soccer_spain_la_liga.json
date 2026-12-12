@@ -1,0 +1,162 @@
+[
+{
+"id": "dce7c3c907eb304c1884dc9f87ecda2f",
+"sport_key": "soccer_spain_la_liga",
+"sport_title": "La Liga - Spain",
+"commence_time": "2026-12-07T20:00:00Z",
+"home_team": "Sevilla",
+"away_team": "Málaga",
+"bookmakers": [
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-07T10:40:36Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-07T10:40:36Z",
+"outcomes": [
+{
+"name": "Málaga",
+"price": 7.21
+},
+{
+"name": "Sevilla",
+"price": 1.5
+},
+{
+"name": "Draw",
+"price": 4.72
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-07T10:40:53Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-07T10:40:53Z",
+"outcomes": [
+{
+"name": "Málaga",
+"price": 7.2
+},
+{
+"name": "Sevilla",
+"price": 1.36
+},
+{
+"name": "Draw",
+"price": 4.6
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-07T10:41:09Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-07T10:41:09Z",
+"outcomes": [
+{
+"name": "Málaga",
+"price": 6.0
+},
+{
+"name": "Sevilla",
+"price": 1.4
+},
+{
+"name": "Draw",
+"price": 4.2
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-07T10:41:14Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-07T10:41:14Z",
+"outcomes": [
+{
+"name": "Málaga",
+"price": 7.47
+},
+{
+"name": "Sevilla",
+"price": 1.47
+},
+{
+"name": "Draw",
+"price": 4.56
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-07T10:40:58Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-07T10:40:58Z",
+"outcomes": [
+{
+"name": "Málaga",
+"price": 7.1
+},
+{
+"name": "Sevilla",
+"price": 1.48
+},
+{
+"name": "Draw",
+"price": 4.65
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-07T10:40:40Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-07T10:40:39Z",
+"outcomes": [
+{
+"name": "Málaga",
+"price": 6.6
+},
+{
+"name": "Sevilla",
+"price": 1.42
+},
+{
+"name": "Draw",
+"price": 4.5
+}
+]
+}
+]
+}
+]
+}
+]

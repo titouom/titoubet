@@ -1,0 +1,557 @@
+[
+{
+"id": "f518a80f5839eb0ed1dbb7a3a786b5ce",
+"sport_key": "soccer_france_ligue_one",
+"sport_title": "Ligue 1 - France",
+"commence_time": "2026-12-06T14:00:00Z",
+"home_team": "Troyes",
+"away_team": "Lyon",
+"bookmakers": [
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-06T10:14:17Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-06T10:14:17Z",
+"outcomes": [
+{
+"name": "Lyon",
+"price": 1.88
+},
+{
+"name": "Troyes",
+"price": 3.4
+},
+{
+"name": "Draw",
+"price": 3.45
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-06T10:14:17Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-06T10:14:17Z",
+"outcomes": [
+{
+"name": "Lyon",
+"price": 2.06
+},
+{
+"name": "Troyes",
+"price": 3.88
+},
+{
+"name": "Draw",
+"price": 3.65
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-06T10:14:33Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-06T10:14:33Z",
+"outcomes": [
+{
+"name": "Lyon",
+"price": 1.84
+},
+{
+"name": "Troyes",
+"price": 3.6
+},
+{
+"name": "Draw",
+"price": 3.4
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-06T10:14:08Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-06T10:14:08Z",
+"outcomes": [
+{
+"name": "Lyon",
+"price": 1.93
+},
+{
+"name": "Troyes",
+"price": 3.65
+},
+{
+"name": "Draw",
+"price": 3.45
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-06T10:14:49Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-06T10:14:49Z",
+"outcomes": [
+{
+"name": "Lyon",
+"price": 2.09
+},
+{
+"name": "Troyes",
+"price": 3.75
+},
+{
+"name": "Draw",
+"price": 3.56
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-06T10:14:16Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-06T10:14:16Z",
+"outcomes": [
+{
+"name": "Lyon",
+"price": 2.01
+},
+{
+"name": "Troyes",
+"price": 3.78
+},
+{
+"name": "Draw",
+"price": 3.56
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-06T10:14:19Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-06T10:14:19Z",
+"outcomes": [
+{
+"name": "Lyon",
+"price": 2.05
+},
+{
+"name": "Troyes",
+"price": 3.65
+},
+{
+"name": "Draw",
+"price": 3.35
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "3160c4ebce077755037d4ff63025fca5",
+"sport_key": "soccer_france_ligue_one",
+"sport_title": "Ligue 1 - France",
+"commence_time": "2026-12-06T16:15:00Z",
+"home_team": "Rennes",
+"away_team": "Brest",
+"bookmakers": [
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-06T10:14:49Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-06T10:14:49Z",
+"outcomes": [
+{
+"name": "Brest",
+"price": 3.5
+},
+{
+"name": "Rennes",
+"price": 2.05
+},
+{
+"name": "Draw",
+"price": 3.98
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-06T10:14:17Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-06T10:14:17Z",
+"outcomes": [
+{
+"name": "Brest",
+"price": 3.62
+},
+{
+"name": "Rennes",
+"price": 2.07
+},
+{
+"name": "Draw",
+"price": 3.92
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-06T10:14:33Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-06T10:14:33Z",
+"outcomes": [
+{
+"name": "Brest",
+"price": 3.1
+},
+{
+"name": "Rennes",
+"price": 1.88
+},
+{
+"name": "Draw",
+"price": 3.7
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-06T10:14:17Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-06T10:14:17Z",
+"outcomes": [
+{
+"name": "Brest",
+"price": 3.1
+},
+{
+"name": "Rennes",
+"price": 1.92
+},
+{
+"name": "Draw",
+"price": 3.65
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-06T10:14:08Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-06T10:14:08Z",
+"outcomes": [
+{
+"name": "Brest",
+"price": 3.33
+},
+{
+"name": "Rennes",
+"price": 1.96
+},
+{
+"name": "Draw",
+"price": 3.7
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-06T10:14:16Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-06T10:14:16Z",
+"outcomes": [
+{
+"name": "Brest",
+"price": 3.52
+},
+{
+"name": "Rennes",
+"price": 2.01
+},
+{
+"name": "Draw",
+"price": 3.82
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-06T10:14:19Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-06T10:14:19Z",
+"outcomes": [
+{
+"name": "Brest",
+"price": 3.4
+},
+{
+"name": "Rennes",
+"price": 2.02
+},
+{
+"name": "Draw",
+"price": 3.7
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "2c07c0c3ca22cd045e140f4054b91323",
+"sport_key": "soccer_france_ligue_one",
+"sport_title": "Ligue 1 - France",
+"commence_time": "2026-12-06T19:45:00Z",
+"home_team": "Marseille",
+"away_team": "Nice",
+"bookmakers": [
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-06T10:14:49Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-06T10:14:49Z",
+"outcomes": [
+{
+"name": "Marseille",
+"price": 2.12
+},
+{
+"name": "Nice",
+"price": 3.55
+},
+{
+"name": "Draw",
+"price": 3.66
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-06T10:14:17Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-06T10:14:17Z",
+"outcomes": [
+{
+"name": "Marseille",
+"price": 2.08
+},
+{
+"name": "Nice",
+"price": 3.67
+},
+{
+"name": "Draw",
+"price": 3.8
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-06T10:14:33Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-06T10:14:33Z",
+"outcomes": [
+{
+"name": "Marseille",
+"price": 1.9
+},
+{
+"name": "Nice",
+"price": 3.5
+},
+{
+"name": "Draw",
+"price": 3.5
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-06T10:14:17Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-06T10:14:17Z",
+"outcomes": [
+{
+"name": "Marseille",
+"price": 1.96
+},
+{
+"name": "Nice",
+"price": 3.2
+},
+{
+"name": "Draw",
+"price": 3.45
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-06T10:14:08Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-06T10:14:08Z",
+"outcomes": [
+{
+"name": "Marseille",
+"price": 1.97
+},
+{
+"name": "Nice",
+"price": 3.42
+},
+{
+"name": "Draw",
+"price": 3.58
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-06T10:14:16Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-06T10:14:16Z",
+"outcomes": [
+{
+"name": "Marseille",
+"price": 2.05
+},
+{
+"name": "Nice",
+"price": 3.62
+},
+{
+"name": "Draw",
+"price": 3.74
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-06T10:14:19Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-06T10:14:19Z",
+"outcomes": [
+{
+"name": "Marseille",
+"price": 2.08
+},
+{
+"name": "Nice",
+"price": 3.4
+},
+{
+"name": "Draw",
+"price": 3.45
+}
+]
+}
+]
+}
+]
+}
+]

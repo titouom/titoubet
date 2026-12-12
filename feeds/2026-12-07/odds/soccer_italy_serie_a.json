@@ -1,0 +1,322 @@
+[
+{
+"id": "b179b898dfd55412a2e75dfe42752adc",
+"sport_key": "soccer_italy_serie_a",
+"sport_title": "Serie A - Italy",
+"commence_time": "2026-12-07T17:30:00Z",
+"home_team": "Venezia",
+"away_team": "Sassuolo",
+"bookmakers": [
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-07T10:41:32Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-07T10:41:32Z",
+"outcomes": [
+{
+"name": "Sassuolo",
+"price": 3.25
+},
+{
+"name": "Venezia",
+"price": 2.34
+},
+{
+"name": "Draw",
+"price": 3.39
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-07T10:41:03Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-07T10:41:03Z",
+"outcomes": [
+{
+"name": "Sassuolo",
+"price": 3.0
+},
+{
+"name": "Venezia",
+"price": 2.15
+},
+{
+"name": "Draw",
+"price": 3.25
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-07T10:41:32Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-07T10:41:32Z",
+"outcomes": [
+{
+"name": "Sassuolo",
+"price": 3.27
+},
+{
+"name": "Venezia",
+"price": 2.36
+},
+{
+"name": "Draw",
+"price": 3.5
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-07T10:40:39Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-07T10:40:39Z",
+"outcomes": [
+{
+"name": "Sassuolo",
+"price": 2.9
+},
+{
+"name": "Venezia",
+"price": 2.2
+},
+{
+"name": "Draw",
+"price": 3.2
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-07T10:40:54Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-07T10:40:54Z",
+"outcomes": [
+{
+"name": "Sassuolo",
+"price": 3.18
+},
+{
+"name": "Venezia",
+"price": 2.29
+},
+{
+"name": "Draw",
+"price": 3.4
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-07T10:35:13Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-07T10:35:12Z",
+"outcomes": [
+{
+"name": "Sassuolo",
+"price": 3.07
+},
+{
+"name": "Venezia",
+"price": 2.22
+},
+{
+"name": "Draw",
+"price": 3.3
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "e14f8c52d44db0f33abb0c108145fb09",
+"sport_key": "soccer_italy_serie_a",
+"sport_title": "Serie A - Italy",
+"commence_time": "2026-12-07T19:45:00Z",
+"home_team": "Fiorentina",
+"away_team": "Cagliari",
+"bookmakers": [
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-07T10:41:32Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-07T10:41:32Z",
+"outcomes": [
+{
+"name": "Cagliari",
+"price": 4.73
+},
+{
+"name": "Fiorentina",
+"price": 1.77
+},
+{
+"name": "Draw",
+"price": 3.9
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-07T10:41:03Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-07T10:41:03Z",
+"outcomes": [
+{
+"name": "Cagliari",
+"price": 4.2
+},
+{
+"name": "Fiorentina",
+"price": 1.66
+},
+{
+"name": "Draw",
+"price": 3.75
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-07T10:41:32Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-07T10:41:32Z",
+"outcomes": [
+{
+"name": "Cagliari",
+"price": 4.95
+},
+{
+"name": "Fiorentina",
+"price": 1.78
+},
+{
+"name": "Draw",
+"price": 3.98
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-07T10:40:39Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-07T10:40:39Z",
+"outcomes": [
+{
+"name": "Cagliari",
+"price": 4.4
+},
+{
+"name": "Fiorentina",
+"price": 1.61
+},
+{
+"name": "Draw",
+"price": 3.7
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-07T10:40:54Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-07T10:40:54Z",
+"outcomes": [
+{
+"name": "Cagliari",
+"price": 4.9
+},
+{
+"name": "Fiorentina",
+"price": 1.76
+},
+{
+"name": "Draw",
+"price": 3.94
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-07T10:35:13Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-07T10:35:12Z",
+"outcomes": [
+{
+"name": "Cagliari",
+"price": 4.55
+},
+{
+"name": "Fiorentina",
+"price": 1.67
+},
+{
+"name": "Draw",
+"price": 3.8
+}
+]
+}
+]
+}
+]
+}
+]

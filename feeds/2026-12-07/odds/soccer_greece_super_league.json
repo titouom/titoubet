@@ -1,0 +1,137 @@
+[
+{
+"id": "3462be3b074af1dfbf0e92b6ff4bb411",
+"sport_key": "soccer_greece_super_league",
+"sport_title": "Super League - Greece",
+"commence_time": "2026-12-07T17:00:00Z",
+"home_team": "Panetolikos Agrinio",
+"away_team": "Atromitos Athens",
+"bookmakers": [
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-07T10:41:21Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-07T10:41:21Z",
+"outcomes": [
+{
+"name": "Atromitos Athens",
+"price": 2.32
+},
+{
+"name": "Panetolikos Agrinio",
+"price": 3.63
+},
+{
+"name": "Draw",
+"price": 3.03
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-07T10:41:10Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-07T10:41:10Z",
+"outcomes": [
+{
+"name": "Atromitos Athens",
+"price": 1.99
+},
+{
+"name": "Panetolikos Agrinio",
+"price": 3.15
+},
+{
+"name": "Draw",
+"price": 2.95
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-07T10:39:50Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-07T10:39:50Z",
+"outcomes": [
+{
+"name": "Atromitos Athens",
+"price": 2.1
+},
+{
+"name": "Panetolikos Agrinio",
+"price": 3.28
+},
+{
+"name": "Draw",
+"price": 2.95
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-07T10:41:21Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-07T10:41:21Z",
+"outcomes": [
+{
+"name": "Atromitos Athens",
+"price": 2.05
+},
+{
+"name": "Panetolikos Agrinio",
+"price": 3.05
+},
+{
+"name": "Draw",
+"price": 2.95
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-07T10:40:53Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-07T10:40:53Z",
+"outcomes": [
+{
+"name": "Atromitos Athens",
+"price": 2.22
+},
+{
+"name": "Panetolikos Agrinio",
+"price": 3.46
+},
+{
+"name": "Draw",
+"price": 3.02
+}
+]
+}
+]
+}
+]
+}
+]

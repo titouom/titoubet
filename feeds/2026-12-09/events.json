@@ -1,0 +1,58 @@
+{
+ "soccer_uefa_champs_league": [
+  {
+   "id": "8742d72bd33f03a724809542a766f7d4",
+   "commence_time": "2026-12-09T17:45:00Z",
+   "home_team": "Real Betis",
+   "away_team": "Como"
+  },
+  {
+   "id": "02ef18ded1d7ed2c53c83802f1b260a4",
+   "commence_time": "2026-12-09T17:45:00Z",
+   "home_team": "ŠK Slovan Bratislava",
+   "away_team": "Shakhtar Donetsk"
+  },
+  {
+   "id": "90941f0ac4b961cf3e119d5dce65ccfa",
+   "commence_time": "2026-12-09T20:00:00Z",
+   "home_team": "Arsenal",
+   "away_team": "Real Madrid"
+  },
+  {
+   "id": "30e99708798a975dc6d3c7ae8f72062f",
+   "commence_time": "2026-12-09T20:00:00Z",
+   "home_team": "PSV Eindhoven",
+   "away_team": "Atlético Madrid"
+  },
+  {
+   "id": "a0b196dc9126e2ff5b24e07f0b7cbad1",
+   "commence_time": "2026-12-09T20:00:00Z",
+   "home_team": "RC Lens",
+   "away_team": "Bodø/Glimt"
+  },
+  {
+   "id": "035ff956c73ea2a9700fef5aaa880268",
+   "commence_time": "2026-12-09T20:00:00Z",
+   "home_team": "Borussia Dortmund",
+   "away_team": "Inter Milan"
+  },
+  {
+   "id": "1acb765b628f5ee04071df556d5fe842",
+   "commence_time": "2026-12-09T20:00:00Z",
+   "home_team": "LASK",
+   "away_team": "Fenerbahce"
+  },
+  {
+   "id": "2de9daab886f1298c62e23c7439b5a81",
+   "commence_time": "2026-12-09T20:00:00Z",
+   "home_team": "VfB Stuttgart",
+   "away_team": "Lille"
+  },
+  {
+   "id": "d4ac366d8f949adc772695474ea5487e",
+   "commence_time": "2026-12-09T20:00:00Z",
+   "home_team": "Liverpool",
+   "away_team": "Porto"
+  }
+ ]
+}

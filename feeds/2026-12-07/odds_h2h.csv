@@ -1,0 +1,121 @@
+sport_key,event_id,commence_utc,commence_paris,home_team,away_team,bookmaker,outcome,price
+soccer_spain_la_liga,dce7c3c907eb304c1884dc9f87ecda2f,2026-12-07T20:00:00Z,2026-12-07 21:00,Sevilla,Málaga,onexbet,Málaga,7.21
+soccer_spain_la_liga,dce7c3c907eb304c1884dc9f87ecda2f,2026-12-07T20:00:00Z,2026-12-07 21:00,Sevilla,Málaga,onexbet,Sevilla,1.5
+soccer_spain_la_liga,dce7c3c907eb304c1884dc9f87ecda2f,2026-12-07T20:00:00Z,2026-12-07 21:00,Sevilla,Málaga,onexbet,Draw,4.72
+soccer_spain_la_liga,dce7c3c907eb304c1884dc9f87ecda2f,2026-12-07T20:00:00Z,2026-12-07 21:00,Sevilla,Málaga,unibet_fr,Málaga,7.2
+soccer_spain_la_liga,dce7c3c907eb304c1884dc9f87ecda2f,2026-12-07T20:00:00Z,2026-12-07 21:00,Sevilla,Málaga,unibet_fr,Sevilla,1.36
+soccer_spain_la_liga,dce7c3c907eb304c1884dc9f87ecda2f,2026-12-07T20:00:00Z,2026-12-07 21:00,Sevilla,Málaga,unibet_fr,Draw,4.6
+soccer_spain_la_liga,dce7c3c907eb304c1884dc9f87ecda2f,2026-12-07T20:00:00Z,2026-12-07 21:00,Sevilla,Málaga,winamax_fr,Málaga,6.0
+soccer_spain_la_liga,dce7c3c907eb304c1884dc9f87ecda2f,2026-12-07T20:00:00Z,2026-12-07 21:00,Sevilla,Málaga,winamax_fr,Sevilla,1.4
+soccer_spain_la_liga,dce7c3c907eb304c1884dc9f87ecda2f,2026-12-07T20:00:00Z,2026-12-07 21:00,Sevilla,Málaga,winamax_fr,Draw,4.2
+soccer_spain_la_liga,dce7c3c907eb304c1884dc9f87ecda2f,2026-12-07T20:00:00Z,2026-12-07 21:00,Sevilla,Málaga,pinnacle,Málaga,7.47
+soccer_spain_la_liga,dce7c3c907eb304c1884dc9f87ecda2f,2026-12-07T20:00:00Z,2026-12-07 21:00,Sevilla,Málaga,pinnacle,Sevilla,1.47
+soccer_spain_la_liga,dce7c3c907eb304c1884dc9f87ecda2f,2026-12-07T20:00:00Z,2026-12-07 21:00,Sevilla,Málaga,pinnacle,Draw,4.56
+soccer_spain_la_liga,dce7c3c907eb304c1884dc9f87ecda2f,2026-12-07T20:00:00Z,2026-12-07 21:00,Sevilla,Málaga,marathonbet,Málaga,7.1
+soccer_spain_la_liga,dce7c3c907eb304c1884dc9f87ecda2f,2026-12-07T20:00:00Z,2026-12-07 21:00,Sevilla,Málaga,marathonbet,Sevilla,1.48
+soccer_spain_la_liga,dce7c3c907eb304c1884dc9f87ecda2f,2026-12-07T20:00:00Z,2026-12-07 21:00,Sevilla,Málaga,marathonbet,Draw,4.65
+soccer_spain_la_liga,dce7c3c907eb304c1884dc9f87ecda2f,2026-12-07T20:00:00Z,2026-12-07 21:00,Sevilla,Málaga,betclic_fr,Málaga,6.6
+soccer_spain_la_liga,dce7c3c907eb304c1884dc9f87ecda2f,2026-12-07T20:00:00Z,2026-12-07 21:00,Sevilla,Málaga,betclic_fr,Sevilla,1.42
+soccer_spain_la_liga,dce7c3c907eb304c1884dc9f87ecda2f,2026-12-07T20:00:00Z,2026-12-07 21:00,Sevilla,Málaga,betclic_fr,Draw,4.5
+soccer_italy_serie_a,b179b898dfd55412a2e75dfe42752adc,2026-12-07T17:30:00Z,2026-12-07 18:30,Venezia,Sassuolo,pinnacle,Sassuolo,3.25
+soccer_italy_serie_a,b179b898dfd55412a2e75dfe42752adc,2026-12-07T17:30:00Z,2026-12-07 18:30,Venezia,Sassuolo,pinnacle,Venezia,2.34
+soccer_italy_serie_a,b179b898dfd55412a2e75dfe42752adc,2026-12-07T17:30:00Z,2026-12-07 18:30,Venezia,Sassuolo,pinnacle,Draw,3.39
+soccer_italy_serie_a,b179b898dfd55412a2e75dfe42752adc,2026-12-07T17:30:00Z,2026-12-07 18:30,Venezia,Sassuolo,winamax_fr,Sassuolo,3.0
+soccer_italy_serie_a,b179b898dfd55412a2e75dfe42752adc,2026-12-07T17:30:00Z,2026-12-07 18:30,Venezia,Sassuolo,winamax_fr,Venezia,2.15
+soccer_italy_serie_a,b179b898dfd55412a2e75dfe42752adc,2026-12-07T17:30:00Z,2026-12-07 18:30,Venezia,Sassuolo,winamax_fr,Draw,3.25
+soccer_italy_serie_a,b179b898dfd55412a2e75dfe42752adc,2026-12-07T17:30:00Z,2026-12-07 18:30,Venezia,Sassuolo,onexbet,Sassuolo,3.27
+soccer_italy_serie_a,b179b898dfd55412a2e75dfe42752adc,2026-12-07T17:30:00Z,2026-12-07 18:30,Venezia,Sassuolo,onexbet,Venezia,2.36
+soccer_italy_serie_a,b179b898dfd55412a2e75dfe42752adc,2026-12-07T17:30:00Z,2026-12-07 18:30,Venezia,Sassuolo,onexbet,Draw,3.5
+soccer_italy_serie_a,b179b898dfd55412a2e75dfe42752adc,2026-12-07T17:30:00Z,2026-12-07 18:30,Venezia,Sassuolo,unibet_fr,Sassuolo,2.9
+soccer_italy_serie_a,b179b898dfd55412a2e75dfe42752adc,2026-12-07T17:30:00Z,2026-12-07 18:30,Venezia,Sassuolo,unibet_fr,Venezia,2.2
+soccer_italy_serie_a,b179b898dfd55412a2e75dfe42752adc,2026-12-07T17:30:00Z,2026-12-07 18:30,Venezia,Sassuolo,unibet_fr,Draw,3.2
+soccer_italy_serie_a,b179b898dfd55412a2e75dfe42752adc,2026-12-07T17:30:00Z,2026-12-07 18:30,Venezia,Sassuolo,marathonbet,Sassuolo,3.18
+soccer_italy_serie_a,b179b898dfd55412a2e75dfe42752adc,2026-12-07T17:30:00Z,2026-12-07 18:30,Venezia,Sassuolo,marathonbet,Venezia,2.29
+soccer_italy_serie_a,b179b898dfd55412a2e75dfe42752adc,2026-12-07T17:30:00Z,2026-12-07 18:30,Venezia,Sassuolo,marathonbet,Draw,3.4
+soccer_italy_serie_a,b179b898dfd55412a2e75dfe42752adc,2026-12-07T17:30:00Z,2026-12-07 18:30,Venezia,Sassuolo,betclic_fr,Sassuolo,3.07
+soccer_italy_serie_a,b179b898dfd55412a2e75dfe42752adc,2026-12-07T17:30:00Z,2026-12-07 18:30,Venezia,Sassuolo,betclic_fr,Venezia,2.22
+soccer_italy_serie_a,b179b898dfd55412a2e75dfe42752adc,2026-12-07T17:30:00Z,2026-12-07 18:30,Venezia,Sassuolo,betclic_fr,Draw,3.3
+soccer_italy_serie_a,e14f8c52d44db0f33abb0c108145fb09,2026-12-07T19:45:00Z,2026-12-07 20:45,Fiorentina,Cagliari,pinnacle,Cagliari,4.73
+soccer_italy_serie_a,e14f8c52d44db0f33abb0c108145fb09,2026-12-07T19:45:00Z,2026-12-07 20:45,Fiorentina,Cagliari,pinnacle,Fiorentina,1.77
+soccer_italy_serie_a,e14f8c52d44db0f33abb0c108145fb09,2026-12-07T19:45:00Z,2026-12-07 20:45,Fiorentina,Cagliari,pinnacle,Draw,3.9
+soccer_italy_serie_a,e14f8c52d44db0f33abb0c108145fb09,2026-12-07T19:45:00Z,2026-12-07 20:45,Fiorentina,Cagliari,winamax_fr,Cagliari,4.2
+soccer_italy_serie_a,e14f8c52d44db0f33abb0c108145fb09,2026-12-07T19:45:00Z,2026-12-07 20:45,Fiorentina,Cagliari,winamax_fr,Fiorentina,1.66
+soccer_italy_serie_a,e14f8c52d44db0f33abb0c108145fb09,2026-12-07T19:45:00Z,2026-12-07 20:45,Fiorentina,Cagliari,winamax_fr,Draw,3.75
+soccer_italy_serie_a,e14f8c52d44db0f33abb0c108145fb09,2026-12-07T19:45:00Z,2026-12-07 20:45,Fiorentina,Cagliari,onexbet,Cagliari,4.95
+soccer_italy_serie_a,e14f8c52d44db0f33abb0c108145fb09,2026-12-07T19:45:00Z,2026-12-07 20:45,Fiorentina,Cagliari,onexbet,Fiorentina,1.78
+soccer_italy_serie_a,e14f8c52d44db0f33abb0c108145fb09,2026-12-07T19:45:00Z,2026-12-07 20:45,Fiorentina,Cagliari,onexbet,Draw,3.98
+soccer_italy_serie_a,e14f8c52d44db0f33abb0c108145fb09,2026-12-07T19:45:00Z,2026-12-07 20:45,Fiorentina,Cagliari,unibet_fr,Cagliari,4.4
+soccer_italy_serie_a,e14f8c52d44db0f33abb0c108145fb09,2026-12-07T19:45:00Z,2026-12-07 20:45,Fiorentina,Cagliari,unibet_fr,Fiorentina,1.61
+soccer_italy_serie_a,e14f8c52d44db0f33abb0c108145fb09,2026-12-07T19:45:00Z,2026-12-07 20:45,Fiorentina,Cagliari,unibet_fr,Draw,3.7
+soccer_italy_serie_a,e14f8c52d44db0f33abb0c108145fb09,2026-12-07T19:45:00Z,2026-12-07 20:45,Fiorentina,Cagliari,marathonbet,Cagliari,4.9
+soccer_italy_serie_a,e14f8c52d44db0f33abb0c108145fb09,2026-12-07T19:45:00Z,2026-12-07 20:45,Fiorentina,Cagliari,marathonbet,Fiorentina,1.76
+soccer_italy_serie_a,e14f8c52d44db0f33abb0c108145fb09,2026-12-07T19:45:00Z,2026-12-07 20:45,Fiorentina,Cagliari,marathonbet,Draw,3.94
+soccer_italy_serie_a,e14f8c52d44db0f33abb0c108145fb09,2026-12-07T19:45:00Z,2026-12-07 20:45,Fiorentina,Cagliari,betclic_fr,Cagliari,4.55
+soccer_italy_serie_a,e14f8c52d44db0f33abb0c108145fb09,2026-12-07T19:45:00Z,2026-12-07 20:45,Fiorentina,Cagliari,betclic_fr,Fiorentina,1.67
+soccer_italy_serie_a,e14f8c52d44db0f33abb0c108145fb09,2026-12-07T19:45:00Z,2026-12-07 20:45,Fiorentina,Cagliari,betclic_fr,Draw,3.8
+soccer_portugal_primeira_liga,87f25622dfe85003e75251c017542c00,2026-12-07T20:15:00Z,2026-12-07 21:15,Alverca,Moreirense FC,pinnacle,Alverca,1.93
+soccer_portugal_primeira_liga,87f25622dfe85003e75251c017542c00,2026-12-07T20:15:00Z,2026-12-07 21:15,Alverca,Moreirense FC,pinnacle,Moreirense FC,4.47
+soccer_portugal_primeira_liga,87f25622dfe85003e75251c017542c00,2026-12-07T20:15:00Z,2026-12-07 21:15,Alverca,Moreirense FC,pinnacle,Draw,3.46
+soccer_portugal_primeira_liga,87f25622dfe85003e75251c017542c00,2026-12-07T20:15:00Z,2026-12-07 21:15,Alverca,Moreirense FC,unibet_fr,Alverca,1.76
+soccer_portugal_primeira_liga,87f25622dfe85003e75251c017542c00,2026-12-07T20:15:00Z,2026-12-07 21:15,Alverca,Moreirense FC,unibet_fr,Moreirense FC,4.0
+soccer_portugal_primeira_liga,87f25622dfe85003e75251c017542c00,2026-12-07T20:15:00Z,2026-12-07 21:15,Alverca,Moreirense FC,unibet_fr,Draw,3.3
+soccer_portugal_primeira_liga,87f25622dfe85003e75251c017542c00,2026-12-07T20:15:00Z,2026-12-07 21:15,Alverca,Moreirense FC,winamax_fr,Alverca,1.78
+soccer_portugal_primeira_liga,87f25622dfe85003e75251c017542c00,2026-12-07T20:15:00Z,2026-12-07 21:15,Alverca,Moreirense FC,winamax_fr,Moreirense FC,3.8
+soccer_portugal_primeira_liga,87f25622dfe85003e75251c017542c00,2026-12-07T20:15:00Z,2026-12-07 21:15,Alverca,Moreirense FC,winamax_fr,Draw,3.25
+soccer_portugal_primeira_liga,87f25622dfe85003e75251c017542c00,2026-12-07T20:15:00Z,2026-12-07 21:15,Alverca,Moreirense FC,marathonbet,Alverca,1.84
+soccer_portugal_primeira_liga,87f25622dfe85003e75251c017542c00,2026-12-07T20:15:00Z,2026-12-07 21:15,Alverca,Moreirense FC,marathonbet,Moreirense FC,4.15
+soccer_portugal_primeira_liga,87f25622dfe85003e75251c017542c00,2026-12-07T20:15:00Z,2026-12-07 21:15,Alverca,Moreirense FC,marathonbet,Draw,3.44
+soccer_portugal_primeira_liga,87f25622dfe85003e75251c017542c00,2026-12-07T20:15:00Z,2026-12-07 21:15,Alverca,Moreirense FC,betclic_fr,Alverca,1.82
+soccer_portugal_primeira_liga,87f25622dfe85003e75251c017542c00,2026-12-07T20:15:00Z,2026-12-07 21:15,Alverca,Moreirense FC,betclic_fr,Moreirense FC,4.15
+soccer_portugal_primeira_liga,87f25622dfe85003e75251c017542c00,2026-12-07T20:15:00Z,2026-12-07 21:15,Alverca,Moreirense FC,betclic_fr,Draw,3.35
+soccer_turkey_super_league,151b28716c53b3d5493e572e3825abb9,2026-12-07T17:00:00Z,2026-12-07 18:00,Kasimpasa SK,Goztepe,unibet_fr,Goztepe,2.65
+soccer_turkey_super_league,151b28716c53b3d5493e572e3825abb9,2026-12-07T17:00:00Z,2026-12-07 18:00,Kasimpasa SK,Goztepe,unibet_fr,Kasimpasa SK,2.25
+soccer_turkey_super_league,151b28716c53b3d5493e572e3825abb9,2026-12-07T17:00:00Z,2026-12-07 18:00,Kasimpasa SK,Goztepe,unibet_fr,Draw,3.2
+soccer_turkey_super_league,151b28716c53b3d5493e572e3825abb9,2026-12-07T17:00:00Z,2026-12-07 18:00,Kasimpasa SK,Goztepe,winamax_fr,Goztepe,2.5
+soccer_turkey_super_league,151b28716c53b3d5493e572e3825abb9,2026-12-07T17:00:00Z,2026-12-07 18:00,Kasimpasa SK,Goztepe,winamax_fr,Kasimpasa SK,2.3
+soccer_turkey_super_league,151b28716c53b3d5493e572e3825abb9,2026-12-07T17:00:00Z,2026-12-07 18:00,Kasimpasa SK,Goztepe,winamax_fr,Draw,3.2
+soccer_turkey_super_league,151b28716c53b3d5493e572e3825abb9,2026-12-07T17:00:00Z,2026-12-07 18:00,Kasimpasa SK,Goztepe,onexbet,Goztepe,2.76
+soccer_turkey_super_league,151b28716c53b3d5493e572e3825abb9,2026-12-07T17:00:00Z,2026-12-07 18:00,Kasimpasa SK,Goztepe,onexbet,Kasimpasa SK,2.58
+soccer_turkey_super_league,151b28716c53b3d5493e572e3825abb9,2026-12-07T17:00:00Z,2026-12-07 18:00,Kasimpasa SK,Goztepe,onexbet,Draw,3.56
+soccer_turkey_super_league,151b28716c53b3d5493e572e3825abb9,2026-12-07T17:00:00Z,2026-12-07 18:00,Kasimpasa SK,Goztepe,marathonbet,Goztepe,2.65
+soccer_turkey_super_league,151b28716c53b3d5493e572e3825abb9,2026-12-07T17:00:00Z,2026-12-07 18:00,Kasimpasa SK,Goztepe,marathonbet,Kasimpasa SK,2.47
+soccer_turkey_super_league,151b28716c53b3d5493e572e3825abb9,2026-12-07T17:00:00Z,2026-12-07 18:00,Kasimpasa SK,Goztepe,marathonbet,Draw,3.42
+soccer_turkey_super_league,151b28716c53b3d5493e572e3825abb9,2026-12-07T17:00:00Z,2026-12-07 18:00,Kasimpasa SK,Goztepe,betclic_fr,Goztepe,2.62
+soccer_turkey_super_league,151b28716c53b3d5493e572e3825abb9,2026-12-07T17:00:00Z,2026-12-07 18:00,Kasimpasa SK,Goztepe,betclic_fr,Kasimpasa SK,2.35
+soccer_turkey_super_league,151b28716c53b3d5493e572e3825abb9,2026-12-07T17:00:00Z,2026-12-07 18:00,Kasimpasa SK,Goztepe,betclic_fr,Draw,3.2
+soccer_turkey_super_league,151b28716c53b3d5493e572e3825abb9,2026-12-07T17:00:00Z,2026-12-07 18:00,Kasimpasa SK,Goztepe,pinnacle,Goztepe,2.87
+soccer_turkey_super_league,151b28716c53b3d5493e572e3825abb9,2026-12-07T17:00:00Z,2026-12-07 18:00,Kasimpasa SK,Goztepe,pinnacle,Kasimpasa SK,2.63
+soccer_turkey_super_league,151b28716c53b3d5493e572e3825abb9,2026-12-07T17:00:00Z,2026-12-07 18:00,Kasimpasa SK,Goztepe,pinnacle,Draw,3.32
+soccer_greece_super_league,3462be3b074af1dfbf0e92b6ff4bb411,2026-12-07T17:00:00Z,2026-12-07 18:00,Panetolikos Agrinio,Atromitos Athens,pinnacle,Atromitos Athens,2.32
+soccer_greece_super_league,3462be3b074af1dfbf0e92b6ff4bb411,2026-12-07T17:00:00Z,2026-12-07 18:00,Panetolikos Agrinio,Atromitos Athens,pinnacle,Panetolikos Agrinio,3.63
+soccer_greece_super_league,3462be3b074af1dfbf0e92b6ff4bb411,2026-12-07T17:00:00Z,2026-12-07 18:00,Panetolikos Agrinio,Atromitos Athens,pinnacle,Draw,3.03
+soccer_greece_super_league,3462be3b074af1dfbf0e92b6ff4bb411,2026-12-07T17:00:00Z,2026-12-07 18:00,Panetolikos Agrinio,Atromitos Athens,unibet_fr,Atromitos Athens,1.99
+soccer_greece_super_league,3462be3b074af1dfbf0e92b6ff4bb411,2026-12-07T17:00:00Z,2026-12-07 18:00,Panetolikos Agrinio,Atromitos Athens,unibet_fr,Panetolikos Agrinio,3.15
+soccer_greece_super_league,3462be3b074af1dfbf0e92b6ff4bb411,2026-12-07T17:00:00Z,2026-12-07 18:00,Panetolikos Agrinio,Atromitos Athens,unibet_fr,Draw,2.95
+soccer_greece_super_league,3462be3b074af1dfbf0e92b6ff4bb411,2026-12-07T17:00:00Z,2026-12-07 18:00,Panetolikos Agrinio,Atromitos Athens,betclic_fr,Atromitos Athens,2.1
+soccer_greece_super_league,3462be3b074af1dfbf0e92b6ff4bb411,2026-12-07T17:00:00Z,2026-12-07 18:00,Panetolikos Agrinio,Atromitos Athens,betclic_fr,Panetolikos Agrinio,3.28
+soccer_greece_super_league,3462be3b074af1dfbf0e92b6ff4bb411,2026-12-07T17:00:00Z,2026-12-07 18:00,Panetolikos Agrinio,Atromitos Athens,betclic_fr,Draw,2.95
+soccer_greece_super_league,3462be3b074af1dfbf0e92b6ff4bb411,2026-12-07T17:00:00Z,2026-12-07 18:00,Panetolikos Agrinio,Atromitos Athens,winamax_fr,Atromitos Athens,2.05
+soccer_greece_super_league,3462be3b074af1dfbf0e92b6ff4bb411,2026-12-07T17:00:00Z,2026-12-07 18:00,Panetolikos Agrinio,Atromitos Athens,winamax_fr,Panetolikos Agrinio,3.05
+soccer_greece_super_league,3462be3b074af1dfbf0e92b6ff4bb411,2026-12-07T17:00:00Z,2026-12-07 18:00,Panetolikos Agrinio,Atromitos Athens,winamax_fr,Draw,2.95
+soccer_greece_super_league,3462be3b074af1dfbf0e92b6ff4bb411,2026-12-07T17:00:00Z,2026-12-07 18:00,Panetolikos Agrinio,Atromitos Athens,onexbet,Atromitos Athens,2.22
+soccer_greece_super_league,3462be3b074af1dfbf0e92b6ff4bb411,2026-12-07T17:00:00Z,2026-12-07 18:00,Panetolikos Agrinio,Atromitos Athens,onexbet,Panetolikos Agrinio,3.46
+soccer_greece_super_league,3462be3b074af1dfbf0e92b6ff4bb411,2026-12-07T17:00:00Z,2026-12-07 18:00,Panetolikos Agrinio,Atromitos Athens,onexbet,Draw,3.02
+soccer_saudi_arabia_pro_league,d84bf17ca31482b6b20feaa5aa30a394,2026-12-07T13:40:00Z,2026-12-07 14:40,Abha Club,Al-Kholood,onexbet,Abha Club,3.28
+soccer_saudi_arabia_pro_league,d84bf17ca31482b6b20feaa5aa30a394,2026-12-07T13:40:00Z,2026-12-07 14:40,Abha Club,Al-Kholood,onexbet,Al-Kholood,2.11
+soccer_saudi_arabia_pro_league,d84bf17ca31482b6b20feaa5aa30a394,2026-12-07T13:40:00Z,2026-12-07 14:40,Abha Club,Al-Kholood,onexbet,Draw,3.43
+soccer_saudi_arabia_pro_league,d84bf17ca31482b6b20feaa5aa30a394,2026-12-07T13:40:00Z,2026-12-07 14:40,Abha Club,Al-Kholood,williamhill,Abha Club,3.1
+soccer_saudi_arabia_pro_league,d84bf17ca31482b6b20feaa5aa30a394,2026-12-07T13:40:00Z,2026-12-07 14:40,Abha Club,Al-Kholood,williamhill,Al-Kholood,2.05
+soccer_saudi_arabia_pro_league,d84bf17ca31482b6b20feaa5aa30a394,2026-12-07T13:40:00Z,2026-12-07 14:40,Abha Club,Al-Kholood,williamhill,Draw,3.1
+soccer_saudi_arabia_pro_league,d84bf17ca31482b6b20feaa5aa30a394,2026-12-07T13:40:00Z,2026-12-07 14:40,Abha Club,Al-Kholood,unibet_fr,Abha Club,2.75
+soccer_saudi_arabia_pro_league,d84bf17ca31482b6b20feaa5aa30a394,2026-12-07T13:40:00Z,2026-12-07 14:40,Abha Club,Al-Kholood,unibet_fr,Al-Kholood,2.1
+soccer_saudi_arabia_pro_league,d84bf17ca31482b6b20feaa5aa30a394,2026-12-07T13:40:00Z,2026-12-07 14:40,Abha Club,Al-Kholood,unibet_fr,Draw,3.1
+soccer_saudi_arabia_pro_league,d84bf17ca31482b6b20feaa5aa30a394,2026-12-07T13:40:00Z,2026-12-07 14:40,Abha Club,Al-Kholood,betclic_fr,Abha Club,3.17
+soccer_saudi_arabia_pro_league,d84bf17ca31482b6b20feaa5aa30a394,2026-12-07T13:40:00Z,2026-12-07 14:40,Abha Club,Al-Kholood,betclic_fr,Al-Kholood,2.02
+soccer_saudi_arabia_pro_league,d84bf17ca31482b6b20feaa5aa30a394,2026-12-07T13:40:00Z,2026-12-07 14:40,Abha Club,Al-Kholood,betclic_fr,Draw,3.33
+soccer_saudi_arabia_pro_league,d84bf17ca31482b6b20feaa5aa30a394,2026-12-07T13:40:00Z,2026-12-07 14:40,Abha Club,Al-Kholood,winamax_fr,Abha Club,3.1
+soccer_saudi_arabia_pro_league,d84bf17ca31482b6b20feaa5aa30a394,2026-12-07T13:40:00Z,2026-12-07 14:40,Abha Club,Al-Kholood,winamax_fr,Al-Kholood,2.0
+soccer_saudi_arabia_pro_league,d84bf17ca31482b6b20feaa5aa30a394,2026-12-07T13:40:00Z,2026-12-07 14:40,Abha Club,Al-Kholood,winamax_fr,Draw,3.3
+soccer_saudi_arabia_pro_league,d84bf17ca31482b6b20feaa5aa30a394,2026-12-07T13:40:00Z,2026-12-07 14:40,Abha Club,Al-Kholood,pinnacle,Abha Club,3.33
+soccer_saudi_arabia_pro_league,d84bf17ca31482b6b20feaa5aa30a394,2026-12-07T13:40:00Z,2026-12-07 14:40,Abha Club,Al-Kholood,pinnacle,Al-Kholood,2.18
+soccer_saudi_arabia_pro_league,d84bf17ca31482b6b20feaa5aa30a394,2026-12-07T13:40:00Z,2026-12-07 14:40,Abha Club,Al-Kholood,pinnacle,Draw,3.48

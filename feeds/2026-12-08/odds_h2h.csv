@@ -1,0 +1,217 @@
+sport_key,event_id,commence_utc,commence_paris,home_team,away_team,bookmaker,outcome,price
+soccer_uefa_champs_league,85c1782488b30523109ebc391efbd6b0,2026-12-08T17:45:00Z,2026-12-08 18:45,Viking FK,Feyenoord,winamax_fr,Feyenoord,2.75
+soccer_uefa_champs_league,85c1782488b30523109ebc391efbd6b0,2026-12-08T17:45:00Z,2026-12-08 18:45,Viking FK,Feyenoord,winamax_fr,Viking FK,2.0
+soccer_uefa_champs_league,85c1782488b30523109ebc391efbd6b0,2026-12-08T17:45:00Z,2026-12-08 18:45,Viking FK,Feyenoord,winamax_fr,Draw,3.95
+soccer_uefa_champs_league,85c1782488b30523109ebc391efbd6b0,2026-12-08T17:45:00Z,2026-12-08 18:45,Viking FK,Feyenoord,betsson,Feyenoord,2.95
+soccer_uefa_champs_league,85c1782488b30523109ebc391efbd6b0,2026-12-08T17:45:00Z,2026-12-08 18:45,Viking FK,Feyenoord,betsson,Viking FK,2.18
+soccer_uefa_champs_league,85c1782488b30523109ebc391efbd6b0,2026-12-08T17:45:00Z,2026-12-08 18:45,Viking FK,Feyenoord,betsson,Draw,3.9
+soccer_uefa_champs_league,85c1782488b30523109ebc391efbd6b0,2026-12-08T17:45:00Z,2026-12-08 18:45,Viking FK,Feyenoord,onexbet,Feyenoord,3.07
+soccer_uefa_champs_league,85c1782488b30523109ebc391efbd6b0,2026-12-08T17:45:00Z,2026-12-08 18:45,Viking FK,Feyenoord,onexbet,Viking FK,2.24
+soccer_uefa_champs_league,85c1782488b30523109ebc391efbd6b0,2026-12-08T17:45:00Z,2026-12-08 18:45,Viking FK,Feyenoord,onexbet,Draw,4.11
+soccer_uefa_champs_league,85c1782488b30523109ebc391efbd6b0,2026-12-08T17:45:00Z,2026-12-08 18:45,Viking FK,Feyenoord,marathonbet,Feyenoord,2.99
+soccer_uefa_champs_league,85c1782488b30523109ebc391efbd6b0,2026-12-08T17:45:00Z,2026-12-08 18:45,Viking FK,Feyenoord,marathonbet,Viking FK,2.18
+soccer_uefa_champs_league,85c1782488b30523109ebc391efbd6b0,2026-12-08T17:45:00Z,2026-12-08 18:45,Viking FK,Feyenoord,marathonbet,Draw,4.0
+soccer_uefa_champs_league,85c1782488b30523109ebc391efbd6b0,2026-12-08T17:45:00Z,2026-12-08 18:45,Viking FK,Feyenoord,unibet_fr,Feyenoord,2.65
+soccer_uefa_champs_league,85c1782488b30523109ebc391efbd6b0,2026-12-08T17:45:00Z,2026-12-08 18:45,Viking FK,Feyenoord,unibet_fr,Viking FK,2.05
+soccer_uefa_champs_league,85c1782488b30523109ebc391efbd6b0,2026-12-08T17:45:00Z,2026-12-08 18:45,Viking FK,Feyenoord,unibet_fr,Draw,3.9
+soccer_uefa_champs_league,85c1782488b30523109ebc391efbd6b0,2026-12-08T17:45:00Z,2026-12-08 18:45,Viking FK,Feyenoord,betclic_fr,Feyenoord,3.03
+soccer_uefa_champs_league,85c1782488b30523109ebc391efbd6b0,2026-12-08T17:45:00Z,2026-12-08 18:45,Viking FK,Feyenoord,betclic_fr,Viking FK,2.15
+soccer_uefa_champs_league,85c1782488b30523109ebc391efbd6b0,2026-12-08T17:45:00Z,2026-12-08 18:45,Viking FK,Feyenoord,betclic_fr,Draw,4.1
+soccer_uefa_champs_league,85c1782488b30523109ebc391efbd6b0,2026-12-08T17:45:00Z,2026-12-08 18:45,Viking FK,Feyenoord,williamhill,Feyenoord,2.88
+soccer_uefa_champs_league,85c1782488b30523109ebc391efbd6b0,2026-12-08T17:45:00Z,2026-12-08 18:45,Viking FK,Feyenoord,williamhill,Viking FK,2.1
+soccer_uefa_champs_league,85c1782488b30523109ebc391efbd6b0,2026-12-08T17:45:00Z,2026-12-08 18:45,Viking FK,Feyenoord,williamhill,Draw,3.8
+soccer_uefa_champs_league,85c1782488b30523109ebc391efbd6b0,2026-12-08T17:45:00Z,2026-12-08 18:45,Viking FK,Feyenoord,pinnacle,Feyenoord,3.05
+soccer_uefa_champs_league,85c1782488b30523109ebc391efbd6b0,2026-12-08T17:45:00Z,2026-12-08 18:45,Viking FK,Feyenoord,pinnacle,Viking FK,2.18
+soccer_uefa_champs_league,85c1782488b30523109ebc391efbd6b0,2026-12-08T17:45:00Z,2026-12-08 18:45,Viking FK,Feyenoord,pinnacle,Draw,4.09
+soccer_uefa_champs_league,0e4ac9baa85b97d437b08b2f6a66e633,2026-12-08T17:45:00Z,2026-12-08 18:45,Villarreal,Sabah FK,betsson,Sabah FK,13.5
+soccer_uefa_champs_league,0e4ac9baa85b97d437b08b2f6a66e633,2026-12-08T17:45:00Z,2026-12-08 18:45,Villarreal,Sabah FK,betsson,Villarreal,1.16
+soccer_uefa_champs_league,0e4ac9baa85b97d437b08b2f6a66e633,2026-12-08T17:45:00Z,2026-12-08 18:45,Villarreal,Sabah FK,betsson,Draw,8.5
+soccer_uefa_champs_league,0e4ac9baa85b97d437b08b2f6a66e633,2026-12-08T17:45:00Z,2026-12-08 18:45,Villarreal,Sabah FK,betclic_fr,Sabah FK,15.0
+soccer_uefa_champs_league,0e4ac9baa85b97d437b08b2f6a66e633,2026-12-08T17:45:00Z,2026-12-08 18:45,Villarreal,Sabah FK,betclic_fr,Villarreal,1.16
+soccer_uefa_champs_league,0e4ac9baa85b97d437b08b2f6a66e633,2026-12-08T17:45:00Z,2026-12-08 18:45,Villarreal,Sabah FK,betclic_fr,Draw,8.75
+soccer_uefa_champs_league,0e4ac9baa85b97d437b08b2f6a66e633,2026-12-08T17:45:00Z,2026-12-08 18:45,Villarreal,Sabah FK,onexbet,Sabah FK,14.3
+soccer_uefa_champs_league,0e4ac9baa85b97d437b08b2f6a66e633,2026-12-08T17:45:00Z,2026-12-08 18:45,Villarreal,Sabah FK,onexbet,Villarreal,1.2
+soccer_uefa_champs_league,0e4ac9baa85b97d437b08b2f6a66e633,2026-12-08T17:45:00Z,2026-12-08 18:45,Villarreal,Sabah FK,onexbet,Draw,8.75
+soccer_uefa_champs_league,0e4ac9baa85b97d437b08b2f6a66e633,2026-12-08T17:45:00Z,2026-12-08 18:45,Villarreal,Sabah FK,unibet_fr,Sabah FK,11.5
+soccer_uefa_champs_league,0e4ac9baa85b97d437b08b2f6a66e633,2026-12-08T17:45:00Z,2026-12-08 18:45,Villarreal,Sabah FK,unibet_fr,Villarreal,1.12
+soccer_uefa_champs_league,0e4ac9baa85b97d437b08b2f6a66e633,2026-12-08T17:45:00Z,2026-12-08 18:45,Villarreal,Sabah FK,unibet_fr,Draw,7.6
+soccer_uefa_champs_league,0e4ac9baa85b97d437b08b2f6a66e633,2026-12-08T17:45:00Z,2026-12-08 18:45,Villarreal,Sabah FK,winamax_fr,Sabah FK,12.5
+soccer_uefa_champs_league,0e4ac9baa85b97d437b08b2f6a66e633,2026-12-08T17:45:00Z,2026-12-08 18:45,Villarreal,Sabah FK,winamax_fr,Villarreal,1.12
+soccer_uefa_champs_league,0e4ac9baa85b97d437b08b2f6a66e633,2026-12-08T17:45:00Z,2026-12-08 18:45,Villarreal,Sabah FK,winamax_fr,Draw,9.0
+soccer_uefa_champs_league,0e4ac9baa85b97d437b08b2f6a66e633,2026-12-08T17:45:00Z,2026-12-08 18:45,Villarreal,Sabah FK,pinnacle,Sabah FK,15.38
+soccer_uefa_champs_league,0e4ac9baa85b97d437b08b2f6a66e633,2026-12-08T17:45:00Z,2026-12-08 18:45,Villarreal,Sabah FK,pinnacle,Villarreal,1.17
+soccer_uefa_champs_league,0e4ac9baa85b97d437b08b2f6a66e633,2026-12-08T17:45:00Z,2026-12-08 18:45,Villarreal,Sabah FK,pinnacle,Draw,8.67
+soccer_uefa_champs_league,0e4ac9baa85b97d437b08b2f6a66e633,2026-12-08T17:45:00Z,2026-12-08 18:45,Villarreal,Sabah FK,williamhill,Sabah FK,12.0
+soccer_uefa_champs_league,0e4ac9baa85b97d437b08b2f6a66e633,2026-12-08T17:45:00Z,2026-12-08 18:45,Villarreal,Sabah FK,williamhill,Villarreal,1.17
+soccer_uefa_champs_league,0e4ac9baa85b97d437b08b2f6a66e633,2026-12-08T17:45:00Z,2026-12-08 18:45,Villarreal,Sabah FK,williamhill,Draw,7.5
+soccer_uefa_champs_league,0e4ac9baa85b97d437b08b2f6a66e633,2026-12-08T17:45:00Z,2026-12-08 18:45,Villarreal,Sabah FK,marathonbet,Sabah FK,14.0
+soccer_uefa_champs_league,0e4ac9baa85b97d437b08b2f6a66e633,2026-12-08T17:45:00Z,2026-12-08 18:45,Villarreal,Sabah FK,marathonbet,Villarreal,1.18
+soccer_uefa_champs_league,0e4ac9baa85b97d437b08b2f6a66e633,2026-12-08T17:45:00Z,2026-12-08 18:45,Villarreal,Sabah FK,marathonbet,Draw,8.6
+soccer_uefa_champs_league,9aeb221243f84003c1857479e76c7c09,2026-12-08T20:00:00Z,2026-12-08 21:00,AEK Athens,Galatasaray,betsson,AEK Athens,2.5
+soccer_uefa_champs_league,9aeb221243f84003c1857479e76c7c09,2026-12-08T20:00:00Z,2026-12-08 21:00,AEK Athens,Galatasaray,betsson,Galatasaray,2.72
+soccer_uefa_champs_league,9aeb221243f84003c1857479e76c7c09,2026-12-08T20:00:00Z,2026-12-08 21:00,AEK Athens,Galatasaray,betsson,Draw,3.45
+soccer_uefa_champs_league,9aeb221243f84003c1857479e76c7c09,2026-12-08T20:00:00Z,2026-12-08 21:00,AEK Athens,Galatasaray,winamax_fr,AEK Athens,2.35
+soccer_uefa_champs_league,9aeb221243f84003c1857479e76c7c09,2026-12-08T20:00:00Z,2026-12-08 21:00,AEK Athens,Galatasaray,winamax_fr,Galatasaray,2.6
+soccer_uefa_champs_league,9aeb221243f84003c1857479e76c7c09,2026-12-08T20:00:00Z,2026-12-08 21:00,AEK Athens,Galatasaray,winamax_fr,Draw,3.55
+soccer_uefa_champs_league,9aeb221243f84003c1857479e76c7c09,2026-12-08T20:00:00Z,2026-12-08 21:00,AEK Athens,Galatasaray,onexbet,AEK Athens,2.66
+soccer_uefa_champs_league,9aeb221243f84003c1857479e76c7c09,2026-12-08T20:00:00Z,2026-12-08 21:00,AEK Athens,Galatasaray,onexbet,Galatasaray,2.76
+soccer_uefa_champs_league,9aeb221243f84003c1857479e76c7c09,2026-12-08T20:00:00Z,2026-12-08 21:00,AEK Athens,Galatasaray,onexbet,Draw,3.61
+soccer_uefa_champs_league,9aeb221243f84003c1857479e76c7c09,2026-12-08T20:00:00Z,2026-12-08 21:00,AEK Athens,Galatasaray,unibet_fr,AEK Athens,2.4
+soccer_uefa_champs_league,9aeb221243f84003c1857479e76c7c09,2026-12-08T20:00:00Z,2026-12-08 21:00,AEK Athens,Galatasaray,unibet_fr,Galatasaray,2.55
+soccer_uefa_champs_league,9aeb221243f84003c1857479e76c7c09,2026-12-08T20:00:00Z,2026-12-08 21:00,AEK Athens,Galatasaray,unibet_fr,Draw,3.35
+soccer_uefa_champs_league,9aeb221243f84003c1857479e76c7c09,2026-12-08T20:00:00Z,2026-12-08 21:00,AEK Athens,Galatasaray,betclic_fr,AEK Athens,2.5
+soccer_uefa_champs_league,9aeb221243f84003c1857479e76c7c09,2026-12-08T20:00:00Z,2026-12-08 21:00,AEK Athens,Galatasaray,betclic_fr,Galatasaray,2.82
+soccer_uefa_champs_league,9aeb221243f84003c1857479e76c7c09,2026-12-08T20:00:00Z,2026-12-08 21:00,AEK Athens,Galatasaray,betclic_fr,Draw,3.5
+soccer_uefa_champs_league,9aeb221243f84003c1857479e76c7c09,2026-12-08T20:00:00Z,2026-12-08 21:00,AEK Athens,Galatasaray,pinnacle,AEK Athens,2.51
+soccer_uefa_champs_league,9aeb221243f84003c1857479e76c7c09,2026-12-08T20:00:00Z,2026-12-08 21:00,AEK Athens,Galatasaray,pinnacle,Galatasaray,2.85
+soccer_uefa_champs_league,9aeb221243f84003c1857479e76c7c09,2026-12-08T20:00:00Z,2026-12-08 21:00,AEK Athens,Galatasaray,pinnacle,Draw,3.56
+soccer_uefa_champs_league,9aeb221243f84003c1857479e76c7c09,2026-12-08T20:00:00Z,2026-12-08 21:00,AEK Athens,Galatasaray,marathonbet,AEK Athens,2.62
+soccer_uefa_champs_league,9aeb221243f84003c1857479e76c7c09,2026-12-08T20:00:00Z,2026-12-08 21:00,AEK Athens,Galatasaray,marathonbet,Galatasaray,2.71
+soccer_uefa_champs_league,9aeb221243f84003c1857479e76c7c09,2026-12-08T20:00:00Z,2026-12-08 21:00,AEK Athens,Galatasaray,marathonbet,Draw,3.55
+soccer_uefa_champs_league,9aeb221243f84003c1857479e76c7c09,2026-12-08T20:00:00Z,2026-12-08 21:00,AEK Athens,Galatasaray,williamhill,AEK Athens,2.5
+soccer_uefa_champs_league,9aeb221243f84003c1857479e76c7c09,2026-12-08T20:00:00Z,2026-12-08 21:00,AEK Athens,Galatasaray,williamhill,Galatasaray,2.62
+soccer_uefa_champs_league,9aeb221243f84003c1857479e76c7c09,2026-12-08T20:00:00Z,2026-12-08 21:00,AEK Athens,Galatasaray,williamhill,Draw,3.3
+soccer_uefa_champs_league,c9c3058395e023c35505d79c505f7c23,2026-12-08T20:00:00Z,2026-12-08 21:00,AS Roma,Sporting Lisbon,unibet_fr,AS Roma,1.44
+soccer_uefa_champs_league,c9c3058395e023c35505d79c505f7c23,2026-12-08T20:00:00Z,2026-12-08 21:00,AS Roma,Sporting Lisbon,unibet_fr,Sporting Lisbon,5.3
+soccer_uefa_champs_league,c9c3058395e023c35505d79c505f7c23,2026-12-08T20:00:00Z,2026-12-08 21:00,AS Roma,Sporting Lisbon,unibet_fr,Draw,4.4
+soccer_uefa_champs_league,c9c3058395e023c35505d79c505f7c23,2026-12-08T20:00:00Z,2026-12-08 21:00,AS Roma,Sporting Lisbon,betsson,AS Roma,1.52
+soccer_uefa_champs_league,c9c3058395e023c35505d79c505f7c23,2026-12-08T20:00:00Z,2026-12-08 21:00,AS Roma,Sporting Lisbon,betsson,Sporting Lisbon,5.55
+soccer_uefa_champs_league,c9c3058395e023c35505d79c505f7c23,2026-12-08T20:00:00Z,2026-12-08 21:00,AS Roma,Sporting Lisbon,betsson,Draw,4.55
+soccer_uefa_champs_league,c9c3058395e023c35505d79c505f7c23,2026-12-08T20:00:00Z,2026-12-08 21:00,AS Roma,Sporting Lisbon,marathonbet,AS Roma,1.5
+soccer_uefa_champs_league,c9c3058395e023c35505d79c505f7c23,2026-12-08T20:00:00Z,2026-12-08 21:00,AS Roma,Sporting Lisbon,marathonbet,Sporting Lisbon,5.85
+soccer_uefa_champs_league,c9c3058395e023c35505d79c505f7c23,2026-12-08T20:00:00Z,2026-12-08 21:00,AS Roma,Sporting Lisbon,marathonbet,Draw,4.85
+soccer_uefa_champs_league,c9c3058395e023c35505d79c505f7c23,2026-12-08T20:00:00Z,2026-12-08 21:00,AS Roma,Sporting Lisbon,winamax_fr,AS Roma,1.45
+soccer_uefa_champs_league,c9c3058395e023c35505d79c505f7c23,2026-12-08T20:00:00Z,2026-12-08 21:00,AS Roma,Sporting Lisbon,winamax_fr,Sporting Lisbon,5.25
+soccer_uefa_champs_league,c9c3058395e023c35505d79c505f7c23,2026-12-08T20:00:00Z,2026-12-08 21:00,AS Roma,Sporting Lisbon,winamax_fr,Draw,4.75
+soccer_uefa_champs_league,c9c3058395e023c35505d79c505f7c23,2026-12-08T20:00:00Z,2026-12-08 21:00,AS Roma,Sporting Lisbon,betclic_fr,AS Roma,1.53
+soccer_uefa_champs_league,c9c3058395e023c35505d79c505f7c23,2026-12-08T20:00:00Z,2026-12-08 21:00,AS Roma,Sporting Lisbon,betclic_fr,Sporting Lisbon,5.75
+soccer_uefa_champs_league,c9c3058395e023c35505d79c505f7c23,2026-12-08T20:00:00Z,2026-12-08 21:00,AS Roma,Sporting Lisbon,betclic_fr,Draw,4.7
+soccer_uefa_champs_league,c9c3058395e023c35505d79c505f7c23,2026-12-08T20:00:00Z,2026-12-08 21:00,AS Roma,Sporting Lisbon,onexbet,AS Roma,1.54
+soccer_uefa_champs_league,c9c3058395e023c35505d79c505f7c23,2026-12-08T20:00:00Z,2026-12-08 21:00,AS Roma,Sporting Lisbon,onexbet,Sporting Lisbon,6.01
+soccer_uefa_champs_league,c9c3058395e023c35505d79c505f7c23,2026-12-08T20:00:00Z,2026-12-08 21:00,AS Roma,Sporting Lisbon,onexbet,Draw,4.99
+soccer_uefa_champs_league,c9c3058395e023c35505d79c505f7c23,2026-12-08T20:00:00Z,2026-12-08 21:00,AS Roma,Sporting Lisbon,pinnacle,AS Roma,1.54
+soccer_uefa_champs_league,c9c3058395e023c35505d79c505f7c23,2026-12-08T20:00:00Z,2026-12-08 21:00,AS Roma,Sporting Lisbon,pinnacle,Sporting Lisbon,5.71
+soccer_uefa_champs_league,c9c3058395e023c35505d79c505f7c23,2026-12-08T20:00:00Z,2026-12-08 21:00,AS Roma,Sporting Lisbon,pinnacle,Draw,4.72
+soccer_uefa_champs_league,c9c3058395e023c35505d79c505f7c23,2026-12-08T20:00:00Z,2026-12-08 21:00,AS Roma,Sporting Lisbon,williamhill,AS Roma,1.5
+soccer_uefa_champs_league,c9c3058395e023c35505d79c505f7c23,2026-12-08T20:00:00Z,2026-12-08 21:00,AS Roma,Sporting Lisbon,williamhill,Sporting Lisbon,5.0
+soccer_uefa_champs_league,c9c3058395e023c35505d79c505f7c23,2026-12-08T20:00:00Z,2026-12-08 21:00,AS Roma,Sporting Lisbon,williamhill,Draw,4.5
+soccer_uefa_champs_league,c37eddcccf96c6e365db48d92361243e,2026-12-08T20:00:00Z,2026-12-08 21:00,Aston Villa,Paris Saint Germain,betsson,Aston Villa,3.4
+soccer_uefa_champs_league,c37eddcccf96c6e365db48d92361243e,2026-12-08T20:00:00Z,2026-12-08 21:00,Aston Villa,Paris Saint Germain,betsson,Paris Saint Germain,1.98
+soccer_uefa_champs_league,c37eddcccf96c6e365db48d92361243e,2026-12-08T20:00:00Z,2026-12-08 21:00,Aston Villa,Paris Saint Germain,betsson,Draw,3.95
+soccer_uefa_champs_league,c37eddcccf96c6e365db48d92361243e,2026-12-08T20:00:00Z,2026-12-08 21:00,Aston Villa,Paris Saint Germain,unibet_fr,Aston Villa,3.55
+soccer_uefa_champs_league,c37eddcccf96c6e365db48d92361243e,2026-12-08T20:00:00Z,2026-12-08 21:00,Aston Villa,Paris Saint Germain,unibet_fr,Paris Saint Germain,1.97
+soccer_uefa_champs_league,c37eddcccf96c6e365db48d92361243e,2026-12-08T20:00:00Z,2026-12-08 21:00,Aston Villa,Paris Saint Germain,unibet_fr,Draw,4.0
+soccer_uefa_champs_league,c37eddcccf96c6e365db48d92361243e,2026-12-08T20:00:00Z,2026-12-08 21:00,Aston Villa,Paris Saint Germain,marathonbet,Aston Villa,3.54
+soccer_uefa_champs_league,c37eddcccf96c6e365db48d92361243e,2026-12-08T20:00:00Z,2026-12-08 21:00,Aston Villa,Paris Saint Germain,marathonbet,Paris Saint Germain,2.01
+soccer_uefa_champs_league,c37eddcccf96c6e365db48d92361243e,2026-12-08T20:00:00Z,2026-12-08 21:00,Aston Villa,Paris Saint Germain,marathonbet,Draw,3.98
+soccer_uefa_champs_league,c37eddcccf96c6e365db48d92361243e,2026-12-08T20:00:00Z,2026-12-08 21:00,Aston Villa,Paris Saint Germain,onexbet,Aston Villa,3.6
+soccer_uefa_champs_league,c37eddcccf96c6e365db48d92361243e,2026-12-08T20:00:00Z,2026-12-08 21:00,Aston Villa,Paris Saint Germain,onexbet,Paris Saint Germain,2.04
+soccer_uefa_champs_league,c37eddcccf96c6e365db48d92361243e,2026-12-08T20:00:00Z,2026-12-08 21:00,Aston Villa,Paris Saint Germain,onexbet,Draw,4.04
+soccer_uefa_champs_league,c37eddcccf96c6e365db48d92361243e,2026-12-08T20:00:00Z,2026-12-08 21:00,Aston Villa,Paris Saint Germain,williamhill,Aston Villa,3.25
+soccer_uefa_champs_league,c37eddcccf96c6e365db48d92361243e,2026-12-08T20:00:00Z,2026-12-08 21:00,Aston Villa,Paris Saint Germain,williamhill,Paris Saint Germain,1.95
+soccer_uefa_champs_league,c37eddcccf96c6e365db48d92361243e,2026-12-08T20:00:00Z,2026-12-08 21:00,Aston Villa,Paris Saint Germain,williamhill,Draw,3.75
+soccer_uefa_champs_league,c37eddcccf96c6e365db48d92361243e,2026-12-08T20:00:00Z,2026-12-08 21:00,Aston Villa,Paris Saint Germain,winamax_fr,Aston Villa,3.25
+soccer_uefa_champs_league,c37eddcccf96c6e365db48d92361243e,2026-12-08T20:00:00Z,2026-12-08 21:00,Aston Villa,Paris Saint Germain,winamax_fr,Paris Saint Germain,1.85
+soccer_uefa_champs_league,c37eddcccf96c6e365db48d92361243e,2026-12-08T20:00:00Z,2026-12-08 21:00,Aston Villa,Paris Saint Germain,winamax_fr,Draw,4.0
+soccer_uefa_champs_league,c37eddcccf96c6e365db48d92361243e,2026-12-08T20:00:00Z,2026-12-08 21:00,Aston Villa,Paris Saint Germain,betclic_fr,Aston Villa,3.55
+soccer_uefa_champs_league,c37eddcccf96c6e365db48d92361243e,2026-12-08T20:00:00Z,2026-12-08 21:00,Aston Villa,Paris Saint Germain,betclic_fr,Paris Saint Germain,1.97
+soccer_uefa_champs_league,c37eddcccf96c6e365db48d92361243e,2026-12-08T20:00:00Z,2026-12-08 21:00,Aston Villa,Paris Saint Germain,betclic_fr,Draw,4.0
+soccer_uefa_champs_league,c37eddcccf96c6e365db48d92361243e,2026-12-08T20:00:00Z,2026-12-08 21:00,Aston Villa,Paris Saint Germain,pinnacle,Aston Villa,3.63
+soccer_uefa_champs_league,c37eddcccf96c6e365db48d92361243e,2026-12-08T20:00:00Z,2026-12-08 21:00,Aston Villa,Paris Saint Germain,pinnacle,Paris Saint Germain,1.98
+soccer_uefa_champs_league,c37eddcccf96c6e365db48d92361243e,2026-12-08T20:00:00Z,2026-12-08 21:00,Aston Villa,Paris Saint Germain,pinnacle,Draw,3.97
+soccer_uefa_champs_league,2f13c5da1a2d2a94e4ceb59feca66992,2026-12-08T20:00:00Z,2026-12-08 21:00,Barcelona,Manchester City,betsson,Barcelona,2.02
+soccer_uefa_champs_league,2f13c5da1a2d2a94e4ceb59feca66992,2026-12-08T20:00:00Z,2026-12-08 21:00,Barcelona,Manchester City,betsson,Manchester City,3.2
+soccer_uefa_champs_league,2f13c5da1a2d2a94e4ceb59feca66992,2026-12-08T20:00:00Z,2026-12-08 21:00,Barcelona,Manchester City,betsson,Draw,4.15
+soccer_uefa_champs_league,2f13c5da1a2d2a94e4ceb59feca66992,2026-12-08T20:00:00Z,2026-12-08 21:00,Barcelona,Manchester City,winamax_fr,Barcelona,1.9
+soccer_uefa_champs_league,2f13c5da1a2d2a94e4ceb59feca66992,2026-12-08T20:00:00Z,2026-12-08 21:00,Barcelona,Manchester City,winamax_fr,Manchester City,2.9
+soccer_uefa_champs_league,2f13c5da1a2d2a94e4ceb59feca66992,2026-12-08T20:00:00Z,2026-12-08 21:00,Barcelona,Manchester City,winamax_fr,Draw,4.3
+soccer_uefa_champs_league,2f13c5da1a2d2a94e4ceb59feca66992,2026-12-08T20:00:00Z,2026-12-08 21:00,Barcelona,Manchester City,betclic_fr,Barcelona,2.0
+soccer_uefa_champs_league,2f13c5da1a2d2a94e4ceb59feca66992,2026-12-08T20:00:00Z,2026-12-08 21:00,Barcelona,Manchester City,betclic_fr,Manchester City,3.2
+soccer_uefa_champs_league,2f13c5da1a2d2a94e4ceb59feca66992,2026-12-08T20:00:00Z,2026-12-08 21:00,Barcelona,Manchester City,betclic_fr,Draw,4.4
+soccer_uefa_champs_league,2f13c5da1a2d2a94e4ceb59feca66992,2026-12-08T20:00:00Z,2026-12-08 21:00,Barcelona,Manchester City,unibet_fr,Barcelona,2.0
+soccer_uefa_champs_league,2f13c5da1a2d2a94e4ceb59feca66992,2026-12-08T20:00:00Z,2026-12-08 21:00,Barcelona,Manchester City,unibet_fr,Manchester City,3.2
+soccer_uefa_champs_league,2f13c5da1a2d2a94e4ceb59feca66992,2026-12-08T20:00:00Z,2026-12-08 21:00,Barcelona,Manchester City,unibet_fr,Draw,4.4
+soccer_uefa_champs_league,2f13c5da1a2d2a94e4ceb59feca66992,2026-12-08T20:00:00Z,2026-12-08 21:00,Barcelona,Manchester City,onexbet,Barcelona,2.09
+soccer_uefa_champs_league,2f13c5da1a2d2a94e4ceb59feca66992,2026-12-08T20:00:00Z,2026-12-08 21:00,Barcelona,Manchester City,onexbet,Manchester City,3.25
+soccer_uefa_champs_league,2f13c5da1a2d2a94e4ceb59feca66992,2026-12-08T20:00:00Z,2026-12-08 21:00,Barcelona,Manchester City,onexbet,Draw,4.37
+soccer_uefa_champs_league,2f13c5da1a2d2a94e4ceb59feca66992,2026-12-08T20:00:00Z,2026-12-08 21:00,Barcelona,Manchester City,marathonbet,Barcelona,2.06
+soccer_uefa_champs_league,2f13c5da1a2d2a94e4ceb59feca66992,2026-12-08T20:00:00Z,2026-12-08 21:00,Barcelona,Manchester City,marathonbet,Manchester City,3.2
+soccer_uefa_champs_league,2f13c5da1a2d2a94e4ceb59feca66992,2026-12-08T20:00:00Z,2026-12-08 21:00,Barcelona,Manchester City,marathonbet,Draw,4.3
+soccer_uefa_champs_league,2f13c5da1a2d2a94e4ceb59feca66992,2026-12-08T20:00:00Z,2026-12-08 21:00,Barcelona,Manchester City,pinnacle,Barcelona,2.06
+soccer_uefa_champs_league,2f13c5da1a2d2a94e4ceb59feca66992,2026-12-08T20:00:00Z,2026-12-08 21:00,Barcelona,Manchester City,pinnacle,Manchester City,3.17
+soccer_uefa_champs_league,2f13c5da1a2d2a94e4ceb59feca66992,2026-12-08T20:00:00Z,2026-12-08 21:00,Barcelona,Manchester City,pinnacle,Draw,4.35
+soccer_uefa_champs_league,2f13c5da1a2d2a94e4ceb59feca66992,2026-12-08T20:00:00Z,2026-12-08 21:00,Barcelona,Manchester City,williamhill,Barcelona,2.0
+soccer_uefa_champs_league,2f13c5da1a2d2a94e4ceb59feca66992,2026-12-08T20:00:00Z,2026-12-08 21:00,Barcelona,Manchester City,williamhill,Manchester City,3.0
+soccer_uefa_champs_league,2f13c5da1a2d2a94e4ceb59feca66992,2026-12-08T20:00:00Z,2026-12-08 21:00,Barcelona,Manchester City,williamhill,Draw,3.9
+soccer_uefa_champs_league,87632464088d5ba058a6778feb2dc1a7,2026-12-08T20:00:00Z,2026-12-08 21:00,Bayern Munich,Slavia Praha,unibet_fr,Bayern Munich,1.13
+soccer_uefa_champs_league,87632464088d5ba058a6778feb2dc1a7,2026-12-08T20:00:00Z,2026-12-08 21:00,Bayern Munich,Slavia Praha,unibet_fr,Slavia Praha,11.0
+soccer_uefa_champs_league,87632464088d5ba058a6778feb2dc1a7,2026-12-08T20:00:00Z,2026-12-08 21:00,Bayern Munich,Slavia Praha,unibet_fr,Draw,7.6
+soccer_uefa_champs_league,87632464088d5ba058a6778feb2dc1a7,2026-12-08T20:00:00Z,2026-12-08 21:00,Bayern Munich,Slavia Praha,betsson,Bayern Munich,1.18
+soccer_uefa_champs_league,87632464088d5ba058a6778feb2dc1a7,2026-12-08T20:00:00Z,2026-12-08 21:00,Bayern Munich,Slavia Praha,betsson,Slavia Praha,13.5
+soccer_uefa_champs_league,87632464088d5ba058a6778feb2dc1a7,2026-12-08T20:00:00Z,2026-12-08 21:00,Bayern Munich,Slavia Praha,betsson,Draw,7.8
+soccer_uefa_champs_league,87632464088d5ba058a6778feb2dc1a7,2026-12-08T20:00:00Z,2026-12-08 21:00,Bayern Munich,Slavia Praha,winamax_fr,Bayern Munich,1.15
+soccer_uefa_champs_league,87632464088d5ba058a6778feb2dc1a7,2026-12-08T20:00:00Z,2026-12-08 21:00,Bayern Munich,Slavia Praha,winamax_fr,Slavia Praha,10.5
+soccer_uefa_champs_league,87632464088d5ba058a6778feb2dc1a7,2026-12-08T20:00:00Z,2026-12-08 21:00,Bayern Munich,Slavia Praha,winamax_fr,Draw,8.5
+soccer_uefa_champs_league,87632464088d5ba058a6778feb2dc1a7,2026-12-08T20:00:00Z,2026-12-08 21:00,Bayern Munich,Slavia Praha,betclic_fr,Bayern Munich,1.18
+soccer_uefa_champs_league,87632464088d5ba058a6778feb2dc1a7,2026-12-08T20:00:00Z,2026-12-08 21:00,Bayern Munich,Slavia Praha,betclic_fr,Slavia Praha,13.5
+soccer_uefa_champs_league,87632464088d5ba058a6778feb2dc1a7,2026-12-08T20:00:00Z,2026-12-08 21:00,Bayern Munich,Slavia Praha,betclic_fr,Draw,8.5
+soccer_uefa_champs_league,87632464088d5ba058a6778feb2dc1a7,2026-12-08T20:00:00Z,2026-12-08 21:00,Bayern Munich,Slavia Praha,onexbet,Bayern Munich,1.21
+soccer_uefa_champs_league,87632464088d5ba058a6778feb2dc1a7,2026-12-08T20:00:00Z,2026-12-08 21:00,Bayern Munich,Slavia Praha,onexbet,Slavia Praha,14.2
+soccer_uefa_champs_league,87632464088d5ba058a6778feb2dc1a7,2026-12-08T20:00:00Z,2026-12-08 21:00,Bayern Munich,Slavia Praha,onexbet,Draw,8.5
+soccer_uefa_champs_league,87632464088d5ba058a6778feb2dc1a7,2026-12-08T20:00:00Z,2026-12-08 21:00,Bayern Munich,Slavia Praha,marathonbet,Bayern Munich,1.19
+soccer_uefa_champs_league,87632464088d5ba058a6778feb2dc1a7,2026-12-08T20:00:00Z,2026-12-08 21:00,Bayern Munich,Slavia Praha,marathonbet,Slavia Praha,13.25
+soccer_uefa_champs_league,87632464088d5ba058a6778feb2dc1a7,2026-12-08T20:00:00Z,2026-12-08 21:00,Bayern Munich,Slavia Praha,marathonbet,Draw,7.9
+soccer_uefa_champs_league,87632464088d5ba058a6778feb2dc1a7,2026-12-08T20:00:00Z,2026-12-08 21:00,Bayern Munich,Slavia Praha,pinnacle,Bayern Munich,1.19
+soccer_uefa_champs_league,87632464088d5ba058a6778feb2dc1a7,2026-12-08T20:00:00Z,2026-12-08 21:00,Bayern Munich,Slavia Praha,pinnacle,Slavia Praha,12.82
+soccer_uefa_champs_league,87632464088d5ba058a6778feb2dc1a7,2026-12-08T20:00:00Z,2026-12-08 21:00,Bayern Munich,Slavia Praha,pinnacle,Draw,8.19
+soccer_uefa_champs_league,87632464088d5ba058a6778feb2dc1a7,2026-12-08T20:00:00Z,2026-12-08 21:00,Bayern Munich,Slavia Praha,williamhill,Bayern Munich,1.18
+soccer_uefa_champs_league,87632464088d5ba058a6778feb2dc1a7,2026-12-08T20:00:00Z,2026-12-08 21:00,Bayern Munich,Slavia Praha,williamhill,Slavia Praha,12.0
+soccer_uefa_champs_league,87632464088d5ba058a6778feb2dc1a7,2026-12-08T20:00:00Z,2026-12-08 21:00,Bayern Munich,Slavia Praha,williamhill,Draw,7.0
+soccer_uefa_champs_league,be2b45def43d95fa2344420b4290e22c,2026-12-08T20:00:00Z,2026-12-08 21:00,Napoli,Club Brugge,winamax_fr,Club Brugge,3.55
+soccer_uefa_champs_league,be2b45def43d95fa2344420b4290e22c,2026-12-08T20:00:00Z,2026-12-08 21:00,Napoli,Club Brugge,winamax_fr,Napoli,1.72
+soccer_uefa_champs_league,be2b45def43d95fa2344420b4290e22c,2026-12-08T20:00:00Z,2026-12-08 21:00,Napoli,Club Brugge,winamax_fr,Draw,4.3
+soccer_uefa_champs_league,be2b45def43d95fa2344420b4290e22c,2026-12-08T20:00:00Z,2026-12-08 21:00,Napoli,Club Brugge,betsson,Club Brugge,3.7
+soccer_uefa_champs_league,be2b45def43d95fa2344420b4290e22c,2026-12-08T20:00:00Z,2026-12-08 21:00,Napoli,Club Brugge,betsson,Napoli,1.85
+soccer_uefa_champs_league,be2b45def43d95fa2344420b4290e22c,2026-12-08T20:00:00Z,2026-12-08 21:00,Napoli,Club Brugge,betsson,Draw,4.15
+soccer_uefa_champs_league,be2b45def43d95fa2344420b4290e22c,2026-12-08T20:00:00Z,2026-12-08 21:00,Napoli,Club Brugge,onexbet,Club Brugge,4.04
+soccer_uefa_champs_league,be2b45def43d95fa2344420b4290e22c,2026-12-08T20:00:00Z,2026-12-08 21:00,Napoli,Club Brugge,onexbet,Napoli,1.85
+soccer_uefa_champs_league,be2b45def43d95fa2344420b4290e22c,2026-12-08T20:00:00Z,2026-12-08 21:00,Napoli,Club Brugge,onexbet,Draw,4.41
+soccer_uefa_champs_league,be2b45def43d95fa2344420b4290e22c,2026-12-08T20:00:00Z,2026-12-08 21:00,Napoli,Club Brugge,marathonbet,Club Brugge,3.94
+soccer_uefa_champs_league,be2b45def43d95fa2344420b4290e22c,2026-12-08T20:00:00Z,2026-12-08 21:00,Napoli,Club Brugge,marathonbet,Napoli,1.8
+soccer_uefa_champs_league,be2b45def43d95fa2344420b4290e22c,2026-12-08T20:00:00Z,2026-12-08 21:00,Napoli,Club Brugge,marathonbet,Draw,4.3
+soccer_uefa_champs_league,be2b45def43d95fa2344420b4290e22c,2026-12-08T20:00:00Z,2026-12-08 21:00,Napoli,Club Brugge,unibet_fr,Club Brugge,3.4
+soccer_uefa_champs_league,be2b45def43d95fa2344420b4290e22c,2026-12-08T20:00:00Z,2026-12-08 21:00,Napoli,Club Brugge,unibet_fr,Napoli,1.71
+soccer_uefa_champs_league,be2b45def43d95fa2344420b4290e22c,2026-12-08T20:00:00Z,2026-12-08 21:00,Napoli,Club Brugge,unibet_fr,Draw,4.2
+soccer_uefa_champs_league,be2b45def43d95fa2344420b4290e22c,2026-12-08T20:00:00Z,2026-12-08 21:00,Napoli,Club Brugge,betclic_fr,Club Brugge,4.0
+soccer_uefa_champs_league,be2b45def43d95fa2344420b4290e22c,2026-12-08T20:00:00Z,2026-12-08 21:00,Napoli,Club Brugge,betclic_fr,Napoli,1.79
+soccer_uefa_champs_league,be2b45def43d95fa2344420b4290e22c,2026-12-08T20:00:00Z,2026-12-08 21:00,Napoli,Club Brugge,betclic_fr,Draw,4.3
+soccer_uefa_champs_league,be2b45def43d95fa2344420b4290e22c,2026-12-08T20:00:00Z,2026-12-08 21:00,Napoli,Club Brugge,williamhill,Club Brugge,3.7
+soccer_uefa_champs_league,be2b45def43d95fa2344420b4290e22c,2026-12-08T20:00:00Z,2026-12-08 21:00,Napoli,Club Brugge,williamhill,Napoli,1.75
+soccer_uefa_champs_league,be2b45def43d95fa2344420b4290e22c,2026-12-08T20:00:00Z,2026-12-08 21:00,Napoli,Club Brugge,williamhill,Draw,4.0
+soccer_uefa_champs_league,be2b45def43d95fa2344420b4290e22c,2026-12-08T20:00:00Z,2026-12-08 21:00,Napoli,Club Brugge,pinnacle,Club Brugge,3.85
+soccer_uefa_champs_league,be2b45def43d95fa2344420b4290e22c,2026-12-08T20:00:00Z,2026-12-08 21:00,Napoli,Club Brugge,pinnacle,Napoli,1.85
+soccer_uefa_champs_league,be2b45def43d95fa2344420b4290e22c,2026-12-08T20:00:00Z,2026-12-08 21:00,Napoli,Club Brugge,pinnacle,Draw,4.33
+soccer_uefa_champs_league,afc6d69dfe736e86d3cab235f91c2c27,2026-12-08T20:00:00Z,2026-12-08 21:00,Manchester United,RB Leipzig,winamax_fr,Manchester United,1.9
+soccer_uefa_champs_league,afc6d69dfe736e86d3cab235f91c2c27,2026-12-08T20:00:00Z,2026-12-08 21:00,Manchester United,RB Leipzig,winamax_fr,RB Leipzig,3.05
+soccer_uefa_champs_league,afc6d69dfe736e86d3cab235f91c2c27,2026-12-08T20:00:00Z,2026-12-08 21:00,Manchester United,RB Leipzig,winamax_fr,Draw,4.2
+soccer_uefa_champs_league,afc6d69dfe736e86d3cab235f91c2c27,2026-12-08T20:00:00Z,2026-12-08 21:00,Manchester United,RB Leipzig,betsson,Manchester United,2.02
+soccer_uefa_champs_league,afc6d69dfe736e86d3cab235f91c2c27,2026-12-08T20:00:00Z,2026-12-08 21:00,Manchester United,RB Leipzig,betsson,RB Leipzig,3.2
+soccer_uefa_champs_league,afc6d69dfe736e86d3cab235f91c2c27,2026-12-08T20:00:00Z,2026-12-08 21:00,Manchester United,RB Leipzig,betsson,Draw,4.1
+soccer_uefa_champs_league,afc6d69dfe736e86d3cab235f91c2c27,2026-12-08T20:00:00Z,2026-12-08 21:00,Manchester United,RB Leipzig,onexbet,Manchester United,2.02
+soccer_uefa_champs_league,afc6d69dfe736e86d3cab235f91c2c27,2026-12-08T20:00:00Z,2026-12-08 21:00,Manchester United,RB Leipzig,onexbet,RB Leipzig,3.43
+soccer_uefa_champs_league,afc6d69dfe736e86d3cab235f91c2c27,2026-12-08T20:00:00Z,2026-12-08 21:00,Manchester United,RB Leipzig,onexbet,Draw,4.37
+soccer_uefa_champs_league,afc6d69dfe736e86d3cab235f91c2c27,2026-12-08T20:00:00Z,2026-12-08 21:00,Manchester United,RB Leipzig,marathonbet,Manchester United,1.99
+soccer_uefa_champs_league,afc6d69dfe736e86d3cab235f91c2c27,2026-12-08T20:00:00Z,2026-12-08 21:00,Manchester United,RB Leipzig,marathonbet,RB Leipzig,3.38
+soccer_uefa_champs_league,afc6d69dfe736e86d3cab235f91c2c27,2026-12-08T20:00:00Z,2026-12-08 21:00,Manchester United,RB Leipzig,marathonbet,Draw,4.3
+soccer_uefa_champs_league,afc6d69dfe736e86d3cab235f91c2c27,2026-12-08T20:00:00Z,2026-12-08 21:00,Manchester United,RB Leipzig,unibet_fr,Manchester United,1.89
+soccer_uefa_champs_league,afc6d69dfe736e86d3cab235f91c2c27,2026-12-08T20:00:00Z,2026-12-08 21:00,Manchester United,RB Leipzig,unibet_fr,RB Leipzig,3.0
+soccer_uefa_champs_league,afc6d69dfe736e86d3cab235f91c2c27,2026-12-08T20:00:00Z,2026-12-08 21:00,Manchester United,RB Leipzig,unibet_fr,Draw,4.05
+soccer_uefa_champs_league,afc6d69dfe736e86d3cab235f91c2c27,2026-12-08T20:00:00Z,2026-12-08 21:00,Manchester United,RB Leipzig,betclic_fr,Manchester United,2.0
+soccer_uefa_champs_league,afc6d69dfe736e86d3cab235f91c2c27,2026-12-08T20:00:00Z,2026-12-08 21:00,Manchester United,RB Leipzig,betclic_fr,RB Leipzig,3.25
+soccer_uefa_champs_league,afc6d69dfe736e86d3cab235f91c2c27,2026-12-08T20:00:00Z,2026-12-08 21:00,Manchester United,RB Leipzig,betclic_fr,Draw,4.25
+soccer_uefa_champs_league,afc6d69dfe736e86d3cab235f91c2c27,2026-12-08T20:00:00Z,2026-12-08 21:00,Manchester United,RB Leipzig,williamhill,Manchester United,1.95
+soccer_uefa_champs_league,afc6d69dfe736e86d3cab235f91c2c27,2026-12-08T20:00:00Z,2026-12-08 21:00,Manchester United,RB Leipzig,williamhill,RB Leipzig,3.1
+soccer_uefa_champs_league,afc6d69dfe736e86d3cab235f91c2c27,2026-12-08T20:00:00Z,2026-12-08 21:00,Manchester United,RB Leipzig,williamhill,Draw,4.0
+soccer_uefa_champs_league,afc6d69dfe736e86d3cab235f91c2c27,2026-12-08T20:00:00Z,2026-12-08 21:00,Manchester United,RB Leipzig,pinnacle,Manchester United,2.06
+soccer_uefa_champs_league,afc6d69dfe736e86d3cab235f91c2c27,2026-12-08T20:00:00Z,2026-12-08 21:00,Manchester United,RB Leipzig,pinnacle,RB Leipzig,3.24
+soccer_uefa_champs_league,afc6d69dfe736e86d3cab235f91c2c27,2026-12-08T20:00:00Z,2026-12-08 21:00,Manchester United,RB Leipzig,pinnacle,Draw,4.23

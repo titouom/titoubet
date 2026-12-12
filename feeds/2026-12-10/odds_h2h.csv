@@ -1,0 +1,865 @@
+sport_key,event_id,commence_utc,commence_paris,home_team,away_team,bookmaker,outcome,price
+soccer_saudi_arabia_pro_league,b3f4039b0bac5f0400daf22d80df8cd6,2026-12-10T12:30:00Z,2026-12-10 13:30,Abha Club,Al-Riyadh,unibet_fr,Abha Club,2.1
+soccer_saudi_arabia_pro_league,b3f4039b0bac5f0400daf22d80df8cd6,2026-12-10T12:30:00Z,2026-12-10 13:30,Abha Club,Al-Riyadh,unibet_fr,Al-Riyadh,2.7
+soccer_saudi_arabia_pro_league,b3f4039b0bac5f0400daf22d80df8cd6,2026-12-10T12:30:00Z,2026-12-10 13:30,Abha Club,Al-Riyadh,unibet_fr,Draw,3.05
+soccer_saudi_arabia_pro_league,b3f4039b0bac5f0400daf22d80df8cd6,2026-12-10T12:30:00Z,2026-12-10 13:30,Abha Club,Al-Riyadh,betclic_fr,Abha Club,2.23
+soccer_saudi_arabia_pro_league,b3f4039b0bac5f0400daf22d80df8cd6,2026-12-10T12:30:00Z,2026-12-10 13:30,Abha Club,Al-Riyadh,betclic_fr,Al-Riyadh,2.85
+soccer_saudi_arabia_pro_league,b3f4039b0bac5f0400daf22d80df8cd6,2026-12-10T12:30:00Z,2026-12-10 13:30,Abha Club,Al-Riyadh,betclic_fr,Draw,3.22
+soccer_saudi_arabia_pro_league,b3f4039b0bac5f0400daf22d80df8cd6,2026-12-10T12:30:00Z,2026-12-10 13:30,Abha Club,Al-Riyadh,winamax_fr,Abha Club,2.25
+soccer_saudi_arabia_pro_league,b3f4039b0bac5f0400daf22d80df8cd6,2026-12-10T12:30:00Z,2026-12-10 13:30,Abha Club,Al-Riyadh,winamax_fr,Al-Riyadh,2.75
+soccer_saudi_arabia_pro_league,b3f4039b0bac5f0400daf22d80df8cd6,2026-12-10T12:30:00Z,2026-12-10 13:30,Abha Club,Al-Riyadh,winamax_fr,Draw,3.25
+soccer_saudi_arabia_pro_league,b3f4039b0bac5f0400daf22d80df8cd6,2026-12-10T12:30:00Z,2026-12-10 13:30,Abha Club,Al-Riyadh,pinnacle,Abha Club,2.39
+soccer_saudi_arabia_pro_league,b3f4039b0bac5f0400daf22d80df8cd6,2026-12-10T12:30:00Z,2026-12-10 13:30,Abha Club,Al-Riyadh,pinnacle,Al-Riyadh,3.03
+soccer_saudi_arabia_pro_league,b3f4039b0bac5f0400daf22d80df8cd6,2026-12-10T12:30:00Z,2026-12-10 13:30,Abha Club,Al-Riyadh,pinnacle,Draw,3.35
+soccer_saudi_arabia_pro_league,b3f4039b0bac5f0400daf22d80df8cd6,2026-12-10T12:30:00Z,2026-12-10 13:30,Abha Club,Al-Riyadh,onexbet,Abha Club,2.35
+soccer_saudi_arabia_pro_league,b3f4039b0bac5f0400daf22d80df8cd6,2026-12-10T12:30:00Z,2026-12-10 13:30,Abha Club,Al-Riyadh,onexbet,Al-Riyadh,2.95
+soccer_saudi_arabia_pro_league,b3f4039b0bac5f0400daf22d80df8cd6,2026-12-10T12:30:00Z,2026-12-10 13:30,Abha Club,Al-Riyadh,onexbet,Draw,3.27
+soccer_saudi_arabia_pro_league,b3f4039b0bac5f0400daf22d80df8cd6,2026-12-10T12:30:00Z,2026-12-10 13:30,Abha Club,Al-Riyadh,williamhill,Abha Club,2.25
+soccer_saudi_arabia_pro_league,b3f4039b0bac5f0400daf22d80df8cd6,2026-12-10T12:30:00Z,2026-12-10 13:30,Abha Club,Al-Riyadh,williamhill,Al-Riyadh,2.8
+soccer_saudi_arabia_pro_league,b3f4039b0bac5f0400daf22d80df8cd6,2026-12-10T12:30:00Z,2026-12-10 13:30,Abha Club,Al-Riyadh,williamhill,Draw,3.0
+soccer_saudi_arabia_pro_league,23101ed4cd6c3b550acd301eae463335,2026-12-10T14:45:00Z,2026-12-10 15:45,Al-Faisaly KSA FC,Al-Khaleej,betclic_fr,Al-Faisaly KSA FC,2.32
+soccer_saudi_arabia_pro_league,23101ed4cd6c3b550acd301eae463335,2026-12-10T14:45:00Z,2026-12-10 15:45,Al-Faisaly KSA FC,Al-Khaleej,betclic_fr,Al-Khaleej,2.58
+soccer_saudi_arabia_pro_league,23101ed4cd6c3b550acd301eae463335,2026-12-10T14:45:00Z,2026-12-10 15:45,Al-Faisaly KSA FC,Al-Khaleej,betclic_fr,Draw,3.45
+soccer_saudi_arabia_pro_league,23101ed4cd6c3b550acd301eae463335,2026-12-10T14:45:00Z,2026-12-10 15:45,Al-Faisaly KSA FC,Al-Khaleej,unibet_fr,Al-Faisaly KSA FC,2.15
+soccer_saudi_arabia_pro_league,23101ed4cd6c3b550acd301eae463335,2026-12-10T14:45:00Z,2026-12-10 15:45,Al-Faisaly KSA FC,Al-Khaleej,unibet_fr,Al-Khaleej,2.45
+soccer_saudi_arabia_pro_league,23101ed4cd6c3b550acd301eae463335,2026-12-10T14:45:00Z,2026-12-10 15:45,Al-Faisaly KSA FC,Al-Khaleej,unibet_fr,Draw,3.25
+soccer_saudi_arabia_pro_league,23101ed4cd6c3b550acd301eae463335,2026-12-10T14:45:00Z,2026-12-10 15:45,Al-Faisaly KSA FC,Al-Khaleej,winamax_fr,Al-Faisaly KSA FC,2.35
+soccer_saudi_arabia_pro_league,23101ed4cd6c3b550acd301eae463335,2026-12-10T14:45:00Z,2026-12-10 15:45,Al-Faisaly KSA FC,Al-Khaleej,winamax_fr,Al-Khaleej,2.5
+soccer_saudi_arabia_pro_league,23101ed4cd6c3b550acd301eae463335,2026-12-10T14:45:00Z,2026-12-10 15:45,Al-Faisaly KSA FC,Al-Khaleej,winamax_fr,Draw,3.45
+soccer_saudi_arabia_pro_league,23101ed4cd6c3b550acd301eae463335,2026-12-10T14:45:00Z,2026-12-10 15:45,Al-Faisaly KSA FC,Al-Khaleej,pinnacle,Al-Faisaly KSA FC,2.46
+soccer_saudi_arabia_pro_league,23101ed4cd6c3b550acd301eae463335,2026-12-10T14:45:00Z,2026-12-10 15:45,Al-Faisaly KSA FC,Al-Khaleej,pinnacle,Al-Khaleej,2.67
+soccer_saudi_arabia_pro_league,23101ed4cd6c3b550acd301eae463335,2026-12-10T14:45:00Z,2026-12-10 15:45,Al-Faisaly KSA FC,Al-Khaleej,pinnacle,Draw,3.77
+soccer_saudi_arabia_pro_league,23101ed4cd6c3b550acd301eae463335,2026-12-10T14:45:00Z,2026-12-10 15:45,Al-Faisaly KSA FC,Al-Khaleej,onexbet,Al-Faisaly KSA FC,2.43
+soccer_saudi_arabia_pro_league,23101ed4cd6c3b550acd301eae463335,2026-12-10T14:45:00Z,2026-12-10 15:45,Al-Faisaly KSA FC,Al-Khaleej,onexbet,Al-Khaleej,2.69
+soccer_saudi_arabia_pro_league,23101ed4cd6c3b550acd301eae463335,2026-12-10T14:45:00Z,2026-12-10 15:45,Al-Faisaly KSA FC,Al-Khaleej,onexbet,Draw,3.5
+soccer_saudi_arabia_pro_league,23101ed4cd6c3b550acd301eae463335,2026-12-10T14:45:00Z,2026-12-10 15:45,Al-Faisaly KSA FC,Al-Khaleej,williamhill,Al-Faisaly KSA FC,2.3
+soccer_saudi_arabia_pro_league,23101ed4cd6c3b550acd301eae463335,2026-12-10T14:45:00Z,2026-12-10 15:45,Al-Faisaly KSA FC,Al-Khaleej,williamhill,Al-Khaleej,2.5
+soccer_saudi_arabia_pro_league,23101ed4cd6c3b550acd301eae463335,2026-12-10T14:45:00Z,2026-12-10 15:45,Al-Faisaly KSA FC,Al-Khaleej,williamhill,Draw,3.3
+soccer_saudi_arabia_pro_league,d115e2ef1c31b1cda93b3381fede1184,2026-12-10T17:30:00Z,2026-12-10 18:30,Diriyah Club,Al-Fayha,unibet_fr,Al-Fayha,3.65
+soccer_saudi_arabia_pro_league,d115e2ef1c31b1cda93b3381fede1184,2026-12-10T17:30:00Z,2026-12-10 18:30,Diriyah Club,Al-Fayha,unibet_fr,Diriyah Club,1.62
+soccer_saudi_arabia_pro_league,d115e2ef1c31b1cda93b3381fede1184,2026-12-10T17:30:00Z,2026-12-10 18:30,Diriyah Club,Al-Fayha,unibet_fr,Draw,3.45
+soccer_saudi_arabia_pro_league,d115e2ef1c31b1cda93b3381fede1184,2026-12-10T17:30:00Z,2026-12-10 18:30,Diriyah Club,Al-Fayha,betclic_fr,Al-Fayha,3.88
+soccer_saudi_arabia_pro_league,d115e2ef1c31b1cda93b3381fede1184,2026-12-10T17:30:00Z,2026-12-10 18:30,Diriyah Club,Al-Fayha,betclic_fr,Diriyah Club,1.72
+soccer_saudi_arabia_pro_league,d115e2ef1c31b1cda93b3381fede1184,2026-12-10T17:30:00Z,2026-12-10 18:30,Diriyah Club,Al-Fayha,betclic_fr,Draw,3.68
+soccer_saudi_arabia_pro_league,d115e2ef1c31b1cda93b3381fede1184,2026-12-10T17:30:00Z,2026-12-10 18:30,Diriyah Club,Al-Fayha,pinnacle,Al-Fayha,4.13
+soccer_saudi_arabia_pro_league,d115e2ef1c31b1cda93b3381fede1184,2026-12-10T17:30:00Z,2026-12-10 18:30,Diriyah Club,Al-Fayha,pinnacle,Diriyah Club,1.8
+soccer_saudi_arabia_pro_league,d115e2ef1c31b1cda93b3381fede1184,2026-12-10T17:30:00Z,2026-12-10 18:30,Diriyah Club,Al-Fayha,pinnacle,Draw,3.95
+soccer_saudi_arabia_pro_league,d115e2ef1c31b1cda93b3381fede1184,2026-12-10T17:30:00Z,2026-12-10 18:30,Diriyah Club,Al-Fayha,winamax_fr,Al-Fayha,3.7
+soccer_saudi_arabia_pro_league,d115e2ef1c31b1cda93b3381fede1184,2026-12-10T17:30:00Z,2026-12-10 18:30,Diriyah Club,Al-Fayha,winamax_fr,Diriyah Club,1.74
+soccer_saudi_arabia_pro_league,d115e2ef1c31b1cda93b3381fede1184,2026-12-10T17:30:00Z,2026-12-10 18:30,Diriyah Club,Al-Fayha,winamax_fr,Draw,3.7
+soccer_saudi_arabia_pro_league,d115e2ef1c31b1cda93b3381fede1184,2026-12-10T17:30:00Z,2026-12-10 18:30,Diriyah Club,Al-Fayha,onexbet,Al-Fayha,4.16
+soccer_saudi_arabia_pro_league,d115e2ef1c31b1cda93b3381fede1184,2026-12-10T17:30:00Z,2026-12-10 18:30,Diriyah Club,Al-Fayha,onexbet,Diriyah Club,1.74
+soccer_saudi_arabia_pro_league,d115e2ef1c31b1cda93b3381fede1184,2026-12-10T17:30:00Z,2026-12-10 18:30,Diriyah Club,Al-Fayha,onexbet,Draw,3.91
+soccer_saudi_arabia_pro_league,d115e2ef1c31b1cda93b3381fede1184,2026-12-10T17:30:00Z,2026-12-10 18:30,Diriyah Club,Al-Fayha,williamhill,Al-Fayha,3.8
+soccer_saudi_arabia_pro_league,d115e2ef1c31b1cda93b3381fede1184,2026-12-10T17:30:00Z,2026-12-10 18:30,Diriyah Club,Al-Fayha,williamhill,Diriyah Club,1.75
+soccer_saudi_arabia_pro_league,d115e2ef1c31b1cda93b3381fede1184,2026-12-10T17:30:00Z,2026-12-10 18:30,Diriyah Club,Al-Fayha,williamhill,Draw,3.5
+soccer_uefa_europa_league,29b7977e60b22e9a6f53559a55d5c4e9,2026-12-10T17:45:00Z,2026-12-10 18:45,AZ Alkmaar,SK Sturm Graz,williamhill,AZ Alkmaar,1.4
+soccer_uefa_europa_league,29b7977e60b22e9a6f53559a55d5c4e9,2026-12-10T17:45:00Z,2026-12-10 18:45,AZ Alkmaar,SK Sturm Graz,williamhill,SK Sturm Graz,6.0
+soccer_uefa_europa_league,29b7977e60b22e9a6f53559a55d5c4e9,2026-12-10T17:45:00Z,2026-12-10 18:45,AZ Alkmaar,SK Sturm Graz,williamhill,Draw,4.6
+soccer_uefa_europa_league,29b7977e60b22e9a6f53559a55d5c4e9,2026-12-10T17:45:00Z,2026-12-10 18:45,AZ Alkmaar,SK Sturm Graz,betsson,AZ Alkmaar,1.43
+soccer_uefa_europa_league,29b7977e60b22e9a6f53559a55d5c4e9,2026-12-10T17:45:00Z,2026-12-10 18:45,AZ Alkmaar,SK Sturm Graz,betsson,SK Sturm Graz,6.9
+soccer_uefa_europa_league,29b7977e60b22e9a6f53559a55d5c4e9,2026-12-10T17:45:00Z,2026-12-10 18:45,AZ Alkmaar,SK Sturm Graz,betsson,Draw,4.8
+soccer_uefa_europa_league,29b7977e60b22e9a6f53559a55d5c4e9,2026-12-10T17:45:00Z,2026-12-10 18:45,AZ Alkmaar,SK Sturm Graz,marathonbet,AZ Alkmaar,1.42
+soccer_uefa_europa_league,29b7977e60b22e9a6f53559a55d5c4e9,2026-12-10T17:45:00Z,2026-12-10 18:45,AZ Alkmaar,SK Sturm Graz,marathonbet,SK Sturm Graz,6.85
+soccer_uefa_europa_league,29b7977e60b22e9a6f53559a55d5c4e9,2026-12-10T17:45:00Z,2026-12-10 18:45,AZ Alkmaar,SK Sturm Graz,marathonbet,Draw,5.1
+soccer_uefa_europa_league,29b7977e60b22e9a6f53559a55d5c4e9,2026-12-10T17:45:00Z,2026-12-10 18:45,AZ Alkmaar,SK Sturm Graz,onexbet,AZ Alkmaar,1.46
+soccer_uefa_europa_league,29b7977e60b22e9a6f53559a55d5c4e9,2026-12-10T17:45:00Z,2026-12-10 18:45,AZ Alkmaar,SK Sturm Graz,onexbet,SK Sturm Graz,7.02
+soccer_uefa_europa_league,29b7977e60b22e9a6f53559a55d5c4e9,2026-12-10T17:45:00Z,2026-12-10 18:45,AZ Alkmaar,SK Sturm Graz,onexbet,Draw,5.22
+soccer_uefa_europa_league,29b7977e60b22e9a6f53559a55d5c4e9,2026-12-10T17:45:00Z,2026-12-10 18:45,AZ Alkmaar,SK Sturm Graz,winamax_fr,AZ Alkmaar,1.38
+soccer_uefa_europa_league,29b7977e60b22e9a6f53559a55d5c4e9,2026-12-10T17:45:00Z,2026-12-10 18:45,AZ Alkmaar,SK Sturm Graz,winamax_fr,SK Sturm Graz,5.8
+soccer_uefa_europa_league,29b7977e60b22e9a6f53559a55d5c4e9,2026-12-10T17:45:00Z,2026-12-10 18:45,AZ Alkmaar,SK Sturm Graz,winamax_fr,Draw,4.8
+soccer_uefa_europa_league,29b7977e60b22e9a6f53559a55d5c4e9,2026-12-10T17:45:00Z,2026-12-10 18:45,AZ Alkmaar,SK Sturm Graz,unibet_fr,AZ Alkmaar,1.37
+soccer_uefa_europa_league,29b7977e60b22e9a6f53559a55d5c4e9,2026-12-10T17:45:00Z,2026-12-10 18:45,AZ Alkmaar,SK Sturm Graz,unibet_fr,SK Sturm Graz,6.0
+soccer_uefa_europa_league,29b7977e60b22e9a6f53559a55d5c4e9,2026-12-10T17:45:00Z,2026-12-10 18:45,AZ Alkmaar,SK Sturm Graz,unibet_fr,Draw,4.8
+soccer_uefa_europa_league,29b7977e60b22e9a6f53559a55d5c4e9,2026-12-10T17:45:00Z,2026-12-10 18:45,AZ Alkmaar,SK Sturm Graz,betclic_fr,AZ Alkmaar,1.41
+soccer_uefa_europa_league,29b7977e60b22e9a6f53559a55d5c4e9,2026-12-10T17:45:00Z,2026-12-10 18:45,AZ Alkmaar,SK Sturm Graz,betclic_fr,SK Sturm Graz,6.25
+soccer_uefa_europa_league,29b7977e60b22e9a6f53559a55d5c4e9,2026-12-10T17:45:00Z,2026-12-10 18:45,AZ Alkmaar,SK Sturm Graz,betclic_fr,Draw,4.95
+soccer_uefa_europa_league,29b7977e60b22e9a6f53559a55d5c4e9,2026-12-10T17:45:00Z,2026-12-10 18:45,AZ Alkmaar,SK Sturm Graz,pinnacle,AZ Alkmaar,1.44
+soccer_uefa_europa_league,29b7977e60b22e9a6f53559a55d5c4e9,2026-12-10T17:45:00Z,2026-12-10 18:45,AZ Alkmaar,SK Sturm Graz,pinnacle,SK Sturm Graz,6.67
+soccer_uefa_europa_league,29b7977e60b22e9a6f53559a55d5c4e9,2026-12-10T17:45:00Z,2026-12-10 18:45,AZ Alkmaar,SK Sturm Graz,pinnacle,Draw,5.28
+soccer_uefa_europa_league,62756acb4634f1b47e135cca1ca7f96e,2026-12-10T17:45:00Z,2026-12-10 18:45,Anderlecht,TSG Hoffenheim,pinnacle,Anderlecht,2.61
+soccer_uefa_europa_league,62756acb4634f1b47e135cca1ca7f96e,2026-12-10T17:45:00Z,2026-12-10 18:45,Anderlecht,TSG Hoffenheim,pinnacle,TSG Hoffenheim,2.64
+soccer_uefa_europa_league,62756acb4634f1b47e135cca1ca7f96e,2026-12-10T17:45:00Z,2026-12-10 18:45,Anderlecht,TSG Hoffenheim,pinnacle,Draw,3.73
+soccer_uefa_europa_league,62756acb4634f1b47e135cca1ca7f96e,2026-12-10T17:45:00Z,2026-12-10 18:45,Anderlecht,TSG Hoffenheim,williamhill,Anderlecht,2.4
+soccer_uefa_europa_league,62756acb4634f1b47e135cca1ca7f96e,2026-12-10T17:45:00Z,2026-12-10 18:45,Anderlecht,TSG Hoffenheim,williamhill,TSG Hoffenheim,2.5
+soccer_uefa_europa_league,62756acb4634f1b47e135cca1ca7f96e,2026-12-10T17:45:00Z,2026-12-10 18:45,Anderlecht,TSG Hoffenheim,williamhill,Draw,3.4
+soccer_uefa_europa_league,62756acb4634f1b47e135cca1ca7f96e,2026-12-10T17:45:00Z,2026-12-10 18:45,Anderlecht,TSG Hoffenheim,betsson,Anderlecht,2.52
+soccer_uefa_europa_league,62756acb4634f1b47e135cca1ca7f96e,2026-12-10T17:45:00Z,2026-12-10 18:45,Anderlecht,TSG Hoffenheim,betsson,TSG Hoffenheim,2.62
+soccer_uefa_europa_league,62756acb4634f1b47e135cca1ca7f96e,2026-12-10T17:45:00Z,2026-12-10 18:45,Anderlecht,TSG Hoffenheim,betsson,Draw,3.65
+soccer_uefa_europa_league,62756acb4634f1b47e135cca1ca7f96e,2026-12-10T17:45:00Z,2026-12-10 18:45,Anderlecht,TSG Hoffenheim,marathonbet,Anderlecht,2.54
+soccer_uefa_europa_league,62756acb4634f1b47e135cca1ca7f96e,2026-12-10T17:45:00Z,2026-12-10 18:45,Anderlecht,TSG Hoffenheim,marathonbet,TSG Hoffenheim,2.69
+soccer_uefa_europa_league,62756acb4634f1b47e135cca1ca7f96e,2026-12-10T17:45:00Z,2026-12-10 18:45,Anderlecht,TSG Hoffenheim,marathonbet,Draw,3.75
+soccer_uefa_europa_league,62756acb4634f1b47e135cca1ca7f96e,2026-12-10T17:45:00Z,2026-12-10 18:45,Anderlecht,TSG Hoffenheim,onexbet,Anderlecht,2.57
+soccer_uefa_europa_league,62756acb4634f1b47e135cca1ca7f96e,2026-12-10T17:45:00Z,2026-12-10 18:45,Anderlecht,TSG Hoffenheim,onexbet,TSG Hoffenheim,2.72
+soccer_uefa_europa_league,62756acb4634f1b47e135cca1ca7f96e,2026-12-10T17:45:00Z,2026-12-10 18:45,Anderlecht,TSG Hoffenheim,onexbet,Draw,3.79
+soccer_uefa_europa_league,62756acb4634f1b47e135cca1ca7f96e,2026-12-10T17:45:00Z,2026-12-10 18:45,Anderlecht,TSG Hoffenheim,winamax_fr,Anderlecht,2.35
+soccer_uefa_europa_league,62756acb4634f1b47e135cca1ca7f96e,2026-12-10T17:45:00Z,2026-12-10 18:45,Anderlecht,TSG Hoffenheim,winamax_fr,TSG Hoffenheim,2.45
+soccer_uefa_europa_league,62756acb4634f1b47e135cca1ca7f96e,2026-12-10T17:45:00Z,2026-12-10 18:45,Anderlecht,TSG Hoffenheim,winamax_fr,Draw,3.65
+soccer_uefa_europa_league,62756acb4634f1b47e135cca1ca7f96e,2026-12-10T17:45:00Z,2026-12-10 18:45,Anderlecht,TSG Hoffenheim,unibet_fr,Anderlecht,2.35
+soccer_uefa_europa_league,62756acb4634f1b47e135cca1ca7f96e,2026-12-10T17:45:00Z,2026-12-10 18:45,Anderlecht,TSG Hoffenheim,unibet_fr,TSG Hoffenheim,2.5
+soccer_uefa_europa_league,62756acb4634f1b47e135cca1ca7f96e,2026-12-10T17:45:00Z,2026-12-10 18:45,Anderlecht,TSG Hoffenheim,unibet_fr,Draw,3.6
+soccer_uefa_europa_league,62756acb4634f1b47e135cca1ca7f96e,2026-12-10T17:45:00Z,2026-12-10 18:45,Anderlecht,TSG Hoffenheim,betclic_fr,Anderlecht,2.42
+soccer_uefa_europa_league,62756acb4634f1b47e135cca1ca7f96e,2026-12-10T17:45:00Z,2026-12-10 18:45,Anderlecht,TSG Hoffenheim,betclic_fr,TSG Hoffenheim,2.58
+soccer_uefa_europa_league,62756acb4634f1b47e135cca1ca7f96e,2026-12-10T17:45:00Z,2026-12-10 18:45,Anderlecht,TSG Hoffenheim,betclic_fr,Draw,3.73
+soccer_uefa_europa_league,2e5ea90c709ce99730ba75eede871274,2026-12-10T17:45:00Z,2026-12-10 18:45,Marseille,Celta Vigo,williamhill,Celta Vigo,2.9
+soccer_uefa_europa_league,2e5ea90c709ce99730ba75eede871274,2026-12-10T17:45:00Z,2026-12-10 18:45,Marseille,Celta Vigo,williamhill,Marseille,2.25
+soccer_uefa_europa_league,2e5ea90c709ce99730ba75eede871274,2026-12-10T17:45:00Z,2026-12-10 18:45,Marseille,Celta Vigo,williamhill,Draw,3.3
+soccer_uefa_europa_league,2e5ea90c709ce99730ba75eede871274,2026-12-10T17:45:00Z,2026-12-10 18:45,Marseille,Celta Vigo,betsson,Celta Vigo,3.25
+soccer_uefa_europa_league,2e5ea90c709ce99730ba75eede871274,2026-12-10T17:45:00Z,2026-12-10 18:45,Marseille,Celta Vigo,betsson,Marseille,2.18
+soccer_uefa_europa_league,2e5ea90c709ce99730ba75eede871274,2026-12-10T17:45:00Z,2026-12-10 18:45,Marseille,Celta Vigo,betsson,Draw,3.5
+soccer_uefa_europa_league,2e5ea90c709ce99730ba75eede871274,2026-12-10T17:45:00Z,2026-12-10 18:45,Marseille,Celta Vigo,marathonbet,Celta Vigo,3.1
+soccer_uefa_europa_league,2e5ea90c709ce99730ba75eede871274,2026-12-10T17:45:00Z,2026-12-10 18:45,Marseille,Celta Vigo,marathonbet,Marseille,2.34
+soccer_uefa_europa_league,2e5ea90c709ce99730ba75eede871274,2026-12-10T17:45:00Z,2026-12-10 18:45,Marseille,Celta Vigo,marathonbet,Draw,3.54
+soccer_uefa_europa_league,2e5ea90c709ce99730ba75eede871274,2026-12-10T17:45:00Z,2026-12-10 18:45,Marseille,Celta Vigo,onexbet,Celta Vigo,3.13
+soccer_uefa_europa_league,2e5ea90c709ce99730ba75eede871274,2026-12-10T17:45:00Z,2026-12-10 18:45,Marseille,Celta Vigo,onexbet,Marseille,2.37
+soccer_uefa_europa_league,2e5ea90c709ce99730ba75eede871274,2026-12-10T17:45:00Z,2026-12-10 18:45,Marseille,Celta Vigo,onexbet,Draw,3.58
+soccer_uefa_europa_league,2e5ea90c709ce99730ba75eede871274,2026-12-10T17:45:00Z,2026-12-10 18:45,Marseille,Celta Vigo,winamax_fr,Celta Vigo,3.0
+soccer_uefa_europa_league,2e5ea90c709ce99730ba75eede871274,2026-12-10T17:45:00Z,2026-12-10 18:45,Marseille,Celta Vigo,winamax_fr,Marseille,2.2
+soccer_uefa_europa_league,2e5ea90c709ce99730ba75eede871274,2026-12-10T17:45:00Z,2026-12-10 18:45,Marseille,Celta Vigo,winamax_fr,Draw,3.5
+soccer_uefa_europa_league,2e5ea90c709ce99730ba75eede871274,2026-12-10T17:45:00Z,2026-12-10 18:45,Marseille,Celta Vigo,unibet_fr,Celta Vigo,3.0
+soccer_uefa_europa_league,2e5ea90c709ce99730ba75eede871274,2026-12-10T17:45:00Z,2026-12-10 18:45,Marseille,Celta Vigo,unibet_fr,Marseille,2.2
+soccer_uefa_europa_league,2e5ea90c709ce99730ba75eede871274,2026-12-10T17:45:00Z,2026-12-10 18:45,Marseille,Celta Vigo,unibet_fr,Draw,3.6
+soccer_uefa_europa_league,2e5ea90c709ce99730ba75eede871274,2026-12-10T17:45:00Z,2026-12-10 18:45,Marseille,Celta Vigo,betclic_fr,Celta Vigo,3.05
+soccer_uefa_europa_league,2e5ea90c709ce99730ba75eede871274,2026-12-10T17:45:00Z,2026-12-10 18:45,Marseille,Celta Vigo,betclic_fr,Marseille,2.22
+soccer_uefa_europa_league,2e5ea90c709ce99730ba75eede871274,2026-12-10T17:45:00Z,2026-12-10 18:45,Marseille,Celta Vigo,betclic_fr,Draw,3.45
+soccer_uefa_europa_league,2e5ea90c709ce99730ba75eede871274,2026-12-10T17:45:00Z,2026-12-10 18:45,Marseille,Celta Vigo,pinnacle,Celta Vigo,3.24
+soccer_uefa_europa_league,2e5ea90c709ce99730ba75eede871274,2026-12-10T17:45:00Z,2026-12-10 18:45,Marseille,Celta Vigo,pinnacle,Marseille,2.25
+soccer_uefa_europa_league,2e5ea90c709ce99730ba75eede871274,2026-12-10T17:45:00Z,2026-12-10 18:45,Marseille,Celta Vigo,pinnacle,Draw,3.6
+soccer_uefa_europa_league,b6223a8630a2bb549b8b0b92db3a673d,2026-12-10T17:45:00Z,2026-12-10 18:45,Omonoia FC,Celtic,williamhill,Celtic,2.15
+soccer_uefa_europa_league,b6223a8630a2bb549b8b0b92db3a673d,2026-12-10T17:45:00Z,2026-12-10 18:45,Omonoia FC,Celtic,williamhill,Omonoia FC,3.0
+soccer_uefa_europa_league,b6223a8630a2bb549b8b0b92db3a673d,2026-12-10T17:45:00Z,2026-12-10 18:45,Omonoia FC,Celtic,williamhill,Draw,3.5
+soccer_uefa_europa_league,b6223a8630a2bb549b8b0b92db3a673d,2026-12-10T17:45:00Z,2026-12-10 18:45,Omonoia FC,Celtic,betsson,Celtic,2.2
+soccer_uefa_europa_league,b6223a8630a2bb549b8b0b92db3a673d,2026-12-10T17:45:00Z,2026-12-10 18:45,Omonoia FC,Celtic,betsson,Omonoia FC,3.1
+soccer_uefa_europa_league,b6223a8630a2bb549b8b0b92db3a673d,2026-12-10T17:45:00Z,2026-12-10 18:45,Omonoia FC,Celtic,betsson,Draw,3.65
+soccer_uefa_europa_league,b6223a8630a2bb549b8b0b92db3a673d,2026-12-10T17:45:00Z,2026-12-10 18:45,Omonoia FC,Celtic,marathonbet,Celtic,2.2
+soccer_uefa_europa_league,b6223a8630a2bb549b8b0b92db3a673d,2026-12-10T17:45:00Z,2026-12-10 18:45,Omonoia FC,Celtic,marathonbet,Omonoia FC,3.14
+soccer_uefa_europa_league,b6223a8630a2bb549b8b0b92db3a673d,2026-12-10T17:45:00Z,2026-12-10 18:45,Omonoia FC,Celtic,marathonbet,Draw,3.66
+soccer_uefa_europa_league,b6223a8630a2bb549b8b0b92db3a673d,2026-12-10T17:45:00Z,2026-12-10 18:45,Omonoia FC,Celtic,onexbet,Celtic,2.26
+soccer_uefa_europa_league,b6223a8630a2bb549b8b0b92db3a673d,2026-12-10T17:45:00Z,2026-12-10 18:45,Omonoia FC,Celtic,onexbet,Omonoia FC,3.21
+soccer_uefa_europa_league,b6223a8630a2bb549b8b0b92db3a673d,2026-12-10T17:45:00Z,2026-12-10 18:45,Omonoia FC,Celtic,onexbet,Draw,3.75
+soccer_uefa_europa_league,b6223a8630a2bb549b8b0b92db3a673d,2026-12-10T17:45:00Z,2026-12-10 18:45,Omonoia FC,Celtic,winamax_fr,Celtic,2.05
+soccer_uefa_europa_league,b6223a8630a2bb549b8b0b92db3a673d,2026-12-10T17:45:00Z,2026-12-10 18:45,Omonoia FC,Celtic,winamax_fr,Omonoia FC,2.9
+soccer_uefa_europa_league,b6223a8630a2bb549b8b0b92db3a673d,2026-12-10T17:45:00Z,2026-12-10 18:45,Omonoia FC,Celtic,winamax_fr,Draw,3.6
+soccer_uefa_europa_league,b6223a8630a2bb549b8b0b92db3a673d,2026-12-10T17:45:00Z,2026-12-10 18:45,Omonoia FC,Celtic,unibet_fr,Celtic,2.05
+soccer_uefa_europa_league,b6223a8630a2bb549b8b0b92db3a673d,2026-12-10T17:45:00Z,2026-12-10 18:45,Omonoia FC,Celtic,unibet_fr,Omonoia FC,3.0
+soccer_uefa_europa_league,b6223a8630a2bb549b8b0b92db3a673d,2026-12-10T17:45:00Z,2026-12-10 18:45,Omonoia FC,Celtic,unibet_fr,Draw,3.5
+soccer_uefa_europa_league,b6223a8630a2bb549b8b0b92db3a673d,2026-12-10T17:45:00Z,2026-12-10 18:45,Omonoia FC,Celtic,betclic_fr,Celtic,2.1
+soccer_uefa_europa_league,b6223a8630a2bb549b8b0b92db3a673d,2026-12-10T17:45:00Z,2026-12-10 18:45,Omonoia FC,Celtic,betclic_fr,Omonoia FC,3.1
+soccer_uefa_europa_league,b6223a8630a2bb549b8b0b92db3a673d,2026-12-10T17:45:00Z,2026-12-10 18:45,Omonoia FC,Celtic,betclic_fr,Draw,3.68
+soccer_uefa_europa_league,b6223a8630a2bb549b8b0b92db3a673d,2026-12-10T17:45:00Z,2026-12-10 18:45,Omonoia FC,Celtic,pinnacle,Celtic,2.2
+soccer_uefa_europa_league,b6223a8630a2bb549b8b0b92db3a673d,2026-12-10T17:45:00Z,2026-12-10 18:45,Omonoia FC,Celtic,pinnacle,Omonoia FC,3.22
+soccer_uefa_europa_league,b6223a8630a2bb549b8b0b92db3a673d,2026-12-10T17:45:00Z,2026-12-10 18:45,Omonoia FC,Celtic,pinnacle,Draw,3.76
+soccer_uefa_europa_league,7a3ee787c3b9e721e3198a75f1c73f6c,2026-12-10T17:45:00Z,2026-12-10 18:45,Jagiellonia Białystok,Crystal Palace,williamhill,Crystal Palace,1.7
+soccer_uefa_europa_league,7a3ee787c3b9e721e3198a75f1c73f6c,2026-12-10T17:45:00Z,2026-12-10 18:45,Jagiellonia Białystok,Crystal Palace,williamhill,Jagiellonia Białystok,4.2
+soccer_uefa_europa_league,7a3ee787c3b9e721e3198a75f1c73f6c,2026-12-10T17:45:00Z,2026-12-10 18:45,Jagiellonia Białystok,Crystal Palace,williamhill,Draw,3.8
+soccer_uefa_europa_league,7a3ee787c3b9e721e3198a75f1c73f6c,2026-12-10T17:45:00Z,2026-12-10 18:45,Jagiellonia Białystok,Crystal Palace,betsson,Crystal Palace,1.72
+soccer_uefa_europa_league,7a3ee787c3b9e721e3198a75f1c73f6c,2026-12-10T17:45:00Z,2026-12-10 18:45,Jagiellonia Białystok,Crystal Palace,betsson,Jagiellonia Białystok,4.45
+soccer_uefa_europa_league,7a3ee787c3b9e721e3198a75f1c73f6c,2026-12-10T17:45:00Z,2026-12-10 18:45,Jagiellonia Białystok,Crystal Palace,betsson,Draw,4.1
+soccer_uefa_europa_league,7a3ee787c3b9e721e3198a75f1c73f6c,2026-12-10T17:45:00Z,2026-12-10 18:45,Jagiellonia Białystok,Crystal Palace,marathonbet,Crystal Palace,1.72
+soccer_uefa_europa_league,7a3ee787c3b9e721e3198a75f1c73f6c,2026-12-10T17:45:00Z,2026-12-10 18:45,Jagiellonia Białystok,Crystal Palace,marathonbet,Jagiellonia Białystok,4.55
+soccer_uefa_europa_league,7a3ee787c3b9e721e3198a75f1c73f6c,2026-12-10T17:45:00Z,2026-12-10 18:45,Jagiellonia Białystok,Crystal Palace,marathonbet,Draw,4.1
+soccer_uefa_europa_league,7a3ee787c3b9e721e3198a75f1c73f6c,2026-12-10T17:45:00Z,2026-12-10 18:45,Jagiellonia Białystok,Crystal Palace,onexbet,Crystal Palace,1.76
+soccer_uefa_europa_league,7a3ee787c3b9e721e3198a75f1c73f6c,2026-12-10T17:45:00Z,2026-12-10 18:45,Jagiellonia Białystok,Crystal Palace,onexbet,Jagiellonia Białystok,4.66
+soccer_uefa_europa_league,7a3ee787c3b9e721e3198a75f1c73f6c,2026-12-10T17:45:00Z,2026-12-10 18:45,Jagiellonia Białystok,Crystal Palace,onexbet,Draw,4.2
+soccer_uefa_europa_league,7a3ee787c3b9e721e3198a75f1c73f6c,2026-12-10T17:45:00Z,2026-12-10 18:45,Jagiellonia Białystok,Crystal Palace,winamax_fr,Crystal Palace,1.66
+soccer_uefa_europa_league,7a3ee787c3b9e721e3198a75f1c73f6c,2026-12-10T17:45:00Z,2026-12-10 18:45,Jagiellonia Białystok,Crystal Palace,winamax_fr,Jagiellonia Białystok,4.1
+soccer_uefa_europa_league,7a3ee787c3b9e721e3198a75f1c73f6c,2026-12-10T17:45:00Z,2026-12-10 18:45,Jagiellonia Białystok,Crystal Palace,winamax_fr,Draw,3.9
+soccer_uefa_europa_league,7a3ee787c3b9e721e3198a75f1c73f6c,2026-12-10T17:45:00Z,2026-12-10 18:45,Jagiellonia Białystok,Crystal Palace,unibet_fr,Crystal Palace,1.64
+soccer_uefa_europa_league,7a3ee787c3b9e721e3198a75f1c73f6c,2026-12-10T17:45:00Z,2026-12-10 18:45,Jagiellonia Białystok,Crystal Palace,unibet_fr,Jagiellonia Białystok,4.2
+soccer_uefa_europa_league,7a3ee787c3b9e721e3198a75f1c73f6c,2026-12-10T17:45:00Z,2026-12-10 18:45,Jagiellonia Białystok,Crystal Palace,unibet_fr,Draw,3.8
+soccer_uefa_europa_league,7a3ee787c3b9e721e3198a75f1c73f6c,2026-12-10T17:45:00Z,2026-12-10 18:45,Jagiellonia Białystok,Crystal Palace,betclic_fr,Crystal Palace,1.69
+soccer_uefa_europa_league,7a3ee787c3b9e721e3198a75f1c73f6c,2026-12-10T17:45:00Z,2026-12-10 18:45,Jagiellonia Białystok,Crystal Palace,betclic_fr,Jagiellonia Białystok,4.45
+soccer_uefa_europa_league,7a3ee787c3b9e721e3198a75f1c73f6c,2026-12-10T17:45:00Z,2026-12-10 18:45,Jagiellonia Białystok,Crystal Palace,betclic_fr,Draw,3.98
+soccer_uefa_europa_league,7a3ee787c3b9e721e3198a75f1c73f6c,2026-12-10T17:45:00Z,2026-12-10 18:45,Jagiellonia Białystok,Crystal Palace,pinnacle,Crystal Palace,1.74
+soccer_uefa_europa_league,7a3ee787c3b9e721e3198a75f1c73f6c,2026-12-10T17:45:00Z,2026-12-10 18:45,Jagiellonia Białystok,Crystal Palace,pinnacle,Jagiellonia Białystok,4.6
+soccer_uefa_europa_league,7a3ee787c3b9e721e3198a75f1c73f6c,2026-12-10T17:45:00Z,2026-12-10 18:45,Jagiellonia Białystok,Crystal Palace,pinnacle,Draw,4.15
+soccer_uefa_europa_league,8db8757f07e81f9737b3023f4f23a6c7,2026-12-10T17:45:00Z,2026-12-10 18:45,Rennes,Dinamo Zagreb,williamhill,Dinamo Zagreb,4.0
+soccer_uefa_europa_league,8db8757f07e81f9737b3023f4f23a6c7,2026-12-10T17:45:00Z,2026-12-10 18:45,Rennes,Dinamo Zagreb,williamhill,Rennes,1.73
+soccer_uefa_europa_league,8db8757f07e81f9737b3023f4f23a6c7,2026-12-10T17:45:00Z,2026-12-10 18:45,Rennes,Dinamo Zagreb,williamhill,Draw,3.8
+soccer_uefa_europa_league,8db8757f07e81f9737b3023f4f23a6c7,2026-12-10T17:45:00Z,2026-12-10 18:45,Rennes,Dinamo Zagreb,betsson,Dinamo Zagreb,4.2
+soccer_uefa_europa_league,8db8757f07e81f9737b3023f4f23a6c7,2026-12-10T17:45:00Z,2026-12-10 18:45,Rennes,Dinamo Zagreb,betsson,Rennes,1.8
+soccer_uefa_europa_league,8db8757f07e81f9737b3023f4f23a6c7,2026-12-10T17:45:00Z,2026-12-10 18:45,Rennes,Dinamo Zagreb,betsson,Draw,3.9
+soccer_uefa_europa_league,8db8757f07e81f9737b3023f4f23a6c7,2026-12-10T17:45:00Z,2026-12-10 18:45,Rennes,Dinamo Zagreb,marathonbet,Dinamo Zagreb,4.3
+soccer_uefa_europa_league,8db8757f07e81f9737b3023f4f23a6c7,2026-12-10T17:45:00Z,2026-12-10 18:45,Rennes,Dinamo Zagreb,marathonbet,Rennes,1.75
+soccer_uefa_europa_league,8db8757f07e81f9737b3023f4f23a6c7,2026-12-10T17:45:00Z,2026-12-10 18:45,Rennes,Dinamo Zagreb,marathonbet,Draw,4.15
+soccer_uefa_europa_league,8db8757f07e81f9737b3023f4f23a6c7,2026-12-10T17:45:00Z,2026-12-10 18:45,Rennes,Dinamo Zagreb,onexbet,Dinamo Zagreb,4.4
+soccer_uefa_europa_league,8db8757f07e81f9737b3023f4f23a6c7,2026-12-10T17:45:00Z,2026-12-10 18:45,Rennes,Dinamo Zagreb,onexbet,Rennes,1.79
+soccer_uefa_europa_league,8db8757f07e81f9737b3023f4f23a6c7,2026-12-10T17:45:00Z,2026-12-10 18:45,Rennes,Dinamo Zagreb,onexbet,Draw,4.25
+soccer_uefa_europa_league,8db8757f07e81f9737b3023f4f23a6c7,2026-12-10T17:45:00Z,2026-12-10 18:45,Rennes,Dinamo Zagreb,winamax_fr,Dinamo Zagreb,4.0
+soccer_uefa_europa_league,8db8757f07e81f9737b3023f4f23a6c7,2026-12-10T17:45:00Z,2026-12-10 18:45,Rennes,Dinamo Zagreb,winamax_fr,Rennes,1.7
+soccer_uefa_europa_league,8db8757f07e81f9737b3023f4f23a6c7,2026-12-10T17:45:00Z,2026-12-10 18:45,Rennes,Dinamo Zagreb,winamax_fr,Draw,4.1
+soccer_uefa_europa_league,8db8757f07e81f9737b3023f4f23a6c7,2026-12-10T17:45:00Z,2026-12-10 18:45,Rennes,Dinamo Zagreb,unibet_fr,Dinamo Zagreb,3.9
+soccer_uefa_europa_league,8db8757f07e81f9737b3023f4f23a6c7,2026-12-10T17:45:00Z,2026-12-10 18:45,Rennes,Dinamo Zagreb,unibet_fr,Rennes,1.68
+soccer_uefa_europa_league,8db8757f07e81f9737b3023f4f23a6c7,2026-12-10T17:45:00Z,2026-12-10 18:45,Rennes,Dinamo Zagreb,unibet_fr,Draw,3.9
+soccer_uefa_europa_league,8db8757f07e81f9737b3023f4f23a6c7,2026-12-10T17:45:00Z,2026-12-10 18:45,Rennes,Dinamo Zagreb,betclic_fr,Dinamo Zagreb,4.05
+soccer_uefa_europa_league,8db8757f07e81f9737b3023f4f23a6c7,2026-12-10T17:45:00Z,2026-12-10 18:45,Rennes,Dinamo Zagreb,betclic_fr,Rennes,1.72
+soccer_uefa_europa_league,8db8757f07e81f9737b3023f4f23a6c7,2026-12-10T17:45:00Z,2026-12-10 18:45,Rennes,Dinamo Zagreb,betclic_fr,Draw,4.1
+soccer_uefa_europa_league,8db8757f07e81f9737b3023f4f23a6c7,2026-12-10T17:45:00Z,2026-12-10 18:45,Rennes,Dinamo Zagreb,pinnacle,Dinamo Zagreb,4.24
+soccer_uefa_europa_league,8db8757f07e81f9737b3023f4f23a6c7,2026-12-10T17:45:00Z,2026-12-10 18:45,Rennes,Dinamo Zagreb,pinnacle,Rennes,1.79
+soccer_uefa_europa_league,8db8757f07e81f9737b3023f4f23a6c7,2026-12-10T17:45:00Z,2026-12-10 18:45,Rennes,Dinamo Zagreb,pinnacle,Draw,4.18
+soccer_uefa_europa_league,edbdd61fe8779811320eb3fccbaa7c04,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Ararat-Armenia,NEC Nijmegen,pinnacle,FC Ararat-Armenia,6.11
+soccer_uefa_europa_league,edbdd61fe8779811320eb3fccbaa7c04,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Ararat-Armenia,NEC Nijmegen,pinnacle,NEC Nijmegen,1.49
+soccer_uefa_europa_league,edbdd61fe8779811320eb3fccbaa7c04,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Ararat-Armenia,NEC Nijmegen,pinnacle,Draw,5.0
+soccer_uefa_europa_league,edbdd61fe8779811320eb3fccbaa7c04,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Ararat-Armenia,NEC Nijmegen,williamhill,FC Ararat-Armenia,5.5
+soccer_uefa_europa_league,edbdd61fe8779811320eb3fccbaa7c04,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Ararat-Armenia,NEC Nijmegen,williamhill,NEC Nijmegen,1.44
+soccer_uefa_europa_league,edbdd61fe8779811320eb3fccbaa7c04,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Ararat-Armenia,NEC Nijmegen,williamhill,Draw,4.75
+soccer_uefa_europa_league,edbdd61fe8779811320eb3fccbaa7c04,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Ararat-Armenia,NEC Nijmegen,betsson,FC Ararat-Armenia,5.95
+soccer_uefa_europa_league,edbdd61fe8779811320eb3fccbaa7c04,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Ararat-Armenia,NEC Nijmegen,betsson,NEC Nijmegen,1.47
+soccer_uefa_europa_league,edbdd61fe8779811320eb3fccbaa7c04,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Ararat-Armenia,NEC Nijmegen,betsson,Draw,4.85
+soccer_uefa_europa_league,edbdd61fe8779811320eb3fccbaa7c04,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Ararat-Armenia,NEC Nijmegen,marathonbet,FC Ararat-Armenia,6.15
+soccer_uefa_europa_league,edbdd61fe8779811320eb3fccbaa7c04,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Ararat-Armenia,NEC Nijmegen,marathonbet,NEC Nijmegen,1.45
+soccer_uefa_europa_league,edbdd61fe8779811320eb3fccbaa7c04,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Ararat-Armenia,NEC Nijmegen,marathonbet,Draw,5.15
+soccer_uefa_europa_league,edbdd61fe8779811320eb3fccbaa7c04,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Ararat-Armenia,NEC Nijmegen,onexbet,FC Ararat-Armenia,6.3
+soccer_uefa_europa_league,edbdd61fe8779811320eb3fccbaa7c04,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Ararat-Armenia,NEC Nijmegen,onexbet,NEC Nijmegen,1.49
+soccer_uefa_europa_league,edbdd61fe8779811320eb3fccbaa7c04,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Ararat-Armenia,NEC Nijmegen,onexbet,Draw,5.28
+soccer_uefa_europa_league,edbdd61fe8779811320eb3fccbaa7c04,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Ararat-Armenia,NEC Nijmegen,winamax_fr,FC Ararat-Armenia,5.4
+soccer_uefa_europa_league,edbdd61fe8779811320eb3fccbaa7c04,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Ararat-Armenia,NEC Nijmegen,winamax_fr,NEC Nijmegen,1.39
+soccer_uefa_europa_league,edbdd61fe8779811320eb3fccbaa7c04,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Ararat-Armenia,NEC Nijmegen,winamax_fr,Draw,5.0
+soccer_uefa_europa_league,edbdd61fe8779811320eb3fccbaa7c04,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Ararat-Armenia,NEC Nijmegen,unibet_fr,FC Ararat-Armenia,5.6
+soccer_uefa_europa_league,edbdd61fe8779811320eb3fccbaa7c04,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Ararat-Armenia,NEC Nijmegen,unibet_fr,NEC Nijmegen,1.39
+soccer_uefa_europa_league,edbdd61fe8779811320eb3fccbaa7c04,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Ararat-Armenia,NEC Nijmegen,unibet_fr,Draw,4.7
+soccer_uefa_europa_league,edbdd61fe8779811320eb3fccbaa7c04,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Ararat-Armenia,NEC Nijmegen,betclic_fr,FC Ararat-Armenia,5.9
+soccer_uefa_europa_league,edbdd61fe8779811320eb3fccbaa7c04,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Ararat-Armenia,NEC Nijmegen,betclic_fr,NEC Nijmegen,1.43
+soccer_uefa_europa_league,edbdd61fe8779811320eb3fccbaa7c04,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Ararat-Armenia,NEC Nijmegen,betclic_fr,Draw,5.0
+soccer_uefa_europa_league,0a39ca511dc2a00eddcfdbdef9235655,2026-12-10T17:45:00Z,2026-12-10 18:45,Hapoel Be'er Sheva,Juventus,williamhill,Hapoel Be'er Sheva,9.0
+soccer_uefa_europa_league,0a39ca511dc2a00eddcfdbdef9235655,2026-12-10T17:45:00Z,2026-12-10 18:45,Hapoel Be'er Sheva,Juventus,williamhill,Juventus,1.25
+soccer_uefa_europa_league,0a39ca511dc2a00eddcfdbdef9235655,2026-12-10T17:45:00Z,2026-12-10 18:45,Hapoel Be'er Sheva,Juventus,williamhill,Draw,5.8
+soccer_uefa_europa_league,0a39ca511dc2a00eddcfdbdef9235655,2026-12-10T17:45:00Z,2026-12-10 18:45,Hapoel Be'er Sheva,Juventus,betsson,Hapoel Be'er Sheva,11.5
+soccer_uefa_europa_league,0a39ca511dc2a00eddcfdbdef9235655,2026-12-10T17:45:00Z,2026-12-10 18:45,Hapoel Be'er Sheva,Juventus,betsson,Juventus,1.24
+soccer_uefa_europa_league,0a39ca511dc2a00eddcfdbdef9235655,2026-12-10T17:45:00Z,2026-12-10 18:45,Hapoel Be'er Sheva,Juventus,betsson,Draw,6.2
+soccer_uefa_europa_league,0a39ca511dc2a00eddcfdbdef9235655,2026-12-10T17:45:00Z,2026-12-10 18:45,Hapoel Be'er Sheva,Juventus,marathonbet,Hapoel Be'er Sheva,9.7
+soccer_uefa_europa_league,0a39ca511dc2a00eddcfdbdef9235655,2026-12-10T17:45:00Z,2026-12-10 18:45,Hapoel Be'er Sheva,Juventus,marathonbet,Juventus,1.28
+soccer_uefa_europa_league,0a39ca511dc2a00eddcfdbdef9235655,2026-12-10T17:45:00Z,2026-12-10 18:45,Hapoel Be'er Sheva,Juventus,marathonbet,Draw,6.2
+soccer_uefa_europa_league,0a39ca511dc2a00eddcfdbdef9235655,2026-12-10T17:45:00Z,2026-12-10 18:45,Hapoel Be'er Sheva,Juventus,onexbet,Hapoel Be'er Sheva,10.0
+soccer_uefa_europa_league,0a39ca511dc2a00eddcfdbdef9235655,2026-12-10T17:45:00Z,2026-12-10 18:45,Hapoel Be'er Sheva,Juventus,onexbet,Juventus,1.31
+soccer_uefa_europa_league,0a39ca511dc2a00eddcfdbdef9235655,2026-12-10T17:45:00Z,2026-12-10 18:45,Hapoel Be'er Sheva,Juventus,onexbet,Draw,6.4
+soccer_uefa_europa_league,0a39ca511dc2a00eddcfdbdef9235655,2026-12-10T17:45:00Z,2026-12-10 18:45,Hapoel Be'er Sheva,Juventus,winamax_fr,Hapoel Be'er Sheva,9.0
+soccer_uefa_europa_league,0a39ca511dc2a00eddcfdbdef9235655,2026-12-10T17:45:00Z,2026-12-10 18:45,Hapoel Be'er Sheva,Juventus,winamax_fr,Juventus,1.2
+soccer_uefa_europa_league,0a39ca511dc2a00eddcfdbdef9235655,2026-12-10T17:45:00Z,2026-12-10 18:45,Hapoel Be'er Sheva,Juventus,winamax_fr,Draw,6.75
+soccer_uefa_europa_league,0a39ca511dc2a00eddcfdbdef9235655,2026-12-10T17:45:00Z,2026-12-10 18:45,Hapoel Be'er Sheva,Juventus,unibet_fr,Hapoel Be'er Sheva,8.7
+soccer_uefa_europa_league,0a39ca511dc2a00eddcfdbdef9235655,2026-12-10T17:45:00Z,2026-12-10 18:45,Hapoel Be'er Sheva,Juventus,unibet_fr,Juventus,1.22
+soccer_uefa_europa_league,0a39ca511dc2a00eddcfdbdef9235655,2026-12-10T17:45:00Z,2026-12-10 18:45,Hapoel Be'er Sheva,Juventus,unibet_fr,Draw,5.7
+soccer_uefa_europa_league,0a39ca511dc2a00eddcfdbdef9235655,2026-12-10T17:45:00Z,2026-12-10 18:45,Hapoel Be'er Sheva,Juventus,betclic_fr,Hapoel Be'er Sheva,9.75
+soccer_uefa_europa_league,0a39ca511dc2a00eddcfdbdef9235655,2026-12-10T17:45:00Z,2026-12-10 18:45,Hapoel Be'er Sheva,Juventus,betclic_fr,Juventus,1.24
+soccer_uefa_europa_league,0a39ca511dc2a00eddcfdbdef9235655,2026-12-10T17:45:00Z,2026-12-10 18:45,Hapoel Be'er Sheva,Juventus,betclic_fr,Draw,6.25
+soccer_uefa_europa_league,0a39ca511dc2a00eddcfdbdef9235655,2026-12-10T17:45:00Z,2026-12-10 18:45,Hapoel Be'er Sheva,Juventus,pinnacle,Hapoel Be'er Sheva,10.4
+soccer_uefa_europa_league,0a39ca511dc2a00eddcfdbdef9235655,2026-12-10T17:45:00Z,2026-12-10 18:45,Hapoel Be'er Sheva,Juventus,pinnacle,Juventus,1.27
+soccer_uefa_europa_league,0a39ca511dc2a00eddcfdbdef9235655,2026-12-10T17:45:00Z,2026-12-10 18:45,Hapoel Be'er Sheva,Juventus,pinnacle,Draw,6.67
+soccer_uefa_europa_league,d53edd76832cb10e01dc73412241d3f4,2026-12-10T17:45:00Z,2026-12-10 18:45,NK Celje,Olympiakos Piraeus,williamhill,NK Celje,5.5
+soccer_uefa_europa_league,d53edd76832cb10e01dc73412241d3f4,2026-12-10T17:45:00Z,2026-12-10 18:45,NK Celje,Olympiakos Piraeus,williamhill,Olympiakos Piraeus,1.5
+soccer_uefa_europa_league,d53edd76832cb10e01dc73412241d3f4,2026-12-10T17:45:00Z,2026-12-10 18:45,NK Celje,Olympiakos Piraeus,williamhill,Draw,4.0
+soccer_uefa_europa_league,d53edd76832cb10e01dc73412241d3f4,2026-12-10T17:45:00Z,2026-12-10 18:45,NK Celje,Olympiakos Piraeus,betsson,NK Celje,6.5
+soccer_uefa_europa_league,d53edd76832cb10e01dc73412241d3f4,2026-12-10T17:45:00Z,2026-12-10 18:45,NK Celje,Olympiakos Piraeus,betsson,Olympiakos Piraeus,1.49
+soccer_uefa_europa_league,d53edd76832cb10e01dc73412241d3f4,2026-12-10T17:45:00Z,2026-12-10 18:45,NK Celje,Olympiakos Piraeus,betsson,Draw,4.4
+soccer_uefa_europa_league,d53edd76832cb10e01dc73412241d3f4,2026-12-10T17:45:00Z,2026-12-10 18:45,NK Celje,Olympiakos Piraeus,onexbet,NK Celje,6.61
+soccer_uefa_europa_league,d53edd76832cb10e01dc73412241d3f4,2026-12-10T17:45:00Z,2026-12-10 18:45,NK Celje,Olympiakos Piraeus,onexbet,Olympiakos Piraeus,1.53
+soccer_uefa_europa_league,d53edd76832cb10e01dc73412241d3f4,2026-12-10T17:45:00Z,2026-12-10 18:45,NK Celje,Olympiakos Piraeus,onexbet,Draw,4.66
+soccer_uefa_europa_league,d53edd76832cb10e01dc73412241d3f4,2026-12-10T17:45:00Z,2026-12-10 18:45,NK Celje,Olympiakos Piraeus,winamax_fr,NK Celje,5.5
+soccer_uefa_europa_league,d53edd76832cb10e01dc73412241d3f4,2026-12-10T17:45:00Z,2026-12-10 18:45,NK Celje,Olympiakos Piraeus,winamax_fr,Olympiakos Piraeus,1.44
+soccer_uefa_europa_league,d53edd76832cb10e01dc73412241d3f4,2026-12-10T17:45:00Z,2026-12-10 18:45,NK Celje,Olympiakos Piraeus,winamax_fr,Draw,4.4
+soccer_uefa_europa_league,d53edd76832cb10e01dc73412241d3f4,2026-12-10T17:45:00Z,2026-12-10 18:45,NK Celje,Olympiakos Piraeus,unibet_fr,NK Celje,5.8
+soccer_uefa_europa_league,d53edd76832cb10e01dc73412241d3f4,2026-12-10T17:45:00Z,2026-12-10 18:45,NK Celje,Olympiakos Piraeus,unibet_fr,Olympiakos Piraeus,1.43
+soccer_uefa_europa_league,d53edd76832cb10e01dc73412241d3f4,2026-12-10T17:45:00Z,2026-12-10 18:45,NK Celje,Olympiakos Piraeus,unibet_fr,Draw,4.2
+soccer_uefa_europa_league,d53edd76832cb10e01dc73412241d3f4,2026-12-10T17:45:00Z,2026-12-10 18:45,NK Celje,Olympiakos Piraeus,betclic_fr,NK Celje,6.1
+soccer_uefa_europa_league,d53edd76832cb10e01dc73412241d3f4,2026-12-10T17:45:00Z,2026-12-10 18:45,NK Celje,Olympiakos Piraeus,betclic_fr,Olympiakos Piraeus,1.46
+soccer_uefa_europa_league,d53edd76832cb10e01dc73412241d3f4,2026-12-10T17:45:00Z,2026-12-10 18:45,NK Celje,Olympiakos Piraeus,betclic_fr,Draw,4.5
+soccer_uefa_europa_league,d53edd76832cb10e01dc73412241d3f4,2026-12-10T17:45:00Z,2026-12-10 18:45,NK Celje,Olympiakos Piraeus,pinnacle,NK Celje,6.59
+soccer_uefa_europa_league,d53edd76832cb10e01dc73412241d3f4,2026-12-10T17:45:00Z,2026-12-10 18:45,NK Celje,Olympiakos Piraeus,pinnacle,Olympiakos Piraeus,1.5
+soccer_uefa_europa_league,d53edd76832cb10e01dc73412241d3f4,2026-12-10T17:45:00Z,2026-12-10 18:45,NK Celje,Olympiakos Piraeus,pinnacle,Draw,4.62
+soccer_uefa_europa_league,d53edd76832cb10e01dc73412241d3f4,2026-12-10T17:45:00Z,2026-12-10 18:45,NK Celje,Olympiakos Piraeus,marathonbet,NK Celje,6.45
+soccer_uefa_europa_league,d53edd76832cb10e01dc73412241d3f4,2026-12-10T17:45:00Z,2026-12-10 18:45,NK Celje,Olympiakos Piraeus,marathonbet,Olympiakos Piraeus,1.49
+soccer_uefa_europa_league,d53edd76832cb10e01dc73412241d3f4,2026-12-10T17:45:00Z,2026-12-10 18:45,NK Celje,Olympiakos Piraeus,marathonbet,Draw,4.55
+soccer_uefa_europa_league,53e8fe5cddc0274fa5b093aa1c31b239,2026-12-10T20:00:00Z,2026-12-10 21:00,AC Milan,Sunderland,betclic_fr,AC Milan,1.85
+soccer_uefa_europa_league,53e8fe5cddc0274fa5b093aa1c31b239,2026-12-10T20:00:00Z,2026-12-10 21:00,AC Milan,Sunderland,betclic_fr,Sunderland,4.1
+soccer_uefa_europa_league,53e8fe5cddc0274fa5b093aa1c31b239,2026-12-10T20:00:00Z,2026-12-10 21:00,AC Milan,Sunderland,betclic_fr,Draw,3.5
+soccer_uefa_europa_league,53e8fe5cddc0274fa5b093aa1c31b239,2026-12-10T20:00:00Z,2026-12-10 21:00,AC Milan,Sunderland,williamhill,AC Milan,1.85
+soccer_uefa_europa_league,53e8fe5cddc0274fa5b093aa1c31b239,2026-12-10T20:00:00Z,2026-12-10 21:00,AC Milan,Sunderland,williamhill,Sunderland,3.9
+soccer_uefa_europa_league,53e8fe5cddc0274fa5b093aa1c31b239,2026-12-10T20:00:00Z,2026-12-10 21:00,AC Milan,Sunderland,williamhill,Draw,3.4
+soccer_uefa_europa_league,53e8fe5cddc0274fa5b093aa1c31b239,2026-12-10T20:00:00Z,2026-12-10 21:00,AC Milan,Sunderland,onexbet,AC Milan,1.93
+soccer_uefa_europa_league,53e8fe5cddc0274fa5b093aa1c31b239,2026-12-10T20:00:00Z,2026-12-10 21:00,AC Milan,Sunderland,onexbet,Sunderland,4.34
+soccer_uefa_europa_league,53e8fe5cddc0274fa5b093aa1c31b239,2026-12-10T20:00:00Z,2026-12-10 21:00,AC Milan,Sunderland,onexbet,Draw,3.67
+soccer_uefa_europa_league,53e8fe5cddc0274fa5b093aa1c31b239,2026-12-10T20:00:00Z,2026-12-10 21:00,AC Milan,Sunderland,marathonbet,AC Milan,1.91
+soccer_uefa_europa_league,53e8fe5cddc0274fa5b093aa1c31b239,2026-12-10T20:00:00Z,2026-12-10 21:00,AC Milan,Sunderland,marathonbet,Sunderland,4.3
+soccer_uefa_europa_league,53e8fe5cddc0274fa5b093aa1c31b239,2026-12-10T20:00:00Z,2026-12-10 21:00,AC Milan,Sunderland,marathonbet,Draw,3.64
+soccer_uefa_europa_league,53e8fe5cddc0274fa5b093aa1c31b239,2026-12-10T20:00:00Z,2026-12-10 21:00,AC Milan,Sunderland,unibet_fr,AC Milan,1.8
+soccer_uefa_europa_league,53e8fe5cddc0274fa5b093aa1c31b239,2026-12-10T20:00:00Z,2026-12-10 21:00,AC Milan,Sunderland,unibet_fr,Sunderland,3.9
+soccer_uefa_europa_league,53e8fe5cddc0274fa5b093aa1c31b239,2026-12-10T20:00:00Z,2026-12-10 21:00,AC Milan,Sunderland,unibet_fr,Draw,3.3
+soccer_uefa_europa_league,53e8fe5cddc0274fa5b093aa1c31b239,2026-12-10T20:00:00Z,2026-12-10 21:00,AC Milan,Sunderland,betsson,AC Milan,1.9
+soccer_uefa_europa_league,53e8fe5cddc0274fa5b093aa1c31b239,2026-12-10T20:00:00Z,2026-12-10 21:00,AC Milan,Sunderland,betsson,Sunderland,4.15
+soccer_uefa_europa_league,53e8fe5cddc0274fa5b093aa1c31b239,2026-12-10T20:00:00Z,2026-12-10 21:00,AC Milan,Sunderland,betsson,Draw,3.5
+soccer_uefa_europa_league,53e8fe5cddc0274fa5b093aa1c31b239,2026-12-10T20:00:00Z,2026-12-10 21:00,AC Milan,Sunderland,winamax_fr,AC Milan,1.78
+soccer_uefa_europa_league,53e8fe5cddc0274fa5b093aa1c31b239,2026-12-10T20:00:00Z,2026-12-10 21:00,AC Milan,Sunderland,winamax_fr,Sunderland,3.85
+soccer_uefa_europa_league,53e8fe5cddc0274fa5b093aa1c31b239,2026-12-10T20:00:00Z,2026-12-10 21:00,AC Milan,Sunderland,winamax_fr,Draw,3.5
+soccer_uefa_europa_league,53e8fe5cddc0274fa5b093aa1c31b239,2026-12-10T20:00:00Z,2026-12-10 21:00,AC Milan,Sunderland,pinnacle,AC Milan,1.95
+soccer_uefa_europa_league,53e8fe5cddc0274fa5b093aa1c31b239,2026-12-10T20:00:00Z,2026-12-10 21:00,AC Milan,Sunderland,pinnacle,Sunderland,4.17
+soccer_uefa_europa_league,53e8fe5cddc0274fa5b093aa1c31b239,2026-12-10T20:00:00Z,2026-12-10 21:00,AC Milan,Sunderland,pinnacle,Draw,3.59
+soccer_uefa_europa_league,125a811d4892638eccd0ef01051664c9,2026-12-10T20:00:00Z,2026-12-10 21:00,Bayer Leverkusen,Besiktas JK,betclic_fr,Bayer Leverkusen,1.38
+soccer_uefa_europa_league,125a811d4892638eccd0ef01051664c9,2026-12-10T20:00:00Z,2026-12-10 21:00,Bayer Leverkusen,Besiktas JK,betclic_fr,Besiktas JK,6.4
+soccer_uefa_europa_league,125a811d4892638eccd0ef01051664c9,2026-12-10T20:00:00Z,2026-12-10 21:00,Bayer Leverkusen,Besiktas JK,betclic_fr,Draw,5.4
+soccer_uefa_europa_league,125a811d4892638eccd0ef01051664c9,2026-12-10T20:00:00Z,2026-12-10 21:00,Bayer Leverkusen,Besiktas JK,williamhill,Bayer Leverkusen,1.4
+soccer_uefa_europa_league,125a811d4892638eccd0ef01051664c9,2026-12-10T20:00:00Z,2026-12-10 21:00,Bayer Leverkusen,Besiktas JK,williamhill,Besiktas JK,6.0
+soccer_uefa_europa_league,125a811d4892638eccd0ef01051664c9,2026-12-10T20:00:00Z,2026-12-10 21:00,Bayer Leverkusen,Besiktas JK,williamhill,Draw,4.8
+soccer_uefa_europa_league,125a811d4892638eccd0ef01051664c9,2026-12-10T20:00:00Z,2026-12-10 21:00,Bayer Leverkusen,Besiktas JK,onexbet,Bayer Leverkusen,1.45
+soccer_uefa_europa_league,125a811d4892638eccd0ef01051664c9,2026-12-10T20:00:00Z,2026-12-10 21:00,Bayer Leverkusen,Besiktas JK,onexbet,Besiktas JK,6.87
+soccer_uefa_europa_league,125a811d4892638eccd0ef01051664c9,2026-12-10T20:00:00Z,2026-12-10 21:00,Bayer Leverkusen,Besiktas JK,onexbet,Draw,5.45
+soccer_uefa_europa_league,125a811d4892638eccd0ef01051664c9,2026-12-10T20:00:00Z,2026-12-10 21:00,Bayer Leverkusen,Besiktas JK,marathonbet,Bayer Leverkusen,1.43
+soccer_uefa_europa_league,125a811d4892638eccd0ef01051664c9,2026-12-10T20:00:00Z,2026-12-10 21:00,Bayer Leverkusen,Besiktas JK,marathonbet,Besiktas JK,6.8
+soccer_uefa_europa_league,125a811d4892638eccd0ef01051664c9,2026-12-10T20:00:00Z,2026-12-10 21:00,Bayer Leverkusen,Besiktas JK,marathonbet,Draw,5.4
+soccer_uefa_europa_league,125a811d4892638eccd0ef01051664c9,2026-12-10T20:00:00Z,2026-12-10 21:00,Bayer Leverkusen,Besiktas JK,unibet_fr,Bayer Leverkusen,1.35
+soccer_uefa_europa_league,125a811d4892638eccd0ef01051664c9,2026-12-10T20:00:00Z,2026-12-10 21:00,Bayer Leverkusen,Besiktas JK,unibet_fr,Besiktas JK,6.0
+soccer_uefa_europa_league,125a811d4892638eccd0ef01051664c9,2026-12-10T20:00:00Z,2026-12-10 21:00,Bayer Leverkusen,Besiktas JK,unibet_fr,Draw,5.0
+soccer_uefa_europa_league,125a811d4892638eccd0ef01051664c9,2026-12-10T20:00:00Z,2026-12-10 21:00,Bayer Leverkusen,Besiktas JK,betsson,Bayer Leverkusen,1.39
+soccer_uefa_europa_league,125a811d4892638eccd0ef01051664c9,2026-12-10T20:00:00Z,2026-12-10 21:00,Bayer Leverkusen,Besiktas JK,betsson,Besiktas JK,6.9
+soccer_uefa_europa_league,125a811d4892638eccd0ef01051664c9,2026-12-10T20:00:00Z,2026-12-10 21:00,Bayer Leverkusen,Besiktas JK,betsson,Draw,5.3
+soccer_uefa_europa_league,125a811d4892638eccd0ef01051664c9,2026-12-10T20:00:00Z,2026-12-10 21:00,Bayer Leverkusen,Besiktas JK,winamax_fr,Bayer Leverkusen,1.36
+soccer_uefa_europa_league,125a811d4892638eccd0ef01051664c9,2026-12-10T20:00:00Z,2026-12-10 21:00,Bayer Leverkusen,Besiktas JK,winamax_fr,Besiktas JK,5.7
+soccer_uefa_europa_league,125a811d4892638eccd0ef01051664c9,2026-12-10T20:00:00Z,2026-12-10 21:00,Bayer Leverkusen,Besiktas JK,winamax_fr,Draw,5.1
+soccer_uefa_europa_league,125a811d4892638eccd0ef01051664c9,2026-12-10T20:00:00Z,2026-12-10 21:00,Bayer Leverkusen,Besiktas JK,pinnacle,Bayer Leverkusen,1.41
+soccer_uefa_europa_league,125a811d4892638eccd0ef01051664c9,2026-12-10T20:00:00Z,2026-12-10 21:00,Bayer Leverkusen,Besiktas JK,pinnacle,Besiktas JK,6.85
+soccer_uefa_europa_league,125a811d4892638eccd0ef01051664c9,2026-12-10T20:00:00Z,2026-12-10 21:00,Bayer Leverkusen,Besiktas JK,pinnacle,Draw,5.56
+soccer_uefa_europa_league,1d860010d70f018a5ea87b50f00d44de,2026-12-10T20:00:00Z,2026-12-10 21:00,Benfica,OFI Crete,betclic_fr,Benfica,1.09
+soccer_uefa_europa_league,1d860010d70f018a5ea87b50f00d44de,2026-12-10T20:00:00Z,2026-12-10 21:00,Benfica,OFI Crete,betclic_fr,OFI Crete,19.75
+soccer_uefa_europa_league,1d860010d70f018a5ea87b50f00d44de,2026-12-10T20:00:00Z,2026-12-10 21:00,Benfica,OFI Crete,betclic_fr,Draw,9.75
+soccer_uefa_europa_league,1d860010d70f018a5ea87b50f00d44de,2026-12-10T20:00:00Z,2026-12-10 21:00,Benfica,OFI Crete,williamhill,Benfica,1.1
+soccer_uefa_europa_league,1d860010d70f018a5ea87b50f00d44de,2026-12-10T20:00:00Z,2026-12-10 21:00,Benfica,OFI Crete,williamhill,OFI Crete,21.0
+soccer_uefa_europa_league,1d860010d70f018a5ea87b50f00d44de,2026-12-10T20:00:00Z,2026-12-10 21:00,Benfica,OFI Crete,williamhill,Draw,10.0
+soccer_uefa_europa_league,1d860010d70f018a5ea87b50f00d44de,2026-12-10T20:00:00Z,2026-12-10 21:00,Benfica,OFI Crete,onexbet,Benfica,1.11
+soccer_uefa_europa_league,1d860010d70f018a5ea87b50f00d44de,2026-12-10T20:00:00Z,2026-12-10 21:00,Benfica,OFI Crete,onexbet,OFI Crete,23.0
+soccer_uefa_europa_league,1d860010d70f018a5ea87b50f00d44de,2026-12-10T20:00:00Z,2026-12-10 21:00,Benfica,OFI Crete,onexbet,Draw,12.5
+soccer_uefa_europa_league,1d860010d70f018a5ea87b50f00d44de,2026-12-10T20:00:00Z,2026-12-10 21:00,Benfica,OFI Crete,marathonbet,Benfica,1.1
+soccer_uefa_europa_league,1d860010d70f018a5ea87b50f00d44de,2026-12-10T20:00:00Z,2026-12-10 21:00,Benfica,OFI Crete,marathonbet,OFI Crete,20.5
+soccer_uefa_europa_league,1d860010d70f018a5ea87b50f00d44de,2026-12-10T20:00:00Z,2026-12-10 21:00,Benfica,OFI Crete,marathonbet,Draw,11.0
+soccer_uefa_europa_league,1d860010d70f018a5ea87b50f00d44de,2026-12-10T20:00:00Z,2026-12-10 21:00,Benfica,OFI Crete,unibet_fr,Benfica,1.07
+soccer_uefa_europa_league,1d860010d70f018a5ea87b50f00d44de,2026-12-10T20:00:00Z,2026-12-10 21:00,Benfica,OFI Crete,unibet_fr,OFI Crete,18.0
+soccer_uefa_europa_league,1d860010d70f018a5ea87b50f00d44de,2026-12-10T20:00:00Z,2026-12-10 21:00,Benfica,OFI Crete,unibet_fr,Draw,8.7
+soccer_uefa_europa_league,1d860010d70f018a5ea87b50f00d44de,2026-12-10T20:00:00Z,2026-12-10 21:00,Benfica,OFI Crete,betsson,Benfica,1.08
+soccer_uefa_europa_league,1d860010d70f018a5ea87b50f00d44de,2026-12-10T20:00:00Z,2026-12-10 21:00,Benfica,OFI Crete,betsson,OFI Crete,27.0
+soccer_uefa_europa_league,1d860010d70f018a5ea87b50f00d44de,2026-12-10T20:00:00Z,2026-12-10 21:00,Benfica,OFI Crete,betsson,Draw,11.0
+soccer_uefa_europa_league,1d860010d70f018a5ea87b50f00d44de,2026-12-10T20:00:00Z,2026-12-10 21:00,Benfica,OFI Crete,winamax_fr,Benfica,1.07
+soccer_uefa_europa_league,1d860010d70f018a5ea87b50f00d44de,2026-12-10T20:00:00Z,2026-12-10 21:00,Benfica,OFI Crete,winamax_fr,OFI Crete,17.0
+soccer_uefa_europa_league,1d860010d70f018a5ea87b50f00d44de,2026-12-10T20:00:00Z,2026-12-10 21:00,Benfica,OFI Crete,winamax_fr,Draw,11.0
+soccer_uefa_europa_league,1d860010d70f018a5ea87b50f00d44de,2026-12-10T20:00:00Z,2026-12-10 21:00,Benfica,OFI Crete,pinnacle,Benfica,1.11
+soccer_uefa_europa_league,1d860010d70f018a5ea87b50f00d44de,2026-12-10T20:00:00Z,2026-12-10 21:00,Benfica,OFI Crete,pinnacle,OFI Crete,27.63
+soccer_uefa_europa_league,1d860010d70f018a5ea87b50f00d44de,2026-12-10T20:00:00Z,2026-12-10 21:00,Benfica,OFI Crete,pinnacle,Draw,10.98
+soccer_uefa_europa_league,d62405187df08a62c8248b1e99618f92,2026-12-10T20:00:00Z,2026-12-10 21:00,Bournemouth,Viktoria Plzeň,betclic_fr,Bournemouth,1.24
+soccer_uefa_europa_league,d62405187df08a62c8248b1e99618f92,2026-12-10T20:00:00Z,2026-12-10 21:00,Bournemouth,Viktoria Plzeň,betclic_fr,Viktoria Plzeň,8.75
+soccer_uefa_europa_league,d62405187df08a62c8248b1e99618f92,2026-12-10T20:00:00Z,2026-12-10 21:00,Bournemouth,Viktoria Plzeň,betclic_fr,Draw,6.1
+soccer_uefa_europa_league,d62405187df08a62c8248b1e99618f92,2026-12-10T20:00:00Z,2026-12-10 21:00,Bournemouth,Viktoria Plzeň,williamhill,Bournemouth,1.25
+soccer_uefa_europa_league,d62405187df08a62c8248b1e99618f92,2026-12-10T20:00:00Z,2026-12-10 21:00,Bournemouth,Viktoria Plzeň,williamhill,Viktoria Plzeň,9.5
+soccer_uefa_europa_league,d62405187df08a62c8248b1e99618f92,2026-12-10T20:00:00Z,2026-12-10 21:00,Bournemouth,Viktoria Plzeň,williamhill,Draw,5.5
+soccer_uefa_europa_league,d62405187df08a62c8248b1e99618f92,2026-12-10T20:00:00Z,2026-12-10 21:00,Bournemouth,Viktoria Plzeň,onexbet,Bournemouth,1.29
+soccer_uefa_europa_league,d62405187df08a62c8248b1e99618f92,2026-12-10T20:00:00Z,2026-12-10 21:00,Bournemouth,Viktoria Plzeň,onexbet,Viktoria Plzeň,10.9
+soccer_uefa_europa_league,d62405187df08a62c8248b1e99618f92,2026-12-10T20:00:00Z,2026-12-10 21:00,Bournemouth,Viktoria Plzeň,onexbet,Draw,6.6
+soccer_uefa_europa_league,d62405187df08a62c8248b1e99618f92,2026-12-10T20:00:00Z,2026-12-10 21:00,Bournemouth,Viktoria Plzeň,marathonbet,Bournemouth,1.26
+soccer_uefa_europa_league,d62405187df08a62c8248b1e99618f92,2026-12-10T20:00:00Z,2026-12-10 21:00,Bournemouth,Viktoria Plzeň,marathonbet,Viktoria Plzeň,10.5
+soccer_uefa_europa_league,d62405187df08a62c8248b1e99618f92,2026-12-10T20:00:00Z,2026-12-10 21:00,Bournemouth,Viktoria Plzeň,marathonbet,Draw,6.35
+soccer_uefa_europa_league,d62405187df08a62c8248b1e99618f92,2026-12-10T20:00:00Z,2026-12-10 21:00,Bournemouth,Viktoria Plzeň,unibet_fr,Bournemouth,1.23
+soccer_uefa_europa_league,d62405187df08a62c8248b1e99618f92,2026-12-10T20:00:00Z,2026-12-10 21:00,Bournemouth,Viktoria Plzeň,unibet_fr,Viktoria Plzeň,8.4
+soccer_uefa_europa_league,d62405187df08a62c8248b1e99618f92,2026-12-10T20:00:00Z,2026-12-10 21:00,Bournemouth,Viktoria Plzeň,unibet_fr,Draw,5.5
+soccer_uefa_europa_league,d62405187df08a62c8248b1e99618f92,2026-12-10T20:00:00Z,2026-12-10 21:00,Bournemouth,Viktoria Plzeň,betsson,Bournemouth,1.25
+soccer_uefa_europa_league,d62405187df08a62c8248b1e99618f92,2026-12-10T20:00:00Z,2026-12-10 21:00,Bournemouth,Viktoria Plzeň,betsson,Viktoria Plzeň,11.0
+soccer_uefa_europa_league,d62405187df08a62c8248b1e99618f92,2026-12-10T20:00:00Z,2026-12-10 21:00,Bournemouth,Viktoria Plzeň,betsson,Draw,6.2
+soccer_uefa_europa_league,d62405187df08a62c8248b1e99618f92,2026-12-10T20:00:00Z,2026-12-10 21:00,Bournemouth,Viktoria Plzeň,winamax_fr,Bournemouth,1.23
+soccer_uefa_europa_league,d62405187df08a62c8248b1e99618f92,2026-12-10T20:00:00Z,2026-12-10 21:00,Bournemouth,Viktoria Plzeň,winamax_fr,Viktoria Plzeň,8.5
+soccer_uefa_europa_league,d62405187df08a62c8248b1e99618f92,2026-12-10T20:00:00Z,2026-12-10 21:00,Bournemouth,Viktoria Plzeň,winamax_fr,Draw,5.6
+soccer_uefa_europa_league,d62405187df08a62c8248b1e99618f92,2026-12-10T20:00:00Z,2026-12-10 21:00,Bournemouth,Viktoria Plzeň,pinnacle,Bournemouth,1.29
+soccer_uefa_europa_league,d62405187df08a62c8248b1e99618f92,2026-12-10T20:00:00Z,2026-12-10 21:00,Bournemouth,Viktoria Plzeň,pinnacle,Viktoria Plzeň,10.23
+soccer_uefa_europa_league,d62405187df08a62c8248b1e99618f92,2026-12-10T20:00:00Z,2026-12-10 21:00,Bournemouth,Viktoria Plzeň,pinnacle,Draw,6.12
+soccer_uefa_europa_league,6c9201a6b009c1ef18018ccbaf9c8e58,2026-12-10T20:00:00Z,2026-12-10 21:00,Lech Poznań,Ferencváros TC,betclic_fr,Ferencváros TC,2.38
+soccer_uefa_europa_league,6c9201a6b009c1ef18018ccbaf9c8e58,2026-12-10T20:00:00Z,2026-12-10 21:00,Lech Poznań,Ferencváros TC,betclic_fr,Lech Poznań,2.78
+soccer_uefa_europa_league,6c9201a6b009c1ef18018ccbaf9c8e58,2026-12-10T20:00:00Z,2026-12-10 21:00,Lech Poznań,Ferencváros TC,betclic_fr,Draw,3.45
+soccer_uefa_europa_league,6c9201a6b009c1ef18018ccbaf9c8e58,2026-12-10T20:00:00Z,2026-12-10 21:00,Lech Poznań,Ferencváros TC,williamhill,Ferencváros TC,2.4
+soccer_uefa_europa_league,6c9201a6b009c1ef18018ccbaf9c8e58,2026-12-10T20:00:00Z,2026-12-10 21:00,Lech Poznań,Ferencváros TC,williamhill,Lech Poznań,2.62
+soccer_uefa_europa_league,6c9201a6b009c1ef18018ccbaf9c8e58,2026-12-10T20:00:00Z,2026-12-10 21:00,Lech Poznań,Ferencváros TC,williamhill,Draw,3.3
+soccer_uefa_europa_league,6c9201a6b009c1ef18018ccbaf9c8e58,2026-12-10T20:00:00Z,2026-12-10 21:00,Lech Poznań,Ferencváros TC,onexbet,Ferencváros TC,2.54
+soccer_uefa_europa_league,6c9201a6b009c1ef18018ccbaf9c8e58,2026-12-10T20:00:00Z,2026-12-10 21:00,Lech Poznań,Ferencváros TC,onexbet,Lech Poznań,2.86
+soccer_uefa_europa_league,6c9201a6b009c1ef18018ccbaf9c8e58,2026-12-10T20:00:00Z,2026-12-10 21:00,Lech Poznań,Ferencváros TC,onexbet,Draw,3.6
+soccer_uefa_europa_league,6c9201a6b009c1ef18018ccbaf9c8e58,2026-12-10T20:00:00Z,2026-12-10 21:00,Lech Poznań,Ferencváros TC,marathonbet,Ferencváros TC,2.48
+soccer_uefa_europa_league,6c9201a6b009c1ef18018ccbaf9c8e58,2026-12-10T20:00:00Z,2026-12-10 21:00,Lech Poznań,Ferencváros TC,marathonbet,Lech Poznań,2.79
+soccer_uefa_europa_league,6c9201a6b009c1ef18018ccbaf9c8e58,2026-12-10T20:00:00Z,2026-12-10 21:00,Lech Poznań,Ferencváros TC,marathonbet,Draw,3.52
+soccer_uefa_europa_league,6c9201a6b009c1ef18018ccbaf9c8e58,2026-12-10T20:00:00Z,2026-12-10 21:00,Lech Poznań,Ferencváros TC,unibet_fr,Ferencváros TC,2.3
+soccer_uefa_europa_league,6c9201a6b009c1ef18018ccbaf9c8e58,2026-12-10T20:00:00Z,2026-12-10 21:00,Lech Poznań,Ferencváros TC,unibet_fr,Lech Poznań,2.7
+soccer_uefa_europa_league,6c9201a6b009c1ef18018ccbaf9c8e58,2026-12-10T20:00:00Z,2026-12-10 21:00,Lech Poznań,Ferencváros TC,unibet_fr,Draw,3.3
+soccer_uefa_europa_league,6c9201a6b009c1ef18018ccbaf9c8e58,2026-12-10T20:00:00Z,2026-12-10 21:00,Lech Poznań,Ferencváros TC,betsson,Ferencváros TC,2.48
+soccer_uefa_europa_league,6c9201a6b009c1ef18018ccbaf9c8e58,2026-12-10T20:00:00Z,2026-12-10 21:00,Lech Poznań,Ferencváros TC,betsson,Lech Poznań,2.75
+soccer_uefa_europa_league,6c9201a6b009c1ef18018ccbaf9c8e58,2026-12-10T20:00:00Z,2026-12-10 21:00,Lech Poznań,Ferencváros TC,betsson,Draw,3.5
+soccer_uefa_europa_league,6c9201a6b009c1ef18018ccbaf9c8e58,2026-12-10T20:00:00Z,2026-12-10 21:00,Lech Poznań,Ferencváros TC,winamax_fr,Ferencváros TC,2.3
+soccer_uefa_europa_league,6c9201a6b009c1ef18018ccbaf9c8e58,2026-12-10T20:00:00Z,2026-12-10 21:00,Lech Poznań,Ferencváros TC,winamax_fr,Lech Poznań,2.6
+soccer_uefa_europa_league,6c9201a6b009c1ef18018ccbaf9c8e58,2026-12-10T20:00:00Z,2026-12-10 21:00,Lech Poznań,Ferencváros TC,winamax_fr,Draw,3.4
+soccer_uefa_europa_league,6c9201a6b009c1ef18018ccbaf9c8e58,2026-12-10T20:00:00Z,2026-12-10 21:00,Lech Poznań,Ferencváros TC,pinnacle,Ferencváros TC,2.53
+soccer_uefa_europa_league,6c9201a6b009c1ef18018ccbaf9c8e58,2026-12-10T20:00:00Z,2026-12-10 21:00,Lech Poznań,Ferencváros TC,pinnacle,Lech Poznań,2.81
+soccer_uefa_europa_league,6c9201a6b009c1ef18018ccbaf9c8e58,2026-12-10T20:00:00Z,2026-12-10 21:00,Lech Poznań,Ferencváros TC,pinnacle,Draw,3.57
+soccer_uefa_europa_league,6e75fd0183488ce2a880e4f6d750f38a,2026-12-10T20:00:00Z,2026-12-10 21:00,PFC Levski Sofia,Lillestrom,betclic_fr,Lillestrom,4.6
+soccer_uefa_europa_league,6e75fd0183488ce2a880e4f6d750f38a,2026-12-10T20:00:00Z,2026-12-10 21:00,PFC Levski Sofia,Lillestrom,betclic_fr,PFC Levski Sofia,1.7
+soccer_uefa_europa_league,6e75fd0183488ce2a880e4f6d750f38a,2026-12-10T20:00:00Z,2026-12-10 21:00,PFC Levski Sofia,Lillestrom,betclic_fr,Draw,3.78
+soccer_uefa_europa_league,6e75fd0183488ce2a880e4f6d750f38a,2026-12-10T20:00:00Z,2026-12-10 21:00,PFC Levski Sofia,Lillestrom,williamhill,Lillestrom,4.6
+soccer_uefa_europa_league,6e75fd0183488ce2a880e4f6d750f38a,2026-12-10T20:00:00Z,2026-12-10 21:00,PFC Levski Sofia,Lillestrom,williamhill,PFC Levski Sofia,1.7
+soccer_uefa_europa_league,6e75fd0183488ce2a880e4f6d750f38a,2026-12-10T20:00:00Z,2026-12-10 21:00,PFC Levski Sofia,Lillestrom,williamhill,Draw,3.6
+soccer_uefa_europa_league,6e75fd0183488ce2a880e4f6d750f38a,2026-12-10T20:00:00Z,2026-12-10 21:00,PFC Levski Sofia,Lillestrom,onexbet,Lillestrom,4.96
+soccer_uefa_europa_league,6e75fd0183488ce2a880e4f6d750f38a,2026-12-10T20:00:00Z,2026-12-10 21:00,PFC Levski Sofia,Lillestrom,onexbet,PFC Levski Sofia,1.78
+soccer_uefa_europa_league,6e75fd0183488ce2a880e4f6d750f38a,2026-12-10T20:00:00Z,2026-12-10 21:00,PFC Levski Sofia,Lillestrom,onexbet,Draw,3.87
+soccer_uefa_europa_league,6e75fd0183488ce2a880e4f6d750f38a,2026-12-10T20:00:00Z,2026-12-10 21:00,PFC Levski Sofia,Lillestrom,marathonbet,Lillestrom,4.85
+soccer_uefa_europa_league,6e75fd0183488ce2a880e4f6d750f38a,2026-12-10T20:00:00Z,2026-12-10 21:00,PFC Levski Sofia,Lillestrom,marathonbet,PFC Levski Sofia,1.74
+soccer_uefa_europa_league,6e75fd0183488ce2a880e4f6d750f38a,2026-12-10T20:00:00Z,2026-12-10 21:00,PFC Levski Sofia,Lillestrom,marathonbet,Draw,3.78
+soccer_uefa_europa_league,6e75fd0183488ce2a880e4f6d750f38a,2026-12-10T20:00:00Z,2026-12-10 21:00,PFC Levski Sofia,Lillestrom,unibet_fr,Lillestrom,4.4
+soccer_uefa_europa_league,6e75fd0183488ce2a880e4f6d750f38a,2026-12-10T20:00:00Z,2026-12-10 21:00,PFC Levski Sofia,Lillestrom,unibet_fr,PFC Levski Sofia,1.65
+soccer_uefa_europa_league,6e75fd0183488ce2a880e4f6d750f38a,2026-12-10T20:00:00Z,2026-12-10 21:00,PFC Levski Sofia,Lillestrom,unibet_fr,Draw,3.6
+soccer_uefa_europa_league,6e75fd0183488ce2a880e4f6d750f38a,2026-12-10T20:00:00Z,2026-12-10 21:00,PFC Levski Sofia,Lillestrom,betsson,Lillestrom,4.95
+soccer_uefa_europa_league,6e75fd0183488ce2a880e4f6d750f38a,2026-12-10T20:00:00Z,2026-12-10 21:00,PFC Levski Sofia,Lillestrom,betsson,PFC Levski Sofia,1.75
+soccer_uefa_europa_league,6e75fd0183488ce2a880e4f6d750f38a,2026-12-10T20:00:00Z,2026-12-10 21:00,PFC Levski Sofia,Lillestrom,betsson,Draw,3.65
+soccer_uefa_europa_league,6e75fd0183488ce2a880e4f6d750f38a,2026-12-10T20:00:00Z,2026-12-10 21:00,PFC Levski Sofia,Lillestrom,winamax_fr,Lillestrom,4.2
+soccer_uefa_europa_league,6e75fd0183488ce2a880e4f6d750f38a,2026-12-10T20:00:00Z,2026-12-10 21:00,PFC Levski Sofia,Lillestrom,winamax_fr,PFC Levski Sofia,1.66
+soccer_uefa_europa_league,6e75fd0183488ce2a880e4f6d750f38a,2026-12-10T20:00:00Z,2026-12-10 21:00,PFC Levski Sofia,Lillestrom,winamax_fr,Draw,3.75
+soccer_uefa_europa_league,6e75fd0183488ce2a880e4f6d750f38a,2026-12-10T20:00:00Z,2026-12-10 21:00,PFC Levski Sofia,Lillestrom,pinnacle,Lillestrom,4.81
+soccer_uefa_europa_league,6e75fd0183488ce2a880e4f6d750f38a,2026-12-10T20:00:00Z,2026-12-10 21:00,PFC Levski Sofia,Lillestrom,pinnacle,PFC Levski Sofia,1.78
+soccer_uefa_europa_league,6e75fd0183488ce2a880e4f6d750f38a,2026-12-10T20:00:00Z,2026-12-10 21:00,PFC Levski Sofia,Lillestrom,pinnacle,Draw,3.82
+soccer_uefa_europa_league,41c7087b2fc732932a7f4fb1fbe9c949,2026-12-10T20:00:00Z,2026-12-10 21:00,Lyon,Union Saint-Gilloise,betclic_fr,Lyon,2.33
+soccer_uefa_europa_league,41c7087b2fc732932a7f4fb1fbe9c949,2026-12-10T20:00:00Z,2026-12-10 21:00,Lyon,Union Saint-Gilloise,betclic_fr,Union Saint-Gilloise,2.87
+soccer_uefa_europa_league,41c7087b2fc732932a7f4fb1fbe9c949,2026-12-10T20:00:00Z,2026-12-10 21:00,Lyon,Union Saint-Gilloise,betclic_fr,Draw,3.42
+soccer_uefa_europa_league,41c7087b2fc732932a7f4fb1fbe9c949,2026-12-10T20:00:00Z,2026-12-10 21:00,Lyon,Union Saint-Gilloise,williamhill,Lyon,2.3
+soccer_uefa_europa_league,41c7087b2fc732932a7f4fb1fbe9c949,2026-12-10T20:00:00Z,2026-12-10 21:00,Lyon,Union Saint-Gilloise,williamhill,Union Saint-Gilloise,2.8
+soccer_uefa_europa_league,41c7087b2fc732932a7f4fb1fbe9c949,2026-12-10T20:00:00Z,2026-12-10 21:00,Lyon,Union Saint-Gilloise,williamhill,Draw,3.25
+soccer_uefa_europa_league,41c7087b2fc732932a7f4fb1fbe9c949,2026-12-10T20:00:00Z,2026-12-10 21:00,Lyon,Union Saint-Gilloise,onexbet,Lyon,2.51
+soccer_uefa_europa_league,41c7087b2fc732932a7f4fb1fbe9c949,2026-12-10T20:00:00Z,2026-12-10 21:00,Lyon,Union Saint-Gilloise,onexbet,Union Saint-Gilloise,2.95
+soccer_uefa_europa_league,41c7087b2fc732932a7f4fb1fbe9c949,2026-12-10T20:00:00Z,2026-12-10 21:00,Lyon,Union Saint-Gilloise,onexbet,Draw,3.54
+soccer_uefa_europa_league,41c7087b2fc732932a7f4fb1fbe9c949,2026-12-10T20:00:00Z,2026-12-10 21:00,Lyon,Union Saint-Gilloise,marathonbet,Lyon,2.45
+soccer_uefa_europa_league,41c7087b2fc732932a7f4fb1fbe9c949,2026-12-10T20:00:00Z,2026-12-10 21:00,Lyon,Union Saint-Gilloise,marathonbet,Union Saint-Gilloise,2.88
+soccer_uefa_europa_league,41c7087b2fc732932a7f4fb1fbe9c949,2026-12-10T20:00:00Z,2026-12-10 21:00,Lyon,Union Saint-Gilloise,marathonbet,Draw,3.45
+soccer_uefa_europa_league,41c7087b2fc732932a7f4fb1fbe9c949,2026-12-10T20:00:00Z,2026-12-10 21:00,Lyon,Union Saint-Gilloise,unibet_fr,Lyon,2.3
+soccer_uefa_europa_league,41c7087b2fc732932a7f4fb1fbe9c949,2026-12-10T20:00:00Z,2026-12-10 21:00,Lyon,Union Saint-Gilloise,unibet_fr,Union Saint-Gilloise,2.9
+soccer_uefa_europa_league,41c7087b2fc732932a7f4fb1fbe9c949,2026-12-10T20:00:00Z,2026-12-10 21:00,Lyon,Union Saint-Gilloise,unibet_fr,Draw,3.45
+soccer_uefa_europa_league,41c7087b2fc732932a7f4fb1fbe9c949,2026-12-10T20:00:00Z,2026-12-10 21:00,Lyon,Union Saint-Gilloise,betsson,Lyon,2.48
+soccer_uefa_europa_league,41c7087b2fc732932a7f4fb1fbe9c949,2026-12-10T20:00:00Z,2026-12-10 21:00,Lyon,Union Saint-Gilloise,betsson,Union Saint-Gilloise,2.82
+soccer_uefa_europa_league,41c7087b2fc732932a7f4fb1fbe9c949,2026-12-10T20:00:00Z,2026-12-10 21:00,Lyon,Union Saint-Gilloise,betsson,Draw,3.4
+soccer_uefa_europa_league,41c7087b2fc732932a7f4fb1fbe9c949,2026-12-10T20:00:00Z,2026-12-10 21:00,Lyon,Union Saint-Gilloise,winamax_fr,Lyon,2.35
+soccer_uefa_europa_league,41c7087b2fc732932a7f4fb1fbe9c949,2026-12-10T20:00:00Z,2026-12-10 21:00,Lyon,Union Saint-Gilloise,winamax_fr,Union Saint-Gilloise,2.75
+soccer_uefa_europa_league,41c7087b2fc732932a7f4fb1fbe9c949,2026-12-10T20:00:00Z,2026-12-10 21:00,Lyon,Union Saint-Gilloise,winamax_fr,Draw,3.45
+soccer_uefa_europa_league,41c7087b2fc732932a7f4fb1fbe9c949,2026-12-10T20:00:00Z,2026-12-10 21:00,Lyon,Union Saint-Gilloise,pinnacle,Lyon,2.49
+soccer_uefa_europa_league,41c7087b2fc732932a7f4fb1fbe9c949,2026-12-10T20:00:00Z,2026-12-10 21:00,Lyon,Union Saint-Gilloise,pinnacle,Union Saint-Gilloise,2.91
+soccer_uefa_europa_league,41c7087b2fc732932a7f4fb1fbe9c949,2026-12-10T20:00:00Z,2026-12-10 21:00,Lyon,Union Saint-Gilloise,pinnacle,Draw,3.5
+soccer_uefa_europa_league,e0e928315b7daa85f25d40219a120598,2026-12-10T20:00:00Z,2026-12-10 21:00,Real Sociedad,Torreense,betclic_fr,Real Sociedad,1.13
+soccer_uefa_europa_league,e0e928315b7daa85f25d40219a120598,2026-12-10T20:00:00Z,2026-12-10 21:00,Real Sociedad,Torreense,betclic_fr,Torreense,13.5
+soccer_uefa_europa_league,e0e928315b7daa85f25d40219a120598,2026-12-10T20:00:00Z,2026-12-10 21:00,Real Sociedad,Torreense,betclic_fr,Draw,9.25
+soccer_uefa_europa_league,e0e928315b7daa85f25d40219a120598,2026-12-10T20:00:00Z,2026-12-10 21:00,Real Sociedad,Torreense,williamhill,Real Sociedad,1.12
+soccer_uefa_europa_league,e0e928315b7daa85f25d40219a120598,2026-12-10T20:00:00Z,2026-12-10 21:00,Real Sociedad,Torreense,williamhill,Torreense,17.0
+soccer_uefa_europa_league,e0e928315b7daa85f25d40219a120598,2026-12-10T20:00:00Z,2026-12-10 21:00,Real Sociedad,Torreense,williamhill,Draw,8.0
+soccer_uefa_europa_league,e0e928315b7daa85f25d40219a120598,2026-12-10T20:00:00Z,2026-12-10 21:00,Real Sociedad,Torreense,onexbet,Real Sociedad,1.16
+soccer_uefa_europa_league,e0e928315b7daa85f25d40219a120598,2026-12-10T20:00:00Z,2026-12-10 21:00,Real Sociedad,Torreense,onexbet,Torreense,21.0
+soccer_uefa_europa_league,e0e928315b7daa85f25d40219a120598,2026-12-10T20:00:00Z,2026-12-10 21:00,Real Sociedad,Torreense,onexbet,Draw,9.15
+soccer_uefa_europa_league,e0e928315b7daa85f25d40219a120598,2026-12-10T20:00:00Z,2026-12-10 21:00,Real Sociedad,Torreense,marathonbet,Real Sociedad,1.14
+soccer_uefa_europa_league,e0e928315b7daa85f25d40219a120598,2026-12-10T20:00:00Z,2026-12-10 21:00,Real Sociedad,Torreense,marathonbet,Torreense,19.25
+soccer_uefa_europa_league,e0e928315b7daa85f25d40219a120598,2026-12-10T20:00:00Z,2026-12-10 21:00,Real Sociedad,Torreense,marathonbet,Draw,8.4
+soccer_uefa_europa_league,e0e928315b7daa85f25d40219a120598,2026-12-10T20:00:00Z,2026-12-10 21:00,Real Sociedad,Torreense,unibet_fr,Real Sociedad,1.1
+soccer_uefa_europa_league,e0e928315b7daa85f25d40219a120598,2026-12-10T20:00:00Z,2026-12-10 21:00,Real Sociedad,Torreense,unibet_fr,Torreense,15.0
+soccer_uefa_europa_league,e0e928315b7daa85f25d40219a120598,2026-12-10T20:00:00Z,2026-12-10 21:00,Real Sociedad,Torreense,unibet_fr,Draw,7.6
+soccer_uefa_europa_league,e0e928315b7daa85f25d40219a120598,2026-12-10T20:00:00Z,2026-12-10 21:00,Real Sociedad,Torreense,betsson,Real Sociedad,1.13
+soccer_uefa_europa_league,e0e928315b7daa85f25d40219a120598,2026-12-10T20:00:00Z,2026-12-10 21:00,Real Sociedad,Torreense,betsson,Torreense,21.0
+soccer_uefa_europa_league,e0e928315b7daa85f25d40219a120598,2026-12-10T20:00:00Z,2026-12-10 21:00,Real Sociedad,Torreense,betsson,Draw,8.6
+soccer_uefa_europa_league,e0e928315b7daa85f25d40219a120598,2026-12-10T20:00:00Z,2026-12-10 21:00,Real Sociedad,Torreense,winamax_fr,Real Sociedad,1.1
+soccer_uefa_europa_league,e0e928315b7daa85f25d40219a120598,2026-12-10T20:00:00Z,2026-12-10 21:00,Real Sociedad,Torreense,winamax_fr,Torreense,15.0
+soccer_uefa_europa_league,e0e928315b7daa85f25d40219a120598,2026-12-10T20:00:00Z,2026-12-10 21:00,Real Sociedad,Torreense,winamax_fr,Draw,9.25
+soccer_uefa_europa_league,e0e928315b7daa85f25d40219a120598,2026-12-10T20:00:00Z,2026-12-10 21:00,Real Sociedad,Torreense,pinnacle,Real Sociedad,1.14
+soccer_uefa_europa_league,e0e928315b7daa85f25d40219a120598,2026-12-10T20:00:00Z,2026-12-10 21:00,Real Sociedad,Torreense,pinnacle,Torreense,19.97
+soccer_uefa_europa_league,e0e928315b7daa85f25d40219a120598,2026-12-10T20:00:00Z,2026-12-10 21:00,Real Sociedad,Torreense,pinnacle,Draw,9.49
+soccer_uefa_europa_league,ab3c975c1f43f7ba6b479dc06b2d2394,2026-12-10T20:00:00Z,2026-12-10 21:00,Salzburg,Sparta Prague,betclic_fr,Salzburg,1.95
+soccer_uefa_europa_league,ab3c975c1f43f7ba6b479dc06b2d2394,2026-12-10T20:00:00Z,2026-12-10 21:00,Salzburg,Sparta Prague,betclic_fr,Sparta Prague,3.38
+soccer_uefa_europa_league,ab3c975c1f43f7ba6b479dc06b2d2394,2026-12-10T20:00:00Z,2026-12-10 21:00,Salzburg,Sparta Prague,betclic_fr,Draw,3.83
+soccer_uefa_europa_league,ab3c975c1f43f7ba6b479dc06b2d2394,2026-12-10T20:00:00Z,2026-12-10 21:00,Salzburg,Sparta Prague,williamhill,Salzburg,1.95
+soccer_uefa_europa_league,ab3c975c1f43f7ba6b479dc06b2d2394,2026-12-10T20:00:00Z,2026-12-10 21:00,Salzburg,Sparta Prague,williamhill,Sparta Prague,3.3
+soccer_uefa_europa_league,ab3c975c1f43f7ba6b479dc06b2d2394,2026-12-10T20:00:00Z,2026-12-10 21:00,Salzburg,Sparta Prague,williamhill,Draw,3.6
+soccer_uefa_europa_league,ab3c975c1f43f7ba6b479dc06b2d2394,2026-12-10T20:00:00Z,2026-12-10 21:00,Salzburg,Sparta Prague,onexbet,Salzburg,2.04
+soccer_uefa_europa_league,ab3c975c1f43f7ba6b479dc06b2d2394,2026-12-10T20:00:00Z,2026-12-10 21:00,Salzburg,Sparta Prague,onexbet,Sparta Prague,3.54
+soccer_uefa_europa_league,ab3c975c1f43f7ba6b479dc06b2d2394,2026-12-10T20:00:00Z,2026-12-10 21:00,Salzburg,Sparta Prague,onexbet,Draw,4.04
+soccer_uefa_europa_league,ab3c975c1f43f7ba6b479dc06b2d2394,2026-12-10T20:00:00Z,2026-12-10 21:00,Salzburg,Sparta Prague,marathonbet,Salzburg,1.99
+soccer_uefa_europa_league,ab3c975c1f43f7ba6b479dc06b2d2394,2026-12-10T20:00:00Z,2026-12-10 21:00,Salzburg,Sparta Prague,marathonbet,Sparta Prague,3.45
+soccer_uefa_europa_league,ab3c975c1f43f7ba6b479dc06b2d2394,2026-12-10T20:00:00Z,2026-12-10 21:00,Salzburg,Sparta Prague,marathonbet,Draw,3.94
+soccer_uefa_europa_league,ab3c975c1f43f7ba6b479dc06b2d2394,2026-12-10T20:00:00Z,2026-12-10 21:00,Salzburg,Sparta Prague,unibet_fr,Salzburg,1.9
+soccer_uefa_europa_league,ab3c975c1f43f7ba6b479dc06b2d2394,2026-12-10T20:00:00Z,2026-12-10 21:00,Salzburg,Sparta Prague,unibet_fr,Sparta Prague,3.2
+soccer_uefa_europa_league,ab3c975c1f43f7ba6b479dc06b2d2394,2026-12-10T20:00:00Z,2026-12-10 21:00,Salzburg,Sparta Prague,unibet_fr,Draw,3.7
+soccer_uefa_europa_league,ab3c975c1f43f7ba6b479dc06b2d2394,2026-12-10T20:00:00Z,2026-12-10 21:00,Salzburg,Sparta Prague,betsson,Salzburg,2.05
+soccer_uefa_europa_league,ab3c975c1f43f7ba6b479dc06b2d2394,2026-12-10T20:00:00Z,2026-12-10 21:00,Salzburg,Sparta Prague,betsson,Sparta Prague,3.45
+soccer_uefa_europa_league,ab3c975c1f43f7ba6b479dc06b2d2394,2026-12-10T20:00:00Z,2026-12-10 21:00,Salzburg,Sparta Prague,betsson,Draw,3.65
+soccer_uefa_europa_league,ab3c975c1f43f7ba6b479dc06b2d2394,2026-12-10T20:00:00Z,2026-12-10 21:00,Salzburg,Sparta Prague,winamax_fr,Salzburg,1.88
+soccer_uefa_europa_league,ab3c975c1f43f7ba6b479dc06b2d2394,2026-12-10T20:00:00Z,2026-12-10 21:00,Salzburg,Sparta Prague,winamax_fr,Sparta Prague,3.2
+soccer_uefa_europa_league,ab3c975c1f43f7ba6b479dc06b2d2394,2026-12-10T20:00:00Z,2026-12-10 21:00,Salzburg,Sparta Prague,winamax_fr,Draw,3.8
+soccer_uefa_europa_league,ab3c975c1f43f7ba6b479dc06b2d2394,2026-12-10T20:00:00Z,2026-12-10 21:00,Salzburg,Sparta Prague,pinnacle,Salzburg,2.03
+soccer_uefa_europa_league,ab3c975c1f43f7ba6b479dc06b2d2394,2026-12-10T20:00:00Z,2026-12-10 21:00,Salzburg,Sparta Prague,pinnacle,Sparta Prague,3.43
+soccer_uefa_europa_league,ab3c975c1f43f7ba6b479dc06b2d2394,2026-12-10T20:00:00Z,2026-12-10 21:00,Salzburg,Sparta Prague,pinnacle,Draw,4.03
+soccer_uefa_europa_conference_league,3c293caf5f59afaaa0c7c75137297798,2026-12-10T15:30:00Z,2026-12-10 16:30,FC Kairat,Universitatea Craiova,onexbet,FC Kairat,3.92
+soccer_uefa_europa_conference_league,3c293caf5f59afaaa0c7c75137297798,2026-12-10T15:30:00Z,2026-12-10 16:30,FC Kairat,Universitatea Craiova,onexbet,Universitatea Craiova,2.08
+soccer_uefa_europa_conference_league,3c293caf5f59afaaa0c7c75137297798,2026-12-10T15:30:00Z,2026-12-10 16:30,FC Kairat,Universitatea Craiova,onexbet,Draw,3.34
+soccer_uefa_europa_conference_league,3c293caf5f59afaaa0c7c75137297798,2026-12-10T15:30:00Z,2026-12-10 16:30,FC Kairat,Universitatea Craiova,williamhill,FC Kairat,3.7
+soccer_uefa_europa_conference_league,3c293caf5f59afaaa0c7c75137297798,2026-12-10T15:30:00Z,2026-12-10 16:30,FC Kairat,Universitatea Craiova,williamhill,Universitatea Craiova,2.0
+soccer_uefa_europa_conference_league,3c293caf5f59afaaa0c7c75137297798,2026-12-10T15:30:00Z,2026-12-10 16:30,FC Kairat,Universitatea Craiova,williamhill,Draw,3.1
+soccer_uefa_europa_conference_league,3c293caf5f59afaaa0c7c75137297798,2026-12-10T15:30:00Z,2026-12-10 16:30,FC Kairat,Universitatea Craiova,marathonbet,FC Kairat,3.78
+soccer_uefa_europa_conference_league,3c293caf5f59afaaa0c7c75137297798,2026-12-10T15:30:00Z,2026-12-10 16:30,FC Kairat,Universitatea Craiova,marathonbet,Universitatea Craiova,2.0
+soccer_uefa_europa_conference_league,3c293caf5f59afaaa0c7c75137297798,2026-12-10T15:30:00Z,2026-12-10 16:30,FC Kairat,Universitatea Craiova,marathonbet,Draw,3.22
+soccer_uefa_europa_conference_league,3c293caf5f59afaaa0c7c75137297798,2026-12-10T15:30:00Z,2026-12-10 16:30,FC Kairat,Universitatea Craiova,betclic_fr,FC Kairat,3.58
+soccer_uefa_europa_conference_league,3c293caf5f59afaaa0c7c75137297798,2026-12-10T15:30:00Z,2026-12-10 16:30,FC Kairat,Universitatea Craiova,betclic_fr,Universitatea Craiova,2.03
+soccer_uefa_europa_conference_league,3c293caf5f59afaaa0c7c75137297798,2026-12-10T15:30:00Z,2026-12-10 16:30,FC Kairat,Universitatea Craiova,betclic_fr,Draw,3.25
+soccer_uefa_europa_conference_league,3c293caf5f59afaaa0c7c75137297798,2026-12-10T15:30:00Z,2026-12-10 16:30,FC Kairat,Universitatea Craiova,unibet_fr,FC Kairat,3.5
+soccer_uefa_europa_conference_league,3c293caf5f59afaaa0c7c75137297798,2026-12-10T15:30:00Z,2026-12-10 16:30,FC Kairat,Universitatea Craiova,unibet_fr,Universitatea Craiova,1.93
+soccer_uefa_europa_conference_league,3c293caf5f59afaaa0c7c75137297798,2026-12-10T15:30:00Z,2026-12-10 16:30,FC Kairat,Universitatea Craiova,unibet_fr,Draw,3.2
+soccer_uefa_europa_conference_league,3c293caf5f59afaaa0c7c75137297798,2026-12-10T15:30:00Z,2026-12-10 16:30,FC Kairat,Universitatea Craiova,pinnacle,FC Kairat,3.99
+soccer_uefa_europa_conference_league,3c293caf5f59afaaa0c7c75137297798,2026-12-10T15:30:00Z,2026-12-10 16:30,FC Kairat,Universitatea Craiova,pinnacle,Universitatea Craiova,2.05
+soccer_uefa_europa_conference_league,3c293caf5f59afaaa0c7c75137297798,2026-12-10T15:30:00Z,2026-12-10 16:30,FC Kairat,Universitatea Craiova,pinnacle,Draw,3.34
+soccer_uefa_europa_conference_league,3c293caf5f59afaaa0c7c75137297798,2026-12-10T15:30:00Z,2026-12-10 16:30,FC Kairat,Universitatea Craiova,betsson,FC Kairat,3.65
+soccer_uefa_europa_conference_league,3c293caf5f59afaaa0c7c75137297798,2026-12-10T15:30:00Z,2026-12-10 16:30,FC Kairat,Universitatea Craiova,betsson,Universitatea Craiova,2.05
+soccer_uefa_europa_conference_league,3c293caf5f59afaaa0c7c75137297798,2026-12-10T15:30:00Z,2026-12-10 16:30,FC Kairat,Universitatea Craiova,betsson,Draw,3.25
+soccer_uefa_europa_conference_league,23d7ab98be2847a627ca6657665ce228,2026-12-10T17:45:00Z,2026-12-10 18:45,Riga FC,Atalanta BC,pinnacle,Atalanta BC,1.45
+soccer_uefa_europa_conference_league,23d7ab98be2847a627ca6657665ce228,2026-12-10T17:45:00Z,2026-12-10 18:45,Riga FC,Atalanta BC,pinnacle,Riga FC,7.02
+soccer_uefa_europa_conference_league,23d7ab98be2847a627ca6657665ce228,2026-12-10T17:45:00Z,2026-12-10 18:45,Riga FC,Atalanta BC,pinnacle,Draw,4.74
+soccer_uefa_europa_conference_league,23d7ab98be2847a627ca6657665ce228,2026-12-10T17:45:00Z,2026-12-10 18:45,Riga FC,Atalanta BC,unibet_fr,Atalanta BC,1.38
+soccer_uefa_europa_conference_league,23d7ab98be2847a627ca6657665ce228,2026-12-10T17:45:00Z,2026-12-10 18:45,Riga FC,Atalanta BC,unibet_fr,Riga FC,5.8
+soccer_uefa_europa_conference_league,23d7ab98be2847a627ca6657665ce228,2026-12-10T17:45:00Z,2026-12-10 18:45,Riga FC,Atalanta BC,unibet_fr,Draw,4.5
+soccer_uefa_europa_conference_league,23d7ab98be2847a627ca6657665ce228,2026-12-10T17:45:00Z,2026-12-10 18:45,Riga FC,Atalanta BC,williamhill,Atalanta BC,1.44
+soccer_uefa_europa_conference_league,23d7ab98be2847a627ca6657665ce228,2026-12-10T17:45:00Z,2026-12-10 18:45,Riga FC,Atalanta BC,williamhill,Riga FC,6.0
+soccer_uefa_europa_conference_league,23d7ab98be2847a627ca6657665ce228,2026-12-10T17:45:00Z,2026-12-10 18:45,Riga FC,Atalanta BC,williamhill,Draw,4.33
+soccer_uefa_europa_conference_league,23d7ab98be2847a627ca6657665ce228,2026-12-10T17:45:00Z,2026-12-10 18:45,Riga FC,Atalanta BC,onexbet,Atalanta BC,1.48
+soccer_uefa_europa_conference_league,23d7ab98be2847a627ca6657665ce228,2026-12-10T17:45:00Z,2026-12-10 18:45,Riga FC,Atalanta BC,onexbet,Riga FC,6.74
+soccer_uefa_europa_conference_league,23d7ab98be2847a627ca6657665ce228,2026-12-10T17:45:00Z,2026-12-10 18:45,Riga FC,Atalanta BC,onexbet,Draw,4.67
+soccer_uefa_europa_conference_league,23d7ab98be2847a627ca6657665ce228,2026-12-10T17:45:00Z,2026-12-10 18:45,Riga FC,Atalanta BC,betclic_fr,Atalanta BC,1.44
+soccer_uefa_europa_conference_league,23d7ab98be2847a627ca6657665ce228,2026-12-10T17:45:00Z,2026-12-10 18:45,Riga FC,Atalanta BC,betclic_fr,Riga FC,6.1
+soccer_uefa_europa_conference_league,23d7ab98be2847a627ca6657665ce228,2026-12-10T17:45:00Z,2026-12-10 18:45,Riga FC,Atalanta BC,betclic_fr,Draw,4.55
+soccer_uefa_europa_conference_league,23d7ab98be2847a627ca6657665ce228,2026-12-10T17:45:00Z,2026-12-10 18:45,Riga FC,Atalanta BC,marathonbet,Atalanta BC,1.43
+soccer_uefa_europa_conference_league,23d7ab98be2847a627ca6657665ce228,2026-12-10T17:45:00Z,2026-12-10 18:45,Riga FC,Atalanta BC,marathonbet,Riga FC,6.5
+soccer_uefa_europa_conference_league,23d7ab98be2847a627ca6657665ce228,2026-12-10T17:45:00Z,2026-12-10 18:45,Riga FC,Atalanta BC,marathonbet,Draw,4.5
+soccer_uefa_europa_conference_league,23d7ab98be2847a627ca6657665ce228,2026-12-10T17:45:00Z,2026-12-10 18:45,Riga FC,Atalanta BC,betsson,Atalanta BC,1.43
+soccer_uefa_europa_conference_league,23d7ab98be2847a627ca6657665ce228,2026-12-10T17:45:00Z,2026-12-10 18:45,Riga FC,Atalanta BC,betsson,Riga FC,6.8
+soccer_uefa_europa_conference_league,23d7ab98be2847a627ca6657665ce228,2026-12-10T17:45:00Z,2026-12-10 18:45,Riga FC,Atalanta BC,betsson,Draw,4.55
+soccer_uefa_europa_conference_league,4458dae1c0484d55d68e30a7c4a3ab2e,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Copenhagen,FC Lugano,onexbet,FC Copenhagen,1.84
+soccer_uefa_europa_conference_league,4458dae1c0484d55d68e30a7c4a3ab2e,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Copenhagen,FC Lugano,onexbet,FC Lugano,4.36
+soccer_uefa_europa_conference_league,4458dae1c0484d55d68e30a7c4a3ab2e,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Copenhagen,FC Lugano,onexbet,Draw,3.81
+soccer_uefa_europa_conference_league,4458dae1c0484d55d68e30a7c4a3ab2e,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Copenhagen,FC Lugano,williamhill,FC Copenhagen,1.75
+soccer_uefa_europa_conference_league,4458dae1c0484d55d68e30a7c4a3ab2e,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Copenhagen,FC Lugano,williamhill,FC Lugano,4.0
+soccer_uefa_europa_conference_league,4458dae1c0484d55d68e30a7c4a3ab2e,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Copenhagen,FC Lugano,williamhill,Draw,3.5
+soccer_uefa_europa_conference_league,4458dae1c0484d55d68e30a7c4a3ab2e,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Copenhagen,FC Lugano,marathonbet,FC Copenhagen,1.77
+soccer_uefa_europa_conference_league,4458dae1c0484d55d68e30a7c4a3ab2e,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Copenhagen,FC Lugano,marathonbet,FC Lugano,4.2
+soccer_uefa_europa_conference_league,4458dae1c0484d55d68e30a7c4a3ab2e,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Copenhagen,FC Lugano,marathonbet,Draw,3.68
+soccer_uefa_europa_conference_league,4458dae1c0484d55d68e30a7c4a3ab2e,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Copenhagen,FC Lugano,betclic_fr,FC Copenhagen,1.75
+soccer_uefa_europa_conference_league,4458dae1c0484d55d68e30a7c4a3ab2e,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Copenhagen,FC Lugano,betclic_fr,FC Lugano,4.2
+soccer_uefa_europa_conference_league,4458dae1c0484d55d68e30a7c4a3ab2e,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Copenhagen,FC Lugano,betclic_fr,Draw,3.7
+soccer_uefa_europa_conference_league,4458dae1c0484d55d68e30a7c4a3ab2e,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Copenhagen,FC Lugano,unibet_fr,FC Copenhagen,1.69
+soccer_uefa_europa_conference_league,4458dae1c0484d55d68e30a7c4a3ab2e,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Copenhagen,FC Lugano,unibet_fr,FC Lugano,4.0
+soccer_uefa_europa_conference_league,4458dae1c0484d55d68e30a7c4a3ab2e,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Copenhagen,FC Lugano,unibet_fr,Draw,3.6
+soccer_uefa_europa_conference_league,4458dae1c0484d55d68e30a7c4a3ab2e,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Copenhagen,FC Lugano,pinnacle,FC Copenhagen,1.76
+soccer_uefa_europa_conference_league,4458dae1c0484d55d68e30a7c4a3ab2e,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Copenhagen,FC Lugano,pinnacle,FC Lugano,4.64
+soccer_uefa_europa_conference_league,4458dae1c0484d55d68e30a7c4a3ab2e,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Copenhagen,FC Lugano,pinnacle,Draw,3.89
+soccer_uefa_europa_conference_league,4458dae1c0484d55d68e30a7c4a3ab2e,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Copenhagen,FC Lugano,betsson,FC Copenhagen,1.78
+soccer_uefa_europa_conference_league,4458dae1c0484d55d68e30a7c4a3ab2e,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Copenhagen,FC Lugano,betsson,FC Lugano,4.45
+soccer_uefa_europa_conference_league,4458dae1c0484d55d68e30a7c4a3ab2e,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Copenhagen,FC Lugano,betsson,Draw,3.65
+soccer_uefa_europa_conference_league,9ed3808ef7c272c73b32dd262d26ce22,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Iberia 1999,Red Star Belgrade,pinnacle,FC Iberia 1999,9.02
+soccer_uefa_europa_conference_league,9ed3808ef7c272c73b32dd262d26ce22,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Iberia 1999,Red Star Belgrade,pinnacle,Red Star Belgrade,1.34
+soccer_uefa_europa_conference_league,9ed3808ef7c272c73b32dd262d26ce22,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Iberia 1999,Red Star Belgrade,pinnacle,Draw,5.41
+soccer_uefa_europa_conference_league,9ed3808ef7c272c73b32dd262d26ce22,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Iberia 1999,Red Star Belgrade,unibet_fr,FC Iberia 1999,7.6
+soccer_uefa_europa_conference_league,9ed3808ef7c272c73b32dd262d26ce22,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Iberia 1999,Red Star Belgrade,unibet_fr,Red Star Belgrade,1.27
+soccer_uefa_europa_conference_league,9ed3808ef7c272c73b32dd262d26ce22,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Iberia 1999,Red Star Belgrade,unibet_fr,Draw,5.0
+soccer_uefa_europa_conference_league,9ed3808ef7c272c73b32dd262d26ce22,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Iberia 1999,Red Star Belgrade,marathonbet,FC Iberia 1999,8.4
+soccer_uefa_europa_conference_league,9ed3808ef7c272c73b32dd262d26ce22,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Iberia 1999,Red Star Belgrade,marathonbet,Red Star Belgrade,1.32
+soccer_uefa_europa_conference_league,9ed3808ef7c272c73b32dd262d26ce22,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Iberia 1999,Red Star Belgrade,marathonbet,Draw,5.05
+soccer_uefa_europa_conference_league,9ed3808ef7c272c73b32dd262d26ce22,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Iberia 1999,Red Star Belgrade,onexbet,FC Iberia 1999,8.95
+soccer_uefa_europa_conference_league,9ed3808ef7c272c73b32dd262d26ce22,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Iberia 1999,Red Star Belgrade,onexbet,Red Star Belgrade,1.35
+soccer_uefa_europa_conference_league,9ed3808ef7c272c73b32dd262d26ce22,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Iberia 1999,Red Star Belgrade,onexbet,Draw,5.39
+soccer_uefa_europa_conference_league,9ed3808ef7c272c73b32dd262d26ce22,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Iberia 1999,Red Star Belgrade,betclic_fr,FC Iberia 1999,8.25
+soccer_uefa_europa_conference_league,9ed3808ef7c272c73b32dd262d26ce22,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Iberia 1999,Red Star Belgrade,betclic_fr,Red Star Belgrade,1.3
+soccer_uefa_europa_conference_league,9ed3808ef7c272c73b32dd262d26ce22,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Iberia 1999,Red Star Belgrade,betclic_fr,Draw,5.25
+soccer_uefa_europa_conference_league,9ed3808ef7c272c73b32dd262d26ce22,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Iberia 1999,Red Star Belgrade,williamhill,FC Iberia 1999,8.0
+soccer_uefa_europa_conference_league,9ed3808ef7c272c73b32dd262d26ce22,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Iberia 1999,Red Star Belgrade,williamhill,Red Star Belgrade,1.33
+soccer_uefa_europa_conference_league,9ed3808ef7c272c73b32dd262d26ce22,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Iberia 1999,Red Star Belgrade,williamhill,Draw,4.8
+soccer_uefa_europa_conference_league,9ed3808ef7c272c73b32dd262d26ce22,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Iberia 1999,Red Star Belgrade,betsson,FC Iberia 1999,9.1
+soccer_uefa_europa_conference_league,9ed3808ef7c272c73b32dd262d26ce22,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Iberia 1999,Red Star Belgrade,betsson,Red Star Belgrade,1.31
+soccer_uefa_europa_conference_league,9ed3808ef7c272c73b32dd262d26ce22,2026-12-10T17:45:00Z,2026-12-10 18:45,FC Iberia 1999,Red Star Belgrade,betsson,Draw,5.2
+soccer_uefa_europa_conference_league,d7f2662c36686eba478012abd04ebb5d,2026-12-10T17:45:00Z,2026-12-10 18:45,Lincoln Red Imps FC,FC Midtjylland,pinnacle,FC Midtjylland,1.3
+soccer_uefa_europa_conference_league,d7f2662c36686eba478012abd04ebb5d,2026-12-10T17:45:00Z,2026-12-10 18:45,Lincoln Red Imps FC,FC Midtjylland,pinnacle,Lincoln Red Imps FC,9.52
+soccer_uefa_europa_conference_league,d7f2662c36686eba478012abd04ebb5d,2026-12-10T17:45:00Z,2026-12-10 18:45,Lincoln Red Imps FC,FC Midtjylland,pinnacle,Draw,5.77
+soccer_uefa_europa_conference_league,d7f2662c36686eba478012abd04ebb5d,2026-12-10T17:45:00Z,2026-12-10 18:45,Lincoln Red Imps FC,FC Midtjylland,unibet_fr,FC Midtjylland,1.22
+soccer_uefa_europa_conference_league,d7f2662c36686eba478012abd04ebb5d,2026-12-10T17:45:00Z,2026-12-10 18:45,Lincoln Red Imps FC,FC Midtjylland,unibet_fr,Lincoln Red Imps FC,8.6
+soccer_uefa_europa_conference_league,d7f2662c36686eba478012abd04ebb5d,2026-12-10T17:45:00Z,2026-12-10 18:45,Lincoln Red Imps FC,FC Midtjylland,unibet_fr,Draw,5.5
+soccer_uefa_europa_conference_league,d7f2662c36686eba478012abd04ebb5d,2026-12-10T17:45:00Z,2026-12-10 18:45,Lincoln Red Imps FC,FC Midtjylland,williamhill,FC Midtjylland,1.25
+soccer_uefa_europa_conference_league,d7f2662c36686eba478012abd04ebb5d,2026-12-10T17:45:00Z,2026-12-10 18:45,Lincoln Red Imps FC,FC Midtjylland,williamhill,Lincoln Red Imps FC,10.0
+soccer_uefa_europa_conference_league,d7f2662c36686eba478012abd04ebb5d,2026-12-10T17:45:00Z,2026-12-10 18:45,Lincoln Red Imps FC,FC Midtjylland,williamhill,Draw,5.0
+soccer_uefa_europa_conference_league,d7f2662c36686eba478012abd04ebb5d,2026-12-10T17:45:00Z,2026-12-10 18:45,Lincoln Red Imps FC,FC Midtjylland,onexbet,FC Midtjylland,1.27
+soccer_uefa_europa_conference_league,d7f2662c36686eba478012abd04ebb5d,2026-12-10T17:45:00Z,2026-12-10 18:45,Lincoln Red Imps FC,FC Midtjylland,onexbet,Lincoln Red Imps FC,11.4
+soccer_uefa_europa_conference_league,d7f2662c36686eba478012abd04ebb5d,2026-12-10T17:45:00Z,2026-12-10 18:45,Lincoln Red Imps FC,FC Midtjylland,onexbet,Draw,6.06
+soccer_uefa_europa_conference_league,d7f2662c36686eba478012abd04ebb5d,2026-12-10T17:45:00Z,2026-12-10 18:45,Lincoln Red Imps FC,FC Midtjylland,betclic_fr,FC Midtjylland,1.26
+soccer_uefa_europa_conference_league,d7f2662c36686eba478012abd04ebb5d,2026-12-10T17:45:00Z,2026-12-10 18:45,Lincoln Red Imps FC,FC Midtjylland,betclic_fr,Lincoln Red Imps FC,8.75
+soccer_uefa_europa_conference_league,d7f2662c36686eba478012abd04ebb5d,2026-12-10T17:45:00Z,2026-12-10 18:45,Lincoln Red Imps FC,FC Midtjylland,betclic_fr,Draw,5.75
+soccer_uefa_europa_conference_league,d7f2662c36686eba478012abd04ebb5d,2026-12-10T17:45:00Z,2026-12-10 18:45,Lincoln Red Imps FC,FC Midtjylland,marathonbet,FC Midtjylland,1.25
+soccer_uefa_europa_conference_league,d7f2662c36686eba478012abd04ebb5d,2026-12-10T17:45:00Z,2026-12-10 18:45,Lincoln Red Imps FC,FC Midtjylland,marathonbet,Lincoln Red Imps FC,10.5
+soccer_uefa_europa_conference_league,d7f2662c36686eba478012abd04ebb5d,2026-12-10T17:45:00Z,2026-12-10 18:45,Lincoln Red Imps FC,FC Midtjylland,marathonbet,Draw,5.55
+soccer_uefa_europa_conference_league,d7f2662c36686eba478012abd04ebb5d,2026-12-10T17:45:00Z,2026-12-10 18:45,Lincoln Red Imps FC,FC Midtjylland,betsson,FC Midtjylland,1.24
+soccer_uefa_europa_conference_league,d7f2662c36686eba478012abd04ebb5d,2026-12-10T17:45:00Z,2026-12-10 18:45,Lincoln Red Imps FC,FC Midtjylland,betsson,Lincoln Red Imps FC,10.5
+soccer_uefa_europa_conference_league,d7f2662c36686eba478012abd04ebb5d,2026-12-10T17:45:00Z,2026-12-10 18:45,Lincoln Red Imps FC,FC Midtjylland,betsson,Draw,6.1
+soccer_uefa_europa_conference_league,161d35ff6d6df7a6b38137769b10291a,2026-12-10T17:45:00Z,2026-12-10 18:45,Trabzonspor,FK Jablonec,pinnacle,FK Jablonec,7.18
+soccer_uefa_europa_conference_league,161d35ff6d6df7a6b38137769b10291a,2026-12-10T17:45:00Z,2026-12-10 18:45,Trabzonspor,FK Jablonec,pinnacle,Trabzonspor,1.4
+soccer_uefa_europa_conference_league,161d35ff6d6df7a6b38137769b10291a,2026-12-10T17:45:00Z,2026-12-10 18:45,Trabzonspor,FK Jablonec,pinnacle,Draw,5.36
+soccer_uefa_europa_conference_league,161d35ff6d6df7a6b38137769b10291a,2026-12-10T17:45:00Z,2026-12-10 18:45,Trabzonspor,FK Jablonec,betclic_fr,FK Jablonec,6.5
+soccer_uefa_europa_conference_league,161d35ff6d6df7a6b38137769b10291a,2026-12-10T17:45:00Z,2026-12-10 18:45,Trabzonspor,FK Jablonec,betclic_fr,Trabzonspor,1.37
+soccer_uefa_europa_conference_league,161d35ff6d6df7a6b38137769b10291a,2026-12-10T17:45:00Z,2026-12-10 18:45,Trabzonspor,FK Jablonec,betclic_fr,Draw,5.1
+soccer_uefa_europa_conference_league,161d35ff6d6df7a6b38137769b10291a,2026-12-10T17:45:00Z,2026-12-10 18:45,Trabzonspor,FK Jablonec,unibet_fr,FK Jablonec,6.8
+soccer_uefa_europa_conference_league,161d35ff6d6df7a6b38137769b10291a,2026-12-10T17:45:00Z,2026-12-10 18:45,Trabzonspor,FK Jablonec,unibet_fr,Trabzonspor,1.31
+soccer_uefa_europa_conference_league,161d35ff6d6df7a6b38137769b10291a,2026-12-10T17:45:00Z,2026-12-10 18:45,Trabzonspor,FK Jablonec,unibet_fr,Draw,4.8
+soccer_uefa_europa_conference_league,161d35ff6d6df7a6b38137769b10291a,2026-12-10T17:45:00Z,2026-12-10 18:45,Trabzonspor,FK Jablonec,williamhill,FK Jablonec,6.0
+soccer_uefa_europa_conference_league,161d35ff6d6df7a6b38137769b10291a,2026-12-10T17:45:00Z,2026-12-10 18:45,Trabzonspor,FK Jablonec,williamhill,Trabzonspor,1.4
+soccer_uefa_europa_conference_league,161d35ff6d6df7a6b38137769b10291a,2026-12-10T17:45:00Z,2026-12-10 18:45,Trabzonspor,FK Jablonec,williamhill,Draw,4.75
+soccer_uefa_europa_conference_league,161d35ff6d6df7a6b38137769b10291a,2026-12-10T17:45:00Z,2026-12-10 18:45,Trabzonspor,FK Jablonec,onexbet,FK Jablonec,7.1
+soccer_uefa_europa_conference_league,161d35ff6d6df7a6b38137769b10291a,2026-12-10T17:45:00Z,2026-12-10 18:45,Trabzonspor,FK Jablonec,onexbet,Trabzonspor,1.43
+soccer_uefa_europa_conference_league,161d35ff6d6df7a6b38137769b10291a,2026-12-10T17:45:00Z,2026-12-10 18:45,Trabzonspor,FK Jablonec,onexbet,Draw,5.12
+soccer_uefa_europa_conference_league,161d35ff6d6df7a6b38137769b10291a,2026-12-10T17:45:00Z,2026-12-10 18:45,Trabzonspor,FK Jablonec,marathonbet,FK Jablonec,6.8
+soccer_uefa_europa_conference_league,161d35ff6d6df7a6b38137769b10291a,2026-12-10T17:45:00Z,2026-12-10 18:45,Trabzonspor,FK Jablonec,marathonbet,Trabzonspor,1.38
+soccer_uefa_europa_conference_league,161d35ff6d6df7a6b38137769b10291a,2026-12-10T17:45:00Z,2026-12-10 18:45,Trabzonspor,FK Jablonec,marathonbet,Draw,4.9
+soccer_uefa_europa_conference_league,161d35ff6d6df7a6b38137769b10291a,2026-12-10T17:45:00Z,2026-12-10 18:45,Trabzonspor,FK Jablonec,betsson,FK Jablonec,7.7
+soccer_uefa_europa_conference_league,161d35ff6d6df7a6b38137769b10291a,2026-12-10T17:45:00Z,2026-12-10 18:45,Trabzonspor,FK Jablonec,betsson,Trabzonspor,1.38
+soccer_uefa_europa_conference_league,161d35ff6d6df7a6b38137769b10291a,2026-12-10T17:45:00Z,2026-12-10 18:45,Trabzonspor,FK Jablonec,betsson,Draw,4.75
+soccer_uefa_europa_conference_league,e318db33dadbd04eb494dc55eb3b9765,2026-12-10T17:45:00Z,2026-12-10 18:45,Getafe,Inter Club d'Escaldes,onexbet,Getafe,1.21
+soccer_uefa_europa_conference_league,e318db33dadbd04eb494dc55eb3b9765,2026-12-10T17:45:00Z,2026-12-10 18:45,Getafe,Inter Club d'Escaldes,onexbet,Inter Club d'Escaldes,14.8
+soccer_uefa_europa_conference_league,e318db33dadbd04eb494dc55eb3b9765,2026-12-10T17:45:00Z,2026-12-10 18:45,Getafe,Inter Club d'Escaldes,onexbet,Draw,7.08
+soccer_uefa_europa_conference_league,e318db33dadbd04eb494dc55eb3b9765,2026-12-10T17:45:00Z,2026-12-10 18:45,Getafe,Inter Club d'Escaldes,williamhill,Getafe,1.2
+soccer_uefa_europa_conference_league,e318db33dadbd04eb494dc55eb3b9765,2026-12-10T17:45:00Z,2026-12-10 18:45,Getafe,Inter Club d'Escaldes,williamhill,Inter Club d'Escaldes,13.0
+soccer_uefa_europa_conference_league,e318db33dadbd04eb494dc55eb3b9765,2026-12-10T17:45:00Z,2026-12-10 18:45,Getafe,Inter Club d'Escaldes,williamhill,Draw,6.0
+soccer_uefa_europa_conference_league,e318db33dadbd04eb494dc55eb3b9765,2026-12-10T17:45:00Z,2026-12-10 18:45,Getafe,Inter Club d'Escaldes,marathonbet,Getafe,1.19
+soccer_uefa_europa_conference_league,e318db33dadbd04eb494dc55eb3b9765,2026-12-10T17:45:00Z,2026-12-10 18:45,Getafe,Inter Club d'Escaldes,marathonbet,Inter Club d'Escaldes,13.25
+soccer_uefa_europa_conference_league,e318db33dadbd04eb494dc55eb3b9765,2026-12-10T17:45:00Z,2026-12-10 18:45,Getafe,Inter Club d'Escaldes,marathonbet,Draw,6.3
+soccer_uefa_europa_conference_league,e318db33dadbd04eb494dc55eb3b9765,2026-12-10T17:45:00Z,2026-12-10 18:45,Getafe,Inter Club d'Escaldes,betclic_fr,Getafe,1.16
+soccer_uefa_europa_conference_league,e318db33dadbd04eb494dc55eb3b9765,2026-12-10T17:45:00Z,2026-12-10 18:45,Getafe,Inter Club d'Escaldes,betclic_fr,Inter Club d'Escaldes,14.25
+soccer_uefa_europa_conference_league,e318db33dadbd04eb494dc55eb3b9765,2026-12-10T17:45:00Z,2026-12-10 18:45,Getafe,Inter Club d'Escaldes,betclic_fr,Draw,6.75
+soccer_uefa_europa_conference_league,e318db33dadbd04eb494dc55eb3b9765,2026-12-10T17:45:00Z,2026-12-10 18:45,Getafe,Inter Club d'Escaldes,unibet_fr,Getafe,1.17
+soccer_uefa_europa_conference_league,e318db33dadbd04eb494dc55eb3b9765,2026-12-10T17:45:00Z,2026-12-10 18:45,Getafe,Inter Club d'Escaldes,unibet_fr,Inter Club d'Escaldes,12.0
+soccer_uefa_europa_conference_league,e318db33dadbd04eb494dc55eb3b9765,2026-12-10T17:45:00Z,2026-12-10 18:45,Getafe,Inter Club d'Escaldes,unibet_fr,Draw,5.6
+soccer_uefa_europa_conference_league,e318db33dadbd04eb494dc55eb3b9765,2026-12-10T17:45:00Z,2026-12-10 18:45,Getafe,Inter Club d'Escaldes,pinnacle,Getafe,1.21
+soccer_uefa_europa_conference_league,e318db33dadbd04eb494dc55eb3b9765,2026-12-10T17:45:00Z,2026-12-10 18:45,Getafe,Inter Club d'Escaldes,pinnacle,Inter Club d'Escaldes,13.89
+soccer_uefa_europa_conference_league,e318db33dadbd04eb494dc55eb3b9765,2026-12-10T17:45:00Z,2026-12-10 18:45,Getafe,Inter Club d'Escaldes,pinnacle,Draw,6.91
+soccer_uefa_europa_conference_league,e318db33dadbd04eb494dc55eb3b9765,2026-12-10T17:45:00Z,2026-12-10 18:45,Getafe,Inter Club d'Escaldes,betsson,Getafe,1.19
+soccer_uefa_europa_conference_league,e318db33dadbd04eb494dc55eb3b9765,2026-12-10T17:45:00Z,2026-12-10 18:45,Getafe,Inter Club d'Escaldes,betsson,Inter Club d'Escaldes,14.5
+soccer_uefa_europa_conference_league,e318db33dadbd04eb494dc55eb3b9765,2026-12-10T17:45:00Z,2026-12-10 18:45,Getafe,Inter Club d'Escaldes,betsson,Draw,6.6
+soccer_uefa_europa_conference_league,5b40390c4ab04aac6ef0c8d56c7ea3e8,2026-12-10T17:45:00Z,2026-12-10 18:45,KuPS Kuopio,PFC CSKA Sofia,pinnacle,KuPS Kuopio,4.44
+soccer_uefa_europa_conference_league,5b40390c4ab04aac6ef0c8d56c7ea3e8,2026-12-10T17:45:00Z,2026-12-10 18:45,KuPS Kuopio,PFC CSKA Sofia,pinnacle,PFC CSKA Sofia,1.82
+soccer_uefa_europa_conference_league,5b40390c4ab04aac6ef0c8d56c7ea3e8,2026-12-10T17:45:00Z,2026-12-10 18:45,KuPS Kuopio,PFC CSKA Sofia,pinnacle,Draw,3.8
+soccer_uefa_europa_conference_league,5b40390c4ab04aac6ef0c8d56c7ea3e8,2026-12-10T17:45:00Z,2026-12-10 18:45,KuPS Kuopio,PFC CSKA Sofia,onexbet,KuPS Kuopio,4.0
+soccer_uefa_europa_conference_league,5b40390c4ab04aac6ef0c8d56c7ea3e8,2026-12-10T17:45:00Z,2026-12-10 18:45,KuPS Kuopio,PFC CSKA Sofia,onexbet,PFC CSKA Sofia,1.91
+soccer_uefa_europa_conference_league,5b40390c4ab04aac6ef0c8d56c7ea3e8,2026-12-10T17:45:00Z,2026-12-10 18:45,KuPS Kuopio,PFC CSKA Sofia,onexbet,Draw,3.8
+soccer_uefa_europa_conference_league,5b40390c4ab04aac6ef0c8d56c7ea3e8,2026-12-10T17:45:00Z,2026-12-10 18:45,KuPS Kuopio,PFC CSKA Sofia,williamhill,KuPS Kuopio,4.0
+soccer_uefa_europa_conference_league,5b40390c4ab04aac6ef0c8d56c7ea3e8,2026-12-10T17:45:00Z,2026-12-10 18:45,KuPS Kuopio,PFC CSKA Sofia,williamhill,PFC CSKA Sofia,1.83
+soccer_uefa_europa_conference_league,5b40390c4ab04aac6ef0c8d56c7ea3e8,2026-12-10T17:45:00Z,2026-12-10 18:45,KuPS Kuopio,PFC CSKA Sofia,williamhill,Draw,3.4
+soccer_uefa_europa_conference_league,5b40390c4ab04aac6ef0c8d56c7ea3e8,2026-12-10T17:45:00Z,2026-12-10 18:45,KuPS Kuopio,PFC CSKA Sofia,marathonbet,KuPS Kuopio,3.86
+soccer_uefa_europa_conference_league,5b40390c4ab04aac6ef0c8d56c7ea3e8,2026-12-10T17:45:00Z,2026-12-10 18:45,KuPS Kuopio,PFC CSKA Sofia,marathonbet,PFC CSKA Sofia,1.84
+soccer_uefa_europa_conference_league,5b40390c4ab04aac6ef0c8d56c7ea3e8,2026-12-10T17:45:00Z,2026-12-10 18:45,KuPS Kuopio,PFC CSKA Sofia,marathonbet,Draw,3.66
+soccer_uefa_europa_conference_league,5b40390c4ab04aac6ef0c8d56c7ea3e8,2026-12-10T17:45:00Z,2026-12-10 18:45,KuPS Kuopio,PFC CSKA Sofia,betsson,KuPS Kuopio,4.25
+soccer_uefa_europa_conference_league,5b40390c4ab04aac6ef0c8d56c7ea3e8,2026-12-10T17:45:00Z,2026-12-10 18:45,KuPS Kuopio,PFC CSKA Sofia,betsson,PFC CSKA Sofia,1.82
+soccer_uefa_europa_conference_league,5b40390c4ab04aac6ef0c8d56c7ea3e8,2026-12-10T17:45:00Z,2026-12-10 18:45,KuPS Kuopio,PFC CSKA Sofia,betsson,Draw,3.6
+soccer_uefa_europa_conference_league,5b40390c4ab04aac6ef0c8d56c7ea3e8,2026-12-10T17:45:00Z,2026-12-10 18:45,KuPS Kuopio,PFC CSKA Sofia,unibet_fr,KuPS Kuopio,3.9
+soccer_uefa_europa_conference_league,5b40390c4ab04aac6ef0c8d56c7ea3e8,2026-12-10T17:45:00Z,2026-12-10 18:45,KuPS Kuopio,PFC CSKA Sofia,unibet_fr,PFC CSKA Sofia,1.73
+soccer_uefa_europa_conference_league,5b40390c4ab04aac6ef0c8d56c7ea3e8,2026-12-10T17:45:00Z,2026-12-10 18:45,KuPS Kuopio,PFC CSKA Sofia,unibet_fr,Draw,3.5
+soccer_uefa_europa_conference_league,5b40390c4ab04aac6ef0c8d56c7ea3e8,2026-12-10T17:45:00Z,2026-12-10 18:45,KuPS Kuopio,PFC CSKA Sofia,betclic_fr,KuPS Kuopio,4.05
+soccer_uefa_europa_conference_league,5b40390c4ab04aac6ef0c8d56c7ea3e8,2026-12-10T17:45:00Z,2026-12-10 18:45,KuPS Kuopio,PFC CSKA Sofia,betclic_fr,PFC CSKA Sofia,1.79
+soccer_uefa_europa_conference_league,5b40390c4ab04aac6ef0c8d56c7ea3e8,2026-12-10T17:45:00Z,2026-12-10 18:45,KuPS Kuopio,PFC CSKA Sofia,betclic_fr,Draw,3.65
+soccer_uefa_europa_conference_league,ff290d105ac20027e8c132d11dda88b3,2026-12-10T17:45:00Z,2026-12-10 18:45,SC Freiburg,Panathinaikos FC,onexbet,Panathinaikos FC,4.46
+soccer_uefa_europa_conference_league,ff290d105ac20027e8c132d11dda88b3,2026-12-10T17:45:00Z,2026-12-10 18:45,SC Freiburg,Panathinaikos FC,onexbet,SC Freiburg,1.82
+soccer_uefa_europa_conference_league,ff290d105ac20027e8c132d11dda88b3,2026-12-10T17:45:00Z,2026-12-10 18:45,SC Freiburg,Panathinaikos FC,onexbet,Draw,3.82
+soccer_uefa_europa_conference_league,ff290d105ac20027e8c132d11dda88b3,2026-12-10T17:45:00Z,2026-12-10 18:45,SC Freiburg,Panathinaikos FC,williamhill,Panathinaikos FC,4.2
+soccer_uefa_europa_conference_league,ff290d105ac20027e8c132d11dda88b3,2026-12-10T17:45:00Z,2026-12-10 18:45,SC Freiburg,Panathinaikos FC,williamhill,SC Freiburg,1.75
+soccer_uefa_europa_conference_league,ff290d105ac20027e8c132d11dda88b3,2026-12-10T17:45:00Z,2026-12-10 18:45,SC Freiburg,Panathinaikos FC,williamhill,Draw,3.6
+soccer_uefa_europa_conference_league,ff290d105ac20027e8c132d11dda88b3,2026-12-10T17:45:00Z,2026-12-10 18:45,SC Freiburg,Panathinaikos FC,marathonbet,Panathinaikos FC,4.3
+soccer_uefa_europa_conference_league,ff290d105ac20027e8c132d11dda88b3,2026-12-10T17:45:00Z,2026-12-10 18:45,SC Freiburg,Panathinaikos FC,marathonbet,SC Freiburg,1.75
+soccer_uefa_europa_conference_league,ff290d105ac20027e8c132d11dda88b3,2026-12-10T17:45:00Z,2026-12-10 18:45,SC Freiburg,Panathinaikos FC,marathonbet,Draw,3.68
+soccer_uefa_europa_conference_league,ff290d105ac20027e8c132d11dda88b3,2026-12-10T17:45:00Z,2026-12-10 18:45,SC Freiburg,Panathinaikos FC,betclic_fr,Panathinaikos FC,4.35
+soccer_uefa_europa_conference_league,ff290d105ac20027e8c132d11dda88b3,2026-12-10T17:45:00Z,2026-12-10 18:45,SC Freiburg,Panathinaikos FC,betclic_fr,SC Freiburg,1.72
+soccer_uefa_europa_conference_league,ff290d105ac20027e8c132d11dda88b3,2026-12-10T17:45:00Z,2026-12-10 18:45,SC Freiburg,Panathinaikos FC,betclic_fr,Draw,3.7
+soccer_uefa_europa_conference_league,ff290d105ac20027e8c132d11dda88b3,2026-12-10T17:45:00Z,2026-12-10 18:45,SC Freiburg,Panathinaikos FC,unibet_fr,Panathinaikos FC,4.2
+soccer_uefa_europa_conference_league,ff290d105ac20027e8c132d11dda88b3,2026-12-10T17:45:00Z,2026-12-10 18:45,SC Freiburg,Panathinaikos FC,unibet_fr,SC Freiburg,1.66
+soccer_uefa_europa_conference_league,ff290d105ac20027e8c132d11dda88b3,2026-12-10T17:45:00Z,2026-12-10 18:45,SC Freiburg,Panathinaikos FC,unibet_fr,Draw,3.6
+soccer_uefa_europa_conference_league,ff290d105ac20027e8c132d11dda88b3,2026-12-10T17:45:00Z,2026-12-10 18:45,SC Freiburg,Panathinaikos FC,pinnacle,Panathinaikos FC,4.59
+soccer_uefa_europa_conference_league,ff290d105ac20027e8c132d11dda88b3,2026-12-10T17:45:00Z,2026-12-10 18:45,SC Freiburg,Panathinaikos FC,pinnacle,SC Freiburg,1.75
+soccer_uefa_europa_conference_league,ff290d105ac20027e8c132d11dda88b3,2026-12-10T17:45:00Z,2026-12-10 18:45,SC Freiburg,Panathinaikos FC,pinnacle,Draw,3.98
+soccer_uefa_europa_conference_league,ff290d105ac20027e8c132d11dda88b3,2026-12-10T17:45:00Z,2026-12-10 18:45,SC Freiburg,Panathinaikos FC,betsson,Panathinaikos FC,4.65
+soccer_uefa_europa_conference_league,ff290d105ac20027e8c132d11dda88b3,2026-12-10T17:45:00Z,2026-12-10 18:45,SC Freiburg,Panathinaikos FC,betsson,SC Freiburg,1.75
+soccer_uefa_europa_conference_league,ff290d105ac20027e8c132d11dda88b3,2026-12-10T17:45:00Z,2026-12-10 18:45,SC Freiburg,Panathinaikos FC,betsson,Draw,3.6
+soccer_uefa_europa_conference_league,b7d81ec1a9b52d428c59941a59e294de,2026-12-10T17:45:00Z,2026-12-10 18:45,SK Brann,SC Braga,pinnacle,SC Braga,1.76
+soccer_uefa_europa_conference_league,b7d81ec1a9b52d428c59941a59e294de,2026-12-10T17:45:00Z,2026-12-10 18:45,SK Brann,SC Braga,pinnacle,SK Brann,4.46
+soccer_uefa_europa_conference_league,b7d81ec1a9b52d428c59941a59e294de,2026-12-10T17:45:00Z,2026-12-10 18:45,SK Brann,SC Braga,pinnacle,Draw,4.05
+soccer_uefa_europa_conference_league,b7d81ec1a9b52d428c59941a59e294de,2026-12-10T17:45:00Z,2026-12-10 18:45,SK Brann,SC Braga,unibet_fr,SC Braga,1.68
+soccer_uefa_europa_conference_league,b7d81ec1a9b52d428c59941a59e294de,2026-12-10T17:45:00Z,2026-12-10 18:45,SK Brann,SC Braga,unibet_fr,SK Brann,3.9
+soccer_uefa_europa_conference_league,b7d81ec1a9b52d428c59941a59e294de,2026-12-10T17:45:00Z,2026-12-10 18:45,SK Brann,SC Braga,unibet_fr,Draw,3.7
+soccer_uefa_europa_conference_league,b7d81ec1a9b52d428c59941a59e294de,2026-12-10T17:45:00Z,2026-12-10 18:45,SK Brann,SC Braga,marathonbet,SC Braga,1.73
+soccer_uefa_europa_conference_league,b7d81ec1a9b52d428c59941a59e294de,2026-12-10T17:45:00Z,2026-12-10 18:45,SK Brann,SC Braga,marathonbet,SK Brann,4.2
+soccer_uefa_europa_conference_league,b7d81ec1a9b52d428c59941a59e294de,2026-12-10T17:45:00Z,2026-12-10 18:45,SK Brann,SC Braga,marathonbet,Draw,3.9
+soccer_uefa_europa_conference_league,b7d81ec1a9b52d428c59941a59e294de,2026-12-10T17:45:00Z,2026-12-10 18:45,SK Brann,SC Braga,onexbet,SC Braga,1.79
+soccer_uefa_europa_conference_league,b7d81ec1a9b52d428c59941a59e294de,2026-12-10T17:45:00Z,2026-12-10 18:45,SK Brann,SC Braga,onexbet,SK Brann,4.35
+soccer_uefa_europa_conference_league,b7d81ec1a9b52d428c59941a59e294de,2026-12-10T17:45:00Z,2026-12-10 18:45,SK Brann,SC Braga,onexbet,Draw,4.04
+soccer_uefa_europa_conference_league,b7d81ec1a9b52d428c59941a59e294de,2026-12-10T17:45:00Z,2026-12-10 18:45,SK Brann,SC Braga,betclic_fr,SC Braga,1.75
+soccer_uefa_europa_conference_league,b7d81ec1a9b52d428c59941a59e294de,2026-12-10T17:45:00Z,2026-12-10 18:45,SK Brann,SC Braga,betclic_fr,SK Brann,4.05
+soccer_uefa_europa_conference_league,b7d81ec1a9b52d428c59941a59e294de,2026-12-10T17:45:00Z,2026-12-10 18:45,SK Brann,SC Braga,betclic_fr,Draw,3.8
+soccer_uefa_europa_conference_league,b7d81ec1a9b52d428c59941a59e294de,2026-12-10T17:45:00Z,2026-12-10 18:45,SK Brann,SC Braga,williamhill,SC Braga,1.73
+soccer_uefa_europa_conference_league,b7d81ec1a9b52d428c59941a59e294de,2026-12-10T17:45:00Z,2026-12-10 18:45,SK Brann,SC Braga,williamhill,SK Brann,4.0
+soccer_uefa_europa_conference_league,b7d81ec1a9b52d428c59941a59e294de,2026-12-10T17:45:00Z,2026-12-10 18:45,SK Brann,SC Braga,williamhill,Draw,3.7
+soccer_uefa_europa_conference_league,b7d81ec1a9b52d428c59941a59e294de,2026-12-10T17:45:00Z,2026-12-10 18:45,SK Brann,SC Braga,betsson,SC Braga,1.72
+soccer_uefa_europa_conference_league,b7d81ec1a9b52d428c59941a59e294de,2026-12-10T17:45:00Z,2026-12-10 18:45,SK Brann,SC Braga,betsson,SK Brann,4.4
+soccer_uefa_europa_conference_league,b7d81ec1a9b52d428c59941a59e294de,2026-12-10T17:45:00Z,2026-12-10 18:45,SK Brann,SC Braga,betsson,Draw,3.85
+soccer_uefa_europa_conference_league,53c0f3973337086defe6726f48f1cd98,2026-12-10T20:00:00Z,2026-12-10 21:00,AGF Aarhus,FC Twente Enschede,pinnacle,AGF Aarhus,3.25
+soccer_uefa_europa_conference_league,53c0f3973337086defe6726f48f1cd98,2026-12-10T20:00:00Z,2026-12-10 21:00,AGF Aarhus,FC Twente Enschede,pinnacle,FC Twente Enschede,2.24
+soccer_uefa_europa_conference_league,53c0f3973337086defe6726f48f1cd98,2026-12-10T20:00:00Z,2026-12-10 21:00,AGF Aarhus,FC Twente Enschede,pinnacle,Draw,3.54
+soccer_uefa_europa_conference_league,53c0f3973337086defe6726f48f1cd98,2026-12-10T20:00:00Z,2026-12-10 21:00,AGF Aarhus,FC Twente Enschede,unibet_fr,AGF Aarhus,2.9
+soccer_uefa_europa_conference_league,53c0f3973337086defe6726f48f1cd98,2026-12-10T20:00:00Z,2026-12-10 21:00,AGF Aarhus,FC Twente Enschede,unibet_fr,FC Twente Enschede,2.05
+soccer_uefa_europa_conference_league,53c0f3973337086defe6726f48f1cd98,2026-12-10T20:00:00Z,2026-12-10 21:00,AGF Aarhus,FC Twente Enschede,unibet_fr,Draw,3.4
+soccer_uefa_europa_conference_league,53c0f3973337086defe6726f48f1cd98,2026-12-10T20:00:00Z,2026-12-10 21:00,AGF Aarhus,FC Twente Enschede,onexbet,AGF Aarhus,3.19
+soccer_uefa_europa_conference_league,53c0f3973337086defe6726f48f1cd98,2026-12-10T20:00:00Z,2026-12-10 21:00,AGF Aarhus,FC Twente Enschede,onexbet,FC Twente Enschede,2.26
+soccer_uefa_europa_conference_league,53c0f3973337086defe6726f48f1cd98,2026-12-10T20:00:00Z,2026-12-10 21:00,AGF Aarhus,FC Twente Enschede,onexbet,Draw,3.55
+soccer_uefa_europa_conference_league,53c0f3973337086defe6726f48f1cd98,2026-12-10T20:00:00Z,2026-12-10 21:00,AGF Aarhus,FC Twente Enschede,williamhill,AGF Aarhus,3.0
+soccer_uefa_europa_conference_league,53c0f3973337086defe6726f48f1cd98,2026-12-10T20:00:00Z,2026-12-10 21:00,AGF Aarhus,FC Twente Enschede,williamhill,FC Twente Enschede,2.2
+soccer_uefa_europa_conference_league,53c0f3973337086defe6726f48f1cd98,2026-12-10T20:00:00Z,2026-12-10 21:00,AGF Aarhus,FC Twente Enschede,williamhill,Draw,3.3
+soccer_uefa_europa_conference_league,53c0f3973337086defe6726f48f1cd98,2026-12-10T20:00:00Z,2026-12-10 21:00,AGF Aarhus,FC Twente Enschede,marathonbet,AGF Aarhus,3.08
+soccer_uefa_europa_conference_league,53c0f3973337086defe6726f48f1cd98,2026-12-10T20:00:00Z,2026-12-10 21:00,AGF Aarhus,FC Twente Enschede,marathonbet,FC Twente Enschede,2.18
+soccer_uefa_europa_conference_league,53c0f3973337086defe6726f48f1cd98,2026-12-10T20:00:00Z,2026-12-10 21:00,AGF Aarhus,FC Twente Enschede,marathonbet,Draw,3.42
+soccer_uefa_europa_conference_league,53c0f3973337086defe6726f48f1cd98,2026-12-10T20:00:00Z,2026-12-10 21:00,AGF Aarhus,FC Twente Enschede,betclic_fr,AGF Aarhus,3.12
+soccer_uefa_europa_conference_league,53c0f3973337086defe6726f48f1cd98,2026-12-10T20:00:00Z,2026-12-10 21:00,AGF Aarhus,FC Twente Enschede,betclic_fr,FC Twente Enschede,2.1
+soccer_uefa_europa_conference_league,53c0f3973337086defe6726f48f1cd98,2026-12-10T20:00:00Z,2026-12-10 21:00,AGF Aarhus,FC Twente Enschede,betclic_fr,Draw,3.55
+soccer_uefa_europa_conference_league,53c0f3973337086defe6726f48f1cd98,2026-12-10T20:00:00Z,2026-12-10 21:00,AGF Aarhus,FC Twente Enschede,betsson,AGF Aarhus,3.15
+soccer_uefa_europa_conference_league,53c0f3973337086defe6726f48f1cd98,2026-12-10T20:00:00Z,2026-12-10 21:00,AGF Aarhus,FC Twente Enschede,betsson,FC Twente Enschede,2.2
+soccer_uefa_europa_conference_league,53c0f3973337086defe6726f48f1cd98,2026-12-10T20:00:00Z,2026-12-10 21:00,AGF Aarhus,FC Twente Enschede,betsson,Draw,3.45
+soccer_uefa_europa_conference_league,4251855bfa310239e70cc7bfd980448e,2026-12-10T20:00:00Z,2026-12-10 21:00,Brighton and Hove Albion,AS Monaco,pinnacle,AS Monaco,7.1
+soccer_uefa_europa_conference_league,4251855bfa310239e70cc7bfd980448e,2026-12-10T20:00:00Z,2026-12-10 21:00,Brighton and Hove Albion,AS Monaco,pinnacle,Brighton and Hove Albion,1.48
+soccer_uefa_europa_conference_league,4251855bfa310239e70cc7bfd980448e,2026-12-10T20:00:00Z,2026-12-10 21:00,Brighton and Hove Albion,AS Monaco,pinnacle,Draw,4.43
+soccer_uefa_europa_conference_league,4251855bfa310239e70cc7bfd980448e,2026-12-10T20:00:00Z,2026-12-10 21:00,Brighton and Hove Albion,AS Monaco,betclic_fr,AS Monaco,5.9
+soccer_uefa_europa_conference_league,4251855bfa310239e70cc7bfd980448e,2026-12-10T20:00:00Z,2026-12-10 21:00,Brighton and Hove Albion,AS Monaco,betclic_fr,Brighton and Hove Albion,1.47
+soccer_uefa_europa_conference_league,4251855bfa310239e70cc7bfd980448e,2026-12-10T20:00:00Z,2026-12-10 21:00,Brighton and Hove Albion,AS Monaco,betclic_fr,Draw,4.35
+soccer_uefa_europa_conference_league,4251855bfa310239e70cc7bfd980448e,2026-12-10T20:00:00Z,2026-12-10 21:00,Brighton and Hove Albion,AS Monaco,unibet_fr,AS Monaco,5.6
+soccer_uefa_europa_conference_league,4251855bfa310239e70cc7bfd980448e,2026-12-10T20:00:00Z,2026-12-10 21:00,Brighton and Hove Albion,AS Monaco,unibet_fr,Brighton and Hove Albion,1.45
+soccer_uefa_europa_conference_league,4251855bfa310239e70cc7bfd980448e,2026-12-10T20:00:00Z,2026-12-10 21:00,Brighton and Hove Albion,AS Monaco,unibet_fr,Draw,4.1
+soccer_uefa_europa_conference_league,4251855bfa310239e70cc7bfd980448e,2026-12-10T20:00:00Z,2026-12-10 21:00,Brighton and Hove Albion,AS Monaco,williamhill,AS Monaco,6.0
+soccer_uefa_europa_conference_league,4251855bfa310239e70cc7bfd980448e,2026-12-10T20:00:00Z,2026-12-10 21:00,Brighton and Hove Albion,AS Monaco,williamhill,Brighton and Hove Albion,1.44
+soccer_uefa_europa_conference_league,4251855bfa310239e70cc7bfd980448e,2026-12-10T20:00:00Z,2026-12-10 21:00,Brighton and Hove Albion,AS Monaco,williamhill,Draw,4.2
+soccer_uefa_europa_conference_league,4251855bfa310239e70cc7bfd980448e,2026-12-10T20:00:00Z,2026-12-10 21:00,Brighton and Hove Albion,AS Monaco,onexbet,AS Monaco,6.37
+soccer_uefa_europa_conference_league,4251855bfa310239e70cc7bfd980448e,2026-12-10T20:00:00Z,2026-12-10 21:00,Brighton and Hove Albion,AS Monaco,onexbet,Brighton and Hove Albion,1.51
+soccer_uefa_europa_conference_league,4251855bfa310239e70cc7bfd980448e,2026-12-10T20:00:00Z,2026-12-10 21:00,Brighton and Hove Albion,AS Monaco,onexbet,Draw,4.58
+soccer_uefa_europa_conference_league,4251855bfa310239e70cc7bfd980448e,2026-12-10T20:00:00Z,2026-12-10 21:00,Brighton and Hove Albion,AS Monaco,marathonbet,AS Monaco,6.4
+soccer_uefa_europa_conference_league,4251855bfa310239e70cc7bfd980448e,2026-12-10T20:00:00Z,2026-12-10 21:00,Brighton and Hove Albion,AS Monaco,marathonbet,Brighton and Hove Albion,1.52
+soccer_uefa_europa_conference_league,4251855bfa310239e70cc7bfd980448e,2026-12-10T20:00:00Z,2026-12-10 21:00,Brighton and Hove Albion,AS Monaco,marathonbet,Draw,4.6
+soccer_uefa_europa_conference_league,4251855bfa310239e70cc7bfd980448e,2026-12-10T20:00:00Z,2026-12-10 21:00,Brighton and Hove Albion,AS Monaco,betsson,AS Monaco,6.8
+soccer_uefa_europa_conference_league,4251855bfa310239e70cc7bfd980448e,2026-12-10T20:00:00Z,2026-12-10 21:00,Brighton and Hove Albion,AS Monaco,betsson,Brighton and Hove Albion,1.46
+soccer_uefa_europa_conference_league,4251855bfa310239e70cc7bfd980448e,2026-12-10T20:00:00Z,2026-12-10 21:00,Brighton and Hove Albion,AS Monaco,betsson,Draw,4.3
+soccer_uefa_europa_conference_league,a2614561a38a29c8859dcae8f942833f,2026-12-10T20:00:00Z,2026-12-10 21:00,Sint Truiden,Ajax,pinnacle,Ajax,2.11
+soccer_uefa_europa_conference_league,a2614561a38a29c8859dcae8f942833f,2026-12-10T20:00:00Z,2026-12-10 21:00,Sint Truiden,Ajax,pinnacle,Sint Truiden,3.38
+soccer_uefa_europa_conference_league,a2614561a38a29c8859dcae8f942833f,2026-12-10T20:00:00Z,2026-12-10 21:00,Sint Truiden,Ajax,pinnacle,Draw,3.75
+soccer_uefa_europa_conference_league,a2614561a38a29c8859dcae8f942833f,2026-12-10T20:00:00Z,2026-12-10 21:00,Sint Truiden,Ajax,onexbet,Ajax,2.18
+soccer_uefa_europa_conference_league,a2614561a38a29c8859dcae8f942833f,2026-12-10T20:00:00Z,2026-12-10 21:00,Sint Truiden,Ajax,onexbet,Sint Truiden,3.24
+soccer_uefa_europa_conference_league,a2614561a38a29c8859dcae8f942833f,2026-12-10T20:00:00Z,2026-12-10 21:00,Sint Truiden,Ajax,onexbet,Draw,3.71
+soccer_uefa_europa_conference_league,a2614561a38a29c8859dcae8f942833f,2026-12-10T20:00:00Z,2026-12-10 21:00,Sint Truiden,Ajax,marathonbet,Ajax,2.1
+soccer_uefa_europa_conference_league,a2614561a38a29c8859dcae8f942833f,2026-12-10T20:00:00Z,2026-12-10 21:00,Sint Truiden,Ajax,marathonbet,Sint Truiden,3.12
+soccer_uefa_europa_conference_league,a2614561a38a29c8859dcae8f942833f,2026-12-10T20:00:00Z,2026-12-10 21:00,Sint Truiden,Ajax,marathonbet,Draw,3.58
+soccer_uefa_europa_conference_league,a2614561a38a29c8859dcae8f942833f,2026-12-10T20:00:00Z,2026-12-10 21:00,Sint Truiden,Ajax,unibet_fr,Ajax,2.05
+soccer_uefa_europa_conference_league,a2614561a38a29c8859dcae8f942833f,2026-12-10T20:00:00Z,2026-12-10 21:00,Sint Truiden,Ajax,unibet_fr,Sint Truiden,2.9
+soccer_uefa_europa_conference_league,a2614561a38a29c8859dcae8f942833f,2026-12-10T20:00:00Z,2026-12-10 21:00,Sint Truiden,Ajax,unibet_fr,Draw,3.5
+soccer_uefa_europa_conference_league,a2614561a38a29c8859dcae8f942833f,2026-12-10T20:00:00Z,2026-12-10 21:00,Sint Truiden,Ajax,betclic_fr,Ajax,2.05
+soccer_uefa_europa_conference_league,a2614561a38a29c8859dcae8f942833f,2026-12-10T20:00:00Z,2026-12-10 21:00,Sint Truiden,Ajax,betclic_fr,Sint Truiden,3.1
+soccer_uefa_europa_conference_league,a2614561a38a29c8859dcae8f942833f,2026-12-10T20:00:00Z,2026-12-10 21:00,Sint Truiden,Ajax,betclic_fr,Draw,3.7
+soccer_uefa_europa_conference_league,a2614561a38a29c8859dcae8f942833f,2026-12-10T20:00:00Z,2026-12-10 21:00,Sint Truiden,Ajax,williamhill,Ajax,2.15
+soccer_uefa_europa_conference_league,a2614561a38a29c8859dcae8f942833f,2026-12-10T20:00:00Z,2026-12-10 21:00,Sint Truiden,Ajax,williamhill,Sint Truiden,3.0
+soccer_uefa_europa_conference_league,a2614561a38a29c8859dcae8f942833f,2026-12-10T20:00:00Z,2026-12-10 21:00,Sint Truiden,Ajax,williamhill,Draw,3.4
+soccer_uefa_europa_conference_league,a2614561a38a29c8859dcae8f942833f,2026-12-10T20:00:00Z,2026-12-10 21:00,Sint Truiden,Ajax,betsson,Ajax,2.05
+soccer_uefa_europa_conference_league,a2614561a38a29c8859dcae8f942833f,2026-12-10T20:00:00Z,2026-12-10 21:00,Sint Truiden,Ajax,betsson,Sint Truiden,3.15
+soccer_uefa_europa_conference_league,a2614561a38a29c8859dcae8f942833f,2026-12-10T20:00:00Z,2026-12-10 21:00,Sint Truiden,Ajax,betsson,Draw,3.8
+soccer_uefa_europa_conference_league,916533f9980236a56456f6d2c6fe7b83,2026-12-10T20:00:00Z,2026-12-10 21:00,Hajduk Split,FC Nordsjaelland,williamhill,FC Nordsjaelland,2.7
+soccer_uefa_europa_conference_league,916533f9980236a56456f6d2c6fe7b83,2026-12-10T20:00:00Z,2026-12-10 21:00,Hajduk Split,FC Nordsjaelland,williamhill,Hajduk Split,2.45
+soccer_uefa_europa_conference_league,916533f9980236a56456f6d2c6fe7b83,2026-12-10T20:00:00Z,2026-12-10 21:00,Hajduk Split,FC Nordsjaelland,williamhill,Draw,3.2
+soccer_uefa_europa_conference_league,916533f9980236a56456f6d2c6fe7b83,2026-12-10T20:00:00Z,2026-12-10 21:00,Hajduk Split,FC Nordsjaelland,betclic_fr,FC Nordsjaelland,2.7
+soccer_uefa_europa_conference_league,916533f9980236a56456f6d2c6fe7b83,2026-12-10T20:00:00Z,2026-12-10 21:00,Hajduk Split,FC Nordsjaelland,betclic_fr,Hajduk Split,2.42
+soccer_uefa_europa_conference_league,916533f9980236a56456f6d2c6fe7b83,2026-12-10T20:00:00Z,2026-12-10 21:00,Hajduk Split,FC Nordsjaelland,betclic_fr,Draw,3.4
+soccer_uefa_europa_conference_league,916533f9980236a56456f6d2c6fe7b83,2026-12-10T20:00:00Z,2026-12-10 21:00,Hajduk Split,FC Nordsjaelland,unibet_fr,FC Nordsjaelland,2.6
+soccer_uefa_europa_conference_league,916533f9980236a56456f6d2c6fe7b83,2026-12-10T20:00:00Z,2026-12-10 21:00,Hajduk Split,FC Nordsjaelland,unibet_fr,Hajduk Split,2.3
+soccer_uefa_europa_conference_league,916533f9980236a56456f6d2c6fe7b83,2026-12-10T20:00:00Z,2026-12-10 21:00,Hajduk Split,FC Nordsjaelland,unibet_fr,Draw,3.3
+soccer_uefa_europa_conference_league,916533f9980236a56456f6d2c6fe7b83,2026-12-10T20:00:00Z,2026-12-10 21:00,Hajduk Split,FC Nordsjaelland,marathonbet,FC Nordsjaelland,2.76
+soccer_uefa_europa_conference_league,916533f9980236a56456f6d2c6fe7b83,2026-12-10T20:00:00Z,2026-12-10 21:00,Hajduk Split,FC Nordsjaelland,marathonbet,Hajduk Split,2.44
+soccer_uefa_europa_conference_league,916533f9980236a56456f6d2c6fe7b83,2026-12-10T20:00:00Z,2026-12-10 21:00,Hajduk Split,FC Nordsjaelland,marathonbet,Draw,3.3
+soccer_uefa_europa_conference_league,916533f9980236a56456f6d2c6fe7b83,2026-12-10T20:00:00Z,2026-12-10 21:00,Hajduk Split,FC Nordsjaelland,onexbet,FC Nordsjaelland,2.86
+soccer_uefa_europa_conference_league,916533f9980236a56456f6d2c6fe7b83,2026-12-10T20:00:00Z,2026-12-10 21:00,Hajduk Split,FC Nordsjaelland,onexbet,Hajduk Split,2.53
+soccer_uefa_europa_conference_league,916533f9980236a56456f6d2c6fe7b83,2026-12-10T20:00:00Z,2026-12-10 21:00,Hajduk Split,FC Nordsjaelland,onexbet,Draw,3.42
+soccer_uefa_europa_conference_league,916533f9980236a56456f6d2c6fe7b83,2026-12-10T20:00:00Z,2026-12-10 21:00,Hajduk Split,FC Nordsjaelland,pinnacle,FC Nordsjaelland,2.81
+soccer_uefa_europa_conference_league,916533f9980236a56456f6d2c6fe7b83,2026-12-10T20:00:00Z,2026-12-10 21:00,Hajduk Split,FC Nordsjaelland,pinnacle,Hajduk Split,2.58
+soccer_uefa_europa_conference_league,916533f9980236a56456f6d2c6fe7b83,2026-12-10T20:00:00Z,2026-12-10 21:00,Hajduk Split,FC Nordsjaelland,pinnacle,Draw,3.42
+soccer_uefa_europa_conference_league,916533f9980236a56456f6d2c6fe7b83,2026-12-10T20:00:00Z,2026-12-10 21:00,Hajduk Split,FC Nordsjaelland,betsson,FC Nordsjaelland,2.75
+soccer_uefa_europa_conference_league,916533f9980236a56456f6d2c6fe7b83,2026-12-10T20:00:00Z,2026-12-10 21:00,Hajduk Split,FC Nordsjaelland,betsson,Hajduk Split,2.5
+soccer_uefa_europa_conference_league,916533f9980236a56456f6d2c6fe7b83,2026-12-10T20:00:00Z,2026-12-10 21:00,Hajduk Split,FC Nordsjaelland,betsson,Draw,3.35
+soccer_uefa_europa_conference_league,e0d66b08ece6e41c8f1ee2690db3947f,2026-12-10T20:00:00Z,2026-12-10 21:00,FC Thun,Gent,pinnacle,FC Thun,3.17
+soccer_uefa_europa_conference_league,e0d66b08ece6e41c8f1ee2690db3947f,2026-12-10T20:00:00Z,2026-12-10 21:00,FC Thun,Gent,pinnacle,Gent,2.14
+soccer_uefa_europa_conference_league,e0d66b08ece6e41c8f1ee2690db3947f,2026-12-10T20:00:00Z,2026-12-10 21:00,FC Thun,Gent,pinnacle,Draw,3.93
+soccer_uefa_europa_conference_league,e0d66b08ece6e41c8f1ee2690db3947f,2026-12-10T20:00:00Z,2026-12-10 21:00,FC Thun,Gent,onexbet,FC Thun,3.24
+soccer_uefa_europa_conference_league,e0d66b08ece6e41c8f1ee2690db3947f,2026-12-10T20:00:00Z,2026-12-10 21:00,FC Thun,Gent,onexbet,Gent,2.11
+soccer_uefa_europa_conference_league,e0d66b08ece6e41c8f1ee2690db3947f,2026-12-10T20:00:00Z,2026-12-10 21:00,FC Thun,Gent,onexbet,Draw,3.94
+soccer_uefa_europa_conference_league,e0d66b08ece6e41c8f1ee2690db3947f,2026-12-10T20:00:00Z,2026-12-10 21:00,FC Thun,Gent,marathonbet,FC Thun,3.12
+soccer_uefa_europa_conference_league,e0d66b08ece6e41c8f1ee2690db3947f,2026-12-10T20:00:00Z,2026-12-10 21:00,FC Thun,Gent,marathonbet,Gent,2.03
+soccer_uefa_europa_conference_league,e0d66b08ece6e41c8f1ee2690db3947f,2026-12-10T20:00:00Z,2026-12-10 21:00,FC Thun,Gent,marathonbet,Draw,3.8
+soccer_uefa_europa_conference_league,e0d66b08ece6e41c8f1ee2690db3947f,2026-12-10T20:00:00Z,2026-12-10 21:00,FC Thun,Gent,williamhill,FC Thun,3.0
+soccer_uefa_europa_conference_league,e0d66b08ece6e41c8f1ee2690db3947f,2026-12-10T20:00:00Z,2026-12-10 21:00,FC Thun,Gent,williamhill,Gent,2.05
+soccer_uefa_europa_conference_league,e0d66b08ece6e41c8f1ee2690db3947f,2026-12-10T20:00:00Z,2026-12-10 21:00,FC Thun,Gent,williamhill,Draw,3.6
+soccer_uefa_europa_conference_league,e0d66b08ece6e41c8f1ee2690db3947f,2026-12-10T20:00:00Z,2026-12-10 21:00,FC Thun,Gent,unibet_fr,FC Thun,3.0
+soccer_uefa_europa_conference_league,e0d66b08ece6e41c8f1ee2690db3947f,2026-12-10T20:00:00Z,2026-12-10 21:00,FC Thun,Gent,unibet_fr,Gent,1.95
+soccer_uefa_europa_conference_league,e0d66b08ece6e41c8f1ee2690db3947f,2026-12-10T20:00:00Z,2026-12-10 21:00,FC Thun,Gent,unibet_fr,Draw,3.6
+soccer_uefa_europa_conference_league,e0d66b08ece6e41c8f1ee2690db3947f,2026-12-10T20:00:00Z,2026-12-10 21:00,FC Thun,Gent,betclic_fr,FC Thun,3.18
+soccer_uefa_europa_conference_league,e0d66b08ece6e41c8f1ee2690db3947f,2026-12-10T20:00:00Z,2026-12-10 21:00,FC Thun,Gent,betclic_fr,Gent,2.0
+soccer_uefa_europa_conference_league,e0d66b08ece6e41c8f1ee2690db3947f,2026-12-10T20:00:00Z,2026-12-10 21:00,FC Thun,Gent,betclic_fr,Draw,3.75
+soccer_uefa_europa_conference_league,e0d66b08ece6e41c8f1ee2690db3947f,2026-12-10T20:00:00Z,2026-12-10 21:00,FC Thun,Gent,betsson,FC Thun,3.2
+soccer_uefa_europa_conference_league,e0d66b08ece6e41c8f1ee2690db3947f,2026-12-10T20:00:00Z,2026-12-10 21:00,FC Thun,Gent,betsson,Gent,2.1
+soccer_uefa_europa_conference_league,e0d66b08ece6e41c8f1ee2690db3947f,2026-12-10T20:00:00Z,2026-12-10 21:00,FC Thun,Gent,betsson,Draw,3.6
+soccer_uefa_europa_conference_league,01a9f8664d7b121d0754ff42b160d224,2026-12-10T20:00:00Z,2026-12-10 21:00,Hearts,FK Borac Banja Luka,pinnacle,FK Borac Banja Luka,6.08
+soccer_uefa_europa_conference_league,01a9f8664d7b121d0754ff42b160d224,2026-12-10T20:00:00Z,2026-12-10 21:00,Hearts,FK Borac Banja Luka,pinnacle,Hearts,1.53
+soccer_uefa_europa_conference_league,01a9f8664d7b121d0754ff42b160d224,2026-12-10T20:00:00Z,2026-12-10 21:00,Hearts,FK Borac Banja Luka,pinnacle,Draw,4.49
+soccer_uefa_europa_conference_league,01a9f8664d7b121d0754ff42b160d224,2026-12-10T20:00:00Z,2026-12-10 21:00,Hearts,FK Borac Banja Luka,onexbet,FK Borac Banja Luka,6.32
+soccer_uefa_europa_conference_league,01a9f8664d7b121d0754ff42b160d224,2026-12-10T20:00:00Z,2026-12-10 21:00,Hearts,FK Borac Banja Luka,onexbet,Hearts,1.52
+soccer_uefa_europa_conference_league,01a9f8664d7b121d0754ff42b160d224,2026-12-10T20:00:00Z,2026-12-10 21:00,Hearts,FK Borac Banja Luka,onexbet,Draw,4.5
+soccer_uefa_europa_conference_league,01a9f8664d7b121d0754ff42b160d224,2026-12-10T20:00:00Z,2026-12-10 21:00,Hearts,FK Borac Banja Luka,williamhill,FK Borac Banja Luka,5.8
+soccer_uefa_europa_conference_league,01a9f8664d7b121d0754ff42b160d224,2026-12-10T20:00:00Z,2026-12-10 21:00,Hearts,FK Borac Banja Luka,williamhill,Hearts,1.5
+soccer_uefa_europa_conference_league,01a9f8664d7b121d0754ff42b160d224,2026-12-10T20:00:00Z,2026-12-10 21:00,Hearts,FK Borac Banja Luka,williamhill,Draw,4.2
+soccer_uefa_europa_conference_league,01a9f8664d7b121d0754ff42b160d224,2026-12-10T20:00:00Z,2026-12-10 21:00,Hearts,FK Borac Banja Luka,unibet_fr,FK Borac Banja Luka,5.4
+soccer_uefa_europa_conference_league,01a9f8664d7b121d0754ff42b160d224,2026-12-10T20:00:00Z,2026-12-10 21:00,Hearts,FK Borac Banja Luka,unibet_fr,Hearts,1.43
+soccer_uefa_europa_conference_league,01a9f8664d7b121d0754ff42b160d224,2026-12-10T20:00:00Z,2026-12-10 21:00,Hearts,FK Borac Banja Luka,unibet_fr,Draw,4.3
+soccer_uefa_europa_conference_league,01a9f8664d7b121d0754ff42b160d224,2026-12-10T20:00:00Z,2026-12-10 21:00,Hearts,FK Borac Banja Luka,marathonbet,FK Borac Banja Luka,6.1
+soccer_uefa_europa_conference_league,01a9f8664d7b121d0754ff42b160d224,2026-12-10T20:00:00Z,2026-12-10 21:00,Hearts,FK Borac Banja Luka,marathonbet,Hearts,1.47
+soccer_uefa_europa_conference_league,01a9f8664d7b121d0754ff42b160d224,2026-12-10T20:00:00Z,2026-12-10 21:00,Hearts,FK Borac Banja Luka,marathonbet,Draw,4.33
+soccer_uefa_europa_conference_league,01a9f8664d7b121d0754ff42b160d224,2026-12-10T20:00:00Z,2026-12-10 21:00,Hearts,FK Borac Banja Luka,betclic_fr,FK Borac Banja Luka,5.6
+soccer_uefa_europa_conference_league,01a9f8664d7b121d0754ff42b160d224,2026-12-10T20:00:00Z,2026-12-10 21:00,Hearts,FK Borac Banja Luka,betclic_fr,Hearts,1.48
+soccer_uefa_europa_conference_league,01a9f8664d7b121d0754ff42b160d224,2026-12-10T20:00:00Z,2026-12-10 21:00,Hearts,FK Borac Banja Luka,betclic_fr,Draw,4.4
+soccer_uefa_europa_conference_league,01a9f8664d7b121d0754ff42b160d224,2026-12-10T20:00:00Z,2026-12-10 21:00,Hearts,FK Borac Banja Luka,betsson,FK Borac Banja Luka,5.85
+soccer_uefa_europa_conference_league,01a9f8664d7b121d0754ff42b160d224,2026-12-10T20:00:00Z,2026-12-10 21:00,Hearts,FK Borac Banja Luka,betsson,Hearts,1.52
+soccer_uefa_europa_conference_league,01a9f8664d7b121d0754ff42b160d224,2026-12-10T20:00:00Z,2026-12-10 21:00,Hearts,FK Borac Banja Luka,betsson,Draw,4.3
+soccer_uefa_europa_conference_league,c636bad74fdae8e9249d04dff17986f7,2026-12-10T20:00:00Z,2026-12-10 21:00,KF Egnatia,FK Kauno Žalgiris,pinnacle,FK Kauno Žalgiris,4.83
+soccer_uefa_europa_conference_league,c636bad74fdae8e9249d04dff17986f7,2026-12-10T20:00:00Z,2026-12-10 21:00,KF Egnatia,FK Kauno Žalgiris,pinnacle,KF Egnatia,1.74
+soccer_uefa_europa_conference_league,c636bad74fdae8e9249d04dff17986f7,2026-12-10T20:00:00Z,2026-12-10 21:00,KF Egnatia,FK Kauno Žalgiris,pinnacle,Draw,3.91
+soccer_uefa_europa_conference_league,c636bad74fdae8e9249d04dff17986f7,2026-12-10T20:00:00Z,2026-12-10 21:00,KF Egnatia,FK Kauno Žalgiris,onexbet,FK Kauno Žalgiris,4.92
+soccer_uefa_europa_conference_league,c636bad74fdae8e9249d04dff17986f7,2026-12-10T20:00:00Z,2026-12-10 21:00,KF Egnatia,FK Kauno Žalgiris,onexbet,KF Egnatia,1.75
+soccer_uefa_europa_conference_league,c636bad74fdae8e9249d04dff17986f7,2026-12-10T20:00:00Z,2026-12-10 21:00,KF Egnatia,FK Kauno Žalgiris,onexbet,Draw,3.81
+soccer_uefa_europa_conference_league,c636bad74fdae8e9249d04dff17986f7,2026-12-10T20:00:00Z,2026-12-10 21:00,KF Egnatia,FK Kauno Žalgiris,williamhill,FK Kauno Žalgiris,4.33
+soccer_uefa_europa_conference_league,c636bad74fdae8e9249d04dff17986f7,2026-12-10T20:00:00Z,2026-12-10 21:00,KF Egnatia,FK Kauno Žalgiris,williamhill,KF Egnatia,1.75
+soccer_uefa_europa_conference_league,c636bad74fdae8e9249d04dff17986f7,2026-12-10T20:00:00Z,2026-12-10 21:00,KF Egnatia,FK Kauno Žalgiris,williamhill,Draw,3.5
+soccer_uefa_europa_conference_league,c636bad74fdae8e9249d04dff17986f7,2026-12-10T20:00:00Z,2026-12-10 21:00,KF Egnatia,FK Kauno Žalgiris,unibet_fr,FK Kauno Žalgiris,4.2
+soccer_uefa_europa_conference_league,c636bad74fdae8e9249d04dff17986f7,2026-12-10T20:00:00Z,2026-12-10 21:00,KF Egnatia,FK Kauno Žalgiris,unibet_fr,KF Egnatia,1.67
+soccer_uefa_europa_conference_league,c636bad74fdae8e9249d04dff17986f7,2026-12-10T20:00:00Z,2026-12-10 21:00,KF Egnatia,FK Kauno Žalgiris,unibet_fr,Draw,3.5
+soccer_uefa_europa_conference_league,c636bad74fdae8e9249d04dff17986f7,2026-12-10T20:00:00Z,2026-12-10 21:00,KF Egnatia,FK Kauno Žalgiris,marathonbet,FK Kauno Žalgiris,4.75
+soccer_uefa_europa_conference_league,c636bad74fdae8e9249d04dff17986f7,2026-12-10T20:00:00Z,2026-12-10 21:00,KF Egnatia,FK Kauno Žalgiris,marathonbet,KF Egnatia,1.69
+soccer_uefa_europa_conference_league,c636bad74fdae8e9249d04dff17986f7,2026-12-10T20:00:00Z,2026-12-10 21:00,KF Egnatia,FK Kauno Žalgiris,marathonbet,Draw,3.68
+soccer_uefa_europa_conference_league,c636bad74fdae8e9249d04dff17986f7,2026-12-10T20:00:00Z,2026-12-10 21:00,KF Egnatia,FK Kauno Žalgiris,betclic_fr,FK Kauno Žalgiris,4.3
+soccer_uefa_europa_conference_league,c636bad74fdae8e9249d04dff17986f7,2026-12-10T20:00:00Z,2026-12-10 21:00,KF Egnatia,FK Kauno Žalgiris,betclic_fr,KF Egnatia,1.75
+soccer_uefa_europa_conference_league,c636bad74fdae8e9249d04dff17986f7,2026-12-10T20:00:00Z,2026-12-10 21:00,KF Egnatia,FK Kauno Žalgiris,betclic_fr,Draw,3.6
+soccer_uefa_europa_conference_league,c636bad74fdae8e9249d04dff17986f7,2026-12-10T20:00:00Z,2026-12-10 21:00,KF Egnatia,FK Kauno Žalgiris,betsson,FK Kauno Žalgiris,4.65
+soccer_uefa_europa_conference_league,c636bad74fdae8e9249d04dff17986f7,2026-12-10T20:00:00Z,2026-12-10 21:00,KF Egnatia,FK Kauno Žalgiris,betsson,KF Egnatia,1.75
+soccer_uefa_europa_conference_league,c636bad74fdae8e9249d04dff17986f7,2026-12-10T20:00:00Z,2026-12-10 21:00,KF Egnatia,FK Kauno Žalgiris,betsson,Draw,3.6
+soccer_uefa_europa_conference_league,487f146cdc481d4c4c0c0673d4d419a1,2026-12-10T20:00:00Z,2026-12-10 21:00,Mjällby AIF,Pafos FC,pinnacle,Mjällby AIF,2.46
+soccer_uefa_europa_conference_league,487f146cdc481d4c4c0c0673d4d419a1,2026-12-10T20:00:00Z,2026-12-10 21:00,Mjällby AIF,Pafos FC,pinnacle,Pafos FC,2.95
+soccer_uefa_europa_conference_league,487f146cdc481d4c4c0c0673d4d419a1,2026-12-10T20:00:00Z,2026-12-10 21:00,Mjällby AIF,Pafos FC,pinnacle,Draw,3.44
+soccer_uefa_europa_conference_league,487f146cdc481d4c4c0c0673d4d419a1,2026-12-10T20:00:00Z,2026-12-10 21:00,Mjällby AIF,Pafos FC,onexbet,Mjällby AIF,2.4
+soccer_uefa_europa_conference_league,487f146cdc481d4c4c0c0673d4d419a1,2026-12-10T20:00:00Z,2026-12-10 21:00,Mjällby AIF,Pafos FC,onexbet,Pafos FC,3.08
+soccer_uefa_europa_conference_league,487f146cdc481d4c4c0c0673d4d419a1,2026-12-10T20:00:00Z,2026-12-10 21:00,Mjällby AIF,Pafos FC,onexbet,Draw,3.4
+soccer_uefa_europa_conference_league,487f146cdc481d4c4c0c0673d4d419a1,2026-12-10T20:00:00Z,2026-12-10 21:00,Mjällby AIF,Pafos FC,williamhill,Mjällby AIF,2.38
+soccer_uefa_europa_conference_league,487f146cdc481d4c4c0c0673d4d419a1,2026-12-10T20:00:00Z,2026-12-10 21:00,Mjällby AIF,Pafos FC,williamhill,Pafos FC,2.88
+soccer_uefa_europa_conference_league,487f146cdc481d4c4c0c0673d4d419a1,2026-12-10T20:00:00Z,2026-12-10 21:00,Mjällby AIF,Pafos FC,williamhill,Draw,3.1
+soccer_uefa_europa_conference_league,487f146cdc481d4c4c0c0673d4d419a1,2026-12-10T20:00:00Z,2026-12-10 21:00,Mjällby AIF,Pafos FC,unibet_fr,Mjällby AIF,2.2
+soccer_uefa_europa_conference_league,487f146cdc481d4c4c0c0673d4d419a1,2026-12-10T20:00:00Z,2026-12-10 21:00,Mjällby AIF,Pafos FC,unibet_fr,Pafos FC,2.8
+soccer_uefa_europa_conference_league,487f146cdc481d4c4c0c0673d4d419a1,2026-12-10T20:00:00Z,2026-12-10 21:00,Mjällby AIF,Pafos FC,unibet_fr,Draw,3.2
+soccer_uefa_europa_conference_league,487f146cdc481d4c4c0c0673d4d419a1,2026-12-10T20:00:00Z,2026-12-10 21:00,Mjällby AIF,Pafos FC,marathonbet,Mjällby AIF,2.31
+soccer_uefa_europa_conference_league,487f146cdc481d4c4c0c0673d4d419a1,2026-12-10T20:00:00Z,2026-12-10 21:00,Mjällby AIF,Pafos FC,marathonbet,Pafos FC,2.97
+soccer_uefa_europa_conference_league,487f146cdc481d4c4c0c0673d4d419a1,2026-12-10T20:00:00Z,2026-12-10 21:00,Mjällby AIF,Pafos FC,marathonbet,Draw,3.28
+soccer_uefa_europa_conference_league,487f146cdc481d4c4c0c0673d4d419a1,2026-12-10T20:00:00Z,2026-12-10 21:00,Mjällby AIF,Pafos FC,betclic_fr,Mjällby AIF,2.35
+soccer_uefa_europa_conference_league,487f146cdc481d4c4c0c0673d4d419a1,2026-12-10T20:00:00Z,2026-12-10 21:00,Mjällby AIF,Pafos FC,betclic_fr,Pafos FC,2.87
+soccer_uefa_europa_conference_league,487f146cdc481d4c4c0c0673d4d419a1,2026-12-10T20:00:00Z,2026-12-10 21:00,Mjällby AIF,Pafos FC,betclic_fr,Draw,3.28
+soccer_uefa_europa_conference_league,487f146cdc481d4c4c0c0673d4d419a1,2026-12-10T20:00:00Z,2026-12-10 21:00,Mjällby AIF,Pafos FC,betsson,Mjällby AIF,2.42
+soccer_uefa_europa_conference_league,487f146cdc481d4c4c0c0673d4d419a1,2026-12-10T20:00:00Z,2026-12-10 21:00,Mjällby AIF,Pafos FC,betsson,Pafos FC,2.9
+soccer_uefa_europa_conference_league,487f146cdc481d4c4c0c0673d4d419a1,2026-12-10T20:00:00Z,2026-12-10 21:00,Mjällby AIF,Pafos FC,betsson,Draw,3.3

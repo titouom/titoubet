@@ -1,0 +1,1052 @@
+[
+{
+"id": "3baadc83020fffc88db62884a1069b73",
+"sport_key": "soccer_germany_bundesliga",
+"sport_title": "Bundesliga - Germany",
+"commence_time": "2026-12-12T14:30:00Z",
+"home_team": "1. FC Köln",
+"away_team": "RB Leipzig",
+"bookmakers": [
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-12T10:38:57Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:57Z",
+"outcomes": [
+{
+"name": "1. FC Köln",
+"price": 3.92
+},
+{
+"name": "RB Leipzig",
+"price": 1.86
+},
+{
+"name": "Draw",
+"price": 4.26
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-12T10:39:15Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:15Z",
+"outcomes": [
+{
+"name": "1. FC Köln",
+"price": 3.88
+},
+{
+"name": "RB Leipzig",
+"price": 1.9
+},
+{
+"name": "Draw",
+"price": 4.32
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-12T10:38:26Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:26Z",
+"outcomes": [
+{
+"name": "1. FC Köln",
+"price": 3.78
+},
+{
+"name": "RB Leipzig",
+"price": 1.85
+},
+{
+"name": "Draw",
+"price": 4.2
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-12T10:37:42Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:37:42Z",
+"outcomes": [
+{
+"name": "1. FC Köln",
+"price": 3.7
+},
+{
+"name": "RB Leipzig",
+"price": 1.81
+},
+{
+"name": "Draw",
+"price": 4.2
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-12T10:38:40Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:40Z",
+"outcomes": [
+{
+"name": "1. FC Köln",
+"price": 3.5
+},
+{
+"name": "RB Leipzig",
+"price": 1.85
+},
+{
+"name": "Draw",
+"price": 3.9
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-12T10:39:16Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:16Z",
+"outcomes": [
+{
+"name": "1. FC Köln",
+"price": 3.5
+},
+{
+"name": "RB Leipzig",
+"price": 1.74
+},
+{
+"name": "Draw",
+"price": 4.0
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-12T10:38:41Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:41Z",
+"outcomes": [
+{
+"name": "1. FC Köln",
+"price": 3.5
+},
+{
+"name": "RB Leipzig",
+"price": 1.73
+},
+{
+"name": "Draw",
+"price": 4.0
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-12T10:38:44Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:43Z",
+"outcomes": [
+{
+"name": "1. FC Köln",
+"price": 3.7
+},
+{
+"name": "RB Leipzig",
+"price": 1.82
+},
+{
+"name": "Draw",
+"price": 4.1
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "d8cb57580af2597eaa8fff65dce6c22f",
+"sport_key": "soccer_germany_bundesliga",
+"sport_title": "Bundesliga - Germany",
+"commence_time": "2026-12-12T14:30:00Z",
+"home_team": "Borussia Dortmund",
+"away_team": "Augsburg",
+"bookmakers": [
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-12T10:38:58Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:57Z",
+"outcomes": [
+{
+"name": "Augsburg",
+"price": 4.71
+},
+{
+"name": "Borussia Dortmund",
+"price": 1.65
+},
+{
+"name": "Draw",
+"price": 4.71
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-12T10:39:15Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:15Z",
+"outcomes": [
+{
+"name": "Augsburg",
+"price": 4.81
+},
+{
+"name": "Borussia Dortmund",
+"price": 1.68
+},
+{
+"name": "Draw",
+"price": 4.71
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-12T10:38:26Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:26Z",
+"outcomes": [
+{
+"name": "Augsburg",
+"price": 4.75
+},
+{
+"name": "Borussia Dortmund",
+"price": 1.66
+},
+{
+"name": "Draw",
+"price": 4.65
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-12T10:37:42Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:37:42Z",
+"outcomes": [
+{
+"name": "Augsburg",
+"price": 4.6
+},
+{
+"name": "Borussia Dortmund",
+"price": 1.59
+},
+{
+"name": "Draw",
+"price": 4.65
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-12T10:38:40Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:40Z",
+"outcomes": [
+{
+"name": "Augsburg",
+"price": 4.33
+},
+{
+"name": "Borussia Dortmund",
+"price": 1.62
+},
+{
+"name": "Draw",
+"price": 4.2
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-12T10:39:16Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:16Z",
+"outcomes": [
+{
+"name": "Augsburg",
+"price": 4.3
+},
+{
+"name": "Borussia Dortmund",
+"price": 1.54
+},
+{
+"name": "Draw",
+"price": 4.3
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-12T10:38:41Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:41Z",
+"outcomes": [
+{
+"name": "Augsburg",
+"price": 4.2
+},
+{
+"name": "Borussia Dortmund",
+"price": 1.53
+},
+{
+"name": "Draw",
+"price": 4.6
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-12T10:38:44Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:43Z",
+"outcomes": [
+{
+"name": "Augsburg",
+"price": 4.65
+},
+{
+"name": "Borussia Dortmund",
+"price": 1.6
+},
+{
+"name": "Draw",
+"price": 4.5
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "d99f5a9ff1888d50bbdd89c9f4ea22b2",
+"sport_key": "soccer_germany_bundesliga",
+"sport_title": "Bundesliga - Germany",
+"commence_time": "2026-12-12T14:30:00Z",
+"home_team": "SC Paderborn",
+"away_team": "Elversberg",
+"bookmakers": [
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-12T10:38:58Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:57Z",
+"outcomes": [
+{
+"name": "Elversberg",
+"price": 2.84
+},
+{
+"name": "SC Paderborn",
+"price": 2.41
+},
+{
+"name": "Draw",
+"price": 3.88
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-12T10:39:15Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:15Z",
+"outcomes": [
+{
+"name": "Elversberg",
+"price": 2.85
+},
+{
+"name": "SC Paderborn",
+"price": 2.44
+},
+{
+"name": "Draw",
+"price": 3.92
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-12T10:38:26Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:26Z",
+"outcomes": [
+{
+"name": "Elversberg",
+"price": 2.78
+},
+{
+"name": "SC Paderborn",
+"price": 2.38
+},
+{
+"name": "Draw",
+"price": 3.82
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-12T10:37:42Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:37:42Z",
+"outcomes": [
+{
+"name": "Elversberg",
+"price": 2.73
+},
+{
+"name": "SC Paderborn",
+"price": 2.32
+},
+{
+"name": "Draw",
+"price": 3.8
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-12T10:38:40Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:40Z",
+"outcomes": [
+{
+"name": "Elversberg",
+"price": 2.7
+},
+{
+"name": "SC Paderborn",
+"price": 2.3
+},
+{
+"name": "Draw",
+"price": 3.6
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-12T10:39:16Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:16Z",
+"outcomes": [
+{
+"name": "Elversberg",
+"price": 2.6
+},
+{
+"name": "SC Paderborn",
+"price": 2.15
+},
+{
+"name": "Draw",
+"price": 3.75
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-12T10:38:41Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:41Z",
+"outcomes": [
+{
+"name": "Elversberg",
+"price": 2.7
+},
+{
+"name": "SC Paderborn",
+"price": 2.2
+},
+{
+"name": "Draw",
+"price": 3.5
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-12T10:38:44Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:43Z",
+"outcomes": [
+{
+"name": "Elversberg",
+"price": 2.75
+},
+{
+"name": "SC Paderborn",
+"price": 2.35
+},
+{
+"name": "Draw",
+"price": 3.65
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "86f732609723b7b8d7aceda97a57073f",
+"sport_key": "soccer_germany_bundesliga",
+"sport_title": "Bundesliga - Germany",
+"commence_time": "2026-12-12T14:30:00Z",
+"home_team": "VfB Stuttgart",
+"away_team": "Union Berlin",
+"bookmakers": [
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-12T10:38:57Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:57Z",
+"outcomes": [
+{
+"name": "Union Berlin",
+"price": 6.4
+},
+{
+"name": "VfB Stuttgart",
+"price": 1.45
+},
+{
+"name": "Draw",
+"price": 5.35
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-12T10:39:15Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:15Z",
+"outcomes": [
+{
+"name": "Union Berlin",
+"price": 6.68
+},
+{
+"name": "VfB Stuttgart",
+"price": 1.47
+},
+{
+"name": "Draw",
+"price": 5.39
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-12T10:38:26Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:26Z",
+"outcomes": [
+{
+"name": "Union Berlin",
+"price": 6.5
+},
+{
+"name": "VfB Stuttgart",
+"price": 1.43
+},
+{
+"name": "Draw",
+"price": 5.25
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-12T10:37:42Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:37:42Z",
+"outcomes": [
+{
+"name": "Union Berlin",
+"price": 6.1
+},
+{
+"name": "VfB Stuttgart",
+"price": 1.42
+},
+{
+"name": "Draw",
+"price": 5.25
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-12T10:38:40Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:40Z",
+"outcomes": [
+{
+"name": "Union Berlin",
+"price": 6.0
+},
+{
+"name": "VfB Stuttgart",
+"price": 1.4
+},
+{
+"name": "Draw",
+"price": 4.8
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-12T10:39:16Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:16Z",
+"outcomes": [
+{
+"name": "Union Berlin",
+"price": 5.3
+},
+{
+"name": "VfB Stuttgart",
+"price": 1.38
+},
+{
+"name": "Draw",
+"price": 5.1
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-12T10:38:41Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:41Z",
+"outcomes": [
+{
+"name": "Union Berlin",
+"price": 5.6
+},
+{
+"name": "VfB Stuttgart",
+"price": 1.36
+},
+{
+"name": "Draw",
+"price": 5.0
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-12T10:38:44Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:43Z",
+"outcomes": [
+{
+"name": "Union Berlin",
+"price": 6.2
+},
+{
+"name": "VfB Stuttgart",
+"price": 1.42
+},
+{
+"name": "Draw",
+"price": 5.05
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "0ee7d2de961840b4b4d87dbb1ba3655f",
+"sport_key": "soccer_germany_bundesliga",
+"sport_title": "Bundesliga - Germany",
+"commence_time": "2026-12-12T17:30:00Z",
+"home_team": "Borussia Monchengladbach",
+"away_team": "Eintracht Frankfurt",
+"bookmakers": [
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-12T10:38:57Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:57Z",
+"outcomes": [
+{
+"name": "Borussia Monchengladbach",
+"price": 2.95
+},
+{
+"name": "Eintracht Frankfurt",
+"price": 2.26
+},
+{
+"name": "Draw",
+"price": 4.09
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-12T10:39:15Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:15Z",
+"outcomes": [
+{
+"name": "Borussia Monchengladbach",
+"price": 3.02
+},
+{
+"name": "Eintracht Frankfurt",
+"price": 2.29
+},
+{
+"name": "Draw",
+"price": 4.03
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-12T10:37:42Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:37:42Z",
+"outcomes": [
+{
+"name": "Borussia Monchengladbach",
+"price": 2.82
+},
+{
+"name": "Eintracht Frankfurt",
+"price": 2.22
+},
+{
+"name": "Draw",
+"price": 3.95
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-12T10:38:40Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:40Z",
+"outcomes": [
+{
+"name": "Borussia Monchengladbach",
+"price": 2.8
+},
+{
+"name": "Eintracht Frankfurt",
+"price": 2.2
+},
+{
+"name": "Draw",
+"price": 3.7
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-12T10:39:16Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:39:16Z",
+"outcomes": [
+{
+"name": "Borussia Monchengladbach",
+"price": 2.7
+},
+{
+"name": "Eintracht Frankfurt",
+"price": 2.1
+},
+{
+"name": "Draw",
+"price": 3.85
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-12T10:38:41Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:41Z",
+"outcomes": [
+{
+"name": "Borussia Monchengladbach",
+"price": 2.75
+},
+{
+"name": "Eintracht Frankfurt",
+"price": 2.1
+},
+{
+"name": "Draw",
+"price": 3.7
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-12T10:38:26Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:26Z",
+"outcomes": [
+{
+"name": "Borussia Monchengladbach",
+"price": 2.94
+},
+{
+"name": "Eintracht Frankfurt",
+"price": 2.23
+},
+{
+"name": "Draw",
+"price": 3.92
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-12T10:38:44Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-12T10:38:43Z",
+"outcomes": [
+{
+"name": "Borussia Monchengladbach",
+"price": 2.9
+},
+{
+"name": "Eintracht Frankfurt",
+"price": 2.18
+},
+{
+"name": "Draw",
+"price": 3.85
+}
+]
+}
+]
+}
+]
+}
+]

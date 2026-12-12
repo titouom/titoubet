@@ -1,0 +1,212 @@
+[
+{
+"id": "1b63a3566be0565c98f62582f98a34e3",
+"sport_key": "soccer_italy_serie_a",
+"sport_title": "Serie A - Italy",
+"commence_time": "2026-12-11T19:45:00Z",
+"home_team": "Udinese",
+"away_team": "Frosinone",
+"bookmakers": [
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-11T10:59:31Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-11T10:59:31Z",
+"outcomes": [
+{
+"name": "Frosinone",
+"price": 2.31
+},
+{
+"name": "Udinese",
+"price": 3.04
+},
+{
+"name": "Draw",
+"price": 3.73
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-11T10:58:08Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-11T10:58:08Z",
+"outcomes": [
+{
+"name": "Frosinone",
+"price": 2.23
+},
+{
+"name": "Udinese",
+"price": 3.12
+},
+{
+"name": "Draw",
+"price": 3.8
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-11T10:59:48Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-11T10:59:48Z",
+"outcomes": [
+{
+"name": "Frosinone",
+"price": 2.2
+},
+{
+"name": "Udinese",
+"price": 2.9
+},
+{
+"name": "Draw",
+"price": 3.5
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-11T10:58:56Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-11T10:58:56Z",
+"outcomes": [
+{
+"name": "Frosinone",
+"price": 2.27
+},
+{
+"name": "Udinese",
+"price": 3.17
+},
+{
+"name": "Draw",
+"price": 3.86
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-11T10:59:35Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-11T10:59:35Z",
+"outcomes": [
+{
+"name": "Frosinone",
+"price": 2.23
+},
+{
+"name": "Udinese",
+"price": 2.95
+},
+{
+"name": "Draw",
+"price": 3.65
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-11T10:59:49Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-11T10:59:49Z",
+"outcomes": [
+{
+"name": "Frosinone",
+"price": 2.05
+},
+{
+"name": "Udinese",
+"price": 2.85
+},
+{
+"name": "Draw",
+"price": 3.5
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-11T10:59:41Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-11T10:59:41Z",
+"outcomes": [
+{
+"name": "Frosinone",
+"price": 2.1
+},
+{
+"name": "Udinese",
+"price": 2.8
+},
+{
+"name": "Draw",
+"price": 3.6
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-11T10:59:07Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-11T10:59:07Z",
+"outcomes": [
+{
+"name": "Frosinone",
+"price": 2.28
+},
+{
+"name": "Udinese",
+"price": 2.95
+},
+{
+"name": "Draw",
+"price": 3.65
+}
+]
+}
+]
+}
+]
+}
+]
