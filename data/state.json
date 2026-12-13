@@ -1,39 +1,39 @@
 {
- "updated_at": "2026-12-12T12:22:21+01:00",
+ "updated_at": "2026-12-13T12:50:00+01:00",
  "sources": [
   {
    "sport": "Foot",
-   "until": "12/12/2026",
-   "note": "feeds GitHub OK (générés à 11 h 39) : 31 matchs du jour cotés, 28 avec Winamax ; aucun pari à valeur (Winamax 6 à 8 % sous Pinnacle) ; Erzurumspor–Kasimpasa (11 h 30) exclu car commencé ; cotes Winamax écartées pour Estoril–Santa Clara, Iraklis–Aris et Levadeiakos–Asteras (marge > 15 %)"
+   "until": "13/12/2026",
+   "note": "feeds GitHub OK (générés à 11 h 47) : 31 matchs du jour cotés, 29 avec Winamax ; aucun pari à valeur (Winamax 5 à 8 % sous Pinnacle) ; Kocaelispor–Gençlerbirliği (11 h 30) et Lazio–Roma (12 h 30) exclus car commencés avant la publication ; cote Winamax de Guimarães–Alverca écartée (marge 15 %)"
   },
   {
    "sport": "Foot – modèle",
    "until": "07/12/2026",
-   "note": "CSV football-data à jour au 07/12 ; pas d'historique Saudi Pro League : probabilité = juste prix Pinnacle sans marge"
+   "note": "CSV football-data des feeds arrêtés au 07/12 (pas encore mis à jour par football-data.co.uk) : forme sans la journée du 12/12"
   },
   {
    "sport": "Résultats",
-   "until": "11/12/2026",
-   "note": "résultats d'hier via ESPN (5/5) ; CSV football-data pas encore à jour pour le 11/12, pas de double contrôle"
+   "until": "12/12/2026",
+   "note": "résultats d'hier via ESPN (6/6) ; CSV football-data pas à jour pour le 12/12, pas de double contrôle"
   },
   {
    "sport": "Presse",
-   "until": "12/12/2026",
-   "note": "ToffeeWeb, Man City, Squawka, Khel Now, Sports Mole, WorldSoccerTalk lus (09-11/12) ; pas de presse récente pour Eyüpspor–Galatasaray ni Cagliari–Venise"
+   "until": "13/12/2026",
+   "note": "Khel Now, Squawka, Sports Mole, ToffeeWeb, beIN Sports, 24 Saat lus (06-11/12) ; pas de presse récente pour Porto–Estrela, AEK–Volos ni Mainz–Fribourg"
   },
   {
    "sport": "NBA",
-   "until": "11/12/2026",
+   "until": "12/12/2026",
    "note": "retirée du Top ; résultats via ESPN + basketball-reference"
   },
   {
    "sport": "Rugby",
-   "until": "11/12/2026",
+   "until": "13/12/2026",
    "note": "pas de match coté aujourd'hui (pas de cote rugby dans les feeds)"
   },
   {
    "sport": "F1",
-   "until": "29/11/2026",
+   "until": "06/12/2026",
    "note": "saison terminée (GP d'Abou Dhabi le 06/12)"
   },
   {
