@@ -1,34 +1,34 @@
 {
- "updated_at": "2026-12-13T12:50:00+01:00",
+ "updated_at": "2026-12-14T12:50:00+01:00",
  "sources": [
   {
    "sport": "Foot",
-   "until": "13/12/2026",
-   "note": "feeds GitHub OK (générés à 11 h 47) : 31 matchs du jour cotés, 29 avec Winamax ; aucun pari à valeur (Winamax 5 à 8 % sous Pinnacle) ; Kocaelispor–Gençlerbirliği (11 h 30) et Lazio–Roma (12 h 30) exclus car commencés avant la publication ; cote Winamax de Guimarães–Alverca écartée (marge 15 %)"
+   "until": "14/12/2026",
+   "note": "feeds GitHub OK après relance (le run planifié n'avait pas encore tourné à 12 h 17 ; générés à 12 h 18) : 7 matchs du jour cotés, tous avec Winamax ; aucun pari à valeur (Winamax 8 à 10 % sous Pinnacle)"
   },
   {
    "sport": "Foot – modèle",
    "until": "07/12/2026",
-   "note": "CSV football-data des feeds arrêtés au 07/12 (pas encore mis à jour par football-data.co.uk) : forme sans la journée du 12/12"
+   "note": "CSV football-data des feeds toujours arrêtés au 06-07/12 (pas mis à jour par football-data.co.uk) : forme sans les journées du 12-13/12"
   },
   {
    "sport": "Résultats",
-   "until": "12/12/2026",
-   "note": "résultats d'hier via ESPN (6/6) ; CSV football-data pas à jour pour le 12/12, pas de double contrôle"
+   "until": "13/12/2026",
+   "note": "résultats d'hier via ESPN (7/7) ; CSV football-data pas à jour pour le 13/12, pas de double contrôle"
   },
   {
    "sport": "Presse",
-   "until": "13/12/2026",
-   "note": "Khel Now, Squawka, Sports Mole, ToffeeWeb, beIN Sports, 24 Saat lus (06-11/12) ; pas de presse récente pour Porto–Estrela, AEK–Volos ni Mainz–Fribourg"
+   "until": "14/12/2026",
+   "note": "Squawka, FootballDream, Tuttosport, Monza-News, Dia de Jogo, Notícias ao Minuto, Fotomaç, Sporx, Ajansspor lus (09-14/12) ; Sapo refusé ; rien de récent sur Kifisia–OFI"
   },
   {
    "sport": "NBA",
-   "until": "12/12/2026",
+   "until": "13/12/2026",
    "note": "retirée du Top ; résultats via ESPN + basketball-reference"
   },
   {
    "sport": "Rugby",
-   "until": "13/12/2026",
+   "until": "14/12/2026",
    "note": "pas de match coté aujourd'hui (pas de cote rugby dans les feeds)"
   },
   {
