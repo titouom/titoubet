@@ -342,6 +342,74 @@ for slug, horizon in (("soccer/fra.1", 14), ("soccer/fra.coupe_de_france", None)
     save(f"espn_season_{slug.split('/')[1]}.json", json.dumps({"calendar": [d.isoformat() for d in cal], "events": sorted(evs.values(), key=lambda e: e.get("date", ""))}, ensure_ascii=False))
     meta["ok"].append(f"ESPN calendrier {slug} ({len(evs)} matchs sur {len(days)} jours, {fails} échecs, {len(cal)} dates au calendrier)")
 
+# ---------- 6. Joueurs de Ligue 1 : feuilles de match ESPN (buteurs, titulaires, remplacements, tirs) ----------
+cache = os.path.join(os.path.dirname(os.path.dirname(out.rstrip("/"))), "cache", "espn_l1")
+os.makedirs(cache, exist_ok=True)
+js = espn("soccer/fra.1", today_et) or {}
+cal = []
+for c in js.get("leagues", [{}])[0].get("calendar", []):
+    try:
+        cal.append(dt.date.fromisoformat(str(c if isinstance(c, str) else c.get("startDate", ""))[:10]))
+    except ValueError:
+        pass
+new = 0
+for d in sorted(x for x in cal if x <= today_et):
+    marker = os.path.join(cache, f"day-{d.isoformat()}.done")
+    if os.path.exists(marker):
+        continue
+    j = espn("soccer/fra.1", d)
+    if j is None:
+        continue
+    all_done = True
+    for e in j.get("events", []):
+        st_ = (((e.get("competitions") or [{}])[0].get("status") or {}).get("type") or {})
+        if not st_.get("completed"):
+            all_done = False
+            continue
+        fp = os.path.join(cache, f"{e['id']}.json")
+        if os.path.exists(fp):
+            continue
+        st, body, _ = get(f"https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/summary?event={e['id']}", timeout=30)
+        if st != 200:
+            all_done = False
+            continue
+        sm = json.loads(body)
+        comp = (sm.get("header", {}).get("competitions") or [{}])[0]
+        slim = {"id": e["id"], "date": comp.get("date") or e.get("date"),
+                "teams": [{"name": (c.get("team") or {}).get("displayName"), "homeAway": c.get("homeAway"), "score": c.get("score")} for c in comp.get("competitors", [])],
+                "keyEvents": [{"type": (k.get("type") or {}).get("text"), "clock": (k.get("clock") or {}).get("displayValue"),
+                               "team": (k.get("team") or {}).get("displayName"),
+                               "players": [(p.get("athlete") or {}).get("displayName") for p in k.get("participants", [])],
+                               "text": k.get("text", "")[:160]} for k in sm.get("keyEvents", [])],
+                "rosters": [{"team": (r.get("team") or {}).get("displayName"),
+                             "players": [{"name": (x.get("athlete") or {}).get("displayName"), "id": (x.get("athlete") or {}).get("id"),
+                                          "pos": (x.get("position") or {}).get("abbreviation"), "starter": x.get("starter"),
+                                          "subIn": x.get("subbedIn"), "subOut": x.get("subbedOut"),
+                                          "stats": {t.get("name"): t.get("value") for t in x.get("stats", [])}}
+                                         for x in r.get("roster", [])]} for r in sm.get("rosters", [])]}
+        with open(fp, "w", encoding="utf-8") as f:
+            json.dump(slim, f, ensure_ascii=False)
+        new += 1
+    if all_done:
+        open(marker, "w").close()
+n_cache = len([x for x in os.listdir(cache) if x.endswith(".json")])
+meta["ok"].append(f"ESPN feuilles de match Ligue 1 : {n_cache} en cache (+{new})")
+
+# ---------- 7. Coupe de France : page Wikipedia de l'édition (tirage, résultats, tableau) ----------
+y0 = today.year if today.month >= 7 else today.year - 1
+cdf_title = f"Coupe_de_France_de_football_{y0}-{y0 + 1}"
+st, body, _ = get("https://fr.wikipedia.org/w/api.php?" + urllib.parse.urlencode(
+    {"action": "parse", "page": cdf_title, "prop": "wikitext", "format": "json", "formatversion": "2"}), timeout=40)
+try:
+    wt = json.loads(body)["parse"]["wikitext"] if st == 200 else None
+except Exception:
+    wt = None
+if wt:
+    save("cdf_wikipedia.wikitext", wt)
+    meta["ok"].append(f"Wikipedia {cdf_title} ({len(wt)} caractères)")
+else:
+    err("Wikipedia Coupe de France", f"HTTP {st}")
+
 # Ligue 2 (pour les matchs de Coupe de France contre des clubs de L2)
 st, body, _ = get(f"https://www.football-data.co.uk/mmz4281/{season}/F2.csv")
 if st == 200 and body.lstrip(b"\xef\xbb\xbf")[:3] == b"Div":

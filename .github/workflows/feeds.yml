@@ -69,7 +69,7 @@ jobs:
           # garde les 7 derniers jours
           ls -1d feeds/*/ 2>/dev/null | sort | head -n -7 | xargs -r rm -rf
           git checkout -q --orphan feeds-new
-          git add -A feeds
+          git add -A feeds cache
           git -c user.name="TitouBet" -c user.email="titoubet-bot@users.noreply.github.com" commit -qm "Données du ${{ steps.when.outputs.date }}"
           git push -q -f origin feeds-new:feeds
           echo "Publié sur la branche feeds."
