@@ -13,7 +13,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="TitouBet">
-<meta name="theme-color" content="#0A0C14">
+<meta name="theme-color" content="#0D1326">
 <link rel="preload" href="fonts/barlow-condensed-latin-800-italic.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:"Barlow Condensed";font-weight:600;font-display:swap;src:url(fonts/barlow-condensed-latin-600-normal.woff2) format("woff2")}
@@ -197,16 +197,16 @@ footer{color:var(--dim);font-size:12px;text-align:center;padding:10px 16px 40px}
     <div id="cup"></div>
   </section>
 </main>
-<footer><div class="themes" id="themes"><button data-th="">Orange (actuel)</button><button data-th="clair">Clair</button><button data-th="citron">Citron</button><button data-th="gazon">Gazon</button></div><br>TitouBet · pronostics personnels, sans garantie. Une cote mini n'est pas une promesse de gain. Joueurs Info Service : 09 74 75 13 13. Interdit aux moins de 18 ans.</footer>
+<footer><div class="themes" id="themes"><button data-th="clair">Clair</button><button data-th="">Orange</button><button data-th="citron">Citron</button><button data-th="gazon">Gazon</button></div><br>TitouBet · pronostics personnels, sans garantie. Une cote mini n'est pas une promesse de gain. Joueurs Info Service : 09 74 75 13 13. Interdit aux moins de 18 ans.</footer>
 <div class="sheet" id="sheet" aria-hidden="true"><div class="pane" role="dialog" aria-modal="true" aria-labelledby="shT" style="position:relative"><div class="grab"></div><button class="x" id="shX" aria-label="Fermer">×</button><div id="shB"></div></div></div>
 <script>
 {
 const $=id=>document.getElementById(id);
 const THC={"":"#0A0C14",clair:"#0D1326",citron:"#D7FF1E",gazon:"#0E2A1E"};
 function setTheme(t){t=THC[t]!==undefined?t:"";if(t)document.documentElement.dataset.theme=t;else delete document.documentElement.dataset.theme;
-document.querySelector('meta[name=theme-color]').content=THC[t];try{localStorage.setItem("tb-theme",t)}catch(e){}
+document.querySelector('meta[name=theme-color]').content=THC[t];try{localStorage.setItem("tb-style",t)}catch(e){}
 for(const b of document.querySelectorAll("[data-th]"))b.setAttribute("aria-pressed",b.dataset.th===t?"true":"false")}
-{let t="";try{t=localStorage.getItem("tb-theme")||""}catch(e){}const q=new URLSearchParams(location.search).get("theme");if(q!==null)t=q;setTheme(t)}
+{let t="clair";try{const v=localStorage.getItem("tb-style");if(v!==null)t=v}catch(e){}const q=new URLSearchParams(location.search).get("theme");if(q!==null)t=q;setTheme(t)}
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const pct=x=>Math.round(x*100)+" %";
 const odd=x=>Number(x).toLocaleString("fr-FR",{minimumFractionDigits:2,maximumFractionDigits:2});

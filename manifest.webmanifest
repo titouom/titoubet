@@ -3,8 +3,8 @@
  "short_name": "TitouBet",
  "start_url": ".",
  "display": "standalone",
- "background_color": "#0A0C14",
- "theme_color": "#0A0C14",
+ "background_color": "#0D1326",
+ "theme_color": "#0D1326",
  "icons": [
   {
    "src": "icon-192.png",
