@@ -2,7 +2,7 @@ name: Données du jour (feeds)
 
 # Récupère chaque matin vers 11 h 20 (heure de Paris) les CSV football-data, les cotes Winamax (The Odds API)
 # et les résultats (ESPN, basketball-reference), puis les pousse sur la branche « feeds » (hors du site).
-# Les clés viennent des secrets GitHub ODDS_API_KEY / ODDSPAPI_KEY : elles ne sont jamais écrites ni affichées.
+# Depuis le 15/12/2026 : Ligue 1 + Coupe de France, sans cotes Winamax ni clé API (données publiques seulement).
 on:
   schedule:
     - cron: "20 9,10 * * *"   # 9:20 et 10:20 UTC ; seul le passage qui tombe à 11 h à Paris continue (été comme hiver)
@@ -53,9 +53,6 @@ jobs:
 
       - name: Récupérer les données
         if: steps.when.outputs.run == 'yes'
-        env:
-          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
-          ODDS_DAILY_CREDITS: "15"
         run: python3 scripts/fetch_feeds.py "out/feeds/${{ steps.when.outputs.date }}"
 
       - name: Vérifier qu'aucune clé n'est écrite puis publier

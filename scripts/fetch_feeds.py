@@ -38,10 +38,7 @@ SOCCER_KEYS = ["soccer_france_ligue_one", "soccer_epl", "soccer_spain_la_liga", 
                "soccer_uefa_europa_league", "soccer_uefa_europa_conference_league"]
 # 10 bookmakers = 1 crédit : Winamax + des références pour le juste prix
 BOOKS = "winamax_fr,pinnacle,betclic_fr,unibet_fr,parionssport_fr,marathonbet,onexbet,betsson,unibet_eu,williamhill"
-ESPN = ["soccer/fra.1", "soccer/eng.1", "soccer/esp.1", "soccer/ita.1", "soccer/ger.1", "soccer/por.1",
-        "soccer/tur.1", "soccer/gre.1", "soccer/ksa.1", "soccer/uefa.champions", "soccer/uefa.europa",
-        "soccer/uefa.europa.conf", "basketball/nba", "rugby/270559", "rugby/267979", "rugby/270557",
-        "rugby/271937", "rugby/272073", "rugby/180659"]
+ESPN = ["soccer/fra.1", "soccer/fra.coupe_de_france"]  # Ligue 1 + Coupe de France uniquement depuis le 15/12/2026
 NBA_NAMES = {"LA Clippers": "Los Angeles Clippers"}
 
 out = sys.argv[1]
@@ -133,7 +130,9 @@ def odds_api(path, params):
     return st, body, low
 
 
-if not KEY:
+if os.environ.get("ODDS_ENABLED") != "1":
+    meta["odds_api"]["disabled"] = True  # plus de cotes Winamax depuis le 15/12/2026 (Ligue 1 + Coupe de France, sans API)
+elif not KEY:
     err("The Odds API", "secret ODDS_API_KEY absent : pas de cotes Winamax aujourd'hui")
 else:
     st, body, h = odds_api("sports", {})
@@ -245,9 +244,9 @@ w.writerow(["Date", "Visitor", "VisitorPTS", "Home", "HomePTS"])
 w.writerows(sorted(nba.values()))
 save("nba_results.csv", buf.getvalue())
 
-# ---------- 4. basketball-reference (si accessible) ----------
-months = {today_et.strftime("%B").lower()}
-if today_et.day <= 3:
+# ---------- 4. basketball-reference : plus utilisé (NBA retirée) ----------
+months = set()
+if False:
     months.add((today_et.replace(day=1) - dt.timedelta(days=1)).strftime("%B").lower())
 season_nba = today_et.year + 1 if today_et.month >= 8 else today_et.year
 for mo in sorted(months):
@@ -273,6 +272,62 @@ for mo in sorted(months):
     w.writerows(out_rows)
     save(f"nba_bref_{mo}.csv", buf.getvalue())
     meta["ok"].append(f"basketball-reference {mo} ({len(out_rows)} matchs)")
+
+# ---------- 5. Ligue 1 : joueurs (Understat), classement et calendrier (ESPN) ----------
+def understat(season):
+    """Joueurs de Ligue 1 : buts, xG, minutes, matchs, postes, équipe. Deux formats possibles selon le site."""
+    st, body, _ = get(f"https://understat.com/getLeagueData/Ligue_1/{season}", timeout=40)
+    if st == 200 and body[:1] in (b"{", b"["):
+        try:
+            js = json.loads(body)
+            if js.get("players"):
+                return js["players"], js.get("teams"), js.get("dates"), "getLeagueData"
+        except Exception:
+            pass
+    st, body, _ = get(f"https://understat.com/league/Ligue_1/{season}", timeout=40)
+    if st != 200:
+        return None, None, None, f"HTTP {st}"
+    html = body.decode("utf-8", "replace")
+    out = {}
+    for var in ("playersData", "teamsData", "datesData"):
+        mm = re.search(var + r"\s*=\s*JSON\.parse\('(.*?)'\)", html, re.S)
+        if mm:
+            out[var] = json.loads(mm.group(1).encode().decode("unicode_escape"))
+    return out.get("playersData"), out.get("teamsData"), out.get("datesData"), "page"
+
+
+us_season = today.year if today.month >= 7 else today.year - 1
+players, teams, dates, how = understat(us_season)
+if players:
+    save("understat_players.json", json.dumps(players, ensure_ascii=False))
+    if teams:
+        save("understat_teams.json", json.dumps(teams, ensure_ascii=False))
+    if dates:
+        save("understat_matches.json", json.dumps(dates, ensure_ascii=False))
+    meta["ok"].append(f"Understat Ligue 1 {us_season} ({len(players)} joueurs, via {how})")
+else:
+    err("Understat", f"joueurs indisponibles ({how})")
+
+st, body, _ = get("https://site.api.espn.com/apis/v2/sports/soccer/fra.1/standings", timeout=30)
+if st == 200:
+    save("espn_standings_fra1.json", body)
+    meta["ok"].append("ESPN classement Ligue 1")
+else:
+    err("ESPN classement", f"HTTP {st}")
+
+# calendrier et résultats de la saison : Ligue 1 et Coupe de France (juillet -> juin)
+y0 = today.year if today.month >= 7 else today.year - 1
+for slug in ("soccer/fra.1", "soccer/fra.coupe_de_france"):
+    st, body, _ = get(f"https://site.api.espn.com/apis/site/v2/sports/{slug}/scoreboard?dates={y0}0701-{y0 + 1}0630&limit=1000", timeout=60)
+    if st == 200:
+        try:
+            n = len(json.loads(body).get("events", []))
+        except Exception:
+            n = -1
+        save(f"espn_season_{slug.split('/')[1]}.json", body)
+        meta["ok"].append(f"ESPN saison {slug} ({n} matchs)")
+    else:
+        err(f"ESPN saison {slug}", f"HTTP {st}")
 
 save("meta.json", json.dumps(meta, ensure_ascii=False, indent=1))
 print(f"OK : {len(meta['ok'])} sources · échecs : {len(meta['errors'])} · crédits The Odds API utilisés aujourd'hui : {meta['odds_api']['credits_used_today']}")
