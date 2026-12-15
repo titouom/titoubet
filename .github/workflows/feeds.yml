@@ -1,11 +1,11 @@
 name: Données du jour (feeds)
 
-# Récupère chaque matin vers 11 h 20 (heure de Paris) les CSV football-data, les cotes Winamax (The Odds API)
+# Récupère chaque matin vers 9 h 05 (heure de Paris) les CSV football-data, les cotes Winamax (The Odds API)
 # et les résultats (ESPN, basketball-reference), puis les pousse sur la branche « feeds » (hors du site).
 # Depuis le 15/12/2026 : Ligue 1 + Coupe de France, sans cotes Winamax ni clé API (données publiques seulement).
 on:
   schedule:
-    - cron: "20 9,10 * * *"   # 9:20 et 10:20 UTC ; seul le passage qui tombe à 11 h à Paris continue (été comme hiver)
+    - cron: "5 7,8 * * *"   # 7:05 et 8:05 UTC ; seul le passage qui tombe à 9 h à Paris continue (été comme hiver)
   workflow_dispatch:
   push:
     branches: [main]
@@ -27,7 +27,7 @@ jobs:
         id: when
         run: |
           echo "date=$(TZ=Europe/Paris date +%F)" >> "$GITHUB_OUTPUT"
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(TZ=Europe/Paris date +%H)" != "11" ]; then
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(TZ=Europe/Paris date +%H)" != "09" ]; then
             echo "run=no" >> "$GITHUB_OUTPUT"; echo "Pas l'heure de Paris prévue : rien à faire."
           else
             echo "run=yes" >> "$GITHUB_OUTPUT"

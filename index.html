@@ -87,7 +87,7 @@ h2 small{font:500 13px var(--tx);color:var(--mute);text-transform:none;letter-sp
 .lv .st.on{color:var(--live)}
 .lv .h{text-align:right;font-weight:600}.lv .a{font-weight:600}
 .lv .s{font:800 24px/1 var(--hd);min-width:58px;text-align:center}
-.lvbox{border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.lvbox{border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:0 0 6px}
 /* classement */
 table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
 .tbl{background:var(--s1);border:1px solid var(--line);border-radius:14px;overflow:auto}
@@ -163,7 +163,7 @@ footer{color:var(--dim);font-size:12px;text-align:center;padding:10px 16px 40px}
     <div id="matches"></div>
   </section>
   <section id="v-direct" hidden>
-    <h2>Scores en direct <small id="lvinfo">actualisés toutes les 30 secondes</small></h2>
+    <h2>Scores en direct <small id="lvinfo">actualisés toutes les 30 secondes, pendant les matchs</small></h2>
     <div id="live"></div>
   </section>
   <section id="v-classement" hidden>
@@ -251,9 +251,10 @@ return `<p class="sub">Tous les paris · triés du plus probable au moins probab
 
 /* ---------- direct ---------- */
 function renderLive(){const j=S.j;if(!j){$("live").innerHTML="";return}
-$("live").innerHTML=`<div class="lvbox">${j.matches.map(m=>{const lv=S.live[mid(m)];const on=lv&&lv.state==="in";const st=lv?(lv.state==="pre"?esc(m.time||""):esc(lv.detail)):esc(m.time||"");
-return `<div class="lv"><span class="st${on?" on":""}">${st}</span><span class="h">${esc(m.home)}</span><span class="s"${on?' style="color:var(--live)"':""}>${lv&&lv.state!=="pre"?lv.hs+" - "+lv.as:"–"}</span><span class="a">${esc(m.away)}</span></div>`}).join("")}</div>
-${/coupe/i.test(j.competition)?`<p class="lg">Scores de la Coupe de France : seulement pour les matchs suivis par ESPN.</p>`:""}`}
+const byDay={};for(const m of j.matches)(byDay[m.date||""]=byDay[m.date||""]||[]).push(m);
+$("live").innerHTML=Object.keys(byDay).sort().map(d=>`<div class="day">${d?esc(dayLabel(d)):"Date à confirmer"}</div><div class="lvbox">${byDay[d].map(m=>{const lv=S.live[mid(m)];const on=lv&&lv.state==="in";const st=lv&&lv.state!=="pre"?esc(lv.state==="post"?"Terminé":lv.detail):esc(m.time||"");
+return `<div class="lv"><span class="st${on?" on":""}">${st}</span><span class="h">${esc(m.home)}</span><span class="s"${on?' style="color:var(--live)"':""}>${lv&&lv.state!=="pre"?lv.hs+" - "+lv.as:"–"}</span><span class="a">${esc(m.away)}</span></div>`}).join("")}</div>`).join("")+
+(/coupe/i.test(j.competition)?`<p class="lg">Coupe de France : score en direct seulement pour les matchs suivis par ESPN. Sinon, le score final arrive avec la mise à jour du lendemain.</p>`:"")}
 
 /* ---------- classement (recalculé avec les scores en direct) ---------- */
 function liveTable(){const st=S.st;if(!st)return null;const rows=st.rows.map(r=>Object.assign({},r,{live:false}));const pos0={};[...rows].sort(cmp).forEach((r,i)=>pos0[r.team]=i+1);
