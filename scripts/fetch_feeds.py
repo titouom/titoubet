@@ -55,11 +55,11 @@ def clean(s):
     return s.replace(KEY, "***") if KEY else s
 
 
-def get(url, timeout=45, tries=2):
+def get(url, timeout=45, tries=2, headers=None):
     """Renvoie (statut, octets, en-têtes). Ne lève jamais d'exception, n'affiche jamais l'URL complète."""
     for i in range(tries):
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
+            req = urllib.request.Request(url, headers=dict({"User-Agent": UA, "Accept": "*/*"}, **(headers or {})))
             with urllib.request.urlopen(req, timeout=timeout) as r:
                 return r.status, r.read(), dict(r.headers)
         except urllib.error.HTTPError as e:
@@ -276,7 +276,9 @@ for mo in sorted(months):
 # ---------- 5. Ligue 1 : joueurs (Understat), classement et calendrier (ESPN) ----------
 def understat(season):
     """Joueurs de Ligue 1 : buts, xG, minutes, matchs, postes, équipe. Deux formats possibles selon le site."""
-    st, body, _ = get(f"https://understat.com/getLeagueData/Ligue_1/{season}", timeout=40)
+    st, body, _ = get(f"https://understat.com/getLeagueData/Ligue_1/{season}", timeout=40,
+                      headers={"X-Requested-With": "XMLHttpRequest", "Referer": f"https://understat.com/league/Ligue_1/{season}"})
+    first = f"getLeagueData HTTP {st}, {len(body)} octets"
     if st == 200 and body[:1] in (b"{", b"["):
         try:
             js = json.loads(body)
@@ -286,14 +288,14 @@ def understat(season):
             pass
     st, body, _ = get(f"https://understat.com/league/Ligue_1/{season}", timeout=40)
     if st != 200:
-        return None, None, None, f"HTTP {st}"
+        return None, None, None, f"{first} ; page HTTP {st}"
     html = body.decode("utf-8", "replace")
     out = {}
     for var in ("playersData", "teamsData", "datesData"):
         mm = re.search(var + r"\s*=\s*JSON\.parse\('(.*?)'\)", html, re.S)
         if mm:
             out[var] = json.loads(mm.group(1).encode().decode("unicode_escape"))
-    return out.get("playersData"), out.get("teamsData"), out.get("datesData"), "page"
+    return out.get("playersData"), out.get("teamsData"), out.get("datesData"), f"{first} ; page sans données" if not out else "page"
 
 
 us_season = today.year if today.month >= 7 else today.year - 1
@@ -315,19 +317,35 @@ if st == 200:
 else:
     err("ESPN classement", f"HTTP {st}")
 
-# calendrier et résultats de la saison : Ligue 1 et Coupe de France (juillet -> juin)
+# calendrier et résultats de la saison : Ligue 1 et Coupe de France (juillet -> juin), mois par mois
 y0 = today.year if today.month >= 7 else today.year - 1
 for slug in ("soccer/fra.1", "soccer/fra.coupe_de_france"):
-    st, body, _ = get(f"https://site.api.espn.com/apis/site/v2/sports/{slug}/scoreboard?dates={y0}0701-{y0 + 1}0630&limit=1000", timeout=60)
-    if st == 200:
+    evs, fails = {}, 0
+    for k in range(12):
+        y, mo = y0 + (6 + k) // 12, (6 + k) % 12 + 1
+        last = (dt.date(y + (mo == 12), mo % 12 + 1, 1) - dt.timedelta(days=1)).day
+        st, body, _ = get(f"https://site.api.espn.com/apis/site/v2/sports/{slug}/scoreboard?dates={y}{mo:02d}01-{y}{mo:02d}{last}&limit=300", timeout=40)
+        if st != 200:
+            fails += 1
+            continue
         try:
-            n = len(json.loads(body).get("events", []))
+            for e in json.loads(body).get("events", []):
+                evs[e["id"]] = e
         except Exception:
-            n = -1
-        save(f"espn_season_{slug.split('/')[1]}.json", body)
-        meta["ok"].append(f"ESPN saison {slug} ({n} matchs)")
+            fails += 1
+    if evs:
+        save(f"espn_season_{slug.split('/')[1]}.json", json.dumps({"events": sorted(evs.values(), key=lambda e: e.get("date", ""))}, ensure_ascii=False))
+        meta["ok"].append(f"ESPN saison {slug} ({len(evs)} matchs, {fails} mois en échec)")
     else:
-        err(f"ESPN saison {slug}", f"HTTP {st}")
+        err(f"ESPN saison {slug}", f"aucun match ({fails} mois en échec)")
+
+# Ligue 2 (pour les matchs de Coupe de France contre des clubs de L2)
+st, body, _ = get(f"https://www.football-data.co.uk/mmz4281/{season}/F2.csv")
+if st == 200 and body.lstrip(b"\xef\xbb\xbf")[:3] == b"Div":
+    save("football-data/F2.csv", body)
+    meta["ok"].append("football-data F2 (Ligue 2)")
+else:
+    err("football-data F2", f"HTTP {st}")
 
 save("meta.json", json.dumps(meta, ensure_ascii=False, indent=1))
 print(f"OK : {len(meta['ok'])} sources · échecs : {len(meta['errors'])} · crédits The Odds API utilisés aujourd'hui : {meta['odds_api']['credits_used_today']}")
