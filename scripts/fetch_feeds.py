@@ -279,6 +279,7 @@ def understat(season):
     st, body, _ = get(f"https://understat.com/getLeagueData/Ligue_1/{season}", timeout=40,
                       headers={"X-Requested-With": "XMLHttpRequest", "Referer": f"https://understat.com/league/Ligue_1/{season}"})
     first = f"getLeagueData HTTP {st}, {len(body)} octets"
+    save("debug_understat_getLeagueData.txt", body[:4000])
     if st == 200 and body[:1] in (b"{", b"["):
         try:
             js = json.loads(body)
@@ -317,27 +318,29 @@ if st == 200:
 else:
     err("ESPN classement", f"HTTP {st}")
 
-# calendrier et résultats de la saison : Ligue 1 et Coupe de France (juillet -> juin), mois par mois
-y0 = today.year if today.month >= 7 else today.year - 1
-for slug in ("soccer/fra.1", "soccer/fra.coupe_de_france"):
+# calendrier : Ligue 1 (14 prochains jours) et Coupe de France (toutes les dates de la saison, pour le tableau)
+for slug, horizon in (("soccer/fra.1", 14), ("soccer/fra.coupe_de_france", None)):
+    js = espn(slug, today_et)
+    cal = []
+    try:
+        for c in (js or {}).get("leagues", [{}])[0].get("calendar", []):
+            cal.append(dt.date.fromisoformat(str(c if isinstance(c, str) else c.get("startDate", c.get("value", "")))[:10]))
+    except Exception:
+        pass
+    if horizon:
+        days = [today_et + dt.timedelta(days=i) for i in range(horizon)]
+    else:
+        days = sorted(set(d for d in cal if d >= today_et - dt.timedelta(days=200)))
     evs, fails = {}, 0
-    for k in range(12):
-        y, mo = y0 + (6 + k) // 12, (6 + k) % 12 + 1
-        last = (dt.date(y + (mo == 12), mo % 12 + 1, 1) - dt.timedelta(days=1)).day
-        st, body, _ = get(f"https://site.api.espn.com/apis/site/v2/sports/{slug}/scoreboard?dates={y}{mo:02d}01-{y}{mo:02d}{last}&limit=300", timeout=40)
-        if st != 200:
+    for d in days:
+        j = espn(slug, d)
+        if j is None:
             fails += 1
             continue
-        try:
-            for e in json.loads(body).get("events", []):
-                evs[e["id"]] = e
-        except Exception:
-            fails += 1
-    if evs:
-        save(f"espn_season_{slug.split('/')[1]}.json", json.dumps({"events": sorted(evs.values(), key=lambda e: e.get("date", ""))}, ensure_ascii=False))
-        meta["ok"].append(f"ESPN saison {slug} ({len(evs)} matchs, {fails} mois en échec)")
-    else:
-        err(f"ESPN saison {slug}", f"aucun match ({fails} mois en échec)")
+        for e in j.get("events", []):
+            evs[e["id"]] = e
+    save(f"espn_season_{slug.split('/')[1]}.json", json.dumps({"calendar": [d.isoformat() for d in cal], "events": sorted(evs.values(), key=lambda e: e.get("date", ""))}, ensure_ascii=False))
+    meta["ok"].append(f"ESPN calendrier {slug} ({len(evs)} matchs sur {len(days)} jours, {fails} échecs, {len(cal)} dates au calendrier)")
 
 # Ligue 2 (pour les matchs de Coupe de France contre des clubs de L2)
 st, body, _ = get(f"https://www.football-data.co.uk/mmz4281/{season}/F2.csv")
