@@ -319,7 +319,7 @@ else:
     err("ESPN classement", f"HTTP {st}")
 
 # calendrier : Ligue 1 (14 prochains jours) et Coupe de France (toutes les dates de la saison, pour le tableau)
-for slug, horizon in (("soccer/fra.1", 14), ("soccer/fra.coupe_de_france", None)):
+for slug, horizon in (("soccer/fra.1", 21), ("soccer/fra.coupe_de_france", None)):
     js = espn(slug, today_et)
     cal = []
     try:
