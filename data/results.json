@@ -295,5 +295,20 @@
    "2026-12-13-foot-aek-1": "4-0",
    "2026-12-13-foot-crystalpal-2": "2-1"
   }
+ },
+ "2026-12-14": {
+  "date": "2026-12-14",
+  "outcomes": {
+   "2026-12-14-foot-benfica-1": "gagné",
+   "2026-12-14-foot-juventus-1": "perdu",
+   "2026-12-14-foot-gaziantep-2": "gagné",
+   "2026-12-14-foot-atalanta-1": "gagné"
+  },
+  "scores": {
+   "2026-12-14-foot-benfica-1": "3-2",
+   "2026-12-14-foot-juventus-1": "1-2",
+   "2026-12-14-foot-gaziantep-2": "1-3",
+   "2026-12-14-foot-atalanta-1": "3-0"
+  }
  }
 }

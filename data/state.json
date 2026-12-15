@@ -1,34 +1,34 @@
 {
- "updated_at": "2026-12-14T12:50:00+01:00",
+ "updated_at": "2026-12-15T12:45:00+01:00",
  "sources": [
   {
    "sport": "Foot",
-   "until": "14/12/2026",
-   "note": "feeds GitHub OK après relance (le run planifié n'avait pas encore tourné à 12 h 17 ; générés à 12 h 18) : 7 matchs du jour cotés, tous avec Winamax ; aucun pari à valeur (Winamax 8 à 10 % sous Pinnacle)"
+   "until": "15/12/2026",
+   "note": "feeds GitHub OK après relance (le run planifié de 12 h a été sauté ; générés à 12 h 18) : 2 matchs du jour cotés (Saudi Pro League), tous deux avec Winamax ; aucun pari à valeur (Winamax ~10 % sous Pinnacle)"
   },
   {
    "sport": "Foot – modèle",
-   "until": "07/12/2026",
-   "note": "CSV football-data des feeds toujours arrêtés au 06-07/12 (pas mis à jour par football-data.co.uk) : forme sans les journées du 12-13/12"
+   "until": "14/12/2026",
+   "note": "CSV football-data des feeds à jour (13-14/12) ; pas d'historique saoudien : probabilités = marché sans marge, fiabilité faible"
   },
   {
    "sport": "Résultats",
-   "until": "13/12/2026",
-   "note": "résultats d'hier via ESPN (7/7) ; CSV football-data pas à jour pour le 13/12, pas de double contrôle"
+   "until": "14/12/2026",
+   "note": "résultats d'hier 4/4 via ESPN, concordants avec les CSV football-data"
   },
   {
    "sport": "Presse",
-   "until": "14/12/2026",
-   "note": "Squawka, FootballDream, Tuttosport, Monza-News, Dia de Jogo, Notícias ao Minuto, Fotomaç, Sporx, Ajansspor lus (09-14/12) ; Sapo refusé ; rien de récent sur Kifisia–OFI"
+   "until": "15/12/2026",
+   "note": "ONTOUR Football (14-15/12) lu pour les deux matchs saoudiens ; aucune absence signalée"
   },
   {
    "sport": "NBA",
-   "until": "13/12/2026",
+   "until": "14/12/2026",
    "note": "retirée du Top ; résultats via ESPN + basketball-reference"
   },
   {
    "sport": "Rugby",
-   "until": "14/12/2026",
+   "until": "15/12/2026",
    "note": "pas de match coté aujourd'hui (pas de cote rugby dans les feeds)"
   },
   {
