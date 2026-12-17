@@ -1,13 +1,622 @@
 {
  "competition": "Coupe de France",
  "label": "32es de finale",
+ "generated_at": "2026-12-17T18:42:03+00:00",
+ "dates": [
+  "2026-12-18",
+  "2026-12-19",
+  "2026-12-20"
+ ],
+ "notes": [
+  "Publication du 17/12 au soir : horaires corrigés d'après la presse du jour (Reims – Rouen et Nîmes – Cannes avancés au vendredi 18 h). Compositions officielles pas encore connues ; aucune info blessés trouvée pour les matchs du week-end en dehors de Nice – Toulouse.",
+  "Coupe de France : contre les clubs amateurs, les statistiques manquent : fiabilité faible. Les paris « résultat » se jouent sur 90 minutes."
+ ],
  "matches": [
+  {
+   "home": "Nîmes Olympique",
+   "away": "AS Cannes",
+   "date": "2026-12-18",
+   "time": "18:00",
+   "reliability": "faible",
+   "expected_goals": [
+    1.31,
+    1.51
+   ],
+   "expected_corners": 9.5,
+   "expected_cards": 3.5,
+   "context": {
+    "niveaux": "N1 contre L3"
+   },
+   "markets": [
+    {
+     "family": "Résultat",
+     "label": "Victoire Nîmes Olympique",
+     "prob": 0.3198,
+     "fair_odd": 3.13,
+     "min_odd": 3.28,
+     "note": ""
+    },
+    {
+     "family": "Résultat",
+     "label": "Match nul",
+     "prob": 0.2696,
+     "fair_odd": 3.71,
+     "min_odd": 3.89,
+     "note": ""
+    },
+    {
+     "family": "Résultat",
+     "label": "Victoire AS Cannes",
+     "prob": 0.4106,
+     "fair_odd": 2.44,
+     "min_odd": 2.56,
+     "note": ""
+    },
+    {
+     "family": "Double chance",
+     "label": "Nîmes Olympique ou nul",
+     "prob": 0.5894,
+     "fair_odd": 1.7,
+     "min_odd": 1.78,
+     "note": ""
+    },
+    {
+     "family": "Double chance",
+     "label": "AS Cannes ou nul",
+     "prob": 0.6802,
+     "fair_odd": 1.47,
+     "min_odd": 1.54,
+     "note": ""
+    },
+    {
+     "family": "Double chance",
+     "label": "Nîmes Olympique ou AS Cannes (pas de nul)",
+     "prob": 0.7304,
+     "fair_odd": 1.37,
+     "min_odd": 1.44,
+     "note": ""
+    },
+    {
+     "family": "Qualification",
+     "label": "Nîmes Olympique se qualifie",
+     "prob": 0.4448,
+     "fair_odd": 2.25,
+     "min_odd": 2.36,
+     "note": ""
+    },
+    {
+     "family": "Qualification",
+     "label": "AS Cannes se qualifie",
+     "prob": 0.5552,
+     "fair_odd": 1.8,
+     "min_odd": 1.89,
+     "note": ""
+    },
+    {
+     "family": "Nombre de buts",
+     "label": "Plus de 0,5 buts",
+     "prob": 0.9305,
+     "fair_odd": 1.07,
+     "min_odd": 1.13,
+     "note": ""
+    },
+    {
+     "family": "Nombre de buts",
+     "label": "Moins de 0,5 buts",
+     "prob": 0.0695,
+     "fair_odd": 14.39,
+     "min_odd": 15.11,
+     "note": ""
+    },
+    {
+     "family": "Nombre de buts",
+     "label": "Plus de 1,5 buts",
+     "prob": 0.7806,
+     "fair_odd": 1.28,
+     "min_odd": 1.35,
+     "note": ""
+    },
+    {
+     "family": "Nombre de buts",
+     "label": "Moins de 1,5 buts",
+     "prob": 0.2194,
+     "fair_odd": 4.56,
+     "min_odd": 4.79,
+     "note": ""
+    },
+    {
+     "family": "Nombre de buts",
+     "label": "Plus de 2,5 buts",
+     "prob": 0.5337,
+     "fair_odd": 1.87,
+     "min_odd": 1.97,
+     "note": ""
+    },
+    {
+     "family": "Nombre de buts",
+     "label": "Moins de 2,5 buts",
+     "prob": 0.4663,
+     "fair_odd": 2.14,
+     "min_odd": 2.25,
+     "note": ""
+    },
+    {
+     "family": "Nombre de buts",
+     "label": "Plus de 3,5 buts",
+     "prob": 0.311,
+     "fair_odd": 3.22,
+     "min_odd": 3.38,
+     "note": ""
+    },
+    {
+     "family": "Nombre de buts",
+     "label": "Moins de 3,5 buts",
+     "prob": 0.689,
+     "fair_odd": 1.45,
+     "min_odd": 1.52,
+     "note": ""
+    },
+    {
+     "family": "Nombre de buts",
+     "label": "Plus de 4,5 buts",
+     "prob": 0.1544,
+     "fair_odd": 6.48,
+     "min_odd": 6.8,
+     "note": ""
+    },
+    {
+     "family": "Nombre de buts",
+     "label": "Moins de 4,5 buts",
+     "prob": 0.8456,
+     "fair_odd": 1.18,
+     "min_odd": 1.24,
+     "note": ""
+    },
+    {
+     "family": "Nombre de buts",
+     "label": "2 ou 3 buts dans le match",
+     "prob": 0.4696,
+     "fair_odd": 2.13,
+     "min_odd": 2.24,
+     "note": ""
+    },
+    {
+     "family": "Nombre de buts",
+     "label": "1 à 3 buts dans le match",
+     "prob": 0.6196,
+     "fair_odd": 1.61,
+     "min_odd": 1.69,
+     "note": ""
+    },
+    {
+     "family": "Les deux équipes marquent",
+     "label": "Les deux équipes marquent : oui",
+     "prob": 0.577,
+     "fair_odd": 1.73,
+     "min_odd": 1.82,
+     "note": ""
+    },
+    {
+     "family": "Les deux équipes marquent",
+     "label": "Les deux équipes marquent : non",
+     "prob": 0.423,
+     "fair_odd": 2.36,
+     "min_odd": 2.48,
+     "note": ""
+    },
+    {
+     "family": "Buts d'une équipe",
+     "label": "Nîmes Olympique marque au moins 1 but",
+     "prob": 0.7291,
+     "fair_odd": 1.37,
+     "min_odd": 1.44,
+     "note": ""
+    },
+    {
+     "family": "Buts d'une équipe",
+     "label": "Nîmes Olympique marque au moins 2 buts",
+     "prob": 0.3753,
+     "fair_odd": 2.66,
+     "min_odd": 2.8,
+     "note": ""
+    },
+    {
+     "family": "Buts d'une équipe",
+     "label": "Nîmes Olympique ne marque pas",
+     "prob": 0.2709,
+     "fair_odd": 3.69,
+     "min_odd": 3.88,
+     "note": ""
+    },
+    {
+     "family": "Buts d'une équipe",
+     "label": "Nîmes Olympique gagne sans encaisser",
+     "prob": 0.1521,
+     "fair_odd": 6.57,
+     "min_odd": 6.9,
+     "note": ""
+    },
+    {
+     "family": "Buts d'une équipe",
+     "label": "AS Cannes marque au moins 1 but",
+     "prob": 0.7784,
+     "fair_odd": 1.28,
+     "min_odd": 1.35,
+     "note": ""
+    },
+    {
+     "family": "Buts d'une équipe",
+     "label": "AS Cannes marque au moins 2 buts",
+     "prob": 0.4445,
+     "fair_odd": 2.25,
+     "min_odd": 2.36,
+     "note": ""
+    },
+    {
+     "family": "Buts d'une équipe",
+     "label": "AS Cannes ne marque pas",
+     "prob": 0.2216,
+     "fair_odd": 4.51,
+     "min_odd": 4.74,
+     "note": ""
+    },
+    {
+     "family": "Buts d'une équipe",
+     "label": "AS Cannes gagne sans encaisser",
+     "prob": 0.2014,
+     "fair_odd": 4.97,
+     "min_odd": 5.21,
+     "note": ""
+    },
+    {
+     "family": "Résultat + buts",
+     "label": "Victoire Nîmes Olympique et plus de 1,5 buts",
+     "prob": 0.2509,
+     "fair_odd": 3.99,
+     "min_odd": 4.19,
+     "note": ""
+    },
+    {
+     "family": "Résultat + buts",
+     "label": "Victoire Nîmes Olympique et moins de 3,5 buts",
+     "prob": 0.2196,
+     "fair_odd": 4.55,
+     "min_odd": 4.78,
+     "note": ""
+    },
+    {
+     "family": "Résultat + buts",
+     "label": "Victoire Nîmes Olympique et les deux marquent",
+     "prob": 0.1677,
+     "fair_odd": 5.96,
+     "min_odd": 6.26,
+     "note": ""
+    },
+    {
+     "family": "Résultat + buts",
+     "label": "Victoire AS Cannes et plus de 1,5 buts",
+     "prob": 0.3296,
+     "fair_odd": 3.03,
+     "min_odd": 3.19,
+     "note": ""
+    },
+    {
+     "family": "Résultat + buts",
+     "label": "Victoire AS Cannes et moins de 3,5 buts",
+     "prob": 0.2724,
+     "fair_odd": 3.67,
+     "min_odd": 3.85,
+     "note": ""
+    },
+    {
+     "family": "Résultat + buts",
+     "label": "Victoire AS Cannes et les deux marquent",
+     "prob": 0.2092,
+     "fair_odd": 4.78,
+     "min_odd": 5.02,
+     "note": ""
+    },
+    {
+     "family": "Résultat + buts",
+     "label": "Nul et moins de 2,5 buts",
+     "prob": 0.1971,
+     "fair_odd": 5.07,
+     "min_odd": 5.33,
+     "note": ""
+    },
+    {
+     "family": "Score exact",
+     "label": "Score exact 1-1",
+     "prob": 0.1276,
+     "fair_odd": 7.84,
+     "min_odd": 8.62,
+     "note": ""
+    },
+    {
+     "family": "Score exact",
+     "label": "Score exact 1-2",
+     "prob": 0.089,
+     "fair_odd": 11.23,
+     "min_odd": 12.36,
+     "note": ""
+    },
+    {
+     "family": "Score exact",
+     "label": "Score exact 0-1",
+     "prob": 0.081,
+     "fair_odd": 12.35,
+     "min_odd": 13.58,
+     "note": ""
+    },
+    {
+     "family": "Mi-temps",
+     "label": "Nîmes Olympique mène à la mi-temps",
+     "prob": 0.2652,
+     "fair_odd": 3.77,
+     "min_odd": 4.15,
+     "note": ""
+    },
+    {
+     "family": "Mi-temps",
+     "label": "Nul à la mi-temps",
+     "prob": 0.4144,
+     "fair_odd": 2.41,
+     "min_odd": 2.65,
+     "note": ""
+    },
+    {
+     "family": "Mi-temps",
+     "label": "AS Cannes mène à la mi-temps",
+     "prob": 0.3203,
+     "fair_odd": 3.12,
+     "min_odd": 3.43,
+     "note": ""
+    },
+    {
+     "family": "Mi-temps",
+     "label": "Plus de 0,5 but en 1re mi-temps",
+     "prob": 0.7057,
+     "fair_odd": 1.42,
+     "min_odd": 1.56,
+     "note": ""
+    },
+    {
+     "family": "Mi-temps",
+     "label": "Moins de 1,5 but en 1re mi-temps",
+     "prob": 0.6543,
+     "fair_odd": 1.53,
+     "min_odd": 1.68,
+     "note": ""
+    },
+    {
+     "family": "Mi-temps",
+     "label": "Plus de buts en 2e mi-temps qu'en 1re",
+     "prob": 0.4589,
+     "fair_odd": 2.18,
+     "min_odd": 2.4,
+     "note": ""
+    },
+    {
+     "family": "Mi-temps / fin de match",
+     "label": "Mi-temps AS Cannes / fin de match AS Cannes",
+     "prob": 0.2465,
+     "fair_odd": 4.06,
+     "min_odd": 4.46,
+     "note": ""
+    },
+    {
+     "family": "Mi-temps / fin de match",
+     "label": "Mi-temps Nîmes Olympique / fin de match Nîmes Olympique",
+     "prob": 0.1872,
+     "fair_odd": 5.34,
+     "min_odd": 5.88,
+     "note": ""
+    },
+    {
+     "family": "Mi-temps / fin de match",
+     "label": "Mi-temps nul / fin de match AS Cannes",
+     "prob": 0.1473,
+     "fair_odd": 6.79,
+     "min_odd": 7.47,
+     "note": ""
+    },
+    {
+     "family": "Corners",
+     "label": "Plus de 7,5 corners",
+     "prob": 0.7228,
+     "fair_odd": 1.38,
+     "min_odd": 1.52,
+     "note": "moyennes de la ligue (équipe sans données)"
+    },
+    {
+     "family": "Corners",
+     "label": "Moins de 7,5 corners",
+     "prob": 0.2772,
+     "fair_odd": 3.61,
+     "min_odd": 3.97,
+     "note": "moyennes de la ligue (équipe sans données)"
+    },
+    {
+     "family": "Corners",
+     "label": "Plus de 8,5 corners",
+     "prob": 0.6002,
+     "fair_odd": 1.67,
+     "min_odd": 1.83,
+     "note": "moyennes de la ligue (équipe sans données)"
+    },
+    {
+     "family": "Corners",
+     "label": "Moins de 8,5 corners",
+     "prob": 0.3998,
+     "fair_odd": 2.5,
+     "min_odd": 2.75,
+     "note": "moyennes de la ligue (équipe sans données)"
+    },
+    {
+     "family": "Corners",
+     "label": "Plus de 9,5 corners",
+     "prob": 0.472,
+     "fair_odd": 2.12,
+     "min_odd": 2.33,
+     "note": "moyennes de la ligue (équipe sans données)"
+    },
+    {
+     "family": "Corners",
+     "label": "Moins de 9,5 corners",
+     "prob": 0.528,
+     "fair_odd": 1.89,
+     "min_odd": 2.08,
+     "note": "moyennes de la ligue (équipe sans données)"
+    },
+    {
+     "family": "Corners",
+     "label": "Plus de 10,5 corners",
+     "prob": 0.3509,
+     "fair_odd": 2.85,
+     "min_odd": 3.13,
+     "note": "moyennes de la ligue (équipe sans données)"
+    },
+    {
+     "family": "Corners",
+     "label": "Moins de 10,5 corners",
+     "prob": 0.6491,
+     "fair_odd": 1.54,
+     "min_odd": 1.69,
+     "note": "moyennes de la ligue (équipe sans données)"
+    },
+    {
+     "family": "Corners",
+     "label": "Plus de 11,5 corners",
+     "prob": 0.2465,
+     "fair_odd": 4.06,
+     "min_odd": 4.46,
+     "note": "moyennes de la ligue (équipe sans données)"
+    },
+    {
+     "family": "Corners",
+     "label": "Moins de 11,5 corners",
+     "prob": 0.7535,
+     "fair_odd": 1.33,
+     "min_odd": 1.46,
+     "note": "moyennes de la ligue (équipe sans données)"
+    },
+    {
+     "family": "Corners",
+     "label": "Nîmes Olympique obtient plus de corners",
+     "prob": 0.5286,
+     "fair_odd": 1.89,
+     "min_odd": 2.08,
+     "note": "moyennes de la ligue (équipe sans données)"
+    },
+    {
+     "family": "Corners",
+     "label": "AS Cannes obtient plus de corners",
+     "prob": 0.3433,
+     "fair_odd": 2.91,
+     "min_odd": 3.2,
+     "note": "moyennes de la ligue (équipe sans données)"
+    },
+    {
+     "family": "Cartons",
+     "label": "Plus de 2,5 cartons jaunes",
+     "prob": 0.6879,
+     "fair_odd": 1.45,
+     "min_odd": 1.6,
+     "note": "moyennes de la ligue (équipe sans données)"
+    },
+    {
+     "family": "Cartons",
+     "label": "Moins de 2,5 cartons jaunes",
+     "prob": 0.3121,
+     "fair_odd": 3.2,
+     "min_odd": 3.52,
+     "note": "moyennes de la ligue (équipe sans données)"
+    },
+    {
+     "family": "Cartons",
+     "label": "Plus de 3,5 cartons jaunes",
+     "prob": 0.4736,
+     "fair_odd": 2.11,
+     "min_odd": 2.32,
+     "note": "moyennes de la ligue (équipe sans données)"
+    },
+    {
+     "family": "Cartons",
+     "label": "Moins de 3,5 cartons jaunes",
+     "prob": 0.5264,
+     "fair_odd": 1.9,
+     "min_odd": 2.09,
+     "note": "moyennes de la ligue (équipe sans données)"
+    },
+    {
+     "family": "Cartons",
+     "label": "Plus de 4,5 cartons jaunes",
+     "prob": 0.2836,
+     "fair_odd": 3.53,
+     "min_odd": 3.88,
+     "note": "moyennes de la ligue (équipe sans données)"
+    },
+    {
+     "family": "Cartons",
+     "label": "Moins de 4,5 cartons jaunes",
+     "prob": 0.7164,
+     "fair_odd": 1.4,
+     "min_odd": 1.54,
+     "note": "moyennes de la ligue (équipe sans données)"
+    },
+    {
+     "family": "Cartons",
+     "label": "Plus de 5,5 cartons jaunes",
+     "prob": 0.1487,
+     "fair_odd": 6.72,
+     "min_odd": 7.4,
+     "note": "moyennes de la ligue (équipe sans données)"
+    },
+    {
+     "family": "Cartons",
+     "label": "Moins de 5,5 cartons jaunes",
+     "prob": 0.8513,
+     "fair_odd": 1.17,
+     "min_odd": 1.29,
+     "note": "moyennes de la ligue (équipe sans données)"
+    }
+   ],
+   "picks": [
+    {
+     "family": "Nombre de buts",
+     "label": "Moins de 4,5 buts",
+     "prob": 0.8456,
+     "fair_odd": 1.18,
+     "min_odd": 1.24,
+     "note": ""
+    },
+    {
+     "family": "Buts d'une équipe",
+     "label": "AS Cannes marque au moins 1 but",
+     "prob": 0.7784,
+     "fair_odd": 1.28,
+     "min_odd": 1.35,
+     "note": ""
+    },
+    {
+     "family": "Double chance",
+     "label": "Nîmes Olympique ou AS Cannes (pas de nul)",
+     "prob": 0.7304,
+     "fair_odd": 1.37,
+     "min_odd": 1.44,
+     "note": ""
+    }
+   ],
+   "start": "2026-12-18T18:00:00+01:00",
+   "analysis": "Niveaux : N1 contre L3. Buts attendus 1,31 – 1,51, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : moins de 4,5 buts (85 %).",
+   "press": "Footeo, 17/12 : match programmé le vendredi 18 décembre à 18 h (beIN Sports 2)."
+  },
   {
    "home": "OGC Nice",
    "away": "Toulouse FC",
    "date": "2026-12-18",
    "time": "18:00",
-   "reliability": "faible",
+   "reliability": "normale",
    "expected_goals": [
     1.51,
     1.26
@@ -726,8 +1335,607 @@
     }
    ],
    "start": "2026-12-18T18:00:00+01:00",
-   "analysis": "Niveaux : L1 contre L1. Buts attendus 1,51 – 1,26, environ 9,0 corners et 3,1 cartons. Pronostic le plus probable : moins de 4,5 buts (85 %). Coup d'envoi à 18 h. Nice sans Bombito, Abergel ni Mendy (blessés) ; le jeune Teddy Boulhendi annoncé titulaire dans les buts ; Toulouse sans Nicolaisen (blessé) ni Sigur (suspendu).",
+   "analysis": "Niveaux : L1 contre L1. Buts attendus 1,51 – 1,26, environ 9,0 corners et 3,1 cartons. Pronostic le plus probable : moins de 4,5 buts (85 %). Coup d'envoi à 18 h. Nice reste sur deux défaites en L1 (0-1 à Marseille, 1-2 contre Lens) ; Toulouse a fait 1-1 à Auxerre. Nice sans Bombito, Abergel ni Mendy (blessés), le jeune Teddy Boulhendi annoncé titulaire dans les buts ; Toulouse sans Nicolaisen (blessé) ni Sigur (suspendu).",
    "press": "Ogcnissa.com, 16/12 : Bombito, Abergel et Mendy blessés, Boulhendi titulaire dans les buts, Diop (cheville) dans le groupe ; côté Toulouse, Nicolaisen blessé et Sigur suspendu."
+  },
+  {
+   "home": "Stade de Reims",
+   "away": "FC Rouen 1899",
+   "date": "2026-12-18",
+   "time": "18:00",
+   "reliability": "faible",
+   "expected_goals": [
+    2.23,
+    0.95
+   ],
+   "expected_corners": 9.5,
+   "expected_cards": 3.5,
+   "context": {
+    "niveaux": "L2 contre L3"
+   },
+   "markets": [
+    {
+     "family": "Résultat",
+     "label": "Victoire Stade de Reims",
+     "prob": 0.6559,
+     "fair_odd": 1.52,
+     "min_odd": 1.6,
+     "note": ""
+    },
+    {
+     "family": "Résultat",
+     "label": "Match nul",
+     "prob": 0.2032,
+     "fair_odd": 4.92,
+     "min_odd": 5.17,
+     "note": ""
+    },
+    {
+     "family": "Résultat",
+     "label": "Victoire FC Rouen 1899",
+     "prob": 0.1409,
+     "fair_odd": 7.1,
+     "min_odd": 7.45,
+     "note": ""
+    },
+    {
+     "family": "Double chance",
+     "label": "Stade de Reims ou nul",
+     "prob": 0.8591,
+     "fair_odd": 1.16,
+     "min_odd": 1.22,
+     "note": ""
+    },
+    {
+     "family": "Double chance",
+     "label": "FC Rouen 1899 ou nul",
+     "prob": 0.3441,
+     "fair_odd": 2.91,
+     "min_odd": 3.05,
+     "note": ""
+    },
+    {
+     "family": "Double chance",
+     "label": "Stade de Reims ou FC Rouen 1899 (pas de nul)",
+     "prob": 0.7968,
+     "fair_odd": 1.26,
+     "min_odd": 1.32,
+     "note": ""
+    },
+    {
+     "family": "Qualification",
+     "label": "Stade de Reims se qualifie",
+     "prob": 0.7994,
+     "fair_odd": 1.25,
+     "min_odd": 1.31,
+     "note": ""
+    },
+    {
+     "family": "Qualification",
+     "label": "FC Rouen 1899 se qualifie",
+     "prob": 0.2006,
+     "fair_odd": 4.98,
+     "min_odd": 5.23,
+     "note": ""
+    },
+    {
+     "family": "Nombre de buts",
+     "label": "Plus de 0,5 buts",
+     "prob": 0.9513,
+     "fair_odd": 1.05,
+     "min_odd": 1.1,
+     "note": ""
+    },
+    {
+     "family": "Nombre de buts",
+     "label": "Moins de 0,5 buts",
+     "prob": 0.0487,
+     "fair_odd": 20.55,
+     "min_odd": 21.58,
+     "note": ""
+    },
+    {
+     "family": "Nombre de buts",
+     "label": "Plus de 1,5 buts",
+     "prob": 0.8332,
+     "fair_odd": 1.2,
+     "min_odd": 1.26,
+     "note": ""
+    },
+    {
+     "family": "Nombre de buts",
+     "label": "Moins de 1,5 buts",
+     "prob": 0.1668,
+     "fair_odd": 5.99,
+     "min_odd": 6.29,
+     "note": ""
+    },
+    {
+     "family": "Nombre de buts",
+     "label": "Plus de 2,5 buts",
+     "prob": 0.6158,
+     "fair_odd": 1.62,
+     "min_odd": 1.71,
+     "note": ""
+    },
+    {
+     "family": "Nombre de buts",
+     "label": "Moins de 2,5 buts",
+     "prob": 0.3842,
+     "fair_odd": 2.6,
+     "min_odd": 2.73,
+     "note": ""
+    },
+    {
+     "family": "Nombre de buts",
+     "label": "Plus de 3,5 buts",
+     "prob": 0.3929,
+     "fair_odd": 2.55,
+     "min_odd": 2.67,
+     "note": ""
+    },
+    {
+     "family": "Nombre de buts",
+     "label": "Moins de 3,5 buts",
+     "prob": 0.6071,
+     "fair_odd": 1.65,
+     "min_odd": 1.73,
+     "note": ""
+    },
+    {
+     "family": "Nombre de buts",
+     "label": "Plus de 4,5 buts",
+     "prob": 0.2157,
+     "fair_odd": 4.64,
+     "min_odd": 4.87,
+     "note": ""
+    },
+    {
+     "family": "Nombre de buts",
+     "label": "Moins de 4,5 buts",
+     "prob": 0.7843,
+     "fair_odd": 1.28,
+     "min_odd": 1.34,
+     "note": ""
+    },
+    {
+     "family": "Nombre de buts",
+     "label": "2 ou 3 buts dans le match",
+     "prob": 0.4403,
+     "fair_odd": 2.27,
+     "min_odd": 2.38,
+     "note": ""
+    },
+    {
+     "family": "Nombre de buts",
+     "label": "1 à 3 buts dans le match",
+     "prob": 0.5584,
+     "fair_odd": 1.79,
+     "min_odd": 1.88,
+     "note": ""
+    },
+    {
+     "family": "Les deux équipes marquent",
+     "label": "Les deux équipes marquent : oui",
+     "prob": 0.5547,
+     "fair_odd": 1.8,
+     "min_odd": 1.89,
+     "note": ""
+    },
+    {
+     "family": "Les deux équipes marquent",
+     "label": "Les deux équipes marquent : non",
+     "prob": 0.4453,
+     "fair_odd": 2.25,
+     "min_odd": 2.36,
+     "note": ""
+    },
+    {
+     "family": "Buts d'une équipe",
+     "label": "Stade de Reims marque au moins 1 but",
+     "prob": 0.8923,
+     "fair_odd": 1.12,
+     "min_odd": 1.18,
+     "note": ""
+    },
+    {
+     "family": "Buts d'une équipe",
+     "label": "Stade de Reims marque au moins 2 buts",
+     "prob": 0.6523,
+     "fair_odd": 1.53,
+     "min_odd": 1.61,
+     "note": ""
+    },
+    {
+     "family": "Buts d'une équipe",
+     "label": "Stade de Reims ne marque pas",
+     "prob": 0.1077,
+     "fair_odd": 9.28,
+     "min_odd": 9.75,
+     "note": ""
+    },
+    {
+     "family": "Buts d'une équipe",
+     "label": "Stade de Reims gagne sans encaisser",
+     "prob": 0.3376,
+     "fair_odd": 2.96,
+     "min_odd": 3.11,
+     "note": ""
+    },
+    {
+     "family": "Buts d'une équipe",
+     "label": "FC Rouen 1899 marque au moins 1 but",
+     "prob": 0.6138,
+     "fair_odd": 1.63,
+     "min_odd": 1.71,
+     "note": ""
+    },
+    {
+     "family": "Buts d'une équipe",
+     "label": "FC Rouen 1899 marque au moins 2 buts",
+     "prob": 0.2463,
+     "fair_odd": 4.06,
+     "min_odd": 4.26,
+     "note": ""
+    },
+    {
+     "family": "Buts d'une équipe",
+     "label": "FC Rouen 1899 ne marque pas",
+     "prob": 0.3862,
+     "fair_odd": 2.59,
+     "min_odd": 2.72,
+     "note": ""
+    },
+    {
+     "family": "Buts d'une équipe",
+     "label": "FC Rouen 1899 gagne sans encaisser",
+     "prob": 0.0591,
+     "fair_odd": 16.93,
+     "min_odd": 17.78,
+     "note": ""
+    },
+    {
+     "family": "Résultat + buts",
+     "label": "Victoire Stade de Reims et plus de 1,5 buts",
+     "prob": 0.5702,
+     "fair_odd": 1.75,
+     "min_odd": 1.84,
+     "note": ""
+    },
+    {
+     "family": "Résultat + buts",
+     "label": "Victoire Stade de Reims et moins de 3,5 buts",
+     "prob": 0.3639,
+     "fair_odd": 2.75,
+     "min_odd": 2.89,
+     "note": ""
+    },
+    {
+     "family": "Résultat + buts",
+     "label": "Victoire Stade de Reims et les deux marquent",
+     "prob": 0.3183,
+     "fair_odd": 3.14,
+     "min_odd": 3.3,
+     "note": ""
+    },
+    {
+     "family": "Résultat + buts",
+     "label": "Victoire FC Rouen 1899 et plus de 1,5 buts",
+     "prob": 0.1084,
+     "fair_odd": 9.23,
+     "min_odd": 9.69,
+     "note": ""
+    },
+    {
+     "family": "Résultat + buts",
+     "label": "Victoire FC Rouen 1899 et moins de 3,5 buts",
+     "prob": 0.0993,
+     "fair_odd": 10.07,
+     "min_odd": 10.58,
+     "note": ""
+    },
+    {
+     "family": "Résultat + buts",
+     "label": "Victoire FC Rouen 1899 et les deux marquent",
+     "prob": 0.0818,
+     "fair_odd": 12.22,
+     "min_odd": 12.83,
+     "note": ""
+    },
+    {
+     "family": "Résultat + buts",
+     "label": "Nul et moins de 2,5 buts",
+     "prob": 0.1439,
+     "fair_odd": 6.95,
+     "min_odd": 7.3,
+     "note": ""
+    },
+    {
+     "family": "Score exact",
+     "label": "Score exact 2-0",
+     "prob": 0.1033,
+     "fair_odd": 9.68,
+     "min_odd": 10.65,
+     "note": ""
+    },
+    {
+     "family": "Score exact",
+     "label": "Score exact 2-1",
+     "prob": 0.0983,
+     "fair_odd": 10.18,
+     "min_odd": 11.2,
+     "note": ""
+    },
+    {
+     "family": "Score exact",
+     "label": "Score exact 1-1",
+     "prob": 0.0952,
+     "fair_odd": 10.5,
+     "min_odd": 11.55,
+     "note": ""
+    },
+    {
+     "family": "Mi-temps",
+     "label": "Stade de Reims mène à la mi-temps",
+     "prob": 0.4838,
+     "fair_odd": 2.07,
+     "min_odd": 2.27,
+     "note": ""
+    },
+    {
+     "family": "Mi-temps",
+     "label": "Nul à la mi-temps",
+     "prob": 0.3621,
+     "fair_odd": 2.76,
+     "min_odd": 3.04,
+     "note": ""
+    },
+    {
+     "family": "Mi-temps",
+     "label": "FC Rouen 1899 mène à la mi-temps",
+     "prob": 0.1541,
+     "fair_odd": 6.49,
+     "min_odd": 7.14,
+     "note": ""
+    },
+    {
+     "family": "Mi-temps",
+     "label": "Plus de 0,5 but en 1re mi-temps",
+     "prob": 0.749,
+     "fair_odd": 1.34,
+     "min_odd": 1.47,
+     "note": ""
+    },
+    {
+     "family": "Mi-temps",
+     "label": "Moins de 1,5 but en 1re mi-temps",
+     "prob": 0.5979,
+     "fair_odd": 1.67,
+     "min_odd": 1.84,
+     "note": ""
+    },
+    {
+     "family": "Mi-temps",
+     "label": "Plus de buts en 2e mi-temps qu'en 1re",
+     "prob": 0.4733,
+     "fair_odd": 2.11,
+     "min_odd": 2.32,
+     "note": ""
+    },
+    {
+     "family": "Mi-temps / fin de match",
+     "label": "Mi-temps Stade de Reims / fin de match Stade de Reims",
+     "prob": 0.4305,
+     "fair_odd": 2.32,
+     "min_odd": 2.56,
+     "note": ""
+    },
+    {
+     "family": "Mi-temps / fin de match",
+     "label": "Mi-temps nul / fin de match Stade de Reims",
+     "prob": 0.1959,
+     "fair_odd": 5.11,
+     "min_odd": 5.62,
+     "note": ""
+    },
+    {
+     "family": "Mi-temps / fin de match",
+     "label": "Mi-temps nul / fin de match nul",
+     "prob": 0.1081,
+     "fair_odd": 9.25,
+     "min_odd": 10.18,
+     "note": ""
+    },
+    {
+     "family": "Corners",
+     "label": "Plus de 7,5 corners",
+     "prob": 0.7228,
+     "fair_odd": 1.38,
+     "min_odd": 1.52,
+     "note": "moyennes de la ligue (équipe sans données)"
+    },
+    {
+     "family": "Corners",
+     "label": "Moins de 7,5 corners",
+     "prob": 0.2772,
+     "fair_odd": 3.61,
+     "min_odd": 3.97,
+     "note": "moyennes de la ligue (équipe sans données)"
+    },
+    {
+     "family": "Corners",
+     "label": "Plus de 8,5 corners",
+     "prob": 0.6002,
+     "fair_odd": 1.67,
+     "min_odd": 1.83,
+     "note": "moyennes de la ligue (équipe sans données)"
+    },
+    {
+     "family": "Corners",
+     "label": "Moins de 8,5 corners",
+     "prob": 0.3998,
+     "fair_odd": 2.5,
+     "min_odd": 2.75,
+     "note": "moyennes de la ligue (équipe sans données)"
+    },
+    {
+     "family": "Corners",
+     "label": "Plus de 9,5 corners",
+     "prob": 0.472,
+     "fair_odd": 2.12,
+     "min_odd": 2.33,
+     "note": "moyennes de la ligue (équipe sans données)"
+    },
+    {
+     "family": "Corners",
+     "label": "Moins de 9,5 corners",
+     "prob": 0.528,
+     "fair_odd": 1.89,
+     "min_odd": 2.08,
+     "note": "moyennes de la ligue (équipe sans données)"
+    },
+    {
+     "family": "Corners",
+     "label": "Plus de 10,5 corners",
+     "prob": 0.3509,
+     "fair_odd": 2.85,
+     "min_odd": 3.13,
+     "note": "moyennes de la ligue (équipe sans données)"
+    },
+    {
+     "family": "Corners",
+     "label": "Moins de 10,5 corners",
+     "prob": 0.6491,
+     "fair_odd": 1.54,
+     "min_odd": 1.69,
+     "note": "moyennes de la ligue (équipe sans données)"
+    },
+    {
+     "family": "Corners",
+     "label": "Plus de 11,5 corners",
+     "prob": 0.2465,
+     "fair_odd": 4.06,
+     "min_odd": 4.46,
+     "note": "moyennes de la ligue (équipe sans données)"
+    },
+    {
+     "family": "Corners",
+     "label": "Moins de 11,5 corners",
+     "prob": 0.7535,
+     "fair_odd": 1.33,
+     "min_odd": 1.46,
+     "note": "moyennes de la ligue (équipe sans données)"
+    },
+    {
+     "family": "Corners",
+     "label": "Stade de Reims obtient plus de corners",
+     "prob": 0.5286,
+     "fair_odd": 1.89,
+     "min_odd": 2.08,
+     "note": "moyennes de la ligue (équipe sans données)"
+    },
+    {
+     "family": "Corners",
+     "label": "FC Rouen 1899 obtient plus de corners",
+     "prob": 0.3433,
+     "fair_odd": 2.91,
+     "min_odd": 3.2,
+     "note": "moyennes de la ligue (équipe sans données)"
+    },
+    {
+     "family": "Cartons",
+     "label": "Plus de 2,5 cartons jaunes",
+     "prob": 0.6879,
+     "fair_odd": 1.45,
+     "min_odd": 1.6,
+     "note": "moyennes de la ligue (équipe sans données)"
+    },
+    {
+     "family": "Cartons",
+     "label": "Moins de 2,5 cartons jaunes",
+     "prob": 0.3121,
+     "fair_odd": 3.2,
+     "min_odd": 3.52,
+     "note": "moyennes de la ligue (équipe sans données)"
+    },
+    {
+     "family": "Cartons",
+     "label": "Plus de 3,5 cartons jaunes",
+     "prob": 0.4736,
+     "fair_odd": 2.11,
+     "min_odd": 2.32,
+     "note": "moyennes de la ligue (équipe sans données)"
+    },
+    {
+     "family": "Cartons",
+     "label": "Moins de 3,5 cartons jaunes",
+     "prob": 0.5264,
+     "fair_odd": 1.9,
+     "min_odd": 2.09,
+     "note": "moyennes de la ligue (équipe sans données)"
+    },
+    {
+     "family": "Cartons",
+     "label": "Plus de 4,5 cartons jaunes",
+     "prob": 0.2836,
+     "fair_odd": 3.53,
+     "min_odd": 3.88,
+     "note": "moyennes de la ligue (équipe sans données)"
+    },
+    {
+     "family": "Cartons",
+     "label": "Moins de 4,5 cartons jaunes",
+     "prob": 0.7164,
+     "fair_odd": 1.4,
+     "min_odd": 1.54,
+     "note": "moyennes de la ligue (équipe sans données)"
+    },
+    {
+     "family": "Cartons",
+     "label": "Plus de 5,5 cartons jaunes",
+     "prob": 0.1487,
+     "fair_odd": 6.72,
+     "min_odd": 7.4,
+     "note": "moyennes de la ligue (équipe sans données)"
+    },
+    {
+     "family": "Cartons",
+     "label": "Moins de 5,5 cartons jaunes",
+     "prob": 0.8513,
+     "fair_odd": 1.17,
+     "min_odd": 1.29,
+     "note": "moyennes de la ligue (équipe sans données)"
+    }
+   ],
+   "picks": [
+    {
+     "family": "Buts d'une équipe",
+     "label": "Stade de Reims marque au moins 1 but",
+     "prob": 0.8923,
+     "fair_odd": 1.12,
+     "min_odd": 1.18,
+     "note": ""
+    },
+    {
+     "family": "Double chance",
+     "label": "Stade de Reims ou nul",
+     "prob": 0.8591,
+     "fair_odd": 1.16,
+     "min_odd": 1.22,
+     "note": ""
+    },
+    {
+     "family": "Nombre de buts",
+     "label": "Plus de 1,5 buts",
+     "prob": 0.8332,
+     "fair_odd": 1.2,
+     "min_odd": 1.26,
+     "note": ""
+    }
+   ],
+   "start": "2026-12-18T18:00:00+01:00",
+   "analysis": "Niveaux : L2 contre L3. Buts attendus 2,23 – 0,95, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : stade de Reims marque au moins 1 but (89 %).",
+   "press": "Footeo, 17/12 : match avancé au vendredi 18 décembre à 18 h (beIN Sports 3)."
   },
   {
    "home": "Aviron bayonnais FC",
@@ -3250,7 +4458,7 @@
     }
    ],
    "start": "2026-12-18T20:45:00+01:00",
-   "analysis": "Niveaux : R1 contre L1. Buts attendus 0,40 – 2,59, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Stade bordelais ou FC Lorient (pas de nul) (87 %).",
+   "analysis": "Niveaux : R1 contre L1. Buts attendus 0,40 – 2,59, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : stade bordelais ou FC Lorient (pas de nul) (87 %).",
    "press": ""
   },
   {
@@ -3913,8 +5121,8 @@
     }
    ],
    "start": "2026-12-18T20:45:00+01:00",
-   "analysis": "Niveaux : R2 contre L1. Buts attendus 0,65 – 3,60, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Victoire RC Strasbourg (89 %).",
-   "press": ""
+   "analysis": "Niveaux : R2 contre L1. Buts attendus 0,65 – 3,60, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Victoire RC Strasbourg (89 %). Le match se joue à la Meinau : pas d'avantage du terrain pour le club amateur.",
+   "press": "Footeo, 17/12 : match joué au stade de la Meinau à Strasbourg, vendredi 20 h 45."
   },
   {
    "home": "CA Pontarlier",
@@ -4513,7 +5721,7 @@
    ],
    "start": "2026-12-18T21:00:00+01:00",
    "analysis": "Niveaux : N2 contre L2. Buts attendus 0,70 – 2,84, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : plus de 1,5 buts (87 %). Match délocalisé au stade Léo-Lagrange de Besançon (stade de Pontarlier non homologué) : avantage du terrain réduit pour Pontarlier (N2).",
-   "press": "macommune.info, 03/12 : match délocalisé à Besançon, stade Léo-Lagrange, vendredi 20 h 45."
+   "press": "Footeo, 17/12 : vendredi 21 h (beIN Sports 1), au stade Léo-Lagrange de Besançon. macommune.info, 03/12 : match délocalisé à Besançon, stade Léo-Lagrange, vendredi 20 h 45."
   },
   {
    "home": "CO Les Ulis",
@@ -6908,7 +8116,7 @@
     }
    ],
    "start": "2026-12-19T15:30:00+01:00",
-   "analysis": "Niveaux : N1 contre L2. Buts attendus 1,21 – 2,04, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : fc annecy marque au moins 1 but (87 %).",
+   "analysis": "Niveaux : N1 contre L2. Buts attendus 1,21 – 2,04, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : fC Annecy marque au moins 1 but (87 %).",
    "press": ""
   },
   {
@@ -7511,605 +8719,6 @@
    "press": ""
   },
   {
-   "home": "Nîmes Olympique",
-   "away": "AS Cannes",
-   "date": "2026-12-19",
-   "time": "15:30",
-   "reliability": "faible",
-   "expected_goals": [
-    1.31,
-    1.51
-   ],
-   "expected_corners": 9.5,
-   "expected_cards": 3.5,
-   "context": {
-    "niveaux": "N1 contre L3"
-   },
-   "markets": [
-    {
-     "family": "Résultat",
-     "label": "Victoire Nîmes Olympique",
-     "prob": 0.3198,
-     "fair_odd": 3.13,
-     "min_odd": 3.28,
-     "note": ""
-    },
-    {
-     "family": "Résultat",
-     "label": "Match nul",
-     "prob": 0.2696,
-     "fair_odd": 3.71,
-     "min_odd": 3.89,
-     "note": ""
-    },
-    {
-     "family": "Résultat",
-     "label": "Victoire AS Cannes",
-     "prob": 0.4106,
-     "fair_odd": 2.44,
-     "min_odd": 2.56,
-     "note": ""
-    },
-    {
-     "family": "Double chance",
-     "label": "Nîmes Olympique ou nul",
-     "prob": 0.5894,
-     "fair_odd": 1.7,
-     "min_odd": 1.78,
-     "note": ""
-    },
-    {
-     "family": "Double chance",
-     "label": "AS Cannes ou nul",
-     "prob": 0.6802,
-     "fair_odd": 1.47,
-     "min_odd": 1.54,
-     "note": ""
-    },
-    {
-     "family": "Double chance",
-     "label": "Nîmes Olympique ou AS Cannes (pas de nul)",
-     "prob": 0.7304,
-     "fair_odd": 1.37,
-     "min_odd": 1.44,
-     "note": ""
-    },
-    {
-     "family": "Qualification",
-     "label": "Nîmes Olympique se qualifie",
-     "prob": 0.4448,
-     "fair_odd": 2.25,
-     "min_odd": 2.36,
-     "note": ""
-    },
-    {
-     "family": "Qualification",
-     "label": "AS Cannes se qualifie",
-     "prob": 0.5552,
-     "fair_odd": 1.8,
-     "min_odd": 1.89,
-     "note": ""
-    },
-    {
-     "family": "Nombre de buts",
-     "label": "Plus de 0,5 buts",
-     "prob": 0.9305,
-     "fair_odd": 1.07,
-     "min_odd": 1.13,
-     "note": ""
-    },
-    {
-     "family": "Nombre de buts",
-     "label": "Moins de 0,5 buts",
-     "prob": 0.0695,
-     "fair_odd": 14.39,
-     "min_odd": 15.11,
-     "note": ""
-    },
-    {
-     "family": "Nombre de buts",
-     "label": "Plus de 1,5 buts",
-     "prob": 0.7806,
-     "fair_odd": 1.28,
-     "min_odd": 1.35,
-     "note": ""
-    },
-    {
-     "family": "Nombre de buts",
-     "label": "Moins de 1,5 buts",
-     "prob": 0.2194,
-     "fair_odd": 4.56,
-     "min_odd": 4.79,
-     "note": ""
-    },
-    {
-     "family": "Nombre de buts",
-     "label": "Plus de 2,5 buts",
-     "prob": 0.5337,
-     "fair_odd": 1.87,
-     "min_odd": 1.97,
-     "note": ""
-    },
-    {
-     "family": "Nombre de buts",
-     "label": "Moins de 2,5 buts",
-     "prob": 0.4663,
-     "fair_odd": 2.14,
-     "min_odd": 2.25,
-     "note": ""
-    },
-    {
-     "family": "Nombre de buts",
-     "label": "Plus de 3,5 buts",
-     "prob": 0.311,
-     "fair_odd": 3.22,
-     "min_odd": 3.38,
-     "note": ""
-    },
-    {
-     "family": "Nombre de buts",
-     "label": "Moins de 3,5 buts",
-     "prob": 0.689,
-     "fair_odd": 1.45,
-     "min_odd": 1.52,
-     "note": ""
-    },
-    {
-     "family": "Nombre de buts",
-     "label": "Plus de 4,5 buts",
-     "prob": 0.1544,
-     "fair_odd": 6.48,
-     "min_odd": 6.8,
-     "note": ""
-    },
-    {
-     "family": "Nombre de buts",
-     "label": "Moins de 4,5 buts",
-     "prob": 0.8456,
-     "fair_odd": 1.18,
-     "min_odd": 1.24,
-     "note": ""
-    },
-    {
-     "family": "Nombre de buts",
-     "label": "2 ou 3 buts dans le match",
-     "prob": 0.4696,
-     "fair_odd": 2.13,
-     "min_odd": 2.24,
-     "note": ""
-    },
-    {
-     "family": "Nombre de buts",
-     "label": "1 à 3 buts dans le match",
-     "prob": 0.6196,
-     "fair_odd": 1.61,
-     "min_odd": 1.69,
-     "note": ""
-    },
-    {
-     "family": "Les deux équipes marquent",
-     "label": "Les deux équipes marquent : oui",
-     "prob": 0.577,
-     "fair_odd": 1.73,
-     "min_odd": 1.82,
-     "note": ""
-    },
-    {
-     "family": "Les deux équipes marquent",
-     "label": "Les deux équipes marquent : non",
-     "prob": 0.423,
-     "fair_odd": 2.36,
-     "min_odd": 2.48,
-     "note": ""
-    },
-    {
-     "family": "Buts d'une équipe",
-     "label": "Nîmes Olympique marque au moins 1 but",
-     "prob": 0.7291,
-     "fair_odd": 1.37,
-     "min_odd": 1.44,
-     "note": ""
-    },
-    {
-     "family": "Buts d'une équipe",
-     "label": "Nîmes Olympique marque au moins 2 buts",
-     "prob": 0.3753,
-     "fair_odd": 2.66,
-     "min_odd": 2.8,
-     "note": ""
-    },
-    {
-     "family": "Buts d'une équipe",
-     "label": "Nîmes Olympique ne marque pas",
-     "prob": 0.2709,
-     "fair_odd": 3.69,
-     "min_odd": 3.88,
-     "note": ""
-    },
-    {
-     "family": "Buts d'une équipe",
-     "label": "Nîmes Olympique gagne sans encaisser",
-     "prob": 0.1521,
-     "fair_odd": 6.57,
-     "min_odd": 6.9,
-     "note": ""
-    },
-    {
-     "family": "Buts d'une équipe",
-     "label": "AS Cannes marque au moins 1 but",
-     "prob": 0.7784,
-     "fair_odd": 1.28,
-     "min_odd": 1.35,
-     "note": ""
-    },
-    {
-     "family": "Buts d'une équipe",
-     "label": "AS Cannes marque au moins 2 buts",
-     "prob": 0.4445,
-     "fair_odd": 2.25,
-     "min_odd": 2.36,
-     "note": ""
-    },
-    {
-     "family": "Buts d'une équipe",
-     "label": "AS Cannes ne marque pas",
-     "prob": 0.2216,
-     "fair_odd": 4.51,
-     "min_odd": 4.74,
-     "note": ""
-    },
-    {
-     "family": "Buts d'une équipe",
-     "label": "AS Cannes gagne sans encaisser",
-     "prob": 0.2014,
-     "fair_odd": 4.97,
-     "min_odd": 5.21,
-     "note": ""
-    },
-    {
-     "family": "Résultat + buts",
-     "label": "Victoire Nîmes Olympique et plus de 1,5 buts",
-     "prob": 0.2509,
-     "fair_odd": 3.99,
-     "min_odd": 4.19,
-     "note": ""
-    },
-    {
-     "family": "Résultat + buts",
-     "label": "Victoire Nîmes Olympique et moins de 3,5 buts",
-     "prob": 0.2196,
-     "fair_odd": 4.55,
-     "min_odd": 4.78,
-     "note": ""
-    },
-    {
-     "family": "Résultat + buts",
-     "label": "Victoire Nîmes Olympique et les deux marquent",
-     "prob": 0.1677,
-     "fair_odd": 5.96,
-     "min_odd": 6.26,
-     "note": ""
-    },
-    {
-     "family": "Résultat + buts",
-     "label": "Victoire AS Cannes et plus de 1,5 buts",
-     "prob": 0.3296,
-     "fair_odd": 3.03,
-     "min_odd": 3.19,
-     "note": ""
-    },
-    {
-     "family": "Résultat + buts",
-     "label": "Victoire AS Cannes et moins de 3,5 buts",
-     "prob": 0.2724,
-     "fair_odd": 3.67,
-     "min_odd": 3.85,
-     "note": ""
-    },
-    {
-     "family": "Résultat + buts",
-     "label": "Victoire AS Cannes et les deux marquent",
-     "prob": 0.2092,
-     "fair_odd": 4.78,
-     "min_odd": 5.02,
-     "note": ""
-    },
-    {
-     "family": "Résultat + buts",
-     "label": "Nul et moins de 2,5 buts",
-     "prob": 0.1971,
-     "fair_odd": 5.07,
-     "min_odd": 5.33,
-     "note": ""
-    },
-    {
-     "family": "Score exact",
-     "label": "Score exact 1-1",
-     "prob": 0.1276,
-     "fair_odd": 7.84,
-     "min_odd": 8.62,
-     "note": ""
-    },
-    {
-     "family": "Score exact",
-     "label": "Score exact 1-2",
-     "prob": 0.089,
-     "fair_odd": 11.23,
-     "min_odd": 12.36,
-     "note": ""
-    },
-    {
-     "family": "Score exact",
-     "label": "Score exact 0-1",
-     "prob": 0.081,
-     "fair_odd": 12.35,
-     "min_odd": 13.58,
-     "note": ""
-    },
-    {
-     "family": "Mi-temps",
-     "label": "Nîmes Olympique mène à la mi-temps",
-     "prob": 0.2652,
-     "fair_odd": 3.77,
-     "min_odd": 4.15,
-     "note": ""
-    },
-    {
-     "family": "Mi-temps",
-     "label": "Nul à la mi-temps",
-     "prob": 0.4144,
-     "fair_odd": 2.41,
-     "min_odd": 2.65,
-     "note": ""
-    },
-    {
-     "family": "Mi-temps",
-     "label": "AS Cannes mène à la mi-temps",
-     "prob": 0.3203,
-     "fair_odd": 3.12,
-     "min_odd": 3.43,
-     "note": ""
-    },
-    {
-     "family": "Mi-temps",
-     "label": "Plus de 0,5 but en 1re mi-temps",
-     "prob": 0.7057,
-     "fair_odd": 1.42,
-     "min_odd": 1.56,
-     "note": ""
-    },
-    {
-     "family": "Mi-temps",
-     "label": "Moins de 1,5 but en 1re mi-temps",
-     "prob": 0.6543,
-     "fair_odd": 1.53,
-     "min_odd": 1.68,
-     "note": ""
-    },
-    {
-     "family": "Mi-temps",
-     "label": "Plus de buts en 2e mi-temps qu'en 1re",
-     "prob": 0.4589,
-     "fair_odd": 2.18,
-     "min_odd": 2.4,
-     "note": ""
-    },
-    {
-     "family": "Mi-temps / fin de match",
-     "label": "Mi-temps AS Cannes / fin de match AS Cannes",
-     "prob": 0.2465,
-     "fair_odd": 4.06,
-     "min_odd": 4.46,
-     "note": ""
-    },
-    {
-     "family": "Mi-temps / fin de match",
-     "label": "Mi-temps Nîmes Olympique / fin de match Nîmes Olympique",
-     "prob": 0.1872,
-     "fair_odd": 5.34,
-     "min_odd": 5.88,
-     "note": ""
-    },
-    {
-     "family": "Mi-temps / fin de match",
-     "label": "Mi-temps nul / fin de match AS Cannes",
-     "prob": 0.1473,
-     "fair_odd": 6.79,
-     "min_odd": 7.47,
-     "note": ""
-    },
-    {
-     "family": "Corners",
-     "label": "Plus de 7,5 corners",
-     "prob": 0.7228,
-     "fair_odd": 1.38,
-     "min_odd": 1.52,
-     "note": "moyennes de la ligue (équipe sans données)"
-    },
-    {
-     "family": "Corners",
-     "label": "Moins de 7,5 corners",
-     "prob": 0.2772,
-     "fair_odd": 3.61,
-     "min_odd": 3.97,
-     "note": "moyennes de la ligue (équipe sans données)"
-    },
-    {
-     "family": "Corners",
-     "label": "Plus de 8,5 corners",
-     "prob": 0.6002,
-     "fair_odd": 1.67,
-     "min_odd": 1.83,
-     "note": "moyennes de la ligue (équipe sans données)"
-    },
-    {
-     "family": "Corners",
-     "label": "Moins de 8,5 corners",
-     "prob": 0.3998,
-     "fair_odd": 2.5,
-     "min_odd": 2.75,
-     "note": "moyennes de la ligue (équipe sans données)"
-    },
-    {
-     "family": "Corners",
-     "label": "Plus de 9,5 corners",
-     "prob": 0.472,
-     "fair_odd": 2.12,
-     "min_odd": 2.33,
-     "note": "moyennes de la ligue (équipe sans données)"
-    },
-    {
-     "family": "Corners",
-     "label": "Moins de 9,5 corners",
-     "prob": 0.528,
-     "fair_odd": 1.89,
-     "min_odd": 2.08,
-     "note": "moyennes de la ligue (équipe sans données)"
-    },
-    {
-     "family": "Corners",
-     "label": "Plus de 10,5 corners",
-     "prob": 0.3509,
-     "fair_odd": 2.85,
-     "min_odd": 3.13,
-     "note": "moyennes de la ligue (équipe sans données)"
-    },
-    {
-     "family": "Corners",
-     "label": "Moins de 10,5 corners",
-     "prob": 0.6491,
-     "fair_odd": 1.54,
-     "min_odd": 1.69,
-     "note": "moyennes de la ligue (équipe sans données)"
-    },
-    {
-     "family": "Corners",
-     "label": "Plus de 11,5 corners",
-     "prob": 0.2465,
-     "fair_odd": 4.06,
-     "min_odd": 4.46,
-     "note": "moyennes de la ligue (équipe sans données)"
-    },
-    {
-     "family": "Corners",
-     "label": "Moins de 11,5 corners",
-     "prob": 0.7535,
-     "fair_odd": 1.33,
-     "min_odd": 1.46,
-     "note": "moyennes de la ligue (équipe sans données)"
-    },
-    {
-     "family": "Corners",
-     "label": "Nîmes Olympique obtient plus de corners",
-     "prob": 0.5286,
-     "fair_odd": 1.89,
-     "min_odd": 2.08,
-     "note": "moyennes de la ligue (équipe sans données)"
-    },
-    {
-     "family": "Corners",
-     "label": "AS Cannes obtient plus de corners",
-     "prob": 0.3433,
-     "fair_odd": 2.91,
-     "min_odd": 3.2,
-     "note": "moyennes de la ligue (équipe sans données)"
-    },
-    {
-     "family": "Cartons",
-     "label": "Plus de 2,5 cartons jaunes",
-     "prob": 0.6879,
-     "fair_odd": 1.45,
-     "min_odd": 1.6,
-     "note": "moyennes de la ligue (équipe sans données)"
-    },
-    {
-     "family": "Cartons",
-     "label": "Moins de 2,5 cartons jaunes",
-     "prob": 0.3121,
-     "fair_odd": 3.2,
-     "min_odd": 3.52,
-     "note": "moyennes de la ligue (équipe sans données)"
-    },
-    {
-     "family": "Cartons",
-     "label": "Plus de 3,5 cartons jaunes",
-     "prob": 0.4736,
-     "fair_odd": 2.11,
-     "min_odd": 2.32,
-     "note": "moyennes de la ligue (équipe sans données)"
-    },
-    {
-     "family": "Cartons",
-     "label": "Moins de 3,5 cartons jaunes",
-     "prob": 0.5264,
-     "fair_odd": 1.9,
-     "min_odd": 2.09,
-     "note": "moyennes de la ligue (équipe sans données)"
-    },
-    {
-     "family": "Cartons",
-     "label": "Plus de 4,5 cartons jaunes",
-     "prob": 0.2836,
-     "fair_odd": 3.53,
-     "min_odd": 3.88,
-     "note": "moyennes de la ligue (équipe sans données)"
-    },
-    {
-     "family": "Cartons",
-     "label": "Moins de 4,5 cartons jaunes",
-     "prob": 0.7164,
-     "fair_odd": 1.4,
-     "min_odd": 1.54,
-     "note": "moyennes de la ligue (équipe sans données)"
-    },
-    {
-     "family": "Cartons",
-     "label": "Plus de 5,5 cartons jaunes",
-     "prob": 0.1487,
-     "fair_odd": 6.72,
-     "min_odd": 7.4,
-     "note": "moyennes de la ligue (équipe sans données)"
-    },
-    {
-     "family": "Cartons",
-     "label": "Moins de 5,5 cartons jaunes",
-     "prob": 0.8513,
-     "fair_odd": 1.17,
-     "min_odd": 1.29,
-     "note": "moyennes de la ligue (équipe sans données)"
-    }
-   ],
-   "picks": [
-    {
-     "family": "Nombre de buts",
-     "label": "Moins de 4,5 buts",
-     "prob": 0.8456,
-     "fair_odd": 1.18,
-     "min_odd": 1.24,
-     "note": ""
-    },
-    {
-     "family": "Buts d'une équipe",
-     "label": "AS Cannes marque au moins 1 but",
-     "prob": 0.7784,
-     "fair_odd": 1.28,
-     "min_odd": 1.35,
-     "note": ""
-    },
-    {
-     "family": "Double chance",
-     "label": "Nîmes Olympique ou AS Cannes (pas de nul)",
-     "prob": 0.7304,
-     "fair_odd": 1.37,
-     "min_odd": 1.44,
-     "note": ""
-    }
-   ],
-   "start": "2026-12-19T15:30:00+01:00",
-   "analysis": "Niveaux : N1 contre L3. Buts attendus 1,31 – 1,51, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : moins de 4,5 buts (85 %).",
-   "press": ""
-  },
-  {
    "home": "Saint-Pryvé Saint-Hilaire FC",
    "away": "US Orléans",
    "date": "2026-12-19",
@@ -8706,605 +9315,6 @@
    ],
    "start": "2026-12-19T15:30:00+01:00",
    "analysis": "Niveaux : N1 contre L3. Buts attendus 1,31 – 1,51, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : moins de 4,5 buts (85 %).",
-   "press": ""
-  },
-  {
-   "home": "Stade de Reims",
-   "away": "FC Rouen 1899",
-   "date": "2026-12-19",
-   "time": "15:30",
-   "reliability": "faible",
-   "expected_goals": [
-    2.23,
-    0.95
-   ],
-   "expected_corners": 9.5,
-   "expected_cards": 3.5,
-   "context": {
-    "niveaux": "L2 contre L3"
-   },
-   "markets": [
-    {
-     "family": "Résultat",
-     "label": "Victoire Stade de Reims",
-     "prob": 0.6559,
-     "fair_odd": 1.52,
-     "min_odd": 1.6,
-     "note": ""
-    },
-    {
-     "family": "Résultat",
-     "label": "Match nul",
-     "prob": 0.2032,
-     "fair_odd": 4.92,
-     "min_odd": 5.17,
-     "note": ""
-    },
-    {
-     "family": "Résultat",
-     "label": "Victoire FC Rouen 1899",
-     "prob": 0.1409,
-     "fair_odd": 7.1,
-     "min_odd": 7.45,
-     "note": ""
-    },
-    {
-     "family": "Double chance",
-     "label": "Stade de Reims ou nul",
-     "prob": 0.8591,
-     "fair_odd": 1.16,
-     "min_odd": 1.22,
-     "note": ""
-    },
-    {
-     "family": "Double chance",
-     "label": "FC Rouen 1899 ou nul",
-     "prob": 0.3441,
-     "fair_odd": 2.91,
-     "min_odd": 3.05,
-     "note": ""
-    },
-    {
-     "family": "Double chance",
-     "label": "Stade de Reims ou FC Rouen 1899 (pas de nul)",
-     "prob": 0.7968,
-     "fair_odd": 1.26,
-     "min_odd": 1.32,
-     "note": ""
-    },
-    {
-     "family": "Qualification",
-     "label": "Stade de Reims se qualifie",
-     "prob": 0.7994,
-     "fair_odd": 1.25,
-     "min_odd": 1.31,
-     "note": ""
-    },
-    {
-     "family": "Qualification",
-     "label": "FC Rouen 1899 se qualifie",
-     "prob": 0.2006,
-     "fair_odd": 4.98,
-     "min_odd": 5.23,
-     "note": ""
-    },
-    {
-     "family": "Nombre de buts",
-     "label": "Plus de 0,5 buts",
-     "prob": 0.9513,
-     "fair_odd": 1.05,
-     "min_odd": 1.1,
-     "note": ""
-    },
-    {
-     "family": "Nombre de buts",
-     "label": "Moins de 0,5 buts",
-     "prob": 0.0487,
-     "fair_odd": 20.55,
-     "min_odd": 21.58,
-     "note": ""
-    },
-    {
-     "family": "Nombre de buts",
-     "label": "Plus de 1,5 buts",
-     "prob": 0.8332,
-     "fair_odd": 1.2,
-     "min_odd": 1.26,
-     "note": ""
-    },
-    {
-     "family": "Nombre de buts",
-     "label": "Moins de 1,5 buts",
-     "prob": 0.1668,
-     "fair_odd": 5.99,
-     "min_odd": 6.29,
-     "note": ""
-    },
-    {
-     "family": "Nombre de buts",
-     "label": "Plus de 2,5 buts",
-     "prob": 0.6158,
-     "fair_odd": 1.62,
-     "min_odd": 1.71,
-     "note": ""
-    },
-    {
-     "family": "Nombre de buts",
-     "label": "Moins de 2,5 buts",
-     "prob": 0.3842,
-     "fair_odd": 2.6,
-     "min_odd": 2.73,
-     "note": ""
-    },
-    {
-     "family": "Nombre de buts",
-     "label": "Plus de 3,5 buts",
-     "prob": 0.3929,
-     "fair_odd": 2.55,
-     "min_odd": 2.67,
-     "note": ""
-    },
-    {
-     "family": "Nombre de buts",
-     "label": "Moins de 3,5 buts",
-     "prob": 0.6071,
-     "fair_odd": 1.65,
-     "min_odd": 1.73,
-     "note": ""
-    },
-    {
-     "family": "Nombre de buts",
-     "label": "Plus de 4,5 buts",
-     "prob": 0.2157,
-     "fair_odd": 4.64,
-     "min_odd": 4.87,
-     "note": ""
-    },
-    {
-     "family": "Nombre de buts",
-     "label": "Moins de 4,5 buts",
-     "prob": 0.7843,
-     "fair_odd": 1.28,
-     "min_odd": 1.34,
-     "note": ""
-    },
-    {
-     "family": "Nombre de buts",
-     "label": "2 ou 3 buts dans le match",
-     "prob": 0.4403,
-     "fair_odd": 2.27,
-     "min_odd": 2.38,
-     "note": ""
-    },
-    {
-     "family": "Nombre de buts",
-     "label": "1 à 3 buts dans le match",
-     "prob": 0.5584,
-     "fair_odd": 1.79,
-     "min_odd": 1.88,
-     "note": ""
-    },
-    {
-     "family": "Les deux équipes marquent",
-     "label": "Les deux équipes marquent : oui",
-     "prob": 0.5547,
-     "fair_odd": 1.8,
-     "min_odd": 1.89,
-     "note": ""
-    },
-    {
-     "family": "Les deux équipes marquent",
-     "label": "Les deux équipes marquent : non",
-     "prob": 0.4453,
-     "fair_odd": 2.25,
-     "min_odd": 2.36,
-     "note": ""
-    },
-    {
-     "family": "Buts d'une équipe",
-     "label": "Stade de Reims marque au moins 1 but",
-     "prob": 0.8923,
-     "fair_odd": 1.12,
-     "min_odd": 1.18,
-     "note": ""
-    },
-    {
-     "family": "Buts d'une équipe",
-     "label": "Stade de Reims marque au moins 2 buts",
-     "prob": 0.6523,
-     "fair_odd": 1.53,
-     "min_odd": 1.61,
-     "note": ""
-    },
-    {
-     "family": "Buts d'une équipe",
-     "label": "Stade de Reims ne marque pas",
-     "prob": 0.1077,
-     "fair_odd": 9.28,
-     "min_odd": 9.75,
-     "note": ""
-    },
-    {
-     "family": "Buts d'une équipe",
-     "label": "Stade de Reims gagne sans encaisser",
-     "prob": 0.3376,
-     "fair_odd": 2.96,
-     "min_odd": 3.11,
-     "note": ""
-    },
-    {
-     "family": "Buts d'une équipe",
-     "label": "FC Rouen 1899 marque au moins 1 but",
-     "prob": 0.6138,
-     "fair_odd": 1.63,
-     "min_odd": 1.71,
-     "note": ""
-    },
-    {
-     "family": "Buts d'une équipe",
-     "label": "FC Rouen 1899 marque au moins 2 buts",
-     "prob": 0.2463,
-     "fair_odd": 4.06,
-     "min_odd": 4.26,
-     "note": ""
-    },
-    {
-     "family": "Buts d'une équipe",
-     "label": "FC Rouen 1899 ne marque pas",
-     "prob": 0.3862,
-     "fair_odd": 2.59,
-     "min_odd": 2.72,
-     "note": ""
-    },
-    {
-     "family": "Buts d'une équipe",
-     "label": "FC Rouen 1899 gagne sans encaisser",
-     "prob": 0.0591,
-     "fair_odd": 16.93,
-     "min_odd": 17.78,
-     "note": ""
-    },
-    {
-     "family": "Résultat + buts",
-     "label": "Victoire Stade de Reims et plus de 1,5 buts",
-     "prob": 0.5702,
-     "fair_odd": 1.75,
-     "min_odd": 1.84,
-     "note": ""
-    },
-    {
-     "family": "Résultat + buts",
-     "label": "Victoire Stade de Reims et moins de 3,5 buts",
-     "prob": 0.3639,
-     "fair_odd": 2.75,
-     "min_odd": 2.89,
-     "note": ""
-    },
-    {
-     "family": "Résultat + buts",
-     "label": "Victoire Stade de Reims et les deux marquent",
-     "prob": 0.3183,
-     "fair_odd": 3.14,
-     "min_odd": 3.3,
-     "note": ""
-    },
-    {
-     "family": "Résultat + buts",
-     "label": "Victoire FC Rouen 1899 et plus de 1,5 buts",
-     "prob": 0.1084,
-     "fair_odd": 9.23,
-     "min_odd": 9.69,
-     "note": ""
-    },
-    {
-     "family": "Résultat + buts",
-     "label": "Victoire FC Rouen 1899 et moins de 3,5 buts",
-     "prob": 0.0993,
-     "fair_odd": 10.07,
-     "min_odd": 10.58,
-     "note": ""
-    },
-    {
-     "family": "Résultat + buts",
-     "label": "Victoire FC Rouen 1899 et les deux marquent",
-     "prob": 0.0818,
-     "fair_odd": 12.22,
-     "min_odd": 12.83,
-     "note": ""
-    },
-    {
-     "family": "Résultat + buts",
-     "label": "Nul et moins de 2,5 buts",
-     "prob": 0.1439,
-     "fair_odd": 6.95,
-     "min_odd": 7.3,
-     "note": ""
-    },
-    {
-     "family": "Score exact",
-     "label": "Score exact 2-0",
-     "prob": 0.1033,
-     "fair_odd": 9.68,
-     "min_odd": 10.65,
-     "note": ""
-    },
-    {
-     "family": "Score exact",
-     "label": "Score exact 2-1",
-     "prob": 0.0983,
-     "fair_odd": 10.18,
-     "min_odd": 11.2,
-     "note": ""
-    },
-    {
-     "family": "Score exact",
-     "label": "Score exact 1-1",
-     "prob": 0.0952,
-     "fair_odd": 10.5,
-     "min_odd": 11.55,
-     "note": ""
-    },
-    {
-     "family": "Mi-temps",
-     "label": "Stade de Reims mène à la mi-temps",
-     "prob": 0.4838,
-     "fair_odd": 2.07,
-     "min_odd": 2.27,
-     "note": ""
-    },
-    {
-     "family": "Mi-temps",
-     "label": "Nul à la mi-temps",
-     "prob": 0.3621,
-     "fair_odd": 2.76,
-     "min_odd": 3.04,
-     "note": ""
-    },
-    {
-     "family": "Mi-temps",
-     "label": "FC Rouen 1899 mène à la mi-temps",
-     "prob": 0.1541,
-     "fair_odd": 6.49,
-     "min_odd": 7.14,
-     "note": ""
-    },
-    {
-     "family": "Mi-temps",
-     "label": "Plus de 0,5 but en 1re mi-temps",
-     "prob": 0.749,
-     "fair_odd": 1.34,
-     "min_odd": 1.47,
-     "note": ""
-    },
-    {
-     "family": "Mi-temps",
-     "label": "Moins de 1,5 but en 1re mi-temps",
-     "prob": 0.5979,
-     "fair_odd": 1.67,
-     "min_odd": 1.84,
-     "note": ""
-    },
-    {
-     "family": "Mi-temps",
-     "label": "Plus de buts en 2e mi-temps qu'en 1re",
-     "prob": 0.4733,
-     "fair_odd": 2.11,
-     "min_odd": 2.32,
-     "note": ""
-    },
-    {
-     "family": "Mi-temps / fin de match",
-     "label": "Mi-temps Stade de Reims / fin de match Stade de Reims",
-     "prob": 0.4305,
-     "fair_odd": 2.32,
-     "min_odd": 2.56,
-     "note": ""
-    },
-    {
-     "family": "Mi-temps / fin de match",
-     "label": "Mi-temps nul / fin de match Stade de Reims",
-     "prob": 0.1959,
-     "fair_odd": 5.11,
-     "min_odd": 5.62,
-     "note": ""
-    },
-    {
-     "family": "Mi-temps / fin de match",
-     "label": "Mi-temps nul / fin de match nul",
-     "prob": 0.1081,
-     "fair_odd": 9.25,
-     "min_odd": 10.18,
-     "note": ""
-    },
-    {
-     "family": "Corners",
-     "label": "Plus de 7,5 corners",
-     "prob": 0.7228,
-     "fair_odd": 1.38,
-     "min_odd": 1.52,
-     "note": "moyennes de la ligue (équipe sans données)"
-    },
-    {
-     "family": "Corners",
-     "label": "Moins de 7,5 corners",
-     "prob": 0.2772,
-     "fair_odd": 3.61,
-     "min_odd": 3.97,
-     "note": "moyennes de la ligue (équipe sans données)"
-    },
-    {
-     "family": "Corners",
-     "label": "Plus de 8,5 corners",
-     "prob": 0.6002,
-     "fair_odd": 1.67,
-     "min_odd": 1.83,
-     "note": "moyennes de la ligue (équipe sans données)"
-    },
-    {
-     "family": "Corners",
-     "label": "Moins de 8,5 corners",
-     "prob": 0.3998,
-     "fair_odd": 2.5,
-     "min_odd": 2.75,
-     "note": "moyennes de la ligue (équipe sans données)"
-    },
-    {
-     "family": "Corners",
-     "label": "Plus de 9,5 corners",
-     "prob": 0.472,
-     "fair_odd": 2.12,
-     "min_odd": 2.33,
-     "note": "moyennes de la ligue (équipe sans données)"
-    },
-    {
-     "family": "Corners",
-     "label": "Moins de 9,5 corners",
-     "prob": 0.528,
-     "fair_odd": 1.89,
-     "min_odd": 2.08,
-     "note": "moyennes de la ligue (équipe sans données)"
-    },
-    {
-     "family": "Corners",
-     "label": "Plus de 10,5 corners",
-     "prob": 0.3509,
-     "fair_odd": 2.85,
-     "min_odd": 3.13,
-     "note": "moyennes de la ligue (équipe sans données)"
-    },
-    {
-     "family": "Corners",
-     "label": "Moins de 10,5 corners",
-     "prob": 0.6491,
-     "fair_odd": 1.54,
-     "min_odd": 1.69,
-     "note": "moyennes de la ligue (équipe sans données)"
-    },
-    {
-     "family": "Corners",
-     "label": "Plus de 11,5 corners",
-     "prob": 0.2465,
-     "fair_odd": 4.06,
-     "min_odd": 4.46,
-     "note": "moyennes de la ligue (équipe sans données)"
-    },
-    {
-     "family": "Corners",
-     "label": "Moins de 11,5 corners",
-     "prob": 0.7535,
-     "fair_odd": 1.33,
-     "min_odd": 1.46,
-     "note": "moyennes de la ligue (équipe sans données)"
-    },
-    {
-     "family": "Corners",
-     "label": "Stade de Reims obtient plus de corners",
-     "prob": 0.5286,
-     "fair_odd": 1.89,
-     "min_odd": 2.08,
-     "note": "moyennes de la ligue (équipe sans données)"
-    },
-    {
-     "family": "Corners",
-     "label": "FC Rouen 1899 obtient plus de corners",
-     "prob": 0.3433,
-     "fair_odd": 2.91,
-     "min_odd": 3.2,
-     "note": "moyennes de la ligue (équipe sans données)"
-    },
-    {
-     "family": "Cartons",
-     "label": "Plus de 2,5 cartons jaunes",
-     "prob": 0.6879,
-     "fair_odd": 1.45,
-     "min_odd": 1.6,
-     "note": "moyennes de la ligue (équipe sans données)"
-    },
-    {
-     "family": "Cartons",
-     "label": "Moins de 2,5 cartons jaunes",
-     "prob": 0.3121,
-     "fair_odd": 3.2,
-     "min_odd": 3.52,
-     "note": "moyennes de la ligue (équipe sans données)"
-    },
-    {
-     "family": "Cartons",
-     "label": "Plus de 3,5 cartons jaunes",
-     "prob": 0.4736,
-     "fair_odd": 2.11,
-     "min_odd": 2.32,
-     "note": "moyennes de la ligue (équipe sans données)"
-    },
-    {
-     "family": "Cartons",
-     "label": "Moins de 3,5 cartons jaunes",
-     "prob": 0.5264,
-     "fair_odd": 1.9,
-     "min_odd": 2.09,
-     "note": "moyennes de la ligue (équipe sans données)"
-    },
-    {
-     "family": "Cartons",
-     "label": "Plus de 4,5 cartons jaunes",
-     "prob": 0.2836,
-     "fair_odd": 3.53,
-     "min_odd": 3.88,
-     "note": "moyennes de la ligue (équipe sans données)"
-    },
-    {
-     "family": "Cartons",
-     "label": "Moins de 4,5 cartons jaunes",
-     "prob": 0.7164,
-     "fair_odd": 1.4,
-     "min_odd": 1.54,
-     "note": "moyennes de la ligue (équipe sans données)"
-    },
-    {
-     "family": "Cartons",
-     "label": "Plus de 5,5 cartons jaunes",
-     "prob": 0.1487,
-     "fair_odd": 6.72,
-     "min_odd": 7.4,
-     "note": "moyennes de la ligue (équipe sans données)"
-    },
-    {
-     "family": "Cartons",
-     "label": "Moins de 5,5 cartons jaunes",
-     "prob": 0.8513,
-     "fair_odd": 1.17,
-     "min_odd": 1.29,
-     "note": "moyennes de la ligue (équipe sans données)"
-    }
-   ],
-   "picks": [
-    {
-     "family": "Buts d'une équipe",
-     "label": "Stade de Reims marque au moins 1 but",
-     "prob": 0.8923,
-     "fair_odd": 1.12,
-     "min_odd": 1.18,
-     "note": ""
-    },
-    {
-     "family": "Double chance",
-     "label": "Stade de Reims ou nul",
-     "prob": 0.8591,
-     "fair_odd": 1.16,
-     "min_odd": 1.22,
-     "note": ""
-    },
-    {
-     "family": "Nombre de buts",
-     "label": "Plus de 1,5 buts",
-     "prob": 0.8332,
-     "fair_odd": 1.2,
-     "min_odd": 1.26,
-     "note": ""
-    }
-   ],
-   "start": "2026-12-19T15:30:00+01:00",
-   "analysis": "Niveaux : L2 contre L3. Buts attendus 2,23 – 0,95, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : stade de reims marque au moins 1 but (89 %).",
    "press": ""
   },
   {
@@ -9967,7 +9977,7 @@
     }
    ],
    "start": "2026-12-19T18:00:00+01:00",
-   "analysis": "Niveaux : R3 contre L1. Buts attendus 0,54 – 3,02, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : FC Saint-Paul-en-Jarez ou ESTAC Troyes (pas de nul) (89 %).",
+   "analysis": "Niveaux : R3 contre L1. Buts attendus 0,54 – 3,02, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : fC Saint-Paul-en-Jarez ou ESTAC Troyes (pas de nul) (89 %).",
    "press": ""
   },
   {
@@ -11293,7 +11303,7 @@
     }
    ],
    "start": "2026-12-19T18:00:00+01:00",
-   "analysis": "Niveaux : N1 contre L1. Buts attendus 1,06 – 1,82, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : le havre ac marque au moins 1 but (84 %).",
+   "analysis": "Niveaux : N1 contre L1. Buts attendus 1,06 – 1,82, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : le Havre AC marque au moins 1 but (84 %).",
    "press": ""
   },
   {
@@ -13282,7 +13292,7 @@
     }
    ],
    "start": "2026-12-19T21:00:00+01:00",
-   "analysis": "Niveaux : N2 contre L1. Buts attendus 0,51 – 3,60, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : paris saint-germain marque au moins 2 buts (87 %).",
+   "analysis": "Niveaux : N2 contre L1. Buts attendus 0,51 – 3,60, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : paris Saint-Germain marque au moins 2 buts (87 %).",
    "press": ""
   },
   {
@@ -15271,7 +15281,7 @@
     }
    ],
    "start": "2026-12-20T14:45:00+01:00",
-   "analysis": "Niveaux : N2 contre L1. Buts attendus 0,96 – 3,60, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : stade rennais fc marque au moins 2 buts (87 %).",
+   "analysis": "Niveaux : N2 contre L1. Buts attendus 0,96 – 3,60, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : stade rennais FC marque au moins 2 buts (87 %).",
    "press": ""
   },
   {
@@ -18458,7 +18468,7 @@
     }
    ],
    "start": "2026-12-20T17:30:00+01:00",
-   "analysis": "Niveaux : N2 contre L1. Buts attendus 0,66 – 2,78, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Riviera FC ou AS Monaco (pas de nul) (87 %).",
+   "analysis": "Niveaux : N2 contre L1. Buts attendus 0,66 – 2,78, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : riviera FC ou AS Monaco (pas de nul) (87 %).",
    "press": ""
   },
   {
@@ -19057,7 +19067,7 @@
     }
    ],
    "start": "2026-12-20T17:30:00+01:00",
-   "analysis": "Niveaux : R1 contre L3. Buts attendus 0,92 – 2,14, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : bourg-en-bresse 01 marque au moins 1 but (88 %).",
+   "analysis": "Niveaux : R1 contre L3. Buts attendus 0,92 – 2,14, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : bourg-en-Bresse 01 marque au moins 1 but (88 %).",
    "press": ""
   },
   {
@@ -20319,7 +20329,7 @@
     }
    ],
    "start": "2026-12-20T21:00:00+01:00",
-   "analysis": "Niveaux : L1 contre R1. Buts attendus 3,60 – 0,54, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : rc lens marque au moins 2 buts (87 %).",
+   "analysis": "Niveaux : L1 contre R1. Buts attendus 3,60 – 0,54, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : rC Lens marque au moins 2 buts (87 %).",
    "press": ""
   }
  ],
@@ -20362,7 +20372,7 @@
    "min_odd": 1.18,
    "note": "",
    "match": "Stade de Reims – FC Rouen 1899",
-   "match_index": 14
+   "match_index": 2
   },
   {
    "family": "Résultat",
@@ -20372,17 +20382,7 @@
    "min_odd": 1.18,
    "note": "",
    "match": "US Oberlauterbach-Eberbach – RC Strasbourg",
-   "match_index": 5
+   "match_index": 7
   }
- ],
- "generated_at": "2026-12-17T08:55:57+00:00",
- "dates": [
-  "2026-12-18",
-  "2026-12-19",
-  "2026-12-20"
- ],
- "notes": [
-  "Mise à jour du 17/12 : presse intégrée pour Nice – Toulouse (blessés, suspendu, gardien) et Pontarlier – Saint-Étienne (match délocalisé à Besançon). Compositions officielles pas encore connues ; presse des matchs du week-end à venir.",
-  "Coupe de France : contre les clubs amateurs, les statistiques manquent : fiabilité faible. Les paris « résultat » se jouent sur 90 minutes."
  ]
 }
