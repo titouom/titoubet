@@ -1,16 +1,6 @@
 {
  "competition": "Coupe de France",
  "label": "32es de finale",
- "generated_at": "2026-12-17T18:42:03+00:00",
- "dates": [
-  "2026-12-18",
-  "2026-12-19",
-  "2026-12-20"
- ],
- "notes": [
-  "Publication du 17/12 au soir : horaires corrigés d'après la presse du jour (Reims – Rouen et Nîmes – Cannes avancés au vendredi 18 h). Compositions officielles pas encore connues ; aucune info blessés trouvée pour les matchs du week-end en dehors de Nice – Toulouse.",
-  "Coupe de France : contre les clubs amateurs, les statistiques manquent : fiabilité faible. Les paris « résultat » se jouent sur 90 minutes."
- ],
  "matches": [
   {
    "home": "Nîmes Olympique",
@@ -608,7 +598,7 @@
     }
    ],
    "start": "2026-12-18T18:00:00+01:00",
-   "analysis": "Niveaux : N1 contre L3. Buts attendus 1,31 – 1,51, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : moins de 4,5 buts (85 %).",
+   "analysis": "Niveaux : N1 contre L3. Buts attendus 1,31 – 1,51, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Moins de 4,5 buts (85 %).",
    "press": "Footeo, 17/12 : match programmé le vendredi 18 décembre à 18 h (beIN Sports 2)."
   },
   {
@@ -1335,8 +1325,8 @@
     }
    ],
    "start": "2026-12-18T18:00:00+01:00",
-   "analysis": "Niveaux : L1 contre L1. Buts attendus 1,51 – 1,26, environ 9,0 corners et 3,1 cartons. Pronostic le plus probable : moins de 4,5 buts (85 %). Coup d'envoi à 18 h. Nice reste sur deux défaites en L1 (0-1 à Marseille, 1-2 contre Lens) ; Toulouse a fait 1-1 à Auxerre. Nice sans Bombito, Abergel ni Mendy (blessés), le jeune Teddy Boulhendi annoncé titulaire dans les buts ; Toulouse sans Nicolaisen (blessé) ni Sigur (suspendu).",
-   "press": "Ogcnissa.com, 16/12 : Bombito, Abergel et Mendy blessés, Boulhendi titulaire dans les buts, Diop (cheville) dans le groupe ; côté Toulouse, Nicolaisen blessé et Sigur suspendu."
+   "analysis": "Niveaux : L1 contre L1. Buts attendus 1,51 – 1,26, environ 9,0 corners et 3,1 cartons. Pronostic le plus probable : Moins de 4,5 buts (85 %). Coup d'envoi à 18 h. Nice reste sur deux défaites en L1 (0-1 à Marseille, 1-2 contre Lens) ; Toulouse a fait 1-1 à Auxerre. Nice sans Bombito, Abergel ni Mendy (blessés), le jeune Teddy Boulhendi annoncé titulaire dans les buts ; Toulouse sans Nicolaisen (blessé) ni Sigur (suspendu).",
+   "press": "Ogcnissa.com, 16/12 : Bombito, Abergel et Mendy blessés, Boulhendi titulaire dans les buts, Diop (cheville) dans le groupe ; côté Toulouse, Nicolaisen blessé et Sigur suspendu. MediaPronos, 16/12 : coup d'envoi confirmé vendredi 18 h (beIN Sports 2)."
   },
   {
    "home": "Stade de Reims",
@@ -1934,7 +1924,7 @@
     }
    ],
    "start": "2026-12-18T18:00:00+01:00",
-   "analysis": "Niveaux : L2 contre L3. Buts attendus 2,23 – 0,95, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : stade de Reims marque au moins 1 but (89 %).",
+   "analysis": "Niveaux : L2 contre L3. Buts attendus 2,23 – 0,95, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Stade de Reims marque au moins 1 but (89 %).",
    "press": "Footeo, 17/12 : match avancé au vendredi 18 décembre à 18 h (beIN Sports 3)."
   },
   {
@@ -2597,7 +2587,7 @@
     }
    ],
    "start": "2026-12-18T20:45:00+01:00",
-   "analysis": "Niveaux : N1 contre L1. Buts attendus 1,12 – 1,74, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : moins de 4,5 buts (84 %).",
+   "analysis": "Niveaux : N1 contre L1. Buts attendus 1,12 – 1,74, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Moins de 4,5 buts (84 %).",
    "press": ""
   },
   {
@@ -3196,7 +3186,7 @@
     }
    ],
    "start": "2026-12-18T20:45:00+01:00",
-   "analysis": "Niveaux : L2 contre L2. Buts attendus 1,15 – 1,39, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : moins de 4,5 buts (89 %).",
+   "analysis": "Niveaux : L2 contre L2. Buts attendus 1,15 – 1,39, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Moins de 4,5 buts (89 %).",
    "press": ""
   },
   {
@@ -3795,7 +3785,7 @@
     }
    ],
    "start": "2026-12-18T20:45:00+01:00",
-   "analysis": "Niveaux : L3 contre L2. Buts attendus 1,19 – 1,54, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : moins de 4,5 buts (86 %).",
+   "analysis": "Niveaux : L3 contre L2. Buts attendus 1,19 – 1,54, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Moins de 4,5 buts (86 %).",
    "press": ""
   },
   {
@@ -4458,7 +4448,7 @@
     }
    ],
    "start": "2026-12-18T20:45:00+01:00",
-   "analysis": "Niveaux : R1 contre L1. Buts attendus 0,40 – 2,59, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : stade bordelais ou FC Lorient (pas de nul) (87 %).",
+   "analysis": "Niveaux : R1 contre L1. Buts attendus 0,40 – 2,59, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Stade bordelais ou FC Lorient (pas de nul) (87 %).",
    "press": ""
   },
   {
@@ -5720,7 +5710,7 @@
     }
    ],
    "start": "2026-12-18T21:00:00+01:00",
-   "analysis": "Niveaux : N2 contre L2. Buts attendus 0,70 – 2,84, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : plus de 1,5 buts (87 %). Match délocalisé au stade Léo-Lagrange de Besançon (stade de Pontarlier non homologué) : avantage du terrain réduit pour Pontarlier (N2).",
+   "analysis": "Niveaux : N2 contre L2. Buts attendus 0,70 – 2,84, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Plus de 1,5 buts (87 %). Match délocalisé au stade Léo-Lagrange de Besançon (stade de Pontarlier non homologué) : avantage du terrain réduit pour Pontarlier (N2).",
    "press": "Footeo, 17/12 : vendredi 21 h (beIN Sports 1), au stade Léo-Lagrange de Besançon. macommune.info, 03/12 : match délocalisé à Besançon, stade Léo-Lagrange, vendredi 20 h 45."
   },
   {
@@ -6319,7 +6309,7 @@
     }
    ],
    "start": "2026-12-19T13:00:00+01:00",
-   "analysis": "Niveaux : R1 contre N2. Buts attendus 1,20 – 1,65, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : moins de 4,5 buts (84 %).",
+   "analysis": "Niveaux : R1 contre N2. Buts attendus 1,20 – 1,65, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Moins de 4,5 buts (84 %).",
    "press": ""
   },
   {
@@ -6918,7 +6908,7 @@
     }
    ],
    "start": "2026-12-19T13:00:00+01:00",
-   "analysis": "Niveaux : N2 contre L3. Buts attendus 1,12 – 1,76, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : moins de 4,5 buts (84 %).",
+   "analysis": "Niveaux : N2 contre L3. Buts attendus 1,12 – 1,76, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Moins de 4,5 buts (84 %).",
    "press": ""
   },
   {
@@ -7517,7 +7507,7 @@
     }
    ],
    "start": "2026-12-19T15:30:00+01:00",
-   "analysis": "Niveaux : N1 contre N1. Buts attendus 1,46 – 1,35, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : moins de 4,5 buts (85 %).",
+   "analysis": "Niveaux : N1 contre N1. Buts attendus 1,46 – 1,35, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Moins de 4,5 buts (85 %).",
    "press": ""
   },
   {
@@ -8116,7 +8106,7 @@
     }
    ],
    "start": "2026-12-19T15:30:00+01:00",
-   "analysis": "Niveaux : N1 contre L2. Buts attendus 1,21 – 2,04, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : fC Annecy marque au moins 1 but (87 %).",
+   "analysis": "Niveaux : N1 contre L2. Buts attendus 1,21 – 2,04, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : FC Annecy marque au moins 1 but (87 %).",
    "press": ""
   },
   {
@@ -9314,7 +9304,7 @@
     }
    ],
    "start": "2026-12-19T15:30:00+01:00",
-   "analysis": "Niveaux : N1 contre L3. Buts attendus 1,31 – 1,51, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : moins de 4,5 buts (85 %).",
+   "analysis": "Niveaux : N1 contre L3. Buts attendus 1,31 – 1,51, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Moins de 4,5 buts (85 %).",
    "press": ""
   },
   {
@@ -9977,7 +9967,7 @@
     }
    ],
    "start": "2026-12-19T18:00:00+01:00",
-   "analysis": "Niveaux : R3 contre L1. Buts attendus 0,54 – 3,02, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : fC Saint-Paul-en-Jarez ou ESTAC Troyes (pas de nul) (89 %).",
+   "analysis": "Niveaux : R3 contre L1. Buts attendus 0,54 – 3,02, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : FC Saint-Paul-en-Jarez ou ESTAC Troyes (pas de nul) (89 %).",
    "press": ""
   },
   {
@@ -11303,7 +11293,7 @@
     }
    ],
    "start": "2026-12-19T18:00:00+01:00",
-   "analysis": "Niveaux : N1 contre L1. Buts attendus 1,06 – 1,82, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : le Havre AC marque au moins 1 but (84 %).",
+   "analysis": "Niveaux : N1 contre L1. Buts attendus 1,06 – 1,82, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Le Havre AC marque au moins 1 but (84 %).",
    "press": ""
   },
   {
@@ -11966,7 +11956,7 @@
     }
    ],
    "start": "2026-12-19T18:00:00+01:00",
-   "analysis": "Niveaux : R1 contre L1. Buts attendus 0,76 – 2,82, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : plus de 1,5 buts (88 %).",
+   "analysis": "Niveaux : R1 contre L1. Buts attendus 0,76 – 2,82, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Plus de 1,5 buts (88 %).",
    "press": ""
   },
   {
@@ -12629,8 +12619,8 @@
     }
    ],
    "start": "2026-12-19T18:00:00+01:00",
-   "analysis": "Niveaux : N1 contre L1. Buts attendus 0,74 – 2,54, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : stade brestois 29 se qualifie (88 %).",
-   "press": ""
+   "analysis": "Niveaux : N1 contre L1. Buts attendus 0,74 – 2,54, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Stade brestois 29 se qualifie (88 %). Brest sans Raphaël Le Guen (blessé).",
+   "press": "MediaPronos, 16/12 : Raphaël Le Guen (Brest) forfait sur blessure ; coup d'envoi samedi 18 h."
   },
   {
    "home": "Saint-Pierre de Milizac",
@@ -13292,8 +13282,8 @@
     }
    ],
    "start": "2026-12-19T21:00:00+01:00",
-   "analysis": "Niveaux : N2 contre L1. Buts attendus 0,51 – 3,60, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : paris Saint-Germain marque au moins 2 buts (87 %).",
-   "press": ""
+   "analysis": "Niveaux : N2 contre L1. Buts attendus 0,51 – 3,60, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Paris Saint-Germain marque au moins 2 buts (87 %).",
+   "press": "Échos du Net, 15/12 : samedi 21 h (beIN Sports 1). Groupe du PSG pas encore connu."
   },
   {
    "home": "Olympique lyonnais",
@@ -13955,7 +13945,7 @@
     }
    ],
    "start": "2026-12-20T14:45:00+01:00",
-   "analysis": "Niveaux : L1 contre L2. Buts attendus 1,13 – 0,84, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : moins de 3,5 buts (86 %).",
+   "analysis": "Niveaux : L1 contre L2. Buts attendus 1,13 – 0,84, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Moins de 3,5 buts (86 %).",
    "press": ""
   },
   {
@@ -14618,7 +14608,7 @@
     }
    ],
    "start": "2026-12-20T14:45:00+01:00",
-   "analysis": "Niveaux : L1 contre L2. Buts attendus 1,69 – 0,51, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : plus de 0,5 buts (88 %).",
+   "analysis": "Niveaux : L1 contre L2. Buts attendus 1,69 – 0,51, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Plus de 0,5 buts (88 %).",
    "press": ""
   },
   {
@@ -15281,7 +15271,7 @@
     }
    ],
    "start": "2026-12-20T14:45:00+01:00",
-   "analysis": "Niveaux : N2 contre L1. Buts attendus 0,96 – 3,60, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : stade rennais FC marque au moins 2 buts (87 %).",
+   "analysis": "Niveaux : N2 contre L1. Buts attendus 0,96 – 3,60, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Stade rennais FC marque au moins 2 buts (87 %).",
    "press": ""
   },
   {
@@ -16607,7 +16597,7 @@
     }
    ],
    "start": "2026-12-20T14:45:00+01:00",
-   "analysis": "Niveaux : L3 contre L1. Buts attendus 0,70 – 1,78, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : moins de 4,5 buts (89 %).",
+   "analysis": "Niveaux : L3 contre L1. Buts attendus 0,70 – 1,78, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Moins de 4,5 buts (89 %).",
    "press": ""
   },
   {
@@ -17206,7 +17196,7 @@
     }
    ],
    "start": "2026-12-20T17:30:00+01:00",
-   "analysis": "Niveaux : R1 contre N2. Buts attendus 1,20 – 1,65, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : moins de 4,5 buts (84 %).",
+   "analysis": "Niveaux : R1 contre N2. Buts attendus 1,20 – 1,65, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Moins de 4,5 buts (84 %).",
    "press": ""
   },
   {
@@ -17805,7 +17795,7 @@
     }
    ],
    "start": "2026-12-20T17:30:00+01:00",
-   "analysis": "Niveaux : L3 contre L3. Buts attendus 1,46 – 1,35, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : moins de 4,5 buts (85 %).",
+   "analysis": "Niveaux : L3 contre L3. Buts attendus 1,46 – 1,35, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Moins de 4,5 buts (85 %).",
    "press": ""
   },
   {
@@ -18468,7 +18458,7 @@
     }
    ],
    "start": "2026-12-20T17:30:00+01:00",
-   "analysis": "Niveaux : N2 contre L1. Buts attendus 0,66 – 2,78, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : riviera FC ou AS Monaco (pas de nul) (87 %).",
+   "analysis": "Niveaux : N2 contre L1. Buts attendus 0,66 – 2,78, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Riviera FC ou AS Monaco (pas de nul) (87 %).",
    "press": ""
   },
   {
@@ -19067,7 +19057,7 @@
     }
    ],
    "start": "2026-12-20T17:30:00+01:00",
-   "analysis": "Niveaux : R1 contre L3. Buts attendus 0,92 – 2,14, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : bourg-en-Bresse 01 marque au moins 1 but (88 %).",
+   "analysis": "Niveaux : R1 contre L3. Buts attendus 0,92 – 2,14, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Bourg-en-Bresse 01 marque au moins 1 but (88 %).",
    "press": ""
   },
   {
@@ -19666,7 +19656,7 @@
     }
    ],
    "start": "2026-12-20T17:30:00+01:00",
-   "analysis": "Niveaux : R1 contre N2. Buts attendus 1,20 – 1,65, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : moins de 4,5 buts (84 %).",
+   "analysis": "Niveaux : R1 contre N2. Buts attendus 1,20 – 1,65, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Moins de 4,5 buts (84 %).",
    "press": ""
   },
   {
@@ -20329,7 +20319,7 @@
     }
    ],
    "start": "2026-12-20T21:00:00+01:00",
-   "analysis": "Niveaux : L1 contre R1. Buts attendus 3,60 – 0,54, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : rC Lens marque au moins 2 buts (87 %).",
+   "analysis": "Niveaux : L1 contre R1. Buts attendus 3,60 – 0,54, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : RC Lens marque au moins 2 buts (87 %).",
    "press": ""
   }
  ],
@@ -20384,5 +20374,15 @@
    "match": "US Oberlauterbach-Eberbach – RC Strasbourg",
    "match_index": 7
   }
+ ],
+ "generated_at": "2026-12-18T08:55:52+00:00",
+ "dates": [
+  "2026-12-18",
+  "2026-12-19",
+  "2026-12-20"
+ ],
+ "notes": [
+  "Mise à jour du 18/12 au matin : horaires confirmés (Nice – Toulouse vendredi 18 h, Milizac – PSG samedi 21 h), Raphaël Le Guen (Brest) ajouté aux absents. Compositions officielles et groupes des clubs de L1 pas encore publiés ; presque aucune info d'effectif pour les clubs amateurs.",
+  "Coupe de France : contre les clubs amateurs, les statistiques manquent : fiabilité faible. Les paris « résultat » se jouent sur 90 minutes."
  ]
 }
