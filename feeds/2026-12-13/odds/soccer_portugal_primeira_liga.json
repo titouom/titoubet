@@ -1,0 +1,742 @@
+[
+{
+"id": "659645942c8b7fcd1db92e052dc6beb9",
+"sport_key": "soccer_portugal_primeira_liga",
+"sport_title": "Primeira Liga - Portugal",
+"commence_time": "2026-12-13T15:30:00Z",
+"home_team": "Casa Pia",
+"away_team": "Nacional",
+"bookmakers": [
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-13T10:47:32Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:32Z",
+"outcomes": [
+{
+"name": "Casa Pia",
+"price": 2.05
+},
+{
+"name": "Nacional",
+"price": 3.1
+},
+{
+"name": "Draw",
+"price": 2.95
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-13T10:46:51Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:46:51Z",
+"outcomes": [
+{
+"name": "Casa Pia",
+"price": 2.05
+},
+{
+"name": "Nacional",
+"price": 3.3
+},
+{
+"name": "Draw",
+"price": 3.1
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-13T10:47:02Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:02Z",
+"outcomes": [
+{
+"name": "Casa Pia",
+"price": 2.1
+},
+{
+"name": "Nacional",
+"price": 3.4
+},
+{
+"name": "Draw",
+"price": 3.25
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-13T10:47:32Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:32Z",
+"outcomes": [
+{
+"name": "Casa Pia",
+"price": 2.12
+},
+{
+"name": "Nacional",
+"price": 3.45
+},
+{
+"name": "Draw",
+"price": 3.15
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-13T10:47:54Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:54Z",
+"outcomes": [
+{
+"name": "Casa Pia",
+"price": 2.16
+},
+{
+"name": "Nacional",
+"price": 3.84
+},
+{
+"name": "Draw",
+"price": 3.24
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-13T10:47:43Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:43Z",
+"outcomes": [
+{
+"name": "Casa Pia",
+"price": 2.11
+},
+{
+"name": "Nacional",
+"price": 3.38
+},
+{
+"name": "Draw",
+"price": 3.28
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-13T10:47:04Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:04Z",
+"outcomes": [
+{
+"name": "Casa Pia",
+"price": 2.1
+},
+{
+"name": "Nacional",
+"price": 3.5
+},
+{
+"name": "Draw",
+"price": 3.1
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "cc3975b3d9d8404c0fbb1c83200486d5",
+"sport_key": "soccer_portugal_primeira_liga",
+"sport_title": "Primeira Liga - Portugal",
+"commence_time": "2026-12-13T15:30:00Z",
+"home_team": "Moreirense FC",
+"away_team": "Famalicão",
+"bookmakers": [
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-13T10:46:51Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:46:51Z",
+"outcomes": [
+{
+"name": "Famalicão",
+"price": 2.45
+},
+{
+"name": "Moreirense FC",
+"price": 2.75
+},
+{
+"name": "Draw",
+"price": 2.95
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-13T10:47:02Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:02Z",
+"outcomes": [
+{
+"name": "Famalicão",
+"price": 2.5
+},
+{
+"name": "Moreirense FC",
+"price": 2.85
+},
+{
+"name": "Draw",
+"price": 3.03
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-13T10:47:32Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:32Z",
+"outcomes": [
+{
+"name": "Famalicão",
+"price": 2.4
+},
+{
+"name": "Moreirense FC",
+"price": 2.6
+},
+{
+"name": "Draw",
+"price": 2.9
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-13T10:47:32Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:32Z",
+"outcomes": [
+{
+"name": "Famalicão",
+"price": 2.62
+},
+{
+"name": "Moreirense FC",
+"price": 2.8
+},
+{
+"name": "Draw",
+"price": 2.92
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-13T10:47:43Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:43Z",
+"outcomes": [
+{
+"name": "Famalicão",
+"price": 2.48
+},
+{
+"name": "Moreirense FC",
+"price": 2.81
+},
+{
+"name": "Draw",
+"price": 3.16
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-13T10:47:04Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:04Z",
+"outcomes": [
+{
+"name": "Famalicão",
+"price": 2.5
+},
+{
+"name": "Moreirense FC",
+"price": 2.8
+},
+{
+"name": "Draw",
+"price": 3.0
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-13T10:47:54Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:54Z",
+"outcomes": [
+{
+"name": "Famalicão",
+"price": 2.67
+},
+{
+"name": "Moreirense FC",
+"price": 3.01
+},
+{
+"name": "Draw",
+"price": 3.09
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "c66e1762c11433729f3ab6339595e945",
+"sport_key": "soccer_portugal_primeira_liga",
+"sport_title": "Primeira Liga - Portugal",
+"commence_time": "2026-12-13T18:00:00Z",
+"home_team": "Vitória SC",
+"away_team": "Alverca",
+"bookmakers": [
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-13T10:47:02Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:02Z",
+"outcomes": [
+{
+"name": "Alverca",
+"price": 3.8
+},
+{
+"name": "Vitória SC",
+"price": 1.91
+},
+{
+"name": "Draw",
+"price": 3.4
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-13T10:46:51Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:46:51Z",
+"outcomes": [
+{
+"name": "Alverca",
+"price": 3.7
+},
+{
+"name": "Vitória SC",
+"price": 1.88
+},
+{
+"name": "Draw",
+"price": 3.3
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-13T10:47:32Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:32Z",
+"outcomes": [
+{
+"name": "Alverca",
+"price": 3.4
+},
+{
+"name": "Vitória SC",
+"price": 1.84
+},
+{
+"name": "Draw",
+"price": 3.2
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-13T10:47:32Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:32Z",
+"outcomes": [
+{
+"name": "Alverca",
+"price": 3.7
+},
+{
+"name": "Vitória SC",
+"price": 1.92
+},
+{
+"name": "Draw",
+"price": 3.45
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-13T10:47:43Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:43Z",
+"outcomes": [
+{
+"name": "Alverca",
+"price": 3.7
+},
+{
+"name": "Vitória SC",
+"price": 1.92
+},
+{
+"name": "Draw",
+"price": 3.52
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-13T10:47:04Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:04Z",
+"outcomes": [
+{
+"name": "Alverca",
+"price": 3.7
+},
+{
+"name": "Vitória SC",
+"price": 1.95
+},
+{
+"name": "Draw",
+"price": 3.3
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-13T10:47:54Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:54Z",
+"outcomes": [
+{
+"name": "Alverca",
+"price": 4.0
+},
+{
+"name": "Vitória SC",
+"price": 1.99
+},
+{
+"name": "Draw",
+"price": 3.57
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "42c4e357e6ddcbfa0323f47bdd473cc4",
+"sport_key": "soccer_portugal_primeira_liga",
+"sport_title": "Primeira Liga - Portugal",
+"commence_time": "2026-12-13T20:30:00Z",
+"home_team": "FC Porto",
+"away_team": "CF Estrela",
+"bookmakers": [
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-13T10:47:02Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:02Z",
+"outcomes": [
+{
+"name": "CF Estrela",
+"price": 16.75
+},
+{
+"name": "FC Porto",
+"price": 1.12
+},
+{
+"name": "Draw",
+"price": 7.75
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-13T10:46:51Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:46:51Z",
+"outcomes": [
+{
+"name": "CF Estrela",
+"price": 15.0
+},
+{
+"name": "FC Porto",
+"price": 1.08
+},
+{
+"name": "Draw",
+"price": 7.0
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-13T10:47:32Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:32Z",
+"outcomes": [
+{
+"name": "CF Estrela",
+"price": 14.0
+},
+{
+"name": "FC Porto",
+"price": 1.1
+},
+{
+"name": "Draw",
+"price": 8.0
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-13T10:47:32Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:32Z",
+"outcomes": [
+{
+"name": "CF Estrela",
+"price": 18.0
+},
+{
+"name": "FC Porto",
+"price": 1.11
+},
+{
+"name": "Draw",
+"price": 8.0
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-13T10:47:54Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:54Z",
+"outcomes": [
+{
+"name": "CF Estrela",
+"price": 19.17
+},
+{
+"name": "FC Porto",
+"price": 1.13
+},
+{
+"name": "Draw",
+"price": 9.82
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-13T10:47:43Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:43Z",
+"outcomes": [
+{
+"name": "CF Estrela",
+"price": 17.5
+},
+{
+"name": "FC Porto",
+"price": 1.12
+},
+{
+"name": "Draw",
+"price": 7.8
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-13T10:47:04Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:04Z",
+"outcomes": [
+{
+"name": "CF Estrela",
+"price": 17.0
+},
+{
+"name": "FC Porto",
+"price": 1.14
+},
+{
+"name": "Draw",
+"price": 8.0
+}
+]
+}
+]
+}
+]
+}
+]

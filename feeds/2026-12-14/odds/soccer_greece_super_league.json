@@ -1,0 +1,187 @@
+[
+{
+"id": "c6f3d0ef3df7322d2f0ef392a84a9138",
+"sport_key": "soccer_greece_super_league",
+"sport_title": "Super League - Greece",
+"commence_time": "2026-12-14T17:00:00Z",
+"home_team": "AE Kifisia FC",
+"away_team": "OFI Crete",
+"bookmakers": [
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-14T11:17:53Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-14T11:17:53Z",
+"outcomes": [
+{
+"name": "AE Kifisia FC",
+"price": 2.03
+},
+{
+"name": "OFI Crete",
+"price": 4.08
+},
+{
+"name": "Draw",
+"price": 3.34
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-14T11:18:03Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-14T11:18:03Z",
+"outcomes": [
+{
+"name": "AE Kifisia FC",
+"price": 2.05
+},
+{
+"name": "OFI Crete",
+"price": 3.65
+},
+{
+"name": "Draw",
+"price": 3.3
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-14T11:16:19Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-14T11:16:19Z",
+"outcomes": [
+{
+"name": "AE Kifisia FC",
+"price": 1.85
+},
+{
+"name": "OFI Crete",
+"price": 3.58
+},
+{
+"name": "Draw",
+"price": 3.12
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-14T11:17:17Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-14T11:17:17Z",
+"outcomes": [
+{
+"name": "AE Kifisia FC",
+"price": 1.99
+},
+{
+"name": "OFI Crete",
+"price": 3.78
+},
+{
+"name": "Draw",
+"price": 3.3
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-14T11:18:02Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-14T11:18:02Z",
+"outcomes": [
+{
+"name": "AE Kifisia FC",
+"price": 1.92
+},
+{
+"name": "OFI Crete",
+"price": 3.3
+},
+{
+"name": "Draw",
+"price": 3.15
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-14T11:17:46Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-14T11:17:46Z",
+"outcomes": [
+{
+"name": "AE Kifisia FC",
+"price": 1.92
+},
+{
+"name": "OFI Crete",
+"price": 3.2
+},
+{
+"name": "Draw",
+"price": 3.05
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-14T11:17:45Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-14T11:17:45Z",
+"outcomes": [
+{
+"name": "AE Kifisia FC",
+"price": 2.0
+},
+{
+"name": "OFI Crete",
+"price": 3.6
+},
+{
+"name": "Draw",
+"price": 3.1
+}
+]
+}
+]
+}
+]
+}
+]

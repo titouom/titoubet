@@ -1,0 +1,817 @@
+[
+{
+"id": "54b31bc083b69dd4ee852c07153fc05c",
+"sport_key": "soccer_turkey_super_league",
+"sport_title": "Turkey Super League",
+"commence_time": "2026-12-13T10:30:00Z",
+"home_team": "Kocaelispor",
+"away_team": "Genclerbirligi SK",
+"bookmakers": [
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-13T10:46:06Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:46:06Z",
+"outcomes": [
+{
+"name": "Genclerbirligi SK",
+"price": 8.0
+},
+{
+"name": "Kocaelispor",
+"price": 1.25
+},
+{
+"name": "Draw",
+"price": 4.25
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-13T10:47:24Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:24Z",
+"outcomes": [
+{
+"name": "Genclerbirligi SK",
+"price": 10.25
+},
+{
+"name": "Kocaelispor",
+"price": 1.27
+},
+{
+"name": "Draw",
+"price": 5.2
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-13T10:47:35Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:35Z",
+"outcomes": [
+{
+"name": "Genclerbirligi SK",
+"price": 8.0
+},
+{
+"name": "Kocaelispor",
+"price": 1.29
+},
+{
+"name": "Draw",
+"price": 4.5
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-13T10:47:49Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:49Z",
+"outcomes": [
+{
+"name": "Genclerbirligi SK",
+"price": 10.5
+},
+{
+"name": "Kocaelispor",
+"price": 1.26
+},
+{
+"name": "Draw",
+"price": 4.85
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-13T10:47:36Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:36Z",
+"outcomes": [
+{
+"name": "Genclerbirligi SK",
+"price": 9.0
+},
+{
+"name": "Kocaelispor",
+"price": 1.24
+},
+{
+"name": "Draw",
+"price": 4.5
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-13T10:47:46Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:46Z",
+"outcomes": [
+{
+"name": "Genclerbirligi SK",
+"price": 10.56
+},
+{
+"name": "Kocaelispor",
+"price": 1.3
+},
+{
+"name": "Draw",
+"price": 5.14
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-13T10:46:52Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:46:52Z",
+"outcomes": [
+{
+"name": "Genclerbirligi SK",
+"price": 9.0
+},
+{
+"name": "Kocaelispor",
+"price": 1.3
+},
+{
+"name": "Draw",
+"price": 4.6
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "105017f62df20b24ece1e98dd16f65dc",
+"sport_key": "soccer_turkey_super_league",
+"sport_title": "Turkey Super League",
+"commence_time": "2026-12-13T13:00:00Z",
+"home_team": "Çaykur Rizespor",
+"away_team": "Basaksehir",
+"bookmakers": [
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-13T10:47:24Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:24Z",
+"outcomes": [
+{
+"name": "Basaksehir",
+"price": 3.02
+},
+{
+"name": "Çaykur Rizespor",
+"price": 2.03
+},
+{
+"name": "Draw",
+"price": 3.98
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-13T10:47:35Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:35Z",
+"outcomes": [
+{
+"name": "Basaksehir",
+"price": 2.8
+},
+{
+"name": "Çaykur Rizespor",
+"price": 2.05
+},
+{
+"name": "Draw",
+"price": 3.75
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-13T10:47:49Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:49Z",
+"outcomes": [
+{
+"name": "Basaksehir",
+"price": 3.05
+},
+{
+"name": "Çaykur Rizespor",
+"price": 2.08
+},
+{
+"name": "Draw",
+"price": 3.75
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-13T10:47:24Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:24Z",
+"outcomes": [
+{
+"name": "Basaksehir",
+"price": 3.15
+},
+{
+"name": "Çaykur Rizespor",
+"price": 2.12
+},
+{
+"name": "Draw",
+"price": 4.15
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-13T10:47:14Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:14Z",
+"outcomes": [
+{
+"name": "Basaksehir",
+"price": 2.8
+},
+{
+"name": "Çaykur Rizespor",
+"price": 1.99
+},
+{
+"name": "Draw",
+"price": 3.55
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-13T10:47:36Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:36Z",
+"outcomes": [
+{
+"name": "Basaksehir",
+"price": 2.9
+},
+{
+"name": "Çaykur Rizespor",
+"price": 2.07
+},
+{
+"name": "Draw",
+"price": 3.7
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-13T10:47:46Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:46Z",
+"outcomes": [
+{
+"name": "Basaksehir",
+"price": 3.25
+},
+{
+"name": "Çaykur Rizespor",
+"price": 2.12
+},
+{
+"name": "Draw",
+"price": 3.96
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-13T10:46:52Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:46:52Z",
+"outcomes": [
+{
+"name": "Basaksehir",
+"price": 2.9
+},
+{
+"name": "Çaykur Rizespor",
+"price": 2.1
+},
+{
+"name": "Draw",
+"price": 3.75
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "99d848d898eb91d58263d1667d614bf0",
+"sport_key": "soccer_turkey_super_league",
+"sport_title": "Turkey Super League",
+"commence_time": "2026-12-13T13:00:00Z",
+"home_team": "Goztepe",
+"away_team": "Torku Konyaspor",
+"bookmakers": [
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-13T10:47:14Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:14Z",
+"outcomes": [
+{
+"name": "Goztepe",
+"price": 1.81
+},
+{
+"name": "Torku Konyaspor",
+"price": 3.65
+},
+{
+"name": "Draw",
+"price": 3.2
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-13T10:47:24Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:24Z",
+"outcomes": [
+{
+"name": "Goztepe",
+"price": 1.88
+},
+{
+"name": "Torku Konyaspor",
+"price": 3.82
+},
+{
+"name": "Draw",
+"price": 3.55
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-13T10:47:35Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:35Z",
+"outcomes": [
+{
+"name": "Goztepe",
+"price": 1.84
+},
+{
+"name": "Torku Konyaspor",
+"price": 3.6
+},
+{
+"name": "Draw",
+"price": 3.35
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-13T10:47:49Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:49Z",
+"outcomes": [
+{
+"name": "Goztepe",
+"price": 1.85
+},
+{
+"name": "Torku Konyaspor",
+"price": 4.05
+},
+{
+"name": "Draw",
+"price": 3.45
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-13T10:47:24Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:24Z",
+"outcomes": [
+{
+"name": "Goztepe",
+"price": 1.96
+},
+{
+"name": "Torku Konyaspor",
+"price": 3.98
+},
+{
+"name": "Draw",
+"price": 3.7
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-13T10:47:36Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:36Z",
+"outcomes": [
+{
+"name": "Goztepe",
+"price": 1.86
+},
+{
+"name": "Torku Konyaspor",
+"price": 3.8
+},
+{
+"name": "Draw",
+"price": 3.33
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-13T10:46:52Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:46:52Z",
+"outcomes": [
+{
+"name": "Goztepe",
+"price": 1.85
+},
+{
+"name": "Torku Konyaspor",
+"price": 3.9
+},
+{
+"name": "Draw",
+"price": 3.3
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-13T10:47:46Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:46Z",
+"outcomes": [
+{
+"name": "Goztepe",
+"price": 1.93
+},
+{
+"name": "Torku Konyaspor",
+"price": 4.37
+},
+{
+"name": "Draw",
+"price": 3.53
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "97e574d368d4ca9ddae197fe07a05e44",
+"sport_key": "soccer_turkey_super_league",
+"sport_title": "Turkey Super League",
+"commence_time": "2026-12-13T16:00:00Z",
+"home_team": "Fenerbahce",
+"away_team": "Trabzonspor",
+"bookmakers": [
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-13T10:47:24Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:24Z",
+"outcomes": [
+{
+"name": "Fenerbahce",
+"price": 1.68
+},
+{
+"name": "Trabzonspor",
+"price": 4.15
+},
+{
+"name": "Draw",
+"price": 4.2
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-13T10:47:35Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:35Z",
+"outcomes": [
+{
+"name": "Fenerbahce",
+"price": 1.66
+},
+{
+"name": "Trabzonspor",
+"price": 3.65
+},
+{
+"name": "Draw",
+"price": 4.0
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-13T10:47:49Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:49Z",
+"outcomes": [
+{
+"name": "Fenerbahce",
+"price": 1.7
+},
+{
+"name": "Trabzonspor",
+"price": 4.2
+},
+{
+"name": "Draw",
+"price": 4.05
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-13T10:47:24Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:24Z",
+"outcomes": [
+{
+"name": "Fenerbahce",
+"price": 1.75
+},
+{
+"name": "Trabzonspor",
+"price": 4.33
+},
+{
+"name": "Draw",
+"price": 4.38
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-13T10:47:14Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:14Z",
+"outcomes": [
+{
+"name": "Fenerbahce",
+"price": 1.64
+},
+{
+"name": "Trabzonspor",
+"price": 3.7
+},
+{
+"name": "Draw",
+"price": 3.85
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-13T10:47:36Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:36Z",
+"outcomes": [
+{
+"name": "Fenerbahce",
+"price": 1.69
+},
+{
+"name": "Trabzonspor",
+"price": 3.88
+},
+{
+"name": "Draw",
+"price": 4.0
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-13T10:47:46Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:46Z",
+"outcomes": [
+{
+"name": "Fenerbahce",
+"price": 1.74
+},
+{
+"name": "Trabzonspor",
+"price": 4.29
+},
+{
+"name": "Draw",
+"price": 4.44
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-13T10:46:52Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:46:52Z",
+"outcomes": [
+{
+"name": "Fenerbahce",
+"price": 1.7
+},
+{
+"name": "Trabzonspor",
+"price": 4.0
+},
+{
+"name": "Draw",
+"price": 4.0
+}
+]
+}
+]
+}
+]
+}
+]

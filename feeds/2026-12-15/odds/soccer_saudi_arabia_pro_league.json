@@ -1,0 +1,322 @@
+[
+{
+"id": "170e32e5c0094c39ceb17301c4b73875",
+"sport_key": "soccer_saudi_arabia_pro_league",
+"sport_title": "Saudi Pro League",
+"commence_time": "2026-12-15T14:50:00Z",
+"home_team": "Al-Hazem",
+"away_team": "Al-Qadsiah",
+"bookmakers": [
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-15T11:17:37Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-15T11:17:37Z",
+"outcomes": [
+{
+"name": "Al-Hazem",
+"price": 5.4
+},
+{
+"name": "Al-Qadsiah",
+"price": 1.33
+},
+{
+"name": "Draw",
+"price": 4.55
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-15T11:16:02Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-15T11:16:02Z",
+"outcomes": [
+{
+"name": "Al-Hazem",
+"price": 5.75
+},
+{
+"name": "Al-Qadsiah",
+"price": 1.39
+},
+{
+"name": "Draw",
+"price": 4.85
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-15T11:18:21Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-15T11:18:21Z",
+"outcomes": [
+{
+"name": "Al-Hazem",
+"price": 5.0
+},
+{
+"name": "Al-Qadsiah",
+"price": 1.34
+},
+{
+"name": "Draw",
+"price": 5.5
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-15T11:17:53Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-15T11:17:53Z",
+"outcomes": [
+{
+"name": "Al-Hazem",
+"price": 6.32
+},
+{
+"name": "Al-Qadsiah",
+"price": 1.37
+},
+{
+"name": "Draw",
+"price": 5.44
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-15T11:18:20Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-15T11:18:20Z",
+"outcomes": [
+{
+"name": "Al-Hazem",
+"price": 5.92
+},
+{
+"name": "Al-Qadsiah",
+"price": 1.41
+},
+{
+"name": "Draw",
+"price": 5.69
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-15T11:17:35Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-15T11:17:35Z",
+"outcomes": [
+{
+"name": "Al-Hazem",
+"price": 5.5
+},
+{
+"name": "Al-Qadsiah",
+"price": 1.36
+},
+{
+"name": "Draw",
+"price": 4.8
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "b5b06a1d5561eae0f11dbedb71a20bf0",
+"sport_key": "soccer_saudi_arabia_pro_league",
+"sport_title": "Saudi Pro League",
+"commence_time": "2026-12-15T17:00:00Z",
+"home_team": "Al-Ahli",
+"away_team": "Al-Ettifaq",
+"bookmakers": [
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-15T11:17:37Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-15T11:17:37Z",
+"outcomes": [
+{
+"name": "Al-Ahli",
+"price": 1.35
+},
+{
+"name": "Al-Ettifaq",
+"price": 5.6
+},
+{
+"name": "Draw",
+"price": 4.15
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-15T11:16:02Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-15T11:16:02Z",
+"outcomes": [
+{
+"name": "Al-Ahli",
+"price": 1.4
+},
+{
+"name": "Al-Ettifaq",
+"price": 6.0
+},
+{
+"name": "Draw",
+"price": 4.5
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-15T11:18:21Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-15T11:18:21Z",
+"outcomes": [
+{
+"name": "Al-Ahli",
+"price": 1.38
+},
+{
+"name": "Al-Ettifaq",
+"price": 5.6
+},
+{
+"name": "Draw",
+"price": 4.6
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-15T11:17:53Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-15T11:17:53Z",
+"outcomes": [
+{
+"name": "Al-Ahli",
+"price": 1.45
+},
+{
+"name": "Al-Ettifaq",
+"price": 6.24
+},
+{
+"name": "Draw",
+"price": 4.6
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-15T11:18:20Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-15T11:18:19Z",
+"outcomes": [
+{
+"name": "Al-Ahli",
+"price": 1.45
+},
+{
+"name": "Al-Ettifaq",
+"price": 6.32
+},
+{
+"name": "Draw",
+"price": 4.84
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-15T11:17:35Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-15T11:17:35Z",
+"outcomes": [
+{
+"name": "Al-Ahli",
+"price": 1.4
+},
+{
+"name": "Al-Ettifaq",
+"price": 5.5
+},
+{
+"name": "Draw",
+"price": 4.2
+}
+]
+}
+]
+}
+]
+}
+]

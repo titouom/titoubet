@@ -1,0 +1,212 @@
+[
+{
+"id": "8d9df539be577e09b30caf4c40cf429b",
+"sport_key": "soccer_turkey_super_league",
+"sport_title": "Turkey Super League",
+"commence_time": "2026-12-14T17:00:00Z",
+"home_team": "Gazişehir Gaziantep",
+"away_team": "Besiktas JK",
+"bookmakers": [
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-14T11:17:50Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-14T11:17:50Z",
+"outcomes": [
+{
+"name": "Besiktas JK",
+"price": 1.49
+},
+{
+"name": "Gazişehir Gaziantep",
+"price": 5.45
+},
+{
+"name": "Draw",
+"price": 4.55
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-14T11:17:51Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-14T11:17:51Z",
+"outcomes": [
+{
+"name": "Besiktas JK",
+"price": 1.48
+},
+{
+"name": "Gazişehir Gaziantep",
+"price": 5.85
+},
+{
+"name": "Draw",
+"price": 4.4
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-14T11:17:43Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-14T11:17:43Z",
+"outcomes": [
+{
+"name": "Besiktas JK",
+"price": 1.44
+},
+{
+"name": "Gazişehir Gaziantep",
+"price": 5.0
+},
+{
+"name": "Draw",
+"price": 4.6
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-14T11:18:14Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-14T11:18:14Z",
+"outcomes": [
+{
+"name": "Besiktas JK",
+"price": 1.44
+},
+{
+"name": "Gazişehir Gaziantep",
+"price": 4.95
+},
+{
+"name": "Draw",
+"price": 4.1
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-14T11:18:01Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-14T11:18:01Z",
+"outcomes": [
+{
+"name": "Besiktas JK",
+"price": 1.55
+},
+{
+"name": "Gazişehir Gaziantep",
+"price": 5.68
+},
+{
+"name": "Draw",
+"price": 4.74
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-14T11:14:17Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-14T11:14:17Z",
+"outcomes": [
+{
+"name": "Besiktas JK",
+"price": 1.47
+},
+{
+"name": "Gazişehir Gaziantep",
+"price": 5.25
+},
+{
+"name": "Draw",
+"price": 4.35
+}
+]
+}
+]
+},
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-14T11:18:08Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-14T11:18:08Z",
+"outcomes": [
+{
+"name": "Besiktas JK",
+"price": 1.52
+},
+{
+"name": "Gazişehir Gaziantep",
+"price": 5.87
+},
+{
+"name": "Draw",
+"price": 4.85
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-14T11:17:33Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-14T11:17:33Z",
+"outcomes": [
+{
+"name": "Besiktas JK",
+"price": 1.5
+},
+{
+"name": "Gazişehir Gaziantep",
+"price": 5.0
+},
+{
+"name": "Draw",
+"price": 4.4
+}
+]
+}
+]
+}
+]
+}
+]

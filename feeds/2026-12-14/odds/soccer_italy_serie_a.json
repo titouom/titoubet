@@ -1,0 +1,422 @@
+[
+{
+"id": "782e788027c3b83404872cc28710d661",
+"sport_key": "soccer_italy_serie_a",
+"sport_title": "Serie A - Italy",
+"commence_time": "2026-12-14T17:30:00Z",
+"home_team": "Atalanta BC",
+"away_team": "Genoa",
+"bookmakers": [
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-14T11:18:15Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-14T11:18:15Z",
+"outcomes": [
+{
+"name": "Atalanta BC",
+"price": 1.85
+},
+{
+"name": "Genoa",
+"price": 4.21
+},
+{
+"name": "Draw",
+"price": 3.99
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-14T11:17:51Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-14T11:17:51Z",
+"outcomes": [
+{
+"name": "Atalanta BC",
+"price": 1.82
+},
+{
+"name": "Genoa",
+"price": 4.25
+},
+{
+"name": "Draw",
+"price": 3.84
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-14T11:17:42Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-14T11:17:42Z",
+"outcomes": [
+{
+"name": "Atalanta BC",
+"price": 1.8
+},
+{
+"name": "Genoa",
+"price": 4.0
+},
+{
+"name": "Draw",
+"price": 3.6
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-14T11:17:34Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-14T11:17:34Z",
+"outcomes": [
+{
+"name": "Atalanta BC",
+"price": 1.87
+},
+{
+"name": "Genoa",
+"price": 4.38
+},
+{
+"name": "Draw",
+"price": 3.95
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-14T11:14:02Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-14T11:14:02Z",
+"outcomes": [
+{
+"name": "Atalanta BC",
+"price": 1.8
+},
+{
+"name": "Genoa",
+"price": 4.05
+},
+{
+"name": "Draw",
+"price": 3.88
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-14T11:17:51Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-14T11:17:51Z",
+"outcomes": [
+{
+"name": "Atalanta BC",
+"price": 1.73
+},
+{
+"name": "Genoa",
+"price": 3.8
+},
+{
+"name": "Draw",
+"price": 3.7
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-14T11:17:35Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-14T11:17:35Z",
+"outcomes": [
+{
+"name": "Atalanta BC",
+"price": 1.72
+},
+{
+"name": "Genoa",
+"price": 3.75
+},
+{
+"name": "Draw",
+"price": 3.75
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-14T11:18:15Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-14T11:18:15Z",
+"outcomes": [
+{
+"name": "Atalanta BC",
+"price": 1.85
+},
+{
+"name": "Genoa",
+"price": 4.1
+},
+{
+"name": "Draw",
+"price": 3.8
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "69e8360e54f526b39c6a48eb5082592d",
+"sport_key": "soccer_italy_serie_a",
+"sport_title": "Serie A - Italy",
+"commence_time": "2026-12-14T19:45:00Z",
+"home_team": "Juventus",
+"away_team": "Monza",
+"bookmakers": [
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-14T11:18:15Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-14T11:18:15Z",
+"outcomes": [
+{
+"name": "Juventus",
+"price": 1.4
+},
+{
+"name": "Monza",
+"price": 8.24
+},
+{
+"name": "Draw",
+"price": 5.14
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-14T11:17:51Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-14T11:17:51Z",
+"outcomes": [
+{
+"name": "Juventus",
+"price": 1.41
+},
+{
+"name": "Monza",
+"price": 8.2
+},
+{
+"name": "Draw",
+"price": 5.0
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-14T11:17:42Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-14T11:17:42Z",
+"outcomes": [
+{
+"name": "Juventus",
+"price": 1.36
+},
+{
+"name": "Monza",
+"price": 7.0
+},
+{
+"name": "Draw",
+"price": 4.6
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-14T11:17:34Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-14T11:17:34Z",
+"outcomes": [
+{
+"name": "Juventus",
+"price": 1.43
+},
+{
+"name": "Monza",
+"price": 8.3
+},
+{
+"name": "Draw",
+"price": 5.07
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-14T11:14:02Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-14T11:14:02Z",
+"outcomes": [
+{
+"name": "Juventus",
+"price": 1.36
+},
+{
+"name": "Monza",
+"price": 7.75
+},
+{
+"name": "Draw",
+"price": 5.1
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-14T11:17:51Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-14T11:17:51Z",
+"outcomes": [
+{
+"name": "Juventus",
+"price": 1.35
+},
+{
+"name": "Monza",
+"price": 7.7
+},
+{
+"name": "Draw",
+"price": 5.3
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-14T11:17:35Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-14T11:17:35Z",
+"outcomes": [
+{
+"name": "Juventus",
+"price": 1.3
+},
+{
+"name": "Monza",
+"price": 7.5
+},
+{
+"name": "Draw",
+"price": 5.0
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-14T11:18:15Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-14T11:18:15Z",
+"outcomes": [
+{
+"name": "Juventus",
+"price": 1.38
+},
+{
+"name": "Monza",
+"price": 8.2
+},
+{
+"name": "Draw",
+"price": 4.85
+}
+]
+}
+]
+}
+]
+}
+]

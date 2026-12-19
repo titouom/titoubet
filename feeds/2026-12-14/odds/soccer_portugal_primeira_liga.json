@@ -1,0 +1,187 @@
+[
+{
+"id": "7f1ccd681d614d7a917e569c494ef297",
+"sport_key": "soccer_portugal_primeira_liga",
+"sport_title": "Primeira Liga - Portugal",
+"commence_time": "2026-12-14T20:15:00Z",
+"home_team": "Benfica",
+"away_team": "Braga",
+"bookmakers": [
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-14T11:18:06Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-14T11:18:06Z",
+"outcomes": [
+{
+"name": "Benfica",
+"price": 1.4
+},
+{
+"name": "Braga",
+"price": 7.4
+},
+{
+"name": "Draw",
+"price": 5.34
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-14T11:17:21Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-14T11:17:21Z",
+"outcomes": [
+{
+"name": "Benfica",
+"price": 1.35
+},
+{
+"name": "Braga",
+"price": 6.2
+},
+{
+"name": "Draw",
+"price": 4.6
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-14T11:16:48Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-14T11:16:48Z",
+"outcomes": [
+{
+"name": "Benfica",
+"price": 1.37
+},
+{
+"name": "Braga",
+"price": 6.75
+},
+{
+"name": "Draw",
+"price": 4.95
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-14T11:17:30Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-14T11:17:30Z",
+"outcomes": [
+{
+"name": "Benfica",
+"price": 1.34
+},
+{
+"name": "Braga",
+"price": 6.0
+},
+{
+"name": "Draw",
+"price": 5.0
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-14T11:17:22Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-14T11:17:22Z",
+"outcomes": [
+{
+"name": "Benfica",
+"price": 1.38
+},
+{
+"name": "Braga",
+"price": 6.8
+},
+{
+"name": "Draw",
+"price": 4.8
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-14T11:16:53Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-14T11:16:53Z",
+"outcomes": [
+{
+"name": "Benfica",
+"price": 1.4
+},
+{
+"name": "Braga",
+"price": 6.45
+},
+{
+"name": "Draw",
+"price": 4.85
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-14T11:17:49Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-14T11:17:49Z",
+"outcomes": [
+{
+"name": "Benfica",
+"price": 1.4
+},
+{
+"name": "Braga",
+"price": 6.5
+},
+{
+"name": "Draw",
+"price": 4.75
+}
+]
+}
+]
+}
+]
+}
+]

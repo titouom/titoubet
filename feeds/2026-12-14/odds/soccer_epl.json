@@ -1,0 +1,212 @@
+[
+{
+"id": "3687b7421ae896a7d4f204ac3a424207",
+"sport_key": "soccer_epl",
+"sport_title": "EPL",
+"commence_time": "2026-12-14T20:00:00Z",
+"home_team": "Hull City",
+"away_team": "Tottenham Hotspur",
+"bookmakers": [
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-14T11:17:56Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-14T11:17:56Z",
+"outcomes": [
+{
+"name": "Hull City",
+"price": 4.69
+},
+{
+"name": "Tottenham Hotspur",
+"price": 1.84
+},
+{
+"name": "Draw",
+"price": 3.67
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-14T11:17:57Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-14T11:17:57Z",
+"outcomes": [
+{
+"name": "Hull City",
+"price": 4.5
+},
+{
+"name": "Tottenham Hotspur",
+"price": 1.75
+},
+{
+"name": "Draw",
+"price": 3.5
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-14T11:17:40Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-14T11:17:40Z",
+"outcomes": [
+{
+"name": "Hull City",
+"price": 4.2
+},
+{
+"name": "Tottenham Hotspur",
+"price": 1.74
+},
+{
+"name": "Draw",
+"price": 3.55
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-14T11:14:27Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-14T11:14:27Z",
+"outcomes": [
+{
+"name": "Hull City",
+"price": 4.4
+},
+{
+"name": "Tottenham Hotspur",
+"price": 1.79
+},
+{
+"name": "Draw",
+"price": 3.65
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-14T11:17:21Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-14T11:17:21Z",
+"outcomes": [
+{
+"name": "Hull City",
+"price": 4.83
+},
+{
+"name": "Tottenham Hotspur",
+"price": 1.84
+},
+{
+"name": "Draw",
+"price": 3.78
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-14T11:17:21Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-14T11:17:21Z",
+"outcomes": [
+{
+"name": "Hull City",
+"price": 4.35
+},
+{
+"name": "Tottenham Hotspur",
+"price": 1.78
+},
+{
+"name": "Draw",
+"price": 3.75
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-14T11:17:31Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-14T11:17:31Z",
+"outcomes": [
+{
+"name": "Hull City",
+"price": 4.75
+},
+{
+"name": "Tottenham Hotspur",
+"price": 1.81
+},
+{
+"name": "Draw",
+"price": 3.72
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-14T11:18:05Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-14T11:18:05Z",
+"outcomes": [
+{
+"name": "Hull City",
+"price": 4.4
+},
+{
+"name": "Tottenham Hotspur",
+"price": 1.82
+},
+{
+"name": "Draw",
+"price": 3.61
+}
+]
+}
+]
+}
+]
+}
+]

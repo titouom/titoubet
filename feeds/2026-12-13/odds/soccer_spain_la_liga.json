@@ -1,0 +1,817 @@
+[
+{
+"id": "6bcb14fbbc5d27f1c5554eacb02fb46e",
+"sport_key": "soccer_spain_la_liga",
+"sport_title": "La Liga - Spain",
+"commence_time": "2026-12-13T13:00:00Z",
+"home_team": "Atlético Madrid",
+"away_team": "Valencia",
+"bookmakers": [
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-13T10:47:34Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:34Z",
+"outcomes": [
+{
+"name": "Atlético Madrid",
+"price": 1.4
+},
+{
+"name": "Valencia",
+"price": 8.56
+},
+{
+"name": "Draw",
+"price": 4.97
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-13T10:47:36Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:36Z",
+"outcomes": [
+{
+"name": "Atlético Madrid",
+"price": 1.39
+},
+{
+"name": "Valencia",
+"price": 7.5
+},
+{
+"name": "Draw",
+"price": 4.8
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-13T10:46:53Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:46:53Z",
+"outcomes": [
+{
+"name": "Atlético Madrid",
+"price": 1.4
+},
+{
+"name": "Valencia",
+"price": 7.5
+},
+{
+"name": "Draw",
+"price": 4.5
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-13T10:47:34Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:34Z",
+"outcomes": [
+{
+"name": "Atlético Madrid",
+"price": 1.44
+},
+{
+"name": "Valencia",
+"price": 8.5
+},
+{
+"name": "Draw",
+"price": 4.93
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-13T10:47:36Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:36Z",
+"outcomes": [
+{
+"name": "Atlético Madrid",
+"price": 1.33
+},
+{
+"name": "Valencia",
+"price": 7.5
+},
+{
+"name": "Draw",
+"price": 4.9
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-13T10:47:46Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:46Z",
+"outcomes": [
+{
+"name": "Atlético Madrid",
+"price": 1.4
+},
+{
+"name": "Valencia",
+"price": 8.3
+},
+{
+"name": "Draw",
+"price": 4.8
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-13T10:47:08Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:08Z",
+"outcomes": [
+{
+"name": "Atlético Madrid",
+"price": 1.41
+},
+{
+"name": "Valencia",
+"price": 8.0
+},
+{
+"name": "Draw",
+"price": 4.5
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "fa2083aa036ed501e5e8290041f38046",
+"sport_key": "soccer_spain_la_liga",
+"sport_title": "La Liga - Spain",
+"commence_time": "2026-12-13T15:15:00Z",
+"home_team": "Deportivo La Coruña",
+"away_team": "Athletic Bilbao",
+"bookmakers": [
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-13T10:47:34Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:34Z",
+"outcomes": [
+{
+"name": "Athletic Bilbao",
+"price": 2.16
+},
+{
+"name": "Deportivo La Coruña",
+"price": 3.56
+},
+{
+"name": "Draw",
+"price": 3.54
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-13T10:47:13Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:13Z",
+"outcomes": [
+{
+"name": "Athletic Bilbao",
+"price": 2.0
+},
+{
+"name": "Deportivo La Coruña",
+"price": 3.2
+},
+{
+"name": "Draw",
+"price": 3.4
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-13T10:47:36Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:36Z",
+"outcomes": [
+{
+"name": "Athletic Bilbao",
+"price": 2.12
+},
+{
+"name": "Deportivo La Coruña",
+"price": 3.4
+},
+{
+"name": "Draw",
+"price": 3.4
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-13T10:46:53Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:46:53Z",
+"outcomes": [
+{
+"name": "Athletic Bilbao",
+"price": 2.15
+},
+{
+"name": "Deportivo La Coruña",
+"price": 3.3
+},
+{
+"name": "Draw",
+"price": 3.25
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-13T10:47:34Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:34Z",
+"outcomes": [
+{
+"name": "Athletic Bilbao",
+"price": 2.29
+},
+{
+"name": "Deportivo La Coruña",
+"price": 3.38
+},
+{
+"name": "Draw",
+"price": 3.53
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-13T10:47:36Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:36Z",
+"outcomes": [
+{
+"name": "Athletic Bilbao",
+"price": 2.0
+},
+{
+"name": "Deportivo La Coruña",
+"price": 3.2
+},
+{
+"name": "Draw",
+"price": 3.35
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-13T10:47:46Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:46Z",
+"outcomes": [
+{
+"name": "Athletic Bilbao",
+"price": 2.23
+},
+{
+"name": "Deportivo La Coruña",
+"price": 3.3
+},
+{
+"name": "Draw",
+"price": 3.44
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-13T10:47:08Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:08Z",
+"outcomes": [
+{
+"name": "Athletic Bilbao",
+"price": 2.12
+},
+{
+"name": "Deportivo La Coruña",
+"price": 3.45
+},
+{
+"name": "Draw",
+"price": 3.35
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "b3903b03cf419718be3c7cdb35cc803d",
+"sport_key": "soccer_spain_la_liga",
+"sport_title": "La Liga - Spain",
+"commence_time": "2026-12-13T17:30:00Z",
+"home_team": "Real Sociedad",
+"away_team": "Getafe",
+"bookmakers": [
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-13T10:47:34Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:34Z",
+"outcomes": [
+{
+"name": "Getafe",
+"price": 6.35
+},
+{
+"name": "Real Sociedad",
+"price": 1.55
+},
+{
+"name": "Draw",
+"price": 4.36
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-13T10:47:13Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:13Z",
+"outcomes": [
+{
+"name": "Getafe",
+"price": 5.7
+},
+{
+"name": "Real Sociedad",
+"price": 1.46
+},
+{
+"name": "Draw",
+"price": 4.0
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-13T10:47:36Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:36Z",
+"outcomes": [
+{
+"name": "Getafe",
+"price": 6.25
+},
+{
+"name": "Real Sociedad",
+"price": 1.5
+},
+{
+"name": "Draw",
+"price": 4.3
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-13T10:46:53Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:46:53Z",
+"outcomes": [
+{
+"name": "Getafe",
+"price": 5.5
+},
+{
+"name": "Real Sociedad",
+"price": 1.55
+},
+{
+"name": "Draw",
+"price": 4.0
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-13T10:47:34Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:34Z",
+"outcomes": [
+{
+"name": "Getafe",
+"price": 6.06
+},
+{
+"name": "Real Sociedad",
+"price": 1.6
+},
+{
+"name": "Draw",
+"price": 4.42
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-13T10:47:36Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:36Z",
+"outcomes": [
+{
+"name": "Getafe",
+"price": 5.5
+},
+{
+"name": "Real Sociedad",
+"price": 1.46
+},
+{
+"name": "Draw",
+"price": 4.1
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-13T10:47:46Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:46Z",
+"outcomes": [
+{
+"name": "Getafe",
+"price": 5.9
+},
+{
+"name": "Real Sociedad",
+"price": 1.56
+},
+{
+"name": "Draw",
+"price": 4.3
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-13T10:47:08Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:08Z",
+"outcomes": [
+{
+"name": "Getafe",
+"price": 6.2
+},
+{
+"name": "Real Sociedad",
+"price": 1.52
+},
+{
+"name": "Draw",
+"price": 4.1
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "b0e098cb07f4916a905fbc0863b15492",
+"sport_key": "soccer_spain_la_liga",
+"sport_title": "La Liga - Spain",
+"commence_time": "2026-12-13T20:00:00Z",
+"home_team": "Real Madrid",
+"away_team": "CA Osasuna",
+"bookmakers": [
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-13T10:47:34Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:34Z",
+"outcomes": [
+{
+"name": "CA Osasuna",
+"price": 21.52
+},
+{
+"name": "Real Madrid",
+"price": 1.12
+},
+{
+"name": "Draw",
+"price": 11.06
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-13T10:47:13Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:13Z",
+"outcomes": [
+{
+"name": "CA Osasuna",
+"price": 15.0
+},
+{
+"name": "Real Madrid",
+"price": 1.1
+},
+{
+"name": "Draw",
+"price": 7.6
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-13T10:47:36Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:36Z",
+"outcomes": [
+{
+"name": "CA Osasuna",
+"price": 18.5
+},
+{
+"name": "Real Madrid",
+"price": 1.11
+},
+{
+"name": "Draw",
+"price": 9.5
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-13T10:46:53Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:46:53Z",
+"outcomes": [
+{
+"name": "CA Osasuna",
+"price": 17.0
+},
+{
+"name": "Real Madrid",
+"price": 1.12
+},
+{
+"name": "Draw",
+"price": 9.0
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-13T10:47:34Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:34Z",
+"outcomes": [
+{
+"name": "CA Osasuna",
+"price": 20.0
+},
+{
+"name": "Real Madrid",
+"price": 1.16
+},
+{
+"name": "Draw",
+"price": 9.55
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-13T10:47:36Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:36Z",
+"outcomes": [
+{
+"name": "CA Osasuna",
+"price": 17.0
+},
+{
+"name": "Real Madrid",
+"price": 1.08
+},
+{
+"name": "Draw",
+"price": 10.5
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-13T10:47:46Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:46Z",
+"outcomes": [
+{
+"name": "CA Osasuna",
+"price": 20.0
+},
+{
+"name": "Real Madrid",
+"price": 1.15
+},
+{
+"name": "Draw",
+"price": 9.2
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-13T10:47:08Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:08Z",
+"outcomes": [
+{
+"name": "CA Osasuna",
+"price": 24.0
+},
+{
+"name": "Real Madrid",
+"price": 1.1
+},
+{
+"name": "Draw",
+"price": 9.4
+}
+]
+}
+]
+}
+]
+}
+]

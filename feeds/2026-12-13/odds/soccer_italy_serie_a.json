@@ -1,0 +1,842 @@
+[
+{
+"id": "e13b3fcbc90c658c72551d15ac24dbff",
+"sport_key": "soccer_italy_serie_a",
+"sport_title": "Serie A - Italy",
+"commence_time": "2026-12-13T11:30:00Z",
+"home_team": "Lazio",
+"away_team": "AS Roma",
+"bookmakers": [
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-13T10:47:46Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:46Z",
+"outcomes": [
+{
+"name": "AS Roma",
+"price": 2.22
+},
+{
+"name": "Lazio",
+"price": 3.38
+},
+{
+"name": "Draw",
+"price": 3.57
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-13T10:47:06Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:06Z",
+"outcomes": [
+{
+"name": "AS Roma",
+"price": 2.21
+},
+{
+"name": "Lazio",
+"price": 3.32
+},
+{
+"name": "Draw",
+"price": 3.6
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-13T10:47:47Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:47Z",
+"outcomes": [
+{
+"name": "AS Roma",
+"price": 2.15
+},
+{
+"name": "Lazio",
+"price": 3.1
+},
+{
+"name": "Draw",
+"price": 3.3
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-13T10:47:06Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:06Z",
+"outcomes": [
+{
+"name": "AS Roma",
+"price": 2.3
+},
+{
+"name": "Lazio",
+"price": 3.31
+},
+{
+"name": "Draw",
+"price": 3.6
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-13T10:46:15Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:46:13Z",
+"outcomes": [
+{
+"name": "AS Roma",
+"price": 2.15
+},
+{
+"name": "Lazio",
+"price": 3.18
+},
+{
+"name": "Draw",
+"price": 3.55
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-13T10:47:27Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:27Z",
+"outcomes": [
+{
+"name": "AS Roma",
+"price": 2.1
+},
+{
+"name": "Lazio",
+"price": 3.0
+},
+{
+"name": "Draw",
+"price": 3.3
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-13T10:47:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:25Z",
+"outcomes": [
+{
+"name": "AS Roma",
+"price": 2.1
+},
+{
+"name": "Lazio",
+"price": 3.05
+},
+{
+"name": "Draw",
+"price": 3.45
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-13T10:47:49Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:49Z",
+"outcomes": [
+{
+"name": "AS Roma",
+"price": 2.22
+},
+{
+"name": "Lazio",
+"price": 3.15
+},
+{
+"name": "Draw",
+"price": 3.45
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "a58eaac8980a07528ed33f8cca1c581b",
+"sport_key": "soccer_italy_serie_a",
+"sport_title": "Serie A - Italy",
+"commence_time": "2026-12-13T14:00:00Z",
+"home_team": "Inter Milan",
+"away_team": "Torino",
+"bookmakers": [
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-13T10:47:46Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:46Z",
+"outcomes": [
+{
+"name": "Inter Milan",
+"price": 1.29
+},
+{
+"name": "Torino",
+"price": 10.32
+},
+{
+"name": "Draw",
+"price": 6.15
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-13T10:47:06Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:06Z",
+"outcomes": [
+{
+"name": "Inter Milan",
+"price": 1.28
+},
+{
+"name": "Torino",
+"price": 9.9
+},
+{
+"name": "Draw",
+"price": 6.1
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-13T10:47:47Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:47Z",
+"outcomes": [
+{
+"name": "Inter Milan",
+"price": 1.25
+},
+{
+"name": "Torino",
+"price": 9.0
+},
+{
+"name": "Draw",
+"price": 5.5
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-13T10:47:06Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:06Z",
+"outcomes": [
+{
+"name": "Inter Milan",
+"price": 1.31
+},
+{
+"name": "Torino",
+"price": 10.4
+},
+{
+"name": "Draw",
+"price": 6.44
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-13T10:46:15Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:46:13Z",
+"outcomes": [
+{
+"name": "Inter Milan",
+"price": 1.27
+},
+{
+"name": "Torino",
+"price": 9.0
+},
+{
+"name": "Draw",
+"price": 6.25
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-13T10:47:27Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:27Z",
+"outcomes": [
+{
+"name": "Inter Milan",
+"price": 1.22
+},
+{
+"name": "Torino",
+"price": 8.4
+},
+{
+"name": "Draw",
+"price": 5.4
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-13T10:47:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:25Z",
+"outcomes": [
+{
+"name": "Inter Milan",
+"price": 1.23
+},
+{
+"name": "Torino",
+"price": 8.5
+},
+{
+"name": "Draw",
+"price": 6.25
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-13T10:47:49Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:49Z",
+"outcomes": [
+{
+"name": "Inter Milan",
+"price": 1.29
+},
+{
+"name": "Torino",
+"price": 9.4
+},
+{
+"name": "Draw",
+"price": 5.85
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "f6f4ca507cfce97686f1805091e6e4d2",
+"sport_key": "soccer_italy_serie_a",
+"sport_title": "Serie A - Italy",
+"commence_time": "2026-12-13T17:00:00Z",
+"home_team": "Parma",
+"away_team": "Fiorentina",
+"bookmakers": [
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-13T10:47:46Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:46Z",
+"outcomes": [
+{
+"name": "Fiorentina",
+"price": 1.71
+},
+{
+"name": "Parma",
+"price": 5.3
+},
+{
+"name": "Draw",
+"price": 3.87
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-13T10:47:06Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:06Z",
+"outcomes": [
+{
+"name": "Fiorentina",
+"price": 1.64
+},
+{
+"name": "Parma",
+"price": 5.2
+},
+{
+"name": "Draw",
+"price": 4.1
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-13T10:47:47Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:47Z",
+"outcomes": [
+{
+"name": "Fiorentina",
+"price": 1.62
+},
+{
+"name": "Parma",
+"price": 4.8
+},
+{
+"name": "Draw",
+"price": 3.8
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-13T10:47:06Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:06Z",
+"outcomes": [
+{
+"name": "Fiorentina",
+"price": 1.69
+},
+{
+"name": "Parma",
+"price": 5.35
+},
+{
+"name": "Draw",
+"price": 4.22
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-13T10:46:15Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:46:14Z",
+"outcomes": [
+{
+"name": "Fiorentina",
+"price": 1.67
+},
+{
+"name": "Parma",
+"price": 4.95
+},
+{
+"name": "Draw",
+"price": 3.83
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-13T10:47:27Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:27Z",
+"outcomes": [
+{
+"name": "Fiorentina",
+"price": 1.6
+},
+{
+"name": "Parma",
+"price": 4.7
+},
+{
+"name": "Draw",
+"price": 3.65
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-13T10:47:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:25Z",
+"outcomes": [
+{
+"name": "Fiorentina",
+"price": 1.62
+},
+{
+"name": "Parma",
+"price": 4.5
+},
+{
+"name": "Draw",
+"price": 3.75
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-13T10:47:49Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:49Z",
+"outcomes": [
+{
+"name": "Fiorentina",
+"price": 1.68
+},
+{
+"name": "Parma",
+"price": 5.05
+},
+{
+"name": "Draw",
+"price": 3.85
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "39dfae8b536841370e74bd5579c9808b",
+"sport_key": "soccer_italy_serie_a",
+"sport_title": "Serie A - Italy",
+"commence_time": "2026-12-13T19:45:00Z",
+"home_team": "Napoli",
+"away_team": "AC Milan",
+"bookmakers": [
+{
+"key": "pinnacle",
+"title": "Pinnacle",
+"last_update": "2026-12-13T10:47:46Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:46Z",
+"outcomes": [
+{
+"name": "AC Milan",
+"price": 3.43
+},
+{
+"name": "Napoli",
+"price": 2.24
+},
+{
+"name": "Draw",
+"price": 3.48
+}
+]
+}
+]
+},
+{
+"key": "marathonbet",
+"title": "Marathon Bet",
+"last_update": "2026-12-13T10:47:06Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:06Z",
+"outcomes": [
+{
+"name": "AC Milan",
+"price": 3.34
+},
+{
+"name": "Napoli",
+"price": 2.23
+},
+{
+"name": "Draw",
+"price": 3.52
+}
+]
+}
+]
+},
+{
+"key": "williamhill",
+"title": "William Hill",
+"last_update": "2026-12-13T10:47:47Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:47Z",
+"outcomes": [
+{
+"name": "AC Milan",
+"price": 3.2
+},
+{
+"name": "Napoli",
+"price": 2.15
+},
+{
+"name": "Draw",
+"price": 3.3
+}
+]
+}
+]
+},
+{
+"key": "onexbet",
+"title": "1xBet",
+"last_update": "2026-12-13T10:47:06Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:06Z",
+"outcomes": [
+{
+"name": "AC Milan",
+"price": 3.4
+},
+{
+"name": "Napoli",
+"price": 2.27
+},
+{
+"name": "Draw",
+"price": 3.58
+}
+]
+}
+]
+},
+{
+"key": "betclic_fr",
+"title": "Betclic (FR)",
+"last_update": "2026-12-13T10:46:15Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:46:14Z",
+"outcomes": [
+{
+"name": "AC Milan",
+"price": 3.2
+},
+{
+"name": "Napoli",
+"price": 2.18
+},
+{
+"name": "Draw",
+"price": 3.45
+}
+]
+}
+]
+},
+{
+"key": "unibet_fr",
+"title": "Unibet (FR)",
+"last_update": "2026-12-13T10:47:27Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:27Z",
+"outcomes": [
+{
+"name": "AC Milan",
+"price": 3.05
+},
+{
+"name": "Napoli",
+"price": 2.1
+},
+{
+"name": "Draw",
+"price": 3.2
+}
+]
+}
+]
+},
+{
+"key": "winamax_fr",
+"title": "Winamax (FR)",
+"last_update": "2026-12-13T10:47:25Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:25Z",
+"outcomes": [
+{
+"name": "AC Milan",
+"price": 3.1
+},
+{
+"name": "Napoli",
+"price": 2.1
+},
+{
+"name": "Draw",
+"price": 3.35
+}
+]
+}
+]
+},
+{
+"key": "betsson",
+"title": "Betsson",
+"last_update": "2026-12-13T10:47:49Z",
+"markets": [
+{
+"key": "h2h",
+"last_update": "2026-12-13T10:47:49Z",
+"outcomes": [
+{
+"name": "AC Milan",
+"price": 3.2
+},
+{
+"name": "Napoli",
+"price": 2.22
+},
+{
+"name": "Draw",
+"price": 3.4
+}
+]
+}
+]
+}
+]
+}
+]
