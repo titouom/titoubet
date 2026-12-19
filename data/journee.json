@@ -1236,65 +1236,65 @@
     {
      "family": "Buteur",
      "label": "Casper Tengstedt (Toulouse FC) marque",
-     "prob": 0.3222,
-     "fair_odd": 3.1,
-     "min_odd": 3.57,
+     "prob": 0.3123,
+     "fair_odd": 3.2,
+     "min_odd": 3.68,
      "note": "6 but(s) en 945 min cette saison, ~90 min attendues"
     },
     {
      "family": "Premier buteur",
      "label": "Casper Tengstedt (Toulouse FC) 1er buteur",
-     "prob": 0.13,
-     "fair_odd": 7.69,
-     "min_odd": 8.85,
+     "prob": 0.1252,
+     "fair_odd": 7.99,
+     "min_odd": 9.19,
      "note": ""
     },
     {
      "family": "Buteur",
      "label": "Thomas Jørgensen (Toulouse FC) marque",
-     "prob": 0.1874,
-     "fair_odd": 5.34,
-     "min_odd": 6.14,
+     "prob": 0.1811,
+     "fair_odd": 5.52,
+     "min_odd": 6.35,
      "note": "4 but(s) en 1238 min cette saison, ~89 min attendues"
     },
     {
      "family": "Premier buteur",
      "label": "Thomas Jørgensen (Toulouse FC) 1er buteur",
-     "prob": 0.0694,
-     "fair_odd": 14.42,
-     "min_odd": 16.58,
+     "prob": 0.0668,
+     "fair_odd": 14.97,
+     "min_odd": 17.22,
      "note": ""
     },
     {
      "family": "Buteur",
      "label": "Jacen Russell-Rowe (Toulouse FC) marque",
-     "prob": 0.1438,
-     "fair_odd": 6.95,
-     "min_odd": 8.0,
+     "prob": 0.1389,
+     "fair_odd": 7.2,
+     "min_odd": 8.28,
      "note": "3 but(s) en 883 min cette saison, ~56 min attendues"
     },
     {
      "family": "Premier buteur",
      "label": "Jacen Russell-Rowe (Toulouse FC) 1er buteur",
-     "prob": 0.0519,
-     "fair_odd": 19.26,
-     "min_odd": 22.15,
+     "prob": 0.05,
+     "fair_odd": 20.0,
+     "min_odd": 23.01,
      "note": ""
     },
     {
      "family": "Buteur",
      "label": "Sion Oppong (Toulouse FC) marque",
-     "prob": 0.1091,
-     "fair_odd": 9.16,
-     "min_odd": 10.54,
+     "prob": 0.1053,
+     "fair_odd": 9.5,
+     "min_odd": 10.92,
      "note": "2 but(s) en 481 min cette saison, ~63 min attendues"
     },
     {
      "family": "Premier buteur",
      "label": "Sion Oppong (Toulouse FC) 1er buteur",
-     "prob": 0.0386,
-     "fair_odd": 25.88,
-     "min_odd": 29.77,
+     "prob": 0.0372,
+     "fair_odd": 26.88,
+     "min_odd": 30.91,
      "note": ""
     }
    ],
@@ -6316,7 +6316,7 @@
    "home": "ES Thaon",
    "away": "Quevilly Rouen Métropole",
    "date": "2026-12-19",
-   "time": "13:00",
+   "time": "15:30",
    "reliability": "faible",
    "expected_goals": [
     1.12,
@@ -8706,7 +8706,7 @@
    ],
    "start": "2026-12-19T15:30:00+01:00",
    "analysis": "Niveaux : L2 contre DOM. Buts attendus 2,98 – 0,42, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Victoire Montpellier HSC (88 %).",
-   "press": ""
+   "press": "Rue des Joueurs, 19/12 : samedi 15 h 30 (beIN Sports 6)."
   },
   {
    "home": "Saint-Pryvé Saint-Hilaire FC",
@@ -9878,65 +9878,65 @@
     {
      "family": "Buteur",
      "label": "Antoine Mille (ESTAC Troyes) marque",
-     "prob": 0.3844,
-     "fair_odd": 2.6,
-     "min_odd": 2.99,
+     "prob": 0.492,
+     "fair_odd": 2.03,
+     "min_odd": 2.34,
      "note": "3 but(s) en 1163 min cette saison, ~90 min attendues"
     },
     {
      "family": "Premier buteur",
      "label": "Antoine Mille (ESTAC Troyes) 1er buteur",
-     "prob": 0.1317,
-     "fair_odd": 7.59,
-     "min_odd": 8.73,
+     "prob": 0.1838,
+     "fair_odd": 5.44,
+     "min_odd": 6.26,
      "note": ""
     },
     {
      "family": "Buteur",
      "label": "Mouhamed Diop (ESTAC Troyes) marque",
-     "prob": 0.3137,
-     "fair_odd": 3.19,
-     "min_odd": 3.67,
+     "prob": 0.4087,
+     "fair_odd": 2.45,
+     "min_odd": 2.81,
      "note": "2 but(s) en 1168 min cette saison, ~86 min attendues"
     },
     {
      "family": "Premier buteur",
      "label": "Mouhamed Diop (ESTAC Troyes) 1er buteur",
-     "prob": 0.1022,
-     "fair_odd": 9.79,
-     "min_odd": 11.26,
-     "note": ""
-    },
-    {
-     "family": "Buteur",
-     "label": "Ismael Boura (ESTAC Troyes) marque",
-     "prob": 0.2932,
-     "fair_odd": 3.41,
-     "min_odd": 3.92,
-     "note": "1 but(s) en 301 min cette saison, ~55 min attendues"
-    },
-    {
-     "family": "Premier buteur",
-     "label": "Ismael Boura (ESTAC Troyes) 1er buteur",
-     "prob": 0.0942,
-     "fair_odd": 10.62,
-     "min_odd": 12.21,
+     "prob": 0.1426,
+     "fair_odd": 7.01,
+     "min_odd": 8.06,
      "note": ""
     },
     {
      "family": "Buteur",
      "label": "Lucas Maronnier (ESTAC Troyes) marque",
-     "prob": 0.2546,
-     "fair_odd": 3.93,
-     "min_odd": 4.52,
+     "prob": 0.3364,
+     "fair_odd": 2.97,
+     "min_odd": 3.42,
      "note": "2 but(s) en 992 min cette saison, ~81 min attendues"
     },
     {
      "family": "Premier buteur",
      "label": "Lucas Maronnier (ESTAC Troyes) 1er buteur",
-     "prob": 0.0797,
-     "fair_odd": 12.54,
-     "min_odd": 14.42,
+     "prob": 0.1113,
+     "fair_odd": 8.98,
+     "min_odd": 10.33,
+     "note": ""
+    },
+    {
+     "family": "Buteur",
+     "label": "Kandet Diawara (ESTAC Troyes) marque",
+     "prob": 0.3242,
+     "fair_odd": 3.08,
+     "min_odd": 3.55,
+     "note": "1 but(s) en 681 min cette saison, ~60 min attendues"
+    },
+    {
+     "family": "Premier buteur",
+     "label": "Kandet Diawara (ESTAC Troyes) 1er buteur",
+     "prob": 0.1064,
+     "fair_odd": 9.4,
+     "min_odd": 10.81,
      "note": ""
     }
    ],
@@ -9967,8 +9967,8 @@
     }
    ],
    "start": "2026-12-19T18:00:00+01:00",
-   "analysis": "Niveaux : R3 contre L1. Buts attendus 0,54 – 3,02, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : FC Saint-Paul-en-Jarez ou ESTAC Troyes (pas de nul) (89 %).",
-   "press": ""
+   "analysis": "Niveaux : R3 contre L1. Buts attendus 0,54 – 3,02, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : FC Saint-Paul-en-Jarez ou ESTAC Troyes (pas de nul) (89 %). Troyes très diminué (huit absents) ; match joué à Geoffroy-Guichard, à Saint-Étienne.",
+   "press": "Rue des Joueurs, 19/12 : match au stade Geoffroy-Guichard ; côté Troyes, Boura, Ripart, Le Douaron, Titi, Gozzi, Phliponeau, Donkor et Koné absents ; côté Saint-Paul, Poinat, Chiazza et Bertholet pas dans le groupe."
   },
   {
    "home": "Lannion FC",
@@ -10631,7 +10631,7 @@
    ],
    "start": "2026-12-19T18:00:00+01:00",
    "analysis": "Niveaux : N2 contre L1. Buts attendus 0,81 – 2,41, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Le Mans FC ou nul (90 %).",
-   "press": ""
+   "press": "Rue des Joueurs, 19/12 : samedi 18 h (beIN Sports 4)."
   },
   {
    "home": "Racing CF",
@@ -11293,8 +11293,8 @@
     }
    ],
    "start": "2026-12-19T18:00:00+01:00",
-   "analysis": "Niveaux : N1 contre L1. Buts attendus 1,06 – 1,82, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Le Havre AC marque au moins 1 but (84 %).",
-   "press": ""
+   "analysis": "Niveaux : N1 contre L1. Buts attendus 1,06 – 1,82, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Le Havre AC marque au moins 1 but (84 %). Le Havre privé de cinq joueurs (dont le gardien Mpasi et Zagadou), mais récupère Samatta.",
+   "press": "Rue des Joueurs, 19/12 : côté Le Havre, Mpasi, Zagadou (ligaments croisés), Pembele, Mosengo et Mambimbi indisponibles ; Samatta de retour après sa suspension."
   },
   {
    "home": "UCS Cosne",
@@ -11866,66 +11866,66 @@
     },
     {
      "family": "Buteur",
-     "label": "Cameron Archer (AJ Auxerre) marque",
-     "prob": 0.6421,
-     "fair_odd": 1.56,
-     "min_odd": 1.79,
-     "note": "7 but(s) en 1064 min cette saison, ~90 min attendues"
-    },
-    {
-     "family": "Premier buteur",
-     "label": "Cameron Archer (AJ Auxerre) 1er buteur",
-     "prob": 0.2772,
-     "fair_odd": 3.61,
-     "min_odd": 4.15,
-     "note": ""
-    },
-    {
-     "family": "Buteur",
      "label": "Romain Faivre (AJ Auxerre) marque",
-     "prob": 0.2907,
-     "fair_odd": 3.44,
-     "min_odd": 3.96,
+     "prob": 0.4588,
+     "fair_odd": 2.18,
+     "min_odd": 2.51,
      "note": "2 but(s) en 842 min cette saison, ~54 min attendues"
     },
     {
      "family": "Premier buteur",
      "label": "Romain Faivre (AJ Auxerre) 1er buteur",
-     "prob": 0.0927,
-     "fair_odd": 10.79,
-     "min_odd": 12.41,
+     "prob": 0.1656,
+     "fair_odd": 6.04,
+     "min_odd": 6.94,
      "note": ""
     },
     {
      "family": "Buteur",
      "label": "Remy Labeau Lascary (AJ Auxerre) marque",
-     "prob": 0.282,
-     "fair_odd": 3.55,
-     "min_odd": 4.08,
+     "prob": 0.4468,
+     "fair_odd": 2.24,
+     "min_odd": 2.57,
      "note": "1 but(s) en 505 min cette saison, ~50 min attendues"
     },
     {
      "family": "Premier buteur",
      "label": "Remy Labeau Lascary (AJ Auxerre) 1er buteur",
-     "prob": 0.0894,
-     "fair_odd": 11.19,
-     "min_odd": 12.86,
+     "prob": 0.1597,
+     "fair_odd": 6.26,
+     "min_odd": 7.2,
      "note": ""
     },
     {
      "family": "Buteur",
      "label": "Naouirou Ahamada (AJ Auxerre) marque",
-     "prob": 0.1533,
-     "fair_odd": 6.52,
-     "min_odd": 7.5,
+     "prob": 0.2573,
+     "fair_odd": 3.89,
+     "min_odd": 4.47,
      "note": "0 but(s) en 1043 min cette saison, ~87 min attendues"
     },
     {
      "family": "Premier buteur",
      "label": "Naouirou Ahamada (AJ Auxerre) 1er buteur",
-     "prob": 0.0449,
-     "fair_odd": 22.26,
-     "min_odd": 25.6,
+     "prob": 0.0803,
+     "fair_odd": 12.46,
+     "min_odd": 14.33,
+     "note": ""
+    },
+    {
+     "family": "Buteur",
+     "label": "Pierre Ekwah (AJ Auxerre) marque",
+     "prob": 0.2486,
+     "fair_odd": 4.02,
+     "min_odd": 4.63,
+     "note": "0 but(s) en 455 min cette saison, ~81 min attendues"
+    },
+    {
+     "family": "Premier buteur",
+     "label": "Pierre Ekwah (AJ Auxerre) 1er buteur",
+     "prob": 0.0771,
+     "fair_odd": 12.97,
+     "min_odd": 14.91,
      "note": ""
     }
    ],
@@ -11956,8 +11956,8 @@
     }
    ],
    "start": "2026-12-19T18:00:00+01:00",
-   "analysis": "Niveaux : R1 contre L1. Buts attendus 0,76 – 2,82, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Plus de 1,5 buts (88 %).",
-   "press": ""
+   "analysis": "Niveaux : R1 contre L1. Buts attendus 0,76 – 2,82, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Plus de 1,5 buts (88 %). Auxerre sans son meilleur buteur Cameron Archer (7 buts en L1) ni Namaso : ils sont retirés des buteurs.",
+   "press": "Rue des Joueurs, 17/12 : côté Auxerre, Danois, Dioussé, Sy et Fofana en convalescence, Archer et Namaso forfaits, Oppegard incertain (malade) ; Tuanzebe de retour."
   },
   {
    "home": "Voltigeurs de Châteaubriant",
@@ -12620,7 +12620,7 @@
    ],
    "start": "2026-12-19T18:00:00+01:00",
    "analysis": "Niveaux : N1 contre L1. Buts attendus 0,74 – 2,54, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Stade brestois 29 se qualifie (88 %). Brest sans Raphaël Le Guen (blessé).",
-   "press": "MediaPronos, 16/12 : Raphaël Le Guen (Brest) forfait sur blessure ; coup d'envoi samedi 18 h."
+   "press": "MediaPronos, 16/12 : Raphaël Le Guen (Brest) forfait sur blessure ; coup d'envoi samedi 18 h. MediaPronos, 16/12 (compo probable) : Brest avec Selvik dans les buts, Lloris, Tousart, Magnetti, Chotard et Ajorque en pointe."
   },
   {
    "home": "Saint-Pierre de Milizac",
@@ -13946,7 +13946,7 @@
    ],
    "start": "2026-12-20T14:45:00+01:00",
    "analysis": "Niveaux : L1 contre L2. Buts attendus 1,13 – 0,84, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Moins de 3,5 buts (86 %).",
-   "press": ""
+   "press": "Rue des Joueurs, 19/12 : dimanche 14 h 45 (beIN Sports 4)."
   },
   {
    "home": "Paris FC",
@@ -14609,7 +14609,7 @@
    ],
    "start": "2026-12-20T14:45:00+01:00",
    "analysis": "Niveaux : L1 contre L2. Buts attendus 1,69 – 0,51, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Plus de 0,5 buts (88 %).",
-   "press": ""
+   "press": "Rue des Joueurs, 19/12 : dimanche 14 h 45 (beIN Sports 5)."
   },
   {
    "home": "Sablé FC",
@@ -15272,7 +15272,7 @@
    ],
    "start": "2026-12-20T14:45:00+01:00",
    "analysis": "Niveaux : N2 contre L1. Buts attendus 0,96 – 3,60, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Stade rennais FC marque au moins 2 buts (87 %).",
-   "press": ""
+   "press": "Rue des Joueurs, 19/12 : dimanche 14 h 45 (beIN Sports 7)."
   },
   {
    "home": "US Castanet",
@@ -15935,7 +15935,7 @@
    ],
    "start": "2026-12-20T14:45:00+01:00",
    "analysis": "Niveaux : N2 contre L1. Buts attendus 0,66 – 3,53, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Victoire Olympique de Marseille (88 %).",
-   "press": ""
+   "press": "Rue des Joueurs, 19/12 : dimanche 14 h 45 (France 3)."
   },
   {
    "home": "Valenciennes FC",
@@ -16598,7 +16598,7 @@
    ],
    "start": "2026-12-20T14:45:00+01:00",
    "analysis": "Niveaux : L3 contre L1. Buts attendus 0,70 – 1,78, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Moins de 4,5 buts (89 %).",
-   "press": ""
+   "press": "Rue des Joueurs, 19/12 : dimanche 14 h 45 (beIN Sports 6)."
   },
   {
    "home": "FC Bressuire",
@@ -18459,7 +18459,7 @@
    ],
    "start": "2026-12-20T17:30:00+01:00",
    "analysis": "Niveaux : N2 contre L1. Buts attendus 0,66 – 2,78, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Riviera FC ou AS Monaco (pas de nul) (87 %).",
-   "press": ""
+   "press": "Rue des Joueurs, 19/12 : dimanche 17 h 30 (beIN Sports 2)."
   },
   {
    "home": "US Endoume",
@@ -20375,14 +20375,14 @@
    "match_index": 7
   }
  ],
- "generated_at": "2026-12-18T08:55:52+00:00",
+ "generated_at": "2026-12-19T09:01:30+00:00",
  "dates": [
   "2026-12-18",
   "2026-12-19",
   "2026-12-20"
  ],
  "notes": [
-  "Mise à jour du 18/12 au matin : horaires confirmés (Nice – Toulouse vendredi 18 h, Milizac – PSG samedi 21 h), Raphaël Le Guen (Brest) ajouté aux absents. Compositions officielles et groupes des clubs de L1 pas encore publiés ; presque aucune info d'effectif pour les clubs amateurs.",
+  "Mise à jour du 19/12 au matin : absents de Le Havre, Auxerre et Troyes ajoutés (Archer et Namaso retirés des buteurs d'Auxerre). Compositions officielles pas encore publiées ; rien de neuf trouvé sur les groupes du PSG et des clubs de L1 de dimanche ; presque aucune info d'effectif pour les clubs amateurs.",
   "Coupe de France : contre les clubs amateurs, les statistiques manquent : fiabilité faible. Les paris « résultat » se jouent sur 90 minutes."
  ]
 }
