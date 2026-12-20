@@ -13945,8 +13945,8 @@
     }
    ],
    "start": "2026-12-20T14:45:00+01:00",
-   "analysis": "Niveaux : L1 contre L2. Buts attendus 1,13 – 0,84, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Moins de 3,5 buts (86 %).",
-   "press": "Rue des Joueurs, 19/12 : dimanche 14 h 45 (beIN Sports 4)."
+   "analysis": "Niveaux : L1 contre L2. Buts attendus 1,13 – 0,84, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Moins de 3,5 buts (86%).",
+   "press": "Foot01, 18/12 : l'OL se méfie de Nancy, présenté comme la meilleure équipe de Ligue 2 ; pas d'info sur les absents."
   },
   {
    "home": "Paris FC",
@@ -14608,7 +14608,7 @@
     }
    ],
    "start": "2026-12-20T14:45:00+01:00",
-   "analysis": "Niveaux : L1 contre L2. Buts attendus 1,69 – 0,51, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Plus de 0,5 buts (88 %).",
+   "analysis": "Niveaux : L1 contre L2. Buts attendus 1,69 – 0,51, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Plus de 0,5 buts (88%).",
    "press": "Rue des Joueurs, 19/12 : dimanche 14 h 45 (beIN Sports 5)."
   },
   {
@@ -15182,65 +15182,65 @@
     {
      "family": "Buteur",
      "label": "Esteban Lepaul (Stade rennais FC) marque",
-     "prob": 0.6463,
-     "fair_odd": 1.55,
-     "min_odd": 1.78,
+     "prob": 0.6756,
+     "fair_odd": 1.48,
+     "min_odd": 1.7,
      "note": "12 but(s) en 830 min cette saison, ~57 min attendues"
     },
     {
      "family": "Premier buteur",
      "label": "Esteban Lepaul (Stade rennais FC) 1er buteur",
-     "prob": 0.225,
-     "fair_odd": 4.44,
-     "min_odd": 5.11,
+     "prob": 0.2437,
+     "fair_odd": 4.1,
+     "min_odd": 4.72,
      "note": ""
     },
     {
      "family": "Buteur",
      "label": "Boulaye Dia (Stade rennais FC) marque",
-     "prob": 0.5866,
-     "fair_odd": 1.7,
-     "min_odd": 1.96,
+     "prob": 0.6159,
+     "fair_odd": 1.62,
+     "min_odd": 1.87,
      "note": "7 but(s) en 603 min cette saison, ~75 min attendues"
     },
     {
      "family": "Premier buteur",
      "label": "Boulaye Dia (Stade rennais FC) 1er buteur",
-     "prob": 0.1912,
-     "fair_odd": 5.23,
-     "min_odd": 6.01,
+     "prob": 0.2072,
+     "fair_odd": 4.83,
+     "min_odd": 5.55,
      "note": ""
     },
     {
      "family": "Buteur",
      "label": "Sebastian Szymanski (Stade rennais FC) marque",
-     "prob": 0.2937,
-     "fair_odd": 3.4,
-     "min_odd": 3.92,
+     "prob": 0.3139,
+     "fair_odd": 3.19,
+     "min_odd": 3.66,
      "note": "4 but(s) en 834 min cette saison, ~70 min attendues"
     },
     {
      "family": "Premier buteur",
      "label": "Sebastian Szymanski (Stade rennais FC) 1er buteur",
-     "prob": 0.0753,
-     "fair_odd": 13.28,
-     "min_odd": 15.28,
+     "prob": 0.0816,
+     "fair_odd": 12.26,
+     "min_odd": 14.1,
      "note": ""
     },
     {
      "family": "Buteur",
      "label": "Eliezer Mayenda (Stade rennais FC) marque",
-     "prob": 0.2033,
-     "fair_odd": 4.92,
-     "min_odd": 5.66,
+     "prob": 0.2182,
+     "fair_odd": 4.58,
+     "min_odd": 5.27,
      "note": "2 but(s) en 358 min cette saison, ~40 min attendues"
     },
     {
      "family": "Premier buteur",
      "label": "Eliezer Mayenda (Stade rennais FC) 1er buteur",
-     "prob": 0.0492,
-     "fair_odd": 20.33,
-     "min_odd": 23.38,
+     "prob": 0.0533,
+     "fair_odd": 18.76,
+     "min_odd": 21.58,
      "note": ""
     }
    ],
@@ -15271,8 +15271,8 @@
     }
    ],
    "start": "2026-12-20T14:45:00+01:00",
-   "analysis": "Niveaux : N2 contre L1. Buts attendus 0,96 – 3,60, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Stade rennais FC marque au moins 2 buts (87 %).",
-   "press": "Rue des Joueurs, 19/12 : dimanche 14 h 45 (beIN Sports 7)."
+   "analysis": "Niveaux : N2 contre L1. Buts attendus 0,96 – 3,60, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Stade rennais FC marque au moins 2 buts (87%). Rennes privé de cinq joueurs (dont Thomasson et Samba), retirés des buteurs.",
+   "press": "Morning Foot, 18/12 et Rue des Joueurs, 20/12 : premier match de Walid Regragui ; Thomasson suspendu, Samba, Merlin et Do Marcolino blessés, Camara incertain (Cresswell et Nordin très incertains). À Sablé, le gardien Genard serait suspendu."
   },
   {
    "home": "US Castanet",
@@ -15845,65 +15845,65 @@
     {
      "family": "Buteur",
      "label": "Amine Gouiri (Olympique de Marseille) marque",
-     "prob": 0.7247,
-     "fair_odd": 1.38,
-     "min_odd": 1.59,
+     "prob": 0.7323,
+     "fair_odd": 1.37,
+     "min_odd": 1.57,
      "note": "11 but(s) en 1216 min cette saison, ~90 min attendues"
     },
     {
      "family": "Premier buteur",
      "label": "Amine Gouiri (Olympique de Marseille) 1er buteur",
-     "prob": 0.3023,
-     "fair_odd": 3.31,
-     "min_odd": 3.8,
+     "prob": 0.3089,
+     "fair_odd": 3.24,
+     "min_odd": 3.72,
      "note": ""
     },
     {
      "family": "Buteur",
      "label": "Igor Paixão (Olympique de Marseille) marque",
-     "prob": 0.4424,
-     "fair_odd": 2.26,
-     "min_odd": 2.6,
+     "prob": 0.4495,
+     "fair_odd": 2.22,
+     "min_odd": 2.56,
      "note": "4 but(s) en 1087 min cette saison, ~90 min attendues"
     },
     {
      "family": "Premier buteur",
      "label": "Igor Paixão (Olympique de Marseille) 1er buteur",
-     "prob": 0.1369,
-     "fair_odd": 7.3,
-     "min_odd": 8.4,
+     "prob": 0.1399,
+     "fair_odd": 7.15,
+     "min_odd": 8.22,
      "note": ""
     },
     {
      "family": "Buteur",
      "label": "Amine Harit (Olympique de Marseille) marque",
-     "prob": 0.3055,
-     "fair_odd": 3.27,
-     "min_odd": 3.76,
+     "prob": 0.3111,
+     "fair_odd": 3.21,
+     "min_odd": 3.7,
      "note": "3 but(s) en 1150 min cette saison, ~86 min attendues"
     },
     {
      "family": "Premier buteur",
      "label": "Amine Harit (Olympique de Marseille) 1er buteur",
-     "prob": 0.0855,
-     "fair_odd": 11.7,
-     "min_odd": 13.46,
+     "prob": 0.0873,
+     "fair_odd": 11.45,
+     "min_odd": 13.17,
      "note": ""
     },
     {
      "family": "Buteur",
      "label": "Himad Abdelli (Olympique de Marseille) marque",
-     "prob": 0.2744,
-     "fair_odd": 3.64,
-     "min_odd": 4.19,
+     "prob": 0.2794,
+     "fair_odd": 3.58,
+     "min_odd": 4.12,
      "note": "3 but(s) en 1125 min cette saison, ~84 min attendues"
     },
     {
      "family": "Premier buteur",
      "label": "Himad Abdelli (Olympique de Marseille) 1er buteur",
-     "prob": 0.0752,
-     "fair_odd": 13.3,
-     "min_odd": 15.3,
+     "prob": 0.0768,
+     "fair_odd": 13.02,
+     "min_odd": 14.97,
      "note": ""
     }
    ],
@@ -15934,8 +15934,8 @@
     }
    ],
    "start": "2026-12-20T14:45:00+01:00",
-   "analysis": "Niveaux : N2 contre L1. Buts attendus 0,66 – 3,53, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Victoire Olympique de Marseille (88 %).",
-   "press": "Rue des Joueurs, 19/12 : dimanche 14 h 45 (France 3)."
+   "analysis": "Niveaux : N2 contre L1. Buts attendus 0,66 – 3,53, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Victoire Olympique de Marseille (88%). Cinq Marseillais absents à l'entraînement de vendredi, retirés des buteurs.",
+   "press": "Le Phocéen, 19/12 : match au Stadium de Toulouse ; Angel Gomes (malade), Ulisses Garcia, Emerson, Cornelius et Valero absents à l'entraînement de vendredi, retours d'El Kadmiri et Moumbagna."
   },
   {
    "home": "Valenciennes FC",
@@ -16597,7 +16597,7 @@
     }
    ],
    "start": "2026-12-20T14:45:00+01:00",
-   "analysis": "Niveaux : L3 contre L1. Buts attendus 0,70 – 1,78, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Moins de 4,5 buts (89 %).",
+   "analysis": "Niveaux : L3 contre L1. Buts attendus 0,70 – 1,78, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Moins de 4,5 buts (89%).",
    "press": "Rue des Joueurs, 19/12 : dimanche 14 h 45 (beIN Sports 6)."
   },
   {
@@ -17196,7 +17196,7 @@
     }
    ],
    "start": "2026-12-20T17:30:00+01:00",
-   "analysis": "Niveaux : R1 contre N2. Buts attendus 1,20 – 1,65, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Moins de 4,5 buts (84 %).",
+   "analysis": "Niveaux : R1 contre N2. Buts attendus 1,20 – 1,65, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Moins de 4,5 buts (84%).",
    "press": ""
   },
   {
@@ -17795,7 +17795,7 @@
     }
    ],
    "start": "2026-12-20T17:30:00+01:00",
-   "analysis": "Niveaux : L3 contre L3. Buts attendus 1,46 – 1,35, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Moins de 4,5 buts (85 %).",
+   "analysis": "Niveaux : L3 contre L3. Buts attendus 1,46 – 1,35, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Moins de 4,5 buts (85%).",
    "press": ""
   },
   {
@@ -18458,7 +18458,7 @@
     }
    ],
    "start": "2026-12-20T17:30:00+01:00",
-   "analysis": "Niveaux : N2 contre L1. Buts attendus 0,66 – 2,78, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Riviera FC ou AS Monaco (pas de nul) (87 %).",
+   "analysis": "Niveaux : N2 contre L1. Buts attendus 0,66 – 2,78, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Riviera FC ou AS Monaco (pas de nul) (87%).",
    "press": "Rue des Joueurs, 19/12 : dimanche 17 h 30 (beIN Sports 2)."
   },
   {
@@ -19057,7 +19057,7 @@
     }
    ],
    "start": "2026-12-20T17:30:00+01:00",
-   "analysis": "Niveaux : R1 contre L3. Buts attendus 0,92 – 2,14, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Bourg-en-Bresse 01 marque au moins 1 but (88 %).",
+   "analysis": "Niveaux : R1 contre L3. Buts attendus 0,92 – 2,14, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Bourg-en-Bresse 01 marque au moins 1 but (88%).",
    "press": ""
   },
   {
@@ -19656,7 +19656,7 @@
     }
    ],
    "start": "2026-12-20T17:30:00+01:00",
-   "analysis": "Niveaux : R1 contre N2. Buts attendus 1,20 – 1,65, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Moins de 4,5 buts (84 %).",
+   "analysis": "Niveaux : R1 contre N2. Buts attendus 1,20 – 1,65, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : Moins de 4,5 buts (84%).",
    "press": ""
   },
   {
@@ -20319,8 +20319,8 @@
     }
    ],
    "start": "2026-12-20T21:00:00+01:00",
-   "analysis": "Niveaux : L1 contre R1. Buts attendus 3,60 – 0,54, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : RC Lens marque au moins 2 buts (87 %).",
-   "press": ""
+   "analysis": "Niveaux : L1 contre R1. Buts attendus 3,60 – 0,54, environ 9,5 corners et 3,5 cartons. Pronostic le plus probable : RC Lens marque au moins 2 buts (87%). Édouard, blessé, est retiré des buteurs lensois.",
+   "press": "Mediapronos, 17/12 : Odsonne Édouard et Maik Nawrocki forfaits (blessés) ; compo probable non officielle avec Ivanović, Thauvin et Sima."
   }
  ],
  "top5": [
@@ -20375,14 +20375,14 @@
    "match_index": 7
   }
  ],
- "generated_at": "2026-12-19T09:01:30+00:00",
+ "generated_at": "2026-12-20T08:56:16+00:00",
  "dates": [
   "2026-12-18",
   "2026-12-19",
   "2026-12-20"
  ],
  "notes": [
-  "Mise à jour du 19/12 au matin : absents de Le Havre, Auxerre et Troyes ajoutés (Archer et Namaso retirés des buteurs d'Auxerre). Compositions officielles pas encore publiées ; rien de neuf trouvé sur les groupes du PSG et des clubs de L1 de dimanche ; presque aucune info d'effectif pour les clubs amateurs.",
+  "Mise à jour du 20/12 au matin : absents de Rennes, Lens et Marseille ajoutés et retirés des buteurs (Thomasson, Samba, Édouard, Angel Gomes…). Compositions officielles pas encore publiées ; rien de fiable trouvé sur les groupes de Lyon, Lille, Monaco et Paris FC ; presque aucune info pour les clubs amateurs.",
   "Coupe de France : contre les clubs amateurs, les statistiques manquent : fiabilité faible. Les paris « résultat » se jouent sur 90 minutes."
  ]
 }
