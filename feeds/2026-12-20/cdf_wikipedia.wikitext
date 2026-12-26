@@ -1,0 +1,4100 @@
+{{Compétition sportive en cours|sport=football}}
+{{confusion|texte=Cet article traite  de la coupe masculine. Pour la coupe féminine, voir [[Coupe de France féminine de football 2026-2027]]}}
+{{Infobox Compétition sportive
+ | charte             = football
+ | titre              = Coupe de France<br />2026-2027
+ | image              = Logo Coupe France Football - 2025.svg
+ | upright            = 
+ | légende            = 
+ | sport              = [[Football]]
+ | organisateur       = [[Fédération française de football]]
+ | édition            = {{110e}}
+ | lieu               = [[France]]<br>[[Monaco]]
+ | date               = {{date|2|5|2026}} - {{date|15|5|2027}}
+ | nombre d'épreuves  = 14 tours
+ | site               = Finale au [[Stade de France]]
+ | site web           = {{site officiel|https://epreuves.fff.fr/competition/engagement/12-coupe-de-france-credit-agricole/}}
+ | tenant             = [[Racing Club de Lens|RC Lens]] (1)
+ | vainqueur          = 
+ | finaliste          = 
+ | précédent lien     = Coupe de France de football 2025-2026
+ | précédent texte    = Édition 2025-2026
+ | suivant lien       = Coupe de France de football 2027-2028
+ | suivant texte      = Édition 2027-2028
+}}
+
+'''La Coupe de France de football 2026-2027''' est la {{110e|édition}} de la [[Coupe de France de football|Coupe de France]], compétition à élimination directe mettant aux prises les clubs de [[football]] amateurs et professionnels affiliés à la [[Fédération française de football]], qui l'organise conjointement avec les ligues régionales.
+
+Elle est parrainée par le [[Crédit agricole|Crédit Agricole]] sous le nom de « ''Coupe de France - Crédit Agricole'' »<ref>{{Lien web |titre=La Coupe de France devient la Coupe de France-Crédit Agricole|url=https://www.fff.fr/article/14775-la-coupe-de-france-devient-la-coupe-de-france-credit-agricole.html|site=fff.fr|consulté le=2025-08-22}}</ref>.
+
+Le vainqueur se voit qualifié pour la phase de ligue de la [[Ligue Europa 2027-2028]] et pour le [[Trophée des champions 2027]].
+
+== Déroulement de la compétition ==
+
+{{article détaillé|Coupe de France de football}}
+
+Le système est le même que celui utilisé les années précédentes.
+
+{{clr}}
+
+== Calendrier ==
+
+Le calendrier est le suivant<ref name="calendrier">{{Lien web |langue=fr |titre=Compétitions seniors masculines : calendrier 2026-2027|url=https://www.fff.fr/article/16601-calendrier-des-competions-seniors-masculines-2026-2027.html |site=fff.fr |consulté le=2026-05-22}}</ref>:
+
+{| class="wikitable center" style="text-align: center;font-size:90%"
+!scope=col| Tour
+!scope=col| Nom
+!scope=col| Dates retenues
+!scope=col| Équipes<br>entrantes
+!scope=col| Équipes<br>participantes
+!scope=col| Équipes<br>gagnantes
+|-
+| colspan="6" style="background:#eaecf0;"| '''Phase préliminaire'''
+|-
+|1
+|Premier tour
+|rowspan="2"|dates régionales<br><small>(voir tableau ci-dessous)</small>
+|<!--à déterminer -->
+|<!--à déterminer -->
+|<!--à déterminer -->
+|-
+|2
+|Deuxième tour
+|<!--à déterminer -->
+|<!--à déterminer -->
+|<!--à déterminer -->
+|-
+| colspan="6" |<small>''Entrée des clubs de [[Championnat de France de football de cinquième division 2026-2027|National 2]] (82), de certains clubs de Régional 1 {{note|groupe="Note"|Les clubs de R1 des ligues ''Centre-Val-de-Loire'', ''Île-de-France'', ''Normandie'', ''Occitanie'' et ''Provence-Alpes-Côte-d'Azur'' entrent au deuxième tour.}} et du club représentant de [[Ligue de football de Saint-Pierre-et-Miquelon|St-Pierre-et-Miquelon]]''</small>
+|-
+|3
+|Troisième tour
+|samedi 12 & dimanche 13 septembre
+|<!--à déterminer -->
+|2332
+|1166
+|-
+| colspan="6" |<small>''Entrée des clubs de [[Championnat de France de football de quatrième division 2026-2027|National 1]] (47<!--49 équipes sauf les deux équipes réserves-->) et [[Iris Club de Croix|IC Croix]] (N2)''</small>
+|-
+|4
+|Quatrième tour
+|samedi 26 & dimanche 27 septembre
+|48
+|1214
+|602
+|-
+| colspan="6" |<small>''Entrée des clubs de [[Championnat de France de football de troisième division 2026-2027|Ligue 3]] (18)''</small>
+|-
+|5
+|Cinquième tour
+|samedi 10 & dimanche 11 octobre
+|18
+|620
+|310
+|-
+|6
+|Sixième tour
+|samedi 24 & dimanche 25 octobre
+| -
+|310
+|155
+|-
+| colspan="6" |<small>''Entrée des clubs de [[Championnat de France de football de deuxième division 2026-2027|Ligue 2]] (18) et des clubs représentants de [[Ligue mahoraise de football|Mayotte]], de [[Fédération calédonienne de football|Nouvelle-Calédonie]] et de [[Fédération tahitienne de football|Polynésie]] (3)''</small>
+|-
+|7
+|Septième tour
+|samedi 14 & dimanche 15 novembre
+|21
+|176
+|88
+|-
+| colspan="6" |<small>''Entrée des clubs représentants de [[Ligue guadeloupéenne de football|Guadeloupe]], de [[Ligue de football de la Guyane française|Guyane]], de [[Ligue réunionnaise de football|La Réunion]] et de [[Ligue de football de la Martinique|Martinique]] (4)''</small>
+|-
+|8
+|Huitième tour
+|samedi 28 & dimanche 29 novembre
+|4
+|92
+|46
+|-
+| colspan="6" style="background:#eaecf0;"| '''Phase finale'''
+|-
+| colspan="6" |<small>''Entrée des clubs de [[Championnat de France de football 2026-2027|Ligue 1]] (18)''</small>
+|-
+|9
+|Trente-deuxièmes de finale
+|samedi 19 & dimanche 20 décembre
+|18
+|64
+|32
+|-
+|10
+|Seizièmes de finale
+|samedi 9 & dimanche 10 janvier
+| -
+|32
+|16
+|-
+|11
+|Huitièmes de finale
+|mercredi 3 février
+| -
+|16
+|8
+|-
+|12
+|Quarts de finale
+|mercredi 3 mars
+| -
+|8
+|4
+|-
+|13
+|Demi-finales
+|mercredi 21 avril
+| -
+|4
+|2
+|-
+|14
+|Finale 
+|samedi 15 mai
+| -
+|2
+|1
+|}
+
+{{boîte déroulante/début|largeur=69%|alignB=center|arrondi=0.6em|titre=Dates des deux premiers tours régionaux par ligue|contenu=}}
+{| class="wikitable center" style="text-align:center;font-size:90%;"
+|-style="background:#efefef;"
+!scope=col| Ligues
+!scope=col style="width:120px;"|{{1er}} tour
+!scope=col style="width:120px;"|{{2e}} tour
+|-
+!scope=row| [[Ligue Auvergne-Rhône-Alpes de football|Auvergne-Rhône-Alpes]]
+|23 août || 30 août
+|-
+!scope=row| [[Ligue de Bourgogne-Franche-Comté de football (2016)|Bourgogne-Franche-Comté]]
+|23 août || 30 août
+|-
+!scope=row| [[Ligue de Bretagne de football|Bretagne]]
+|23 août || 30 août
+|-
+!scope=row| [[Ligue du Centre-Val de Loire de football|Centre-Val de Loire]]
+|23 août || 30 août
+|-
+!scope=row| [[Ligue corse de football|Corse]]
+|'''x'''<ref group=grec>Il n'y a pas de {{1er}} tour en [[Ligue corse de football|Corse]].</ref>
+|6 septembre
+|-
+!scope=row| [[Ligue du Grand-Est de football|Grand Est]]
+|16 août || 30 août
+|-
+!scope=row| [[Ligue de football des Hauts-de-France|Hauts-de-France]]
+|23 août || 30 août
+|-
+!scope=row| [[Ligue de la Méditerranée de football|Méditerranée]]
+|23 août || 30 août
+|-
+!scope=row| [[Ligue de football de Normandie|Normandie]]
+|23 août || 30 août
+|-
+!scope=row| [[Ligue de football Nouvelle-Aquitaine|Nouvelle-Aquitaine]]
+|23 août || 30 août
+|-
+!scope=row| [[Ligue de football d'Occitanie|Occitanie]]
+|23 août || 30 août
+|-
+!scope=row| [[Ligue de Paris Île-de-France de football|Paris Île-de-France]]
+|3 mai
+|24 mai
+|-
+!scope=row| [[Ligue de football des Pays de la Loire|Pays de la Loire]]
+|23 août || 30 août
+|}
+<small>{{Références|groupe=grec}}</small>
+{{Boîte déroulante/fin}}
+
+== Phase préliminaire ==
+
+=== Tours régionaux ===
+
+{{Notice|Plusieurs milliers de matchs sont joués lors des tours préliminaires au sein de chaque ligue régionale.<br>
+
+Dans cet article, seuls seront indiqués l'ensemble des résultats à partir du {{7e}} tour, le premier tour fédéral.<br>
+}}
+
+Cette saison, le représentant de [[Ligue de football de Saint-Pierre-et-Miquelon|Saint-Pierre-et-Miquelon]], l'{{abréviation|AS Miquelonnaise|Association Sportive Miquelonnaise}}, est intégré au {{3e}} tour de la [[Ligue de football des Hauts-de-France]].
+
+=== Septième tour ===
+
+==== Participants ====
+
+Les 155 clubs qualifiés du {{6e}} tour sont rejoints par les 18 clubs de [[Championnat de France de football de deuxième division 2026-2027|Ligue 2]] ainsi que les représentants ultramarins de [[Mayotte]], de [[Nouvelle-Calédonie]] et de [[Polynésie]].
+
+La répartition du nombre de clubs qualifiés pour ce tour par ligue régionale est déterminée par la fédération : elle n'évolue pas par rapport à l'édition précédente<ref>{{Lien web |titre=Annexe-5. Nombre de clubs qualifiés au terme du 6e tour de la Coupe de France Crédit Agricole|url=https://media.fff.fr/uploads/documents/comex-20260217-annexe-5.-nombre-de-clubs-qualifies-par-ligue-au-terme-du-6e-tour-de-la-cdf-credit-agricole-26-27.pdf|site=fff.fr|consulté le=2026-05-23}}</ref>.
+
+{{boîte déroulante/début|arrondi=0.6em|titre=Liste des 155 clubs métropolitains qualifiés du {{6e}} tour, classés par ligue régionale et par niveau|contenu=}}
+{| class="wikitable centre" style="font-size:90%"
+! scope="col" width="33%" |Ligues {{petit|(nombre de clubs)}}
+! scope="col" width="67%" |Clubs {{petit|(championnat)}}
+|-
+| '''[[Ligue Auvergne-Rhône-Alpes de football|Auvergne-Rhône-Alpes]]''' (20)
+| {{Colonnes|nombre=2|
+* [[Football Bourg-en-Bresse Péronnas 01|F. Bourg-en-Bresse Péronnas 01]] (L3)
+* [[Football Club Villefranche Beaujolais|FC Villefranche Beaujolais]] (L3)
+* [[Le Puy-en-Velay Football Club|Le Puy-en-Velay FC]] (L3)
+* [[Football Club Limonest Dardilly Saint-Didier|FC Limonest DSD]] (N1)
+* [[Groupement Football Albanais de Rumilly-Vallières|GFA Rumilly-Vallières]] (N1)
+* [[Hauts Lyonnais]] (N1)
+* [[Lyon-La Duchère]] (N1)
+* [[Union Sportive de Feurs|US Feurs]] (N2)
+* [[Athletic Club Seyssinet|AC Seyssinet]] (R1)
+* [[Chambéry Savoie Football|Chambéry SF]] (R1)
+* [[Chassieu Décines Football Club|Chassieu Décines FC]] (R1)
+* [[Entente Crest-Aouste]] (R1)
+* [[Football Club Olympique Firminy Insersport|FCO Firminy-Insersport]] (R1)
+* [[Montluçon Football]] (R1)
+* [[Football Club Cournon-d'Auvergne|FC Cournon d'Auvergne]] (R2)
+* [[Football Club Riomois|FC Riomois]] (R2)
+* [[Rhône Crussol Foot 07]] (R2)
+* [[Sports olympiques de Pont-de-Chéruy Chavanoz|SO Pont-de-Chéruy]] (R2)
+* [[Étoile Sportive de Veauche|ES Veauche]] (R3)
+* [[Football Club de Saint-Paul-en-Jarez|FC Saint-Paul-en-Jarez]] (R3)
+}}
+|-
+| '''[[Ligue de Bourgogne-Franche-Comté de football (2016)|Bourgogne-Franche-Comté]]''' (9)
+| {{Colonnes|nombre=2|
+* [[ASPTT Dijon]] (N2)
+* [[Club athlétique de Pontarlier|CA Pontarlier]] (N2)
+* [[Football Club chalonnais|FC Chalon]] (N2)
+* [[Football Club de Vesoul|FC Vesoul]] (N2)
+* [[Is-Selongey Football]] (N2)
+* [[Racing Besançon]] (N2)
+* [[Union Cosnoise Sportive|UCS Cosne]] (R1)
+* [[Association sportive Baume-les-Dames|AS Baume-les-Dames]] (R2)
+* [[Union Sportive et Cheminots Paray|USC Paray]] (R2)
+}}
+|-
+| '''[[Ligue de Bretagne de football|Bretagne]]''' (15)
+| {{Colonnes|nombre=2|
+* [[Union sportive concarnoise|US Concarneau]] (L3)
+* [[Garde Saint-Ivy Pontivy|GSI Pontivy]] (N1)
+* [[Amicale sportive de Vitré|AS Vitré]] (N2)
+* [[Lannion Football Club|Lannion FC]] (N2)
+* [[La Saint-Pierre de Milizac|Saint-Pierre de Milizac]] (N2)
+* [[Tour d'Auvergne de Rennes|TA Rennes]] (N2)
+* [[Vannes Olympique Club|Vannes OC]] (N2)
+* [[Club Olympique Briochin Sportif Ploufraganais|COBSP Saint-Brieuc]] (R1)
+* [[Cercle Paul Bert Bréquigny Football|CPB Bréquigny]] (R1)
+* [[En Avant de Saint-Renan|EA Saint-Renan]] (R1)
+* [[Football Club Tinténiac Saint-Domineuc|FC Tinténiac Saint-Domineuc]] (R1)
+* [[Stade Castelbourgeois Football Club|Stade Castelbourgeois FC]] (R1)
+* [[Stade plabennécois Football|Stade plabennécois]] (R1)
+* [[Stade pontivyen]] (R1)
+* [[Union Sportive Perros Louannecl|US Perros Louannec]] (R3)
+}}
+|-
+| '''[[Ligue du Centre-Val de Loire de football|Centre-Val de Loire]]''' (6)
+| {{Colonnes|nombre=2|
+* [[Union sportive Orléans Loiret football|US Orléans LF]] (L3)
+* [[Bourges Football Club|Bourges FC]] (N1)
+* [[Football Club de Montlouis|FC Montlouis]] (N1)
+* [[Saint-Pryvé Saint-Hilaire Football Club|Saint-Pryvé Saint-Hilaire FC]] (N1)
+* [[Association sportive Contres|AS Contres]] (R2)
+* [[Sporting Club de Massay|SC Massay]] (R3)
+}}
+|-
+| '''[[Ligue corse de football|Corse]]''' (2)
+| {{Colonnes|nombre=2|
+* [[Association sportive Furiani-Agliani|AS Furiani-Agliani]] (N1)
+* [[Football Club Balagne|FC Balagne]] (N2)
+}}
+|-
+| '''[[Ligue du Grand-Est de football|Grand-Est]]''' (20)
+| {{Colonnes|nombre=2|
+* [[Union sportive Thionville Lusitanos|US Thionville Lusitanos]] (L3)
+* [[Association sportive et culturelle de Biesheim|ASC Biesheim]] (N1)
+* [[Stade athlétique spinalien|SAS Épinal]] (N1)
+* [[Amicale du Personnel Municipal Metz Football Club|APM Metz FC]] (N2)
+* [[Entente sportive thaonnaise|ES Thaon]] (N2)
+* [[Olympique Charleville Prix Ardenne métropole|Olympique Charleville Prix AM]] (N2)
+* [[Association Sportive Sundhoffen|AS Sundhoffen]] (R1)
+* [[Association Sport et Loisirs Koetzingue|ASL Koetzingue]] (R1)
+* [[Cercle Athlétique de Boulay|CA Boulay]] (R1)
+* [[Club sportif Sedan Ardennes|CS Sedan Ardennes]] (R1)
+* [[Club sportif Orne Amnéville|CSO Amnéville]] (R1)
+* [[Football Club Formation La Neuvillette-Jamin|FCF La Neuvillette Jamin]] (R1)
+* [[Football Club Olympique Strasbourg Koenigshoffen 1906|FCO Strasbourg Koenigshoffen 06]] (R1)
+* [[Sports Réunis Saint-Dié Kellermann|SR Saint-Dié Kellermann]] (R1)
+* [[Union sportive Reipertswiller|US Reipertswiller]] (R1)
+* [[Association Sportive de Montigny-lès-Metz|AS Montigny-lès-Metz]] (R3)
+* [[Association sportive de Talange|AS Talange]] (R2)
+* [[Oberlauterbach#Sport|US Oberlauterbach-Eberbach]] (R2)
+* [[Union sportive de Vandœuvre Football|US Vandœuvre]] (R2)
+* [[Ecole des Sports et des Activitées Physiques de Metz|ESAP Metz]] (R3)
+}}
+|-
+| '''[[Ligue de football des Hauts-de-France|Hauts-de-France]]''' (21)
+| {{Colonnes|nombre=2|
+* [[Valenciennes Football Club|Valenciennes FC]] (L3)
+* [[Amiens Sporting Club|Amiens SC]] (L3)
+* [[Football Club de Chambly Oise|FC Chambly-Oise]] (N1)
+* [[Union Sportive Le Pays du Valois|US Le Pays du Valois]] (N1)
+* [[Iris Club de Croix|IC Croix]] (N2)
+* [[Le Touquet Athletic Club|Le Touquet ACFCO]] (R1)
+* [[Football Club de Loon Plage|FC Loon Plage]] (R1)
+* [[Olympique Marcquois Football|Olympique Marcquois]] (R1)
+* [[Racing Club de Calais|RC Calais]] (R1)
+* [[Stade béthunois Football Club|Stade béthunois FC]] (R1)
+* [[Union sportive du Pays de Saint-Omer|US Pays de Saint-Omer]] (R1)
+* [[Union sportive tourquennoise|US Tourcoing]] (R1)
+* [[Union Sportive Choisy-au-Bac|US Choisy-au-Bac]] (R2)
+* [[Union Sportive Montreuilloise|US Montreuil-sur-Mer]] (R2)
+* [[Union sportive municipale de Senlis|USM Senlis]] (R2)
+* [[Association Sportive du Pays Neslois|AS Pays Neslois]] (R3)
+* [[Olympique des Membres de Cambrai Amérique|OMCA Cambrai]] (R3)
+* [[Football Club Saint-Martin-Lez-Tatinghem|FC Saint-Martin-lèz-Tatinghem]] (R3)
+* [[Union Sportive Chauny|US Chauny]] (R3)
+* [[Union Sportive de Vermelles|US Vermelles]] (R3)
+* [[Association Sportive Violainoise|AS Violaines]] (D2)
+}}
+|-
+| '''[[Ligue de la Méditerranée de football|Méditerranée]]''' (5)
+| {{Colonnes|nombre=2|
+* [[Association sportive de Cannes (football)|AS Cannes]] (L3)
+* [[Étoile Football Club Fréjus Saint-Raphaël|ÉFC Fréjus Saint-Raphaël]] (N1)
+* [[Sporting Club de Toulon|SC Toulon]] (N1)
+* [[Riviera Football Club|Riviera FC]] (N2)
+* [[Union sportive Marseille Endoume Catalans|US Endoume]] (R1)
+}}
+|-
+| '''[[Ligue de football de Normandie|Normandie]]''' (9)
+| {{Colonnes|nombre=2|
+* [[Football Club de Rouen 1899|FC Rouen 1899]] (L3)
+* [[Union sportive Quevilly Rouen Métropole|Quevilly Rouen Métropole]] (L3)
+* [[Stade Malherbe Caen|SM Caen]] (L3)
+* [[Union sportive Avranches Mont-Saint-Michel|US Avranches MSM]] (N1)
+* [[Association du football virois|AF Virois]] (N2)
+* [[Association sportive des PTT Caen|ASPTT Caen]] (N2)
+* [[Stade Sottevillais Cheminot Club|Stade Sottevillais CC]] (R1)
+* [[Union sportive Football Fécamp|USF Fécamp]] (R2)
+* [[Amicale Sportive Verson|AS Verson]] (R3)
+}}
+|-
+| '''[[Ligue de football Nouvelle-Aquitaine|Nouvelle-Aquitaine]]''' (15)
+| {{Colonnes|nombre=2|
+* [[Angoulême Charente Football Club|Angoulême Charente FC]] (N1)
+* [[Aviron bayonnais Football Club|Aviron bayonnais FC]] (N1)
+* [[Les Genêts d'Anglet]] (N2)
+* [[Sport athlétique Gazinet-Cestas|SAG Cestas]] (N2)
+* [[Trélissac-Antonne Périgord Football Club|Trélissac APFC]] (N2)
+* [[Association Sportive Mazères-Uzos-Rontignon|AS MUR]] (R1)
+* [[Étoile Sportive de Boulazac|ES Boulazac]] (R1)
+* [[Étoile Sportive de Buxerolles|ES Buxerolles]] (R1)
+* [[Étoile sportive aiglons briviste|ESA Brive]] (R1)
+* [[Football Club de Bressuire|FC Bressuire]] (R1)
+* [[Football Club Nueillaubiers|FC Nueillaubiers]] (R1)
+* [[Stade bordelais (football)|Stade bordelais]] (R1)
+* [[Union Saint-Florent Chamois Niortais|Chamois Niortais Saint-Flo]] (R2)
+* [[Racing Club de Chambéry|RC Chambéry]] (R2)
+* [[Rochefort Football Club|Rochefort FC]] (R2)
+}}
+|-
+| '''[[Ligue de football d'Occitanie|Occitanie]]''' (11)
+| {{Colonnes|nombre=2|
+* [[Nîmes Olympique]] (N1)
+* [[Association Sportive Atlas Paillade|AS Atlas Paillade]] (N2)
+* [[Union Sportive Castanéenne|US Castanet]] (N2)
+* [[Balma Sporting Club|Balma SC]] (R1)
+* [[Émulation sportive du Grau-du-Roi|ES Grau-du-Roi]] (R1)
+* [[Football Club 2 Rives 82|FC 2 Rives 82]] (R1)
+* [[Football Club Lourdais XI|FC Lourdes XI]] (R1)
+* [[Avenir Foot Lozère|AFL Mende]] (R2)
+* [[Football Club Claira / Saint-Laurent|FC Claira/St-Laurent]] (R2)
+* [[Juventus de Papus]] (R2)
+* [[Association Sportive Puissalicon-Magalas|AS Puissalicon-Magalas]] (R3)
+}}
+|-
+| '''[[Ligue de Paris Île-de-France de football|Paris Île-de-France]]''' (11)
+| {{Colonnes|nombre=2|
+* [[Football Club Fleury 91|FC Fleury 91]] (L3)
+* [[Football Club Versailles 78|FC Versailles 78]] (L3)
+* [[Paris 13 Atletico]] (L3)
+* [[Racing Club de France (football)|Racing CF]] (N1)
+* [[Association sportive de Saint-Ouen-l'Aumône|AS Saint-Ouen-l'Aumône]] (N2)
+* [[ESA Linas-Montlhéry]] (N2)
+* {{Lien|trad=CO Les Ulis|fr=Club Omnisports des Ulis|texte=CO Les Ulis}} (R1)
+* [[Association Sportive Chatou|AS Chatou]] (R1)
+* [[Val Yerres Crosne Association Football|Val Yerres Crosne AF]] (R2)
+* [[Football Club de Maisons-Alfort|FC Maisons-Alfort]] (R3)
+* [[Tremblay Football Club|Tremblay FC]] (R2)
+}}
+|-
+| '''[[Ligue de football des Pays de la Loire|Pays de la Loire]]''' (11)
+| {{Colonnes|nombre=2|
+* [[Vendée Foot Club La Roche-sur-Yon|VFC La Roche-sur-Yon]] (L3)
+* [[Vendée Poiré-sur-Vie Football|Vendée Poiré Football]] (N1)
+* [[Voltigeurs castelbriantais|Voltigeurs de Châteaubriant]] (N1)
+* [[Football Club Challans|FC Challans]] (N2)
+* [[Sablé Football Club|Sablé FC]] (N2)
+* [[Union sportive philibertine football|US Saint-Philbert]] (N2)
+* [[Union Sportive de la Saint-Anne de Vertou|USSA Vertou]] (N2)
+* [[Vendée Fontenay Foot|VFF Fontenay]] (N2)
+* [[Saint-Sébastien Football Club|Saint-Sébastien FC]] (R1)
+* [[Union Sportive de La Baule - Le Pouliguen|US La Baule-Pouliguen]] (R1)
+* [[Football Club Andréa Macairois|FC Saint-André Saint-Macaire]] (R2)
+}}
+|}
+{{Boîte déroulante/fin}}
+
+{{boîte déroulante/début|arrondi=0.6em|titre=Liste des 3 clubs ultramarins entrant au {{7e}} tour, classés par fédération/ligue|contenu=}}
+{| class="wikitable centre" style="font-size:90%"
+! scope="col" width="33%" |Ligues
+! scope="col" width="67%" |Clubs
+|-
+|'''[[Ligue mahoraise de football|Mayotte]]''' (1)
+| [[Diables noirs de Combani|DN de Combani]] <small>([[Championnat de Mayotte de football|R1 Mayotte]])</small>
+|-
+|'''[[Fédération calédonienne de football|Nouvelle-Calédonie]]''' (1)
+| [[Association sportive Horizon Patho|Horizon Patho]] <small>([[Championnat de Nouvelle-Calédonie de football|Super Ligue]])</small>
+|-
+|'''[[Fédération tahitienne de football|Tahiti]]''' (1)
+| [[Association sportive Tefana|AS Tefana]] <small>([[Championnat de Polynésie française de football|Ligue 1 Tahiti]])</small>
+|}
+{{Boîte déroulante/fin}}
+
+{{boîte déroulante/début|arrondi=0.6em|titre=Liste des 18 clubs de Ligue 2|contenu=}}
+{| class="wikitable centre" style="font-size:90%"
+|-
+| {{Colonnes|nombre=3|
+*[[Football Club d'Annecy|FC Annecy]]
+*[[Union sportive Boulogne Côte d'Opale|US Boulogne Côte d'Opale]]
+*[[Clermont Foot 63]]
+*[[Dijon Football Côte-d'Or|Dijon FCO]]
+*[[Union Sportive du Littoral de Dunkerque|USL Dunkerque]]
+*[[Grenoble Foot 38]]
+*[[En avant de Guingamp|EA Guingamp]]
+*[[Stade lavallois Mayenne Football Club|Stade lavallois]]
+*[[Football Club de Metz|FC Metz]]
+*[[Montpellier Hérault Sport Club|Montpellier HSC]]
+*[[Association sportive Nancy-Lorraine|AS Nancy-Lorraine]]
+*[[Football Club de Nantes|FC Nantes]]
+*[[Pau Football Club|Pau FC]]
+*[[Red Star Football Club|Red Star FC]]
+*[[Stade de Reims]]
+*[[Rodez Aveyron Football|Rodez AF]]
+*[[Association sportive de Saint-Étienne|AS Saint-Étienne]]
+*[[Football Club Sochaux-Montbéliard|FC Sochaux-Montbéliard]]
+}}
+|}
+{{Boîte déroulante/fin}}
+
+==== Tirages ====
+
+Des trois clubs ultramarins qui entrent en lice au {{7e}} tour, seul le club représentant de [[Fédération tahitienne de football|Tahiti]] (l'''[[Association sportive Tefana|AS Tefana]]'') joue à domicile contre un club de métropole selon la règle de l'alternance bisannuel (Métropole/Outre-Mer), au contraire des clubs représentants de [[Fédération calédonienne de football|Nouvelle-Calédonie]] et de [[Ligue mahoraise de football|Mayotte]], qui doivent se déplacer en [[France métropolitaine|Métropole]], la [[Nouvelle-Calédonie]] ayant accueilli l'an passé un match du {{7e}} tour et [[Mayotte]] ne possédant pas de stade homologué pour accueillir ce type de rencontre.
+
+*''Outre-mer''
+
+Un tirage au sort pour déterminer le club qui se déplace en Polynésie a lieu parmi une liste de seize clubs nationaux (L3, N1 et N2) ayant émis le souhait de se déplacer en outre-mer.
+
+{{boîte déroulante/début|alignB=center|arrondi=0.6em|titre=Liste des clubs métropolitains candidats au déplacement en outre-mer|contenu=}}
+{| class="wikitable centre" style="font-size:90%"
+! scope="col" |Division
+! scope="col" |Clubs
+|-
+|Ligue 3
+| {{Colonnes|nombre=2|
+*[[Football Club Fleury 91|FC Fleury 91]]
+*[[Union sportive Thionville Lusitanos|US Thionville Lusitanos]]
+}}
+|-
+|National 1
+| {{Colonnes|nombre=2|
+*[[Angoulême Charente Football Club|Angoulême Charente FC]]
+*[[Association sportive et culturelle de Biesheim|ASC Biesheim]]
+*[[Union sportive Avranches Mont-Saint-Michel|US Avranches MSM]]
+*[[Stade athlétique spinalien|SAS Épinal]]
+*[[Vendée Poiré-sur-Vie Football|Vendée Poiré Football]]
+}}
+|-
+|National 2
+| {{Colonnes|nombre=2|
+*[[Amicale du Personnel Municipal Metz Football Club|APM Metz FC]]
+*[[Association sportive de Saint-Ouen-l'Aumône|AS Saint-Ouen-l'Aumône]]
+*[[Association sportive des PTT Caen|ASPTT Caen]]
+*[[ASPTT Dijon]]
+*[[Riviera Football Club|Riviera FC]]
+*[[Sablé Football Club|Sablé FC]]
+*[[Union sportive philibertine football|US Saint-Philbert]]
+*[[Union Sportive de la Saint-Anne de Vertou|USSA Vertou]]
+*[[Vannes Olympique Club|Vannes OC]]
+}}
+|}
+{{Boîte déroulante/fin}}
+
+Le tirage a lieu le mardi {{date|27 octobre}}<ref>{{Lien web |titre=Les tirages 7e & 8e tours des clubs d'outre-mer|url=https://www.fff.fr/article/17663-les-tirages-7e-8e-tours-des-clubs-d-outre-mer.html |site=fff.fr |consulté le=2026-10-27}}</ref>.
+
+{{boîte déroulante/début|alignB=center|arrondi=0.6em|titre=Résultat du tirage de l'Outre-Mer|contenu=}}
+{| class="wikitable centre" style="font-size:90%"
+! scope="col" |#
+! scope="col" |Clubs
+! scope="col" |Niveau
+! scope="col" |Notes
+|-
+!scope=row|1
+| [[Union sportive Thionville Lusitanos|US Thionville Lusitanos]] ||align="center"|3 || '''T7 – Déplacement en Polynésie'''
+|-
+!scope=row|2
+| [[Football Club Fleury 91|FC Fleury 91]] ||align="center"|3 || ''Potentiel T8 – Déplacement en Guyane'' (si victoire au T7)
+|-
+!scope=row|3
+| [[Union sportive philibertine football|US Saint-Philbert de Grand-Lieu]] ||align="center"|5 || ''Potentiel T8 – Déplacement à La Réunion'' (si victoire au T7)
+|-
+!scope=row|4
+| [[Angoulême Charente Football Club|Angoulême Charente FC]] ||align="center"|4 || ''Potentiel T8 – Déplacement en Nouvelle-Calédonie'' (si victoire au T7 '''ET''' si victoire du club calédonien au T7)''
+|-
+! colspan="4" align="center"|''Liste d'attente''
+|-
+!scope=row|1
+| [[Association sportive des PTT Caen|ASPTT Caen]] ||align="center"|5 || 
+|-
+!scope=row|2
+| [[ASPTT Dijon]] ||align="center"|5 || 
+|-
+!scope=row|3
+| [[Amicale du Personnel Municipal Metz Football Club|APM Metz FC]] ||align="center"|5 || 
+|-
+!scope=row|4
+| [[Union Sportive de la Saint-Anne de Vertou|USSA Vertou]] ||align="center"|5 || 
+|-
+!scope=row|5
+| [[Sablé Football Club|Sablé FC]] ||align="center"|5 || 
+|-
+!scope=row|6
+| [[Vannes Olympique Club|Vannes OC]] ||align="center"|5 || 
+|-
+!scope=row|7
+| [[Union sportive Avranches Mont-Saint-Michel|US Avranches MSM]] ||align="center"|4 || 
+|-
+!scope=row|8
+| [[Association sportive et culturelle de Biesheim|ASC Biesheim]] ||align="center"|4 || 
+|-
+!scope=row|9
+| [[Vendée Poiré-sur-Vie Football|Vendée Poiré Football]] ||align="center"|4 || 
+|-
+!scope=row|10
+| [[Riviera Football Club|Riviera FC]] ||align="center"|5 || 
+|-
+!scope=row|11
+| [[Stade athlétique spinalien|SAS Épinal]] ||align="center"|4 || 
+|-
+!scope=row|12
+| [[Association sportive de Saint-Ouen-l'Aumône|AS Saint-Ouen-l'Aumône]] ||align="center"|5 || 
+|}
+{{Boîte déroulante/fin}}
+
+*''Métropole''
+
+Les autres équipes dont les clubs représentants de Nouvelle-Calédonie (''[[Association sportive Horizon Patho|Horizon Patho]]'') et de Mayotte (''[[Diables noirs de Combani|DN de Combani]]'') sont réparties dans neuf groupes géographiques et de niveau équilibré.
+
+Le tirage a lieu le mercredi 28 octobre.
+
+{{boîte déroulante/début|alignB=center|arrondi=0.6em|titre=Les 9 groupes du tirage au sort}}
+{| class="wikitable center toccolours" style="font-size:80%"
+! scope="col" |Groupe A
+! scope="col" |Groupe B
+! scope="col" |Groupe C
+! scope="col" |Groupe D
+! scope="col" |Groupe E
+|-
+| EA Guingamp (2)<br> Stade lavallois (2)<br> FC Rouen 1899 (3)<br> US Concarneau (3)<br> GSI Pontivy (4)<br> AS Vitré (5)<br> Saint-Pierre de Milizac (5)<br> Lannion FC (5)<br> TA Rennes (5)<br> Vannes OC (5)<br> COBSP Saint-Brieuc (6)<br> EA Saint-Renan (6)<br> FC Tinténiac Saint-Domineuc (6)<br> Stade plabennécois (6)<br> Stade pontivyen (6)<br> US Perros Louannec (8)<br> <br> <br> <br> <br> 
+| FC Metz (2)<br> FC Sochaux-Montbéliard (2)<br> FC Fleury 91 (3)<br> ASC Biesheim (4)<br> APM Metz FC (5)<br> CA Pontarlier (5)<br> FC Vesoul (5)<br> Racing Besançon (5)<br> AS Sundhoffen (6)<br> ASL Koetzingue (6)<br> CA Boulay (6)<br> CSO Amnéville (6)<br> SR Saint-Dié Kellermann (6)<br> FCO Strasbourg Koenigshoffen 06 (6)<br> US Reipertswiller (6)<br> AS Talange (7)<br> AS Baume-les-Dames (7)<br> US Oberlauterbach-Eberbach (7)<br> AS Montigny-lès-Metz (8)<br> ESAP Metz (8)
+| AS Nancy-Lorraine (2)<br> Stade de Reims (2)<br> Amiens SC (3)<br> Valenciennes FC (3)<br> AS Furiani-Agliani (4)<br> US Le Pays du Valois (4)<br> SAS Épinal (4)<br> IC Croix (5)<br> ES Thaon (5)<br> Olympique Charleville Prix AM (5)<br> Stade béthunois FC (6)<br> FCF La Neuvillette Jamin (6)<br> Olympique Marcquois (6)<br> US Tourcoing (6)<br> US Vandœuvre (7)<br> AS Pays Neslois (8)<br> OMCA Cambrai (8)<br> US Chauny (8)<br> US Vermelles (8)<br> AS Violaines (10)
+| US Boulogne Côte d'Opale (2)<br> USL Dunkerque (2)<br> Quevilly Rouen Métropole (3)<br> SM Caen (3)<br> FC Chambly-Oise (4)<br> Racing CF (4)<br> US Avranches MSM (4)<br> AF Virois (5)<br> ASPTT Caen (5)<br> AS Saint-Ouen-l'Aumône (5)<br> RC Calais (6)<br> Le Touquet ACFCO (6)<br> FC Loon Plage (6)<br> US Pays de Saint-Omer (6)<br> Stade Sottevillais CC (6)<br> US Choisy-au-Bac (7)<br> USF Fécamp (7)<br> US Montreuil-sur-Mer (7)<br> AS Verson (8)<br> FC Saint-Martin-lèz-Tatinghem (8)
+| Dijon FCO (2)<br> Red Star FC (2)<br> Paris 13 Atletico (3)<br> US Orléans LF (3)<br> Bourges FC (4)<br> FC Montlouis (4)<br> Saint-Pryvé Saint-Hilaire FC (4)<br> ASPTT Dijon (5)<br> Is-Selongey Football (5)<br> ESA Linas-Montlhéry (5)<br> AS Chatou (6)<br> UCS Cosne (6)<br> CS Sedan Ardennes (6)<br> CO Les Ulis (6)<br> AS Contres (7)<br> USM Senlis (7)<br> Tremblay FC (7)<br> Val Yerres Crosne AF (7)<br> FC Maisons-Alfort (8)<br> SC Massay (8)
+|-
+! scope="col" |Groupe F
+! scope="col" |Groupe G
+! scope="col" |Groupe H
+! scope="col" |Groupe I
+|-
+| Grenoble Foot 38 (2)<br> Montpellier HSC (2)<br> AS Cannes (3)<br> Le Puy-en-Velay FC (3)<br> ÉFC Fréjus Saint-Raphaël (4)<br> Nîmes Olympique (4)<br> SC Toulon (4)<br> FC Balagne (5)<br> AS Atlas Paillade (5)<br> Riviera FC (5)<br> AC Seyssinet (6)<br> Chambéry SF (6)<br> Entente Crest-Aouste (6)<br> ES Grau-du-Roi (6)<br> US Endoume (6)<br> AFL Mende (7)<br> FC Claira/St-Laurent (7)<br> Rhône Crussol Foot 07 (7)<br> AS Puissalicon-Magalas (8)<br> DN de Combani (Mayotte)
+| Pau FC (2)<br> Rodez AF (2)<br> FC Versailles 78 (3)<br> Angoulême Charente FC (4)<br> Aviron bayonnais FC (4)<br> US Castanet (5)<br> Les Genêts d'Anglet (5)<br> SAG Cestas (5)<br> Trélissac APFC (5)<br> Balma SC (6)<br> ES Boulazac (6)<br> ESA Brive (6)<br> FC 2 Rives 82 (6)<br> FC Lourdes XI (6)<br> AS MUR (6)<br> Stade bordelais (6)<br> Rochefort FC (7)<br> Juventus de Papus (7)<br> RC Chambéry (7)<br> Chamois Niortais Saint-Flo (7)
+| Clermont Foot 63 (2)<br> FC Nantes (2)<br> VFC La Roche-sur-Yon (3)<br> Vendée Poiré Football (4)<br> Voltigeurs de Châteaubriant (4)<br> FC Challans (5)<br> VFF Fontenay (5)<br> Sablé FC (5)<br> US Saint-Philbert (5)<br> USSA Vertou (5)<br> CPB Bréquigny (6)<br> ES Buxerolles (6)<br> FC Bressuire (6)<br> FC Nueillaubiers (6)<br> US La Baule-Pouliguen (6)<br> Montluçon Football (6)<br> Saint-Sébastien FC (6)<br> Stade Castelbourgeois FC (6)<br> FC Saint-André Saint-Macaire (7)<br> Horizon Patho (Nouvelle-Calédonie)
+| AS Saint-Étienne (2)<br> FC Annecy (2)<br> F. Bourg-en-Bresse Péronnas 01 (3)<br> FC Villefranche Beaujolais (3)<br> FC Limonest DSD (4)<br> GFA Rumilly-Vallières (4)<br> Hauts Lyonnais (4)<br> Lyon-La Duchère (4)<br> FC Chalon (5)<br> US Feurs (5)<br> Chassieu Décines FC (6)<br> FCO Firminy-Insersport (6)<br> FC Cournon d'Auvergne (7)<br> FC Riomois (7)<br> USC Paray (7)<br> SO Pont-de-Chéruy (7)<br> ES Veauche (8)<br> FC Saint-Paul-en-Jarez (8)<br> <br> <br> 
+|}
+
+{{Boîte déroulante/fin}}
+
+==== Rencontres ====
+Lorsqu'une équipe ne peut accueillir la rencontre dans son stade habituel, le match est alors délocalisé et référencé{{note|groupe="Note"|nom=Délocalisation|texte=Rencontre délocalisée dans un autre stade en raison de la non homologation du stade habituel.}}.
+
+;''Finales régionales ultramarines''
+*''Guadeloupe''
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|4|11|2026}}
+| heure = 18h00 [[UTC-04:00|UTC-4]]
+| équipe 1 = [[Sporting Club de Baie Mahault|SC Baie-Mahault]] <small>([[Championnat de Guadeloupe de football|R1]])</small>
+| équipe 2 = '''[[Association sportive et culturelle Siroco Les Abymes|Siroco Les Abymes]] <small>([[Championnat de Guadeloupe de football|R1]])</small>'''
+| score = 0 - 1
+| stade = Stade Fiesque Duchesne, [[Baie-Mahault]]
+| rapport = [https://epreuves.fff.fr/competition/match/81184659-s-c-baie-mahault-siroco-les-abymes Rapport]
+}}
+*''Guyane''
+----{{Feuille de match|enroulée = oui
+|date = {{Date|6|11|2026}} | heure = 20h00 [[UTC-03:00|UTC-3]]
+|équipe 1 = [[Olympique de Cayenne]] <small>([[Championnat de Guyane de football|R2]])</small>
+|équipe 2 = '''[[Association sportive Étoile de Matoury|AS Étoile de Matoury]] <small>([[Championnat de Guyane de football|R1]])</small>'''
+|score = 1 - 3
+|stade = Stade Edmard Lama, [[Rémire-Montjoly]]
+|rapport = [https://epreuves.fff.fr/competition/match/81126315-o-de-cayenne-a-s-et-matoury/match Rapport]
+}}
+*''La Réunion''
+----{{Feuille de match|enroulée = oui
+|date = {{Date|15|11|2026}} | heure = 15h45 [[UTC+04:00|UTC+4]]
+|équipe 1 = [[Saint-Pauloise Football Club|Saint-Pauloise FC]] <small>([[Championnat de La Réunion de football|R1]])</small>
+|équipe 2 = '''[[La Tamponnaise]] <small>([[Championnat de La Réunion de football|R1]])</small>'''
+|score = 1 - 2
+|stade = [[Stade Jean-Ivoula]], [[Saint-Denis (La Réunion)|Saint-Denis]]
+|rapport = [https://epreuves.fff.fr/competition/match/81220090-st-pauloise-f-c-la-tamponnaise/match Rapport]
+}}
+*''Martinique''
+----{{Feuille de match|enroulée = oui
+|date = {{Date|31|10|2026}} | heure = 19h00 [[UTC-04:00|UTC-4]]
+|équipe 1 = '''[[Club franciscain]] <small>([[Championnat de la Martinique de football|R1]])</small>'''
+|équipe 2 = [[Aiglon du Lamentin]] <small>([[Championnat de la Martinique de football|R2]])</small>
+|score = 4 - 0
+|stade = Complexe Sportif de Trianon, [[Le François]]
+|rapport = [https://epreuves.fff.fr/competition/match/81009325-c-franciscain-aiglon-le-lamentin Rapport]
+}}
+
+;''Match en outre-mer''
+*''Polynésie''
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 18h00 [[UTC−10:00|UTC-10]]
+| équipe 1 = [[Association sportive Tefana|AS Tefana]] <small>([[Championnat de Polynésie française de football|Tahiti]])</small>
+| équipe 2 = '''[[Union sportive Thionville Lusitanos|US Thionville Lusitanos]] <small>(L3)</small>'''
+| score = 0 - 4
+| stade = [[Stade Louis-Ganivet]], [[Faaa]]
+| rapport = [ Rapport]
+}}
+
+;''Métropole''
+*''Groupe A''
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 18h00
+| équipe 1 = [[Garde Saint-Ivy Pontivy|GSI Pontivy]] <small>(N1)</small>
+| équipe 2 = '''[[Tour d'Auvergne de Rennes|TA Rennes]] <small>(N2)</small>'''
+| score = 2 - 2
+| score tab = 2 - 3
+| stade = Stade du Faubourg de Verdun, [[Pontivy]]
+| rapport = [https://epreuves.fff.fr/competition/match/81005183-garde-st-ivy-la-tour-d-auvergne-rennes Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 18h00
+| équipe 1 = [[Club Olympique Briochin Sportif Ploufraganais|COBSP Saint-Brieuc]] <small>(R1)</small>
+| équipe 2 = '''[[Football Club de Rouen 1899|FC Rouen 1899]] <small>(L3)</small>'''
+| score = 0 - 0
+| score tab = 3 - 4
+| stade = [[Stade Fred-Aubert]]{{note|groupe="Note"|nom=Délocalisation}}, [[Saint-Brieuc]]
+| rapport = [https://epreuves.fff.fr/competition/match/81005184-c-o-b-s-p-st-brieuc-f-c-de-rouen-1899 Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|15|11|2026}}
+| heure = 14h00
+| équipe 1 = [[En Avant de Saint-Renan|EA Saint-Renan]] <small>(R1)</small>
+| équipe 2 = '''[[Stade lavallois Mayenne Football Club|Stade lavallois]] <small>(L2)</small>'''
+| score = 1 - 2
+| stade = Stade Abbé Le Gall, [[Saint-Renan]]
+| rapport = [https://epreuves.fff.fr/competition/match/81005185-en-avt-de-st-renan-st-lavallois-mayenne-f-c Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 19h00
+| équipe 1 = '''[[Lannion Football Club|Lannion FC]] <small>(N2)</small>'''
+| équipe 2 = [[En avant de Guingamp|EA Guingamp]] <small>(L2)</small>
+| score = 0 - 0
+| score tab = 4 - 3
+| stade = Stade René Guillou, [[Lannion]]
+| rapport = [https://epreuves.fff.fr/competition/match/81005186-lannion-f-c-en-avt-guingamp Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 18h00
+| équipe 1 = [[Amicale sportive de Vitré|AS Vitré]] <small>(N2)</small>
+| équipe 2 = '''[[La Saint-Pierre de Milizac|Saint-Pierre de Milizac]] <small>(N2)</small>'''
+| score = 1 - 2
+| stade = Stade municipal, [[Vitré (Ille-et-Vilaine)|Vitré]]
+| rapport = [https://epreuves.fff.fr/competition/match/81005187-am-s-vitre-la-st-pierre-de-milizac Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|15|11|2026}}
+| heure = 14h00
+| équipe 1 = '''[[Stade pontivyen]] <small>(R1)</small>'''
+| équipe 2 = [[Stade plabennécois Football|Stade plabennécois]] <small>(R1)</small>
+| score = 0 - 0
+| score tab = 8 - 7
+| stade = Stade du Faubourg de Verdun, [[Pontivy]]
+| rapport = [https://epreuves.fff.fr/competition/match/81005188-st-pontivyen-st-plabennecois Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 17h00
+| équipe 1 = [[Football Club Tinténiac Saint-Domineuc|FC Tinténiac Saint-Domineuc]] <small>(R1)</small>
+| équipe 2 = '''[[Union sportive concarnoise|US Concarneau]] <small>(L3)</small>'''
+| score = 1 - 4
+| stade = Stade Roger Salengro{{note|groupe="Note"|nom=Délocalisation}}, [[Rennes]]
+| rapport = [https://epreuves.fff.fr/competition/match/81005189-f-c-tinteniac-st-domineuc-u-s-concarnoise-beuzecquoise Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|15|11|2026}}
+| heure = 14h00
+| équipe 1 = [[Union Sportive Perros Louannecl|US Perros Louannec]] <small>(R3)</small>
+| équipe 2 = '''[[Vannes Olympique Club|Vannes OC]] <small>(N2)</small>'''
+| score = 0 - 7
+| stade = Stade Yves Le Jannou, [[Perros-Guirec]]
+| rapport = [https://epreuves.fff.fr/competition/match/81005190-u-s-perros-louannec-vannes-o-c Rapport]
+}} 
+*''Groupe B'' 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|15|11|2026}}
+| heure = 14h00
+| équipe 1 = [[Ecole des Sports et des Activitées Physiques de Metz|ESAP Metz]] <small>(R3)</small>
+| équipe 2 = '''[[Union sportive Reipertswiller|US Reipertswiller]] <small>(R1)</small>'''
+| score = 0 - 1
+| stade = Stade Haut de Blémont, [[Metz]]
+| rapport = [https://epreuves.fff.fr/competition/match/81005191-metz-esap-u-s-reipertswiller Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 18h00
+| équipe 1 = [[Club sportif Orne Amnéville|CSO Amnéville]] <small>(R1)</small>
+| équipe 2 = '''[[Association Sportive Sundhoffen|AS Sundhoffen]] <small>(R1)</small>'''
+| score = 0 - 1
+| stade = Stade André Valentin, [[Amnéville-les-Thermes]]
+| rapport = [https://epreuves.fff.fr/competition/match/81005192-c-s-orne-amneville-a-s-sundhoffen Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 17h30
+| équipe 1 = [[Association Sport et Loisirs Koetzingue|ASL Koetzingue]] <small>(R1)</small>
+| équipe 2 = '''[[Association sportive et culturelle de Biesheim|ASC Biesheim]] <small>(N1)</small>'''
+| score = 1 - 3
+| stade = Stade de la Croix, [[Koetzingue]]
+| rapport = [https://epreuves.fff.fr/competition/match/81005193-a-s-l-koetzingue-a-s-c-biesheim Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 18h00
+| équipe 1 = '''[[Racing Besançon]] <small>(N2)</small>'''
+| équipe 2 = [[Amicale du Personnel Municipal Metz Football Club|APM Metz FC]] <small>(N2)</small>
+| score = 4 - 1
+| stade = [[Stade Léo-Lagrange (Besançon)|Stade Léo-Lagrange]], [[Besançon]]
+| rapport = [https://epreuves.fff.fr/competition/match/81005194-racing-besancon-am-du-personnel-municipal-metz-f-c Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|15|11|2026}}
+| heure = 14h00
+| équipe 1 = '''[[Association sportive de Talange|AS Talange]] <small>(R2)</small>'''
+| équipe 2 = [[Association sportive Baume-les-Dames|AS Baume-les-Dames]] <small>(R2)</small>
+| score = 2 - 0
+| stade = Stade Maurice Baquet, [[Talange]]
+| rapport = [https://epreuves.fff.fr/competition/match/81005195-a-s-talange-a-s-baume-les-dames Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 18h00
+| équipe 1 = [[Football Club Olympique Strasbourg Koenigshoffen 1906|FCOS Koenigshoffen 06]] <small>(R1)</small>
+| équipe 2 = '''[[Oberlauterbach#Sport|US Oberlauterbach-Eberbach]] <small>(R2)</small>'''
+| score = 1 - 2
+| stade = Stade Charles Frey, [[Strasbourg]]
+| rapport = [https://epreuves.fff.fr/competition/match/81005196-f-c-olympique-strasbourg-koenigshoffen-1906-u-s-oberlauterbach Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|15|11|2026}}
+| heure = 14h00
+| équipe 1 = '''[[Sports Réunis Saint-Dié Kellermann|SR Saint-Dié Kellermann]] <small>(R1)</small>'''
+| équipe 2 = [[Football Club de Metz|FC Metz]] <small>(L2)</small>
+| score = 1 - 0
+| stade = Stade Émile Jeanpierre, [[Saint-Dié-des-Vosges]]
+| rapport = [https://epreuves.fff.fr/competition/match/81005197-stades-reunis-st-die-kellermann-f-c-metz Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 14h30
+| équipe 1 = [[Cercle Athlétique de Boulay|CA Boulay]] <small>(R1)</small>
+| équipe 2 = '''[[Football Club Sochaux-Montbéliard|FC Sochaux-Montbéliard]] <small>(L2)</small>'''
+| score = 2 - 2
+| score tab = 3 - 5
+| stade = Stade Charles Muller, [[Boulay-Moselle|Boulay]]
+| rapport = [https://epreuves.fff.fr/competition/match/81005198-cerc-a-boulay-f-c-sochaux-montbeliard Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|15|11|2026}}
+| heure = 14h00
+| équipe 1 = [[Association Sportive de Montigny-lès-Metz|AS Montigny-lès-Metz]] <small>(R3)</small>
+| équipe 2 = '''[[Club athlétique de Pontarlier|CA Pontarlier]] <small>(N2)</small>'''
+| score = 0 - 5
+| stade = Stade Émile Weinberg{{note|groupe="Note"|nom=Délocalisation}}, [[Metz]]
+| rapport = [https://epreuves.fff.fr/competition/match/81005199-a-s-montigny-les-metz-c-a-de-pontarlier Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 18h00
+| équipe 1 = [[Football Club de Vesoul|FC Vesoul]] <small>(N2)</small>
+| équipe 2 = '''[[Football Club Fleury 91|FC Fleury 91]] <small>(L3)</small>'''
+| score = 2 - 2
+| score tab = 3 - 5
+| stade = [[Stade René-Hologne]], [[Vesoul]]
+| rapport = [https://epreuves.fff.fr/competition/match/81005200-football-club-de-vesoul-fleury-91-f-c Rapport]
+}} 
+*''Groupe C'' 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|15|11|2026}}
+| heure = 14h00
+| équipe 1 = [[Union sportive de Vandœuvre Football|US Vandœuvre]] <small>(R2)</small>
+| équipe 2 = '''[[Stade athlétique spinalien|SAS Épinal]] <small>(N1)</small>'''
+| score = 0 - 3
+| stade = Stade Jacques-Sonnet, [[Vandœuvre-lès-Nancy]]
+| rapport = [https://epreuves.fff.fr/competition/match/81005201-u-s-vandoeuvre-st-a-epinal Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 20h00
+| équipe 1 = [[Olympique des Membres de Cambrai Amérique|OMCA Cambrai]] <small>(R3)</small>
+| équipe 2 = '''[[Amiens Sporting Club|Amiens SC]] <small>(L3)</small>'''
+| score = 0 - 3
+| stade = Stade de la Liberté{{note|groupe="Note"|nom=Délocalisation}}, [[Cambrai]]
+| rapport = [https://epreuves.fff.fr/competition/match/81005202-o-des-membres-cambrai-amerique-amiens-sporting-club-football Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 17h00
+| équipe 1 = [[Iris Club de Croix|IC Croix]] <small>(N2)</small>
+| équipe 2 = '''[[Entente sportive thaonnaise|ES Thaon]] <small>(N2)</small>'''
+| score = 1 - 2
+| stade = Stade Henri Seigneur, [[Croix (Nord)|Croix]]
+| rapport = [https://epreuves.fff.fr/competition/match/81005203-croix-football-iris-club-ent-s-thaonnaise Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|15|11|2026}}
+| heure = 14h00
+| équipe 1 = [[Association Sportive Violainoise|AS Violaines]] <small>(D2)</small>
+| équipe 2 = '''[[Union Sportive de Vermelles|US Vermelles]] <small>(R3)</small>'''
+| score = 0 - 1
+| stade = Stade Leonard Danel{{note|groupe="Note"|nom=Délocalisation}}, [[Wingles]]
+| rapport = [https://epreuves.fff.fr/competition/match/81005204-a-s-violainoise-u-s-vermeloise Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 19h00
+| équipe 1 = [[Union Sportive Chauny|US Chauny]] <small>(R3)</small>
+| équipe 2 = '''[[Union Sportive Le Pays du Valois|US Le Pays du Valois]] <small>(N1)</small>'''
+| score = 0 - 2
+| stade = Stade Joncourt, [[Chauny]]
+| rapport = [https://epreuves.fff.fr/competition/match/81005205-u-s-chauny-union-sportive-le-pays-du-valois Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|13|11|2026}}
+| heure = 20h00
+| équipe 1 = [[Football Club Formation La Neuvillette-Jamin|FCF La Neuvillette Jamin]] <small>(R1)</small>
+| équipe 2 = '''[[Valenciennes Football Club|Valenciennes FC]] <small>(L3)</small> '''
+| score = 2 - 2
+| score tab = 0 - 3
+| stade = [[Centre de vie Raymond-Kopa|Stade Louis Blériot]]{{note|groupe="Note"|nom=Délocalisation}}, [[Bétheny]]
+| rapport = [https://epreuves.fff.fr/competition/match/81005206-f-c-de-formation-la-neuvillette-jamin-valenciennes-f-c Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 14h00
+| équipe 1 = [[Union sportive tourquennoise|US Tourcoing]] <small>(R1)</small>
+| équipe 2 = '''[[Stade de Reims]] <small>(L2)</small>'''
+| score = 0 - 1
+| stade = Stade Van de Veegaete, [[Tourcoing]]
+| rapport = [https://epreuves.fff.fr/competition/match/81005207-u-s-tourquennoise-stade-de-reims Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|15|11|2026}}
+| heure = 14h00
+| équipe 1 = '''[[Olympique Charleville Prix Ardenne métropole|Olympique Charleville Prix AM]] <small>(N2)</small>'''
+| équipe 2 = [[Olympique Marcquois Football|Olympique Marcquois]] <small>(R1)</small>
+| score = 2 - 0
+| stade = [[Stade du Petit-Bois]], [[Charleville-Mézières]]
+| rapport = [https://epreuves.fff.fr/competition/match/81005208-olympique-charleville-prix-ardenne-metropole-o-marcquois Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 18h00
+| équipe 1 = [[Stade béthunois Football Club|Stade béthunois FC]] <small>(R1)</small>
+| équipe 2 = '''[[Association sportive Nancy-Lorraine|AS Nancy-Lorraine]] <small>(L2)</small>'''
+| score = 3 - 3
+| score tab = 3 - 4
+| stade = Stade Hermant-Deprez, [[Béthune]]
+| rapport = [https://epreuves.fff.fr/competition/match/81005209-st-bethunois-a-s-nancy-lorraine Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|15|11|2026}}
+| heure = 14h00
+| équipe 1 = [[Association Sportive du Pays Neslois|AS Pays Neslois]] <small>(R3)</small>
+| équipe 2 = '''[[Association sportive Furiani-Agliani|AS Furiani-Agliani]] <small>(N1)</small>'''
+| score = 1 - 4
+| stade = Stade Éloi Auffève, [[Nesle]]
+| rapport = [https://epreuves.fff.fr/competition/match/81005210-a-s-du-pays-neslois-a-s-furiani-agliani Rapport]
+}} 
+*''Groupe D'' 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 18h00
+| équipe 1 = '''[[Association sportive de Saint-Ouen-l'Aumône|AS Saint-Ouen-l'Aumône]] <small>(N2)</small>'''
+| équipe 2 = [[Union sportive Boulogne Côte d'Opale|US Boulogne Côte d'Opale]] <small>(L2)</small>
+| score = 1 - 0
+| stade = Parc des sports, [[Saint-Ouen-l'Aumône]]
+| rapport = [https://epreuves.fff.fr/competition/match/81005211-st-ouen-l-aumone-a-s-u-s-boulogne-cote-d-opale Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|15|11|2026}}
+| heure = 14h00
+| équipe 1 = [[Amicale Sportive Verson|AS Verson]] <small>(R3)</small>
+| équipe 2 = '''[[Racing Club de Calais|RC Calais]] <small>(R1)</small>'''
+| score = 1 - 5
+| stade = Stade Michel Farré{{note|groupe="Note"|nom=Délocalisation}}, [[Mondeville (Calvados)|Mondeville]]
+| rapport = [https://epreuves.fff.fr/competition/match/81005212-am-s-verson-racing-club-de-calais Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|15|11|2026}}
+| heure = 14h30
+| équipe 1 = '''[[Stade Sottevillais Cheminot Club|Stade Sottevillais CC]] <small>(R1)</small>'''
+| équipe 2 = [[Union sportive Football Fécamp|USF Fécamp]] <small>(R2)</small>
+| score = 0 - 0
+| score tab = 4 - 1
+| stade = [[Stade Jean-Adret]], [[Sotteville-lès-Rouen]]
+| rapport = [https://epreuves.fff.fr/competition/match/81005213-st-sottevillais-cheminots-c-u-s-f-fecamp Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 18h00
+| équipe 1 = [[Union Sportive du Littoral de Dunkerque|USL Dunkerque]] <small>(L2)</small>
+| équipe 2 = '''[[Union sportive Quevilly Rouen Métropole|Quevilly Rouen Métropole]] <small>(L3)</small>'''
+| score = 0 - 3
+| stade = [[Stade Marcel-Tribut]], [[Dunkerque]]
+| rapport = [https://epreuves.fff.fr/competition/match/81005214-u-s-littoral-dunkerque-quevilly-rouen-metropole Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 18h00
+| équipe 1 = [[Association sportive des PTT Caen|ASPTT Caen]] <small>(N2)</small>
+| équipe 2 = '''[[Football Club de Chambly Oise|FC Chambly-Oise]] <small>(N1)</small>'''
+| score = 2 - 3
+| stade = Stade Maurice-Fouque, [[Caen]]
+| rapport = [https://epreuves.fff.fr/competition/match/81005215-asptt-caen-football-f-c-chambly-oise Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 18h00
+| équipe 1 = [[Le Touquet Athletic Club|Le Touquet ACFCO]] <small>(R1)</small>
+| équipe 2 = '''[[Union sportive Avranches Mont-Saint-Michel|US Avranches MSM]] <small>(N1)</small>'''
+| score = 2 - 3
+| stade = Complexe sportif, [[Le Touquet-Paris-Plage]]
+| rapport = [https://epreuves.fff.fr/competition/match/81005216-le-touquet-a-c-f-cote-d-opale-u-s-d-avranches-mont-st-michel Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|15|11|2026}}
+| heure = 14h00
+| équipe 1 = [[Football Club Saint-Martin-Lez-Tatinghem|FC Saint-Martin-lèz-Tatinghem]] <small>(R3)</small>
+| équipe 2 = '''[[Racing Club de France (football)|Racing CF]] <small>(N1)</small>'''
+| score = 1 - 2
+| stade = Stade Gaston Bonnet{{note|groupe="Note"|nom=Délocalisation}}, [[Saint-Omer (Pas-de-Calais)|Saint-Omer]]
+| rapport = [https://epreuves.fff.fr/competition/match/81178497-football-club-saint-martin-lez-tatinghem-racing-club-de-france-football/match Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|15|11|2026}}
+| heure = 14h00
+| équipe 1 = [[Union Sportive Montreuilloise|US Montreuil-sur-Mer]] <small>(R2)</small>
+| équipe 2 = '''[[Football Club de Loon Plage|FC Loon Plage]] <small>(R1)</small>'''
+| score = 0 - 3
+| stade = Stade du COSEC, [[Écuires]]
+| rapport = [https://epreuves.fff.fr/competition/match/81006295-u-s-montreuil-s-mer-f-c-loon-plage Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 18h00
+| équipe 1 = '''[[Union sportive du Pays de Saint-Omer|US Pays de Saint-Omer]] <small>(R1)</small>'''
+| équipe 2 = [[Association du football virois|AF Virois]] <small>(N2)</small>
+| score = 2 - 2
+| score tab = 5 - 4
+| stade = Stade Gaston Bonnet, [[Saint-Omer (Pas-de-Calais)|Saint-Omer]]
+| rapport = [https://epreuves.fff.fr/competition/match/81006296-u-s-du-pays-de-saint-omer-a-f-virois Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 16h00
+| équipe 1 = [[Union Sportive Choisy-au-Bac|US Choisy-au-Bac]] <small>(R2)</small>
+| équipe 2 = '''[[Stade Malherbe Caen|SM Caen]] <small>(L3)</small>'''
+| score = 0 - 2
+| stade = Stade du Maubon, [[Choisy-au-Bac]]
+| rapport = [https://epreuves.fff.fr/competition/match/81006297-u-s-choisy-au-bac-st-malherbe-caen-calv-b-norm Rapport]
+}} 
+*''Groupe E'' 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|15|11|2026}}
+| heure = 14h00
+| équipe 1 = [[Val Yerres Crosne Association Football|Val Yerres Crosne AF]] <small>(R2)</small>
+| équipe 2 = '''[[Union Cosnoise Sportive|UCS Cosne]] <small>(R1)</small>'''
+| score = 2 - 2
+| score tab = 3 - 4
+| stade = [[Parc interdépartemental des sports de Paris-Val-de-Marne|Parc des sports de Paris-Val-de-Marne]]{{note|groupe="Note"|nom=Délocalisation}},[[Créteil]]
+| rapport = [https://epreuves.fff.fr/competition/match/81006298-val-yerres-crosne-a-f-cosne-u-c-s-football Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|15|11|2026}}
+| heure = 14h00
+| équipe 1 = '''[[Club sportif Sedan Ardennes|CS Sedan Ardennes]] <small>(R1)</small>'''
+| équipe 2 = [[Bourges Football Club|Bourges FC]] <small>(N1)</small>
+| score = 2 - 0
+| stade = [[Stade Louis-Dugauguez]], [[Sedan]]
+| rapport = [https://epreuves.fff.fr/competition/match/81006299-c-s-sedan-ardennes-bourges-football-club Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|15|11|2026}}
+| heure = 14h00
+| équipe 1 = [[Paris 13 Atletico]] <small>(L3)</small>
+| équipe 2 = '''[[Red Star Football Club|Red Star FC]] <small>(L2)</small>'''
+| score = 0 - 2
+| stade = [[Stade Charléty]], [[Paris]]
+| rapport = [https://epreuves.fff.fr/competition/match/81006300-paris-13-atletico-red-star-f-c Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|15|11|2026}}
+| heure = 14h00
+| équipe 1 = '''[[Tremblay Football Club|Tremblay FC]] <small>(R1)</small>'''
+| équipe 2 = [[Football Club de Maisons-Alfort|FC Maisons-Alfort]] <small>(R3)</small>
+| score = 2 - 0
+| stade = Parc des Sports Georges Prudhomme, [[Tremblay-en-France]]
+| rapport = [https://epreuves.fff.fr/competition/match/81006301-tremblay-f-c-maisons-alfort-f-c Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|13|11|2026}}
+| heure = 20h00
+| équipe 1 = [[Dijon Football Côte-d'Or|Dijon FCO]] <small>(L2)</small>
+| équipe 2 = '''[[Union sportive Orléans Loiret football|US Orléans]] <small>(L3)</small>'''
+| score = 1 - 2
+| stade = [[Stade Gaston-Gérard]], [[Dijon]]
+| rapport = [https://epreuves.fff.fr/competition/match/81006302-dijon-f-cote-d-or-u-s-orleans-loiret-football Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|15|11|2026}}
+| heure = 14h00
+| équipe 1 = '''[[Sporting Club de Massay|SC Massay]] <small>(R3)</small>'''
+| équipe 2 = [[Football Club de Montlouis|FC Montlouis]] <small>(N1)</small>
+| score = 2 - 2
+| score tab = 7 - 6
+| stade = Stade de Brouhot{{note|groupe="Note"|nom=Délocalisation}}, [[Vierzon]]
+| rapport = [https://epreuves.fff.fr/competition/match/81006303-sp-c-massay-f-c-de-montlouis Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|15|11|2026}}
+| heure = 14h00
+| équipe 1 = [[Association Sportive Chatou|AS Chatou]] <small>(R1)</small>
+| équipe 2 = '''{{Lien|trad=CO Les Ulis|fr=Club Omnisports des Ulis|texte=CO Les Ulis}} <small>(R1)</small>'''
+| score = 0 - 0
+| score tab = 4 - 5
+| stade = Stade Charles Finaltéri, [[Chatou]]
+| rapport = [https://epreuves.fff.fr/competition/match/81006304-chatou-a-s-ulis-c-o Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 18h00
+| équipe 1 = [[Association sportive Contres|AS Contres]] <small>(R2)</small>
+| équipe 2 = '''[[ESA Linas-Montlhéry]] <small>(N2)</small>'''
+| score = 0 - 2
+| stade = Stade Henri Chartier, [[Le Controis-en-Sologne]]
+| rapport = [https://epreuves.fff.fr/competition/match/81006305-a-s-contres-linas-montlhery-e-s-a Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|15|11|2026}}
+| heure = 14h00
+| équipe 1 = [[Union sportive municipale de Senlis|USM Senlis]] <small>(R2)</small>
+| équipe 2 = '''[[Saint-Pryvé Saint-Hilaire Football Club|Saint-Pryvé Saint-Hilaire FC]] <small>(N1)</small>'''
+| score = 0 - 2
+| stade = Complexe sportif, [[Senlis (Oise)|Senlis]]
+| rapport = [https://epreuves.fff.fr/competition/match/81006306-u-s-municipale-senlis-st-pryve-st-hilaire-f-c Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 18h00
+| équipe 1 = [[ASPTT Dijon]] <small>(N2)</small>
+| équipe 2 = '''[[Is-Selongey Football]] <small>(N2)</small>'''
+| score = 0 - 2
+| stade = Centre sportif de l'Astragale, [[Dijon]]
+| rapport = [https://epreuves.fff.fr/competition/match/81006307-asptt-dijon-is-selongey-football Rapport]
+}} 
+*''Groupe F'' 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|12|11|2026}}
+| heure = 19h00
+| équipe 1 = [[Chambéry Savoie Football|Chambéry SF]] <small>(R1)</small>
+| équipe 2 = '''[[Grenoble Foot 38]] <small>(L2)</small>'''
+| score = 0 - 2
+| stade = [[Chambéry Savoie Stadium]], [[Chambéry]]
+| rapport = [https://epreuves.fff.fr/competition/match/81006308-chambery-savoie-football-grenoble-foot-38 Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|15|11|2026}}
+| heure = 14h00
+| équipe 1 = [[Athletic Club Seyssinet|AC Seyssinet]] <small>(R1)</small>
+| équipe 2 = '''[[Nîmes Olympique]] <small>(N1)</small>'''
+| score = 0 - 2
+| stade = Stade Joseph Guétat, [[Seyssinet-Pariset]]
+| rapport = [https://epreuves.fff.fr/competition/match/81006309-a-c-seyssinet-pariset-nimes-o Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 19h00
+| équipe 1 = [[Football Club Claira / Saint-Laurent|FC Claira/St-Laurent]] <small>(R2)</small>
+| équipe 2 = '''[[Association Sportive Puissalicon-Magalas|AS Puissalicon-Magalas]] <small>(R3)</small>'''
+| score = 2 - 2
+| score tab = 3 - 4
+| stade = [[Stade Saint-Michel]]{{note|groupe="Note"|nom=Délocalisation}}, [[Canet-en-Roussillon]]
+| rapport = [https://epreuves.fff.fr/competition/match/81006310-fc-claira-saint-laurent-a-s-puissalicon-magalas Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 18h00
+| équipe 1 = [[Émulation sportive du Grau-du-Roi|ES Grau-du-Roi]] <small>(R1)</small>
+| équipe 2 = '''[[Riviera Football Club|Riviera FC]] <small>(N2)</small>'''
+| score = 2 - 4
+| stade = Stade Michel Mézy, [[Le Grau-du-Roi]]
+| rapport = [https://epreuves.fff.fr/competition/match/81011101-emulation-s-le-grau-du-roi-riviera-football-club Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 14h00
+| équipe 1 = [[Football Club Balagne|FC Balagne]] <small>(N2)</small>
+| équipe 2 = '''[[Montpellier Hérault Sport Club|Montpellier HSC]] <small>(L2)</small>'''
+| score = 0 - 5
+| stade = Stade Jacques Ambrogi, [[L'Île-Rousse]]
+| rapport = [https://epreuves.fff.fr/competition/match/81007029-f-c-balagne-montpellier-herault-s-c Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 19h00
+| équipe 1 = '''[[Avenir Foot Lozère|AFL Mende]] <small>(R2)</small>'''
+| équipe 2 = [[Entente Crest-Aouste]] <small>(R1)</small>
+| score = 1 - 0
+| stade = Stade Jean-Jacques Delmas, [[Mende]]
+| rapport = [https://epreuves.fff.fr/competition/match/81007030-avenir-foot-lozere-entente-crest-aouste Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|15|11|2026}}
+| heure = 15h00
+| équipe 1 = [[Association Sportive Atlas Paillade|AS Atlas Paillade]] <small>(N2)</small>
+| équipe 2 = '''[[Association sportive de Cannes (football)|AS Cannes]] <small>(L3)</small>'''
+| score = 0 - 2
+| stade = [[Stade de la Mosson]]{{note|groupe="Note"|nom=Délocalisation}}, [[Montpellier]]
+| rapport = [https://epreuves.fff.fr/competition/match/81007393-a-s-atlas-paillade-a-s-cannes Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 14h00
+| équipe 1 = '''[[Le Puy-en-Velay Football Club|Le Puy-en-Velay FC]] <small>(L3)</small>'''
+| équipe 2 = [[Diables noirs de Combani|DN de Combani]] <small>([[Championnat de Mayotte de football|Mayotte]])</small>
+| score = 4 - 0
+| stade = Stade Charles-Massot, [[Espaly-Saint-Marcel]]
+| rapport = [https://epreuves.fff.fr/competition/match/81007394-le-puy-en-velay-f-c-diables-noirs-de-combani Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 15h00
+| équipe 1 = [[Rhône Crussol Foot 07]] <small>(R2)</small>
+| équipe 2 = '''[[Étoile Football Club Fréjus Saint-Raphaël|ÉFC Fréjus Saint-Raphaël]] <small>(N1)</small>'''
+| score = 0 - 3
+| stade = Stade de la Plaine, [[Saint-Péray]]
+| rapport = [https://epreuves.fff.fr/competition/match/81007395-rhone-crussol-foot-07-et-f-c-frejus-saint-raphael Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|15|11|2026}}
+| heure = 14h00
+| équipe 1 = '''[[Union sportive Marseille Endoume Catalans|US Endoume]] <small>(R1)</small>'''
+| équipe 2 = [[Sporting Club de Toulon|SC Toulon]] <small>(N1)</small>
+| score = 2 - 1
+| stade = Stade Malpassé{{note|groupe="Note"|nom=Délocalisation}}, [[Marseille]]
+| rapport = [https://epreuves.fff.fr/competition/match/81007396-u-s-marseille-endoume-catalans-sporting-club-toulon Rapport]
+}} 
+*''Groupe G'' 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 14h00
+| équipe 1 = '''[[Football Club Versailles 78|FC Versailles 78]] <small>(L3)</small>'''
+| équipe 2 = [[Rodez Aveyron Football|Rodez AF]] <small>(L2)</small>
+| score = 3 - 2
+| stade = [[Stade Georges-Lefèvre]], [[Saint-Germain-en-Laye]]
+| rapport = [https://epreuves.fff.fr/competition/match/81007397-versailles-78-f-c-rodez-aveyron-f Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|15|11|2026}}
+| heure = 14h00
+| équipe 1 = '''[[Football Club 2 Rives 82|FC 2 Rives 82]] <small>(R1)</small>'''
+| équipe 2 = [[Trélissac-Antonne Périgord Football Club|Trélissac APFC]] <small>(N2)</small>
+| score = 2 - 1
+| stade = Stade Paul Lafont, [[Golfech]]
+| rapport = [https://epreuves.fff.fr/competition/match/81007398-fc-2-rives-82-trelissac-antonne-perigord-f-c Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|15|11|2026}}
+| heure = 14h00
+| équipe 1 = '''[[Racing Club de Chambéry|RC Chambéry]] <small>(R2)</small>'''
+| équipe 2 = [[Union Saint-Florent Chamois Niortais|Chamois Niortais Saint-Flo]] <small>(R2)</small>
+| score = 2 - 2
+| score tab = 2 - 3
+| stade = Stade Pierre Brossolette, [[Villenave-d'Ornon]]
+| rapport = [https://epreuves.fff.fr/competition/match/81007399-r-c-chambery-u-st-florent-chamois Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 19h00
+| équipe 1 = [[Étoile Sportive de Boulazac|ES Boulazac]] <small>(R1)</small>
+| équipe 2 = '''[[Les Genêts d'Anglet]] <small>(N2)</small>'''
+| score = 3 - 3
+| score tab = 1 - 3
+| stade = Stade Lucien Dutard, [[Boulazac Isle Manoire]]
+| rapport = [https://epreuves.fff.fr/competition/match/81007400-et-s-boulazac-les-genets-d-anglet-football Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 18h30
+| équipe 1 = [[Balma Sporting Club|Balma SC]] <small>(R1)</small>
+| équipe 2 = '''[[Union Sportive Castanéenne|US Castanet]] <small>(N2)</small>'''
+| score = 1 - 1
+| score tab = 0 - 3
+| stade = Stade Nicolas Campailla, [[Balma]]
+| rapport = [https://epreuves.fff.fr/competition/match/81007401-balma-s-c-u-s-castaneenne Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 19h00
+| équipe 1 = [[Football Club Lourdais XI|FC Lourdes XI]] <small>(R1)</small>
+| équipe 2 = '''[[Pau Football Club|Pau FC]] <small>(L2)</small>'''
+| score = 0 - 4
+| stade = Annexe du [[Stade Maurice-Trélut]]{{note|groupe="Note"|nom=Délocalisation}}, [[Tarbes]]
+| rapport = [https://epreuves.fff.fr/competition/match/81007402-f-c-lourdais-x-i-pau-f-c Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 18h00
+| équipe 1 = [[Sport athlétique Gazinet-Cestas|SAG Cestas]] <small>(N2)</small>
+| équipe 2 = '''[[Aviron bayonnais Football Club|Aviron bayonnais FC]] <small>(N1)</small>'''
+| score = 0 - 1
+| stade = Complexe sportif de Bouzet, [[Cestas]]
+| rapport = [https://epreuves.fff.fr/competition/match/81007403-s-a-g-cestas-aviron-bayonnais Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 19h00
+| équipe 1 = [[Étoile sportive aiglons briviste|ESA Brive]] <small>(R1)</small>
+| équipe 2 = '''[[Angoulême Charente Football Club|Angoulême Charente FC]] <small>(N1)</small>'''
+| score = 0 - 3
+| stade = Stade André Pestourie, [[Brive-la-Gaillarde]]
+| rapport = [https://epreuves.fff.fr/competition/match/81007404-et-s-aiglons-brive-angouleme-charente-f-c Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|15|11|2026}}
+| heure = 14h00
+| équipe 1 = '''[[Rochefort Football Club|Rochefort FC]] <small>(R2)</small>'''
+| équipe 2 = [[Juventus de Papus]] <small>(R2)</small>
+| score = 2 - 2
+| score tab = 5 - 3
+| stade = Stade Municipal{{note|groupe="Note"|nom=Délocalisation}}, [[Périgny (Charente-Maritime)|Périgny]]
+| rapport = [https://epreuves.fff.fr/competition/match/81007405-rochefort-f-c-la-juventus-de-papus Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 19h00
+| équipe 1 = '''[[Stade bordelais (football)|Stade bordelais]] <small>(R1)</small>'''
+| équipe 2 = [[Association Sportive Mazères-Uzos-Rontignon|AS MUR]] <small>(R1)</small>
+| score = 1 - 1
+| score tab = 4 - 2
+| stade = [[Stade Sainte-Germaine]], [[Le Bouscat]]
+| rapport = [https://epreuves.fff.fr/competition/match/81007406-stade-bordelais-a-s-mazeres-uzos-rontignon Rapport]
+}} 
+*''Groupe H'' 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|15|11|2026}}
+| heure = 14h00
+| équipe 1 = [[Stade Castelbourgeois Football Club|Stade Castelbourgeois FC]] <small>(R1)</small>
+| équipe 2 = '''[[Football Club de Nantes|FC Nantes]] <small>(L2)</small>'''
+| score = 1 - 9
+| stade = Stade municipal{{note|groupe="Note"|nom=Délocalisation}}, [[Vitré (Ille-et-Vilaine)|Vitré]]
+| rapport = [https://epreuves.fff.fr/competition/match/81007407-stade-castelbourgeois-fc-f-c-nantes Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 19h00
+| équipe 1 = [[Football Club Andréa Macairois|FC Saint-André Saint-Macaire]] <small>(R2)</small>
+| équipe 2 = '''[[Football Club Nueillaubiers|FC Nueillaubiers]] <small>(R1)</small>'''
+| score = 0 - 2
+| stade = Stade Omnisports Jean Bouin{{note|groupe="Note"|nom=Délocalisation}}, [[Cholet]]
+| rapport = [https://epreuves.fff.fr/competition/match/81007408-st-andre-st-macaire-f-c-f-c-nueillaubiers Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 19h00
+| équipe 1 = '''[[Football Club de Bressuire|FC Bressuire]] <small>(R1)</small>'''
+| équipe 2 = [[Football Club Challans|FC Challans]] <small>(N2)</small>
+| score = 3 - 1
+| stade = Stade Alain Métayer, [[Bressuire]]
+| rapport = [https://epreuves.fff.fr/competition/match/81007409-f-c-bressuire-f-c-challans Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 17h00
+| équipe 1 = [[Saint-Sébastien Football Club|Saint-Sébastien FC]] <small>(R1)</small>
+| équipe 2 = '''[[Union Sportive de La Baule - Le Pouliguen|US La Baule-Pouliguen]] <small>(R1)</small>'''
+| score = 0 - 2
+| stade = Stade René Massé, [[Saint-Sébastien-sur-Loire]]
+| rapport = [https://epreuves.fff.fr/competition/match/81007410-saint-sebastien-f-c-u-s-la-baule-le-pouliguen Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 16h00
+| équipe 1 = [[Vendée Fontenay Foot|VFF Fontenay]] <small>(N2)</small>
+| équipe 2 = '''[[Clermont Foot 63]] <small>(L2)</small>'''
+| score = 0 - 5
+| stade = Stade Emmanuel Murzeau, [[Fontenay-le-Comte]]
+| rapport = [https://epreuves.fff.fr/competition/match/81007411-vendee-fontenay-foot-clermont-foot-63 Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 19h00
+| équipe 1 = [[Cercle Paul Bert Bréquigny Football|CPB Bréquigny]] <small>(R1)</small>
+| équipe 2 = '''[[Montluçon Football]] <small>(R1)</small>'''
+| score = 0 - 1
+| stade = Complexe sportif de Bréquigny, [[Rennes]]
+| rapport = [https://epreuves.fff.fr/competition/match/81007412-cerc-paul-bert-brequigny-rennes-montlucon-football Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|13|11|2026}}
+| heure = 20h00
+| équipe 1 = [[Union sportive philibertine football|US Saint-Philbert]] <small>(N2)</small>
+| équipe 2 = '''[[Vendée Foot Club La Roche-sur-Yon|VFC La Roche-sur-Yon]] <small>(L3)</small>'''
+| score = 1 - 3
+| stade = Complexe sportif des Chevrets, [[Saint-Philbert-de-Grand-Lieu]]
+| rapport = [https://epreuves.fff.fr/competition/match/81007413-u-s-st-philbert-de-grandlieu-vendee-foot-club-la-roche-sur-yon Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 18h00
+| équipe 1 = '''[[Voltigeurs castelbriantais|Voltigeurs de Châteaubriant]] <small>(N1)</small>'''
+| équipe 2 = [[Association sportive Horizon Patho|Horizon Patho]] <small>([[Championnat de Nouvelle-Calédonie de football|Nouvelle-Calédonie]])</small>
+| score = 5 - 0
+| stade = Stade de la Ville en Bois, [[Châteaubriant]]
+| rapport = [ Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 17h00
+| équipe 1 = '''[[Vendée Poiré-sur-Vie Football|Vendée Poiré Football]] <small>(N1)</small>'''
+| équipe 2 = [[Union Sportive de la Saint-Anne de Vertou|USSA Vertou]] <small>(N2)</small>
+| score = 2 - 1
+| stade = Stade de l'Idonniere, [[Le Poiré-sur-Vie]]
+| rapport = [https://epreuves.fff.fr/competition/match/81007865-vendee-poire-sur-vie-football-u-s-ste-anne-de-vertou Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 19h00
+| équipe 1 = [[Étoile Sportive de Buxerolles|ES Buxerolles]] <small>(R1)</small>
+| équipe 2 = '''[[Sablé Football Club|Sablé FC]] <small>(N2)</small>'''
+| score = 0 - 7
+| stade = [[Stade Michel-Amand]]{{note|groupe="Note"|nom=Délocalisation}}, [[Buxerolles (Vienne)|Buxerolles]]
+| rapport = [https://epreuves.fff.fr/competition/match/81007866-e-s-buxerolles-sable-s-sarthe-f-c Rapport]
+}} 
+*''Groupe I'' 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|15|11|2026}}
+| heure = 15h00
+| équipe 1 = [[Groupement Football Albanais de Rumilly-Vallières|GFA Rumilly-Vallières]] <small>(N1)</small>
+| équipe 2 = '''[[Association sportive de Saint-Étienne|AS Saint-Étienne]] <small>(L2)</small>'''
+| score = 1 - 2
+| stade = [[Parc des Sports d'Annecy]]{{note|groupe="Note"|nom=Délocalisation}}, [[Annecy]]
+| rapport = [https://epreuves.fff.fr/competition/match/81007867-gfa-rumilly-vallieres-a-s-st-etienne Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 18h00
+| équipe 1 = [[Union Sportive et Cheminots Paray|USC Paray]] <small>(R2)</small>
+| équipe 2 = '''[[Football Club Villefranche Beaujolais|FC Villefranche Beaujolais]] <small>(L3)</small>'''
+| score = 0 - 3
+| stade = Stade des Sables, [[Paray-le-Monial]]
+| rapport = [https://epreuves.fff.fr/competition/match/81007868-u-s-cheminot-de-paray-foot-f-c-villefranche-beaujolais Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|15|11|2026}}
+| heure = 14h00
+| équipe 1 = [[Football Club Riomois|FC Riomois]] <small>(R2)</small>
+| équipe 2 = '''[[Football Club Limonest Dardilly Saint-Didier|FC Limonest DSD]] <small>(N1)</small>'''
+| score = 0 - 4
+| stade = Parc des sports du Cerey, [[Riom]]
+| rapport = [https://epreuves.fff.fr/competition/match/81007869-f-c-riomois-football-club-limonest-dardilly-saint-didier Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 16h00
+| équipe 1 = [[Football Club chalonnais|FC Chalon]] <small>(N2)</small>
+| équipe 2 = '''[[Hauts Lyonnais]] <small>(N1)</small>'''
+| score = 0 - 3
+| stade = [[Stade Léo-Lagrange (Chalon-sur-Saône)|Stade Léo-Lagrange]], [[Chalon-sur-Saône]]
+| rapport = [https://epreuves.fff.fr/competition/match/81007870-f-c-chalon-hauts-lyonnais Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 18h00
+| équipe 1 = [[Lyon-La Duchère]] <small>(N1)</small>
+| équipe 2 = '''[[Union Sportive de Feurs|US Feurs]] <small>(N2)</small>'''
+| score = 1 - 4
+| stade = [[Stade de Balmont]], [[Lyon]]
+| rapport = [https://epreuves.fff.fr/competition/match/81007871-lyon-la-duchere-u-s-feurs Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 17h00
+| équipe 1 = [[Football Club Olympique Firminy Insersport|FCO Firminy-Insersport]] <small>(R1)</small>
+| équipe 2 = '''[[Football Club d'Annecy|FC Annecy]] <small>(L2)</small>'''
+| score = 1 - 1
+| score tab = 3 - 5
+| stade = [[Stade de Firminy-Vert|Stade Le Corbusier]], [[Firminy]]
+| rapport = [https://epreuves.fff.fr/competition/match/81007872-f-c-o-de-firminy-insersport-f-c-d-annecy Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|15|11|2026}}
+| heure = 14h00
+| équipe 1 = [[Étoile Sportive de Veauche|ES Veauche]] <small>(R3)</small>
+| équipe 2 = '''[[Football Club de Saint-Paul-en-Jarez|FC Saint-Paul-en-Jarez]] <small>(R3)</small>'''
+| score = 1 - 3
+| stade = Stade Irénée Laurent, [[Veauche]]
+| rapport = [https://epreuves.fff.fr/competition/match/81007873-e-s-de-veauche-f-c-st-paul-en-jarez Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 18h00
+| équipe 1 = [[Football Club Cournon-d'Auvergne|FC Cournon d'Auvergne]] <small>(R2)</small>
+| équipe 2 = '''[[Chassieu Décines Football Club|Chassieu Décines FC]] <small>(R1)</small>'''
+| score = 2 - 2
+| score tab = 1 - 4
+| stade = Stade Joseph et Michel Gardet, [[Cournon-d'Auvergne]]
+| rapport = [https://epreuves.fff.fr/competition/match/81007874-f-c-cournon-d-auvergne-chassieu-decines-f-c Rapport]
+}} 
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|14|11|2026}}
+| heure = 17h00
+| équipe 1 = [[Sports olympiques de Pont-de-Chéruy Chavanoz|SO Pont-de-Chéruy]] <small>(R3)</small>
+| équipe 2 = '''[[Football Bourg-en-Bresse Péronnas 01|Bourg-en-Bresse 01]] <small>(L3)</small>'''
+| score = 1 - 5
+| stade = Stade Grammont, [[Pont-de-Chéruy]]
+| rapport = [https://epreuves.fff.fr/competition/match/81007875-s-o-pont-de-cheruy-chavanoz-f-bourg-en-bresse-peronnas-01 Rapport]
+}}
+
+=== Huitième tour ===
+
+==== Participants ====
+
+Les 88 clubs vainqueurs du {{7e}} tour sont rejoints par les 4 clubs représentants des ligues de [[Ligue guadeloupéenne de football|Guadeloupe]], de [[Ligue de football de la Guyane|Guyane]], de [[Ligue réunionnaise de football|La Réunion]] et de [[Ligue de football de la Martinique|Martinique]] qui entrent à ce tour.
+
+{{boîte déroulante/début|arrondi=0.6em|titre=Liste des 88 clubs qualifiés du {{7e}} tour, classés par niveau|contenu=}}
+{| class="wikitable centre" style="font-size:90%"
+!scope=col| Division
+!scope=col| Clubs
+|-
+|'''[[Championnat de France de football de deuxième division 2026-2027|Ligue 2]]''' (12)
+| {{Colonnes|nombre=3|
+* [[Association sportive Nancy-Lorraine|AS Nancy-Lorraine]]
+* [[Association sportive de Saint-Étienne|AS Saint-Étienne]]
+* [[Clermont Foot 63]]
+* [[Football Club d'Annecy|FC Annecy]]
+* [[Football Club de Nantes|FC Nantes]]
+* [[Football Club Sochaux-Montbéliard|FC Sochaux-Montbéliard]]
+* [[Grenoble Foot 38]]
+* [[Pau Football Club|Pau FC]]
+* [[Red Star Football Club|Red Star FC]]
+* [[Montpellier Hérault Sport Club|Montpellier HSC]]
+* [[Stade lavallois Mayenne Football Club|Stade lavallois]]
+* [[Stade de Reims]]
+}}
+|-
+|'''[[Championnat de France de football de troisième division 2026-2027|Ligue 3]]''' (15)
+| {{Colonnes|nombre=3|
+* [[Amiens Sporting Club|Amiens SC]]
+* [[Association sportive de Cannes (football)|AS Cannes]]
+* [[Football Bourg-en-Bresse Péronnas 01|F. Bourg-en-Bresse Péronnas 01]]
+* [[Football Club Fleury 91|FC Fleury 91]]
+* [[Football Club de Rouen 1899|FC Rouen 1899]]
+* [[Football Club Versailles 78|FC Versailles 78]]
+* [[Football Club Villefranche Beaujolais|FC Villefranche Beaujolais]]
+* [[Le Puy-en-Velay Football Club|Le Puy-en-Velay FC]]
+* [[Union sportive Quevilly Rouen Métropole|Quevilly Rouen Métropole]]
+* [[Stade Malherbe Caen|SM Caen]]
+* [[Union sportive concarnoise|US Concarneau]]
+* [[Union sportive Orléans Loiret football|US Orléans LF]]
+* [[Union sportive Thionville Lusitanos|US Thionville Lusitanos]]
+* [[Valenciennes Football Club|Valenciennes FC]]
+* [[Vendée Foot Club La Roche-sur-Yon|VFC La Roche-sur-Yon]]
+}}
+|-
+|'''[[Championnat de France de football de quatrième division 2026-2027|National 1]]''' (16)
+| {{Colonnes|nombre=3|
+* [[Angoulême Charente Football Club|Angoulême Charente FC]]
+* [[Association sportive Furiani-Agliani|AS Furiani-Agliani]]
+* [[Association sportive et culturelle de Biesheim|ASC Biesheim]]
+* [[Aviron bayonnais Football Club|Aviron bayonnais FC]]
+* [[Étoile Football Club Fréjus Saint-Raphaël|ÉFC Fréjus Saint-Raphaël]]
+* [[Football Club de Chambly Oise|FC Chambly-Oise]]
+* [[Football Club Limonest Dardilly Saint-Didier|FC Limonest DSD]]
+* [[Hauts Lyonnais]]
+* [[Nîmes Olympique]]
+* [[Racing Club de France (football)|Racing CF]]
+* [[Stade athlétique spinalien|SAS Épinal]]
+* [[Saint-Pryvé Saint-Hilaire Football Club|Saint-Pryvé Saint-Hilaire FC]]
+* [[Union sportive Avranches Mont-Saint-Michel|US Avranches MSM]]
+* [[Union Sportive Le Pays du Valois|US Le Pays du Valois]]
+* [[Voltigeurs castelbriantais|Voltigeurs de Châteaubriant]]
+* [[Vendée Poiré-sur-Vie Football|Vendée Poiré Football]]
+}}
+|-
+|'''[[Championnat de France de football de cinquième division 2026-2027|National 2]]''' (16)
+| {{Colonnes|nombre=3|
+* [[Association sportive de Saint-Ouen-l'Aumône|AS Saint-Ouen-l'Aumône]]
+* [[Club athlétique de Pontarlier|CA Pontarlier]]
+* [[Entente sportive thaonnaise|ES Thaon]]
+* [[ESA Linas-Montlhéry]]
+* [[Is-Selongey Football]]
+* [[Lannion Football Club|Lannion FC]]
+* [[Les Genêts d'Anglet]]
+* [[Olympique Charleville Prix Ardenne métropole|Olympique Charleville Prix AM]]
+* [[Racing Besançon]]
+* [[Riviera Football Club|Riviera FC]]
+* [[La Saint-Pierre de Milizac|Saint-Pierre de Milizac]]
+* [[Sablé Football Club|Sablé FC]]
+* [[Tour d'Auvergne de Rennes|TA Rennes]]
+* [[Union Sportive Castanéenne|US Castanet]]
+* [[Union Sportive de Feurs|US Feurs]]
+* [[Vannes Olympique Club|Vannes OC]]
+}}
+|-
+|'''[[Structure des championnats de football en France#Les_divisions_régionales|Régional 1]]''' (19)
+| {{Colonnes|nombre=3|
+* [[Association Sportive Sundhoffen|AS Sundhoffen]]
+* [[Chassieu Décines Football Club|Chassieu Décines FC]]
+* {{Lien|trad=CO Les Ulis|fr=Club Omnisports des Ulis|texte=CO Les Ulis}}
+* [[Club sportif Sedan Ardennes|CS Sedan Ardennes]]
+* [[Football Club 2 Rives 82|FC 2 Rives 82]]
+* [[Football Club de Bressuire|FC Bressuire]]
+* [[Football Club de Loon Plage|FC Loon Plage]]
+* [[Football Club Nueillaubiers|FC Nueillaubiers]]
+* [[Montluçon Football]]
+* [[Racing Club de Calais|RC Calais]]
+* [[Sports Réunis Saint-Dié Kellermann|SR Saint-Dié Kellermann]]
+* [[Stade bordelais (football)|Stade bordelais]]
+* [[Stade pontivyen]]
+* [[Stade Sottevillais Cheminot Club|Stade Sottevillais CC]]
+* [[Union Cosnoise Sportive|UCS Cosne]]
+* [[Union sportive Marseille Endoume Catalans|US Endoume]]
+* [[Union Sportive de La Baule - Le Pouliguen|US La Baule-Pouliguen]]
+* [[Union sportive du Pays de Saint-Omer|US Pays de Saint-Omer]]
+* [[Union sportive Reipertswiller|US Reipertswiller]]
+}}
+|-
+|'''[[Structure des championnats de football en France#Les_divisions_régionales|Régional 2]]''' (6)
+| {{Colonnes|nombre=3|
+* [[Avenir Foot Lozère|AFL Mende]]
+* [[Association sportive de Talange|AS Talange]]
+* [[Racing Club de Chambéry|RC Chambéry]]
+* [[Rochefort Football Club|Rochefort FC]]
+* [[Tremblay Football Club|Tremblay FC]]
+* [[Oberlauterbach#Sport|US Oberlauterbach-Eberbach]]
+}}
+|-
+|'''[[Structure des championnats de football en France#Les_divisions_régionales|Régional 3]]''' (4)
+| {{Colonnes|nombre=2|
+* [[Association Sportive Puissalicon-Magalas|AS Puissalicon-Magalas]]
+* [[Football Club de Saint-Paul-en-Jarez|FC Saint-Paul-en-Jarez]]
+* [[Sporting Club de Massay|SC Massay]]
+* [[Union Sportive de Vermelles|US Vermelles]]
+}}
+|-
+|}
+{{Boîte déroulante/fin}}
+
+{{boîte déroulante/début|arrondi=0.6em|titre=Liste des 4 clubs ultramarins entrant au {{8e}} tour, classés par ligue régionale|contenu=}}
+{| class="wikitable centre" style="font-size:90%"
+! scope="col" width="20%" |Ligues
+! scope="col" width="80%" |Clubs
+|-
+|'''[[Ligue guadeloupéenne de football|Guadeloupe]]''' (1)
+| [[Association sportive et culturelle Siroco Les Abymes|Siroco Les Abymes]] ([[Championnat de Guadeloupe de football|R1 Guadeloupe]]) 
+|-
+|'''[[Ligue de football de la Guyane|Guyane]]''' (1)
+| [[Association sportive Étoile de Matoury|AS Étoile de Matoury]] ([[Championnat de Guyane de football|R1 Guyane]])
+|-
+|'''[[Ligue réunionnaise de football|La Réunion]]''' (1)
+| [[La Tamponnaise]] ([[Championnat de La Réunion de football|R1 La Réunion]]) 
+|-
+|'''[[Ligue de football de la Martinique|Martinique]]''' (1)
+| [[Club franciscain]] ([[Championnat de la Martinique de football|R1 Martinique]])
+|}
+{{Boîte déroulante/fin}}
+
+==== Tirages ====
+
+La détermination des rencontres est effectuée selon la méthode : ''Vainqueur Match 1'' contre ''Vainqueur Match 2'' lors du tirage du {{7e}} tour, le mercredi 28 octobre avec une inversion de la rencontre s'il y a un écart d'au moins deux niveaux entre les deux équipes. Il y a des spécifications pour les matchs concernant les clubs de l'Outre-mer.
+
+Des quatre clubs ultramarins qui entrent en lice lors du {{8e}} tour, les clubs représentants de [[Guyane]] et de [[La Réunion]] jouent à domicile contre un club métropolitain tandis que les représentants de [[Guadeloupe]] et [[Martinique]] se déplacent en [[France métropolitaine|Métropole]] selon la règle de l'alternance bisannuel (Métropole/Outre-Mer).
+
+Les deux clubs ultramarins recevants (Guyane et La Réunion) affrontent une équipe de métropole ayant candidaté au déplacement en outre-mer lors du tirage du {{7e}} tour.
+
+L'ordre de priorité est déterminé lors du tirage ''outre-mer'' du {{7e}} tour le mardi 27 octobre (en cas de qualification des clubs pour le {{8e}}) :
+{{boîte déroulante/début|alignB=center|arrondi=0.6em|titre=Résultat du tirage de l'Outre-Mer|contenu=}}
+{| class="wikitable centre" style="font-size:90%"
+! scope="col" |#
+! scope="col" |Clubs
+! scope="col" |Niveau
+! scope="col" |Notes
+|-
+!scope=row|2
+| [[Football Club Fleury 91|FC Fleury 91]] ||align="center"|3 || '''''Potentiel T8 – Déplacement en Guyane''''' (si victoire au T7)
+|-
+!scope=row|3
+| <s>[[Union sportive philibertine football|US Saint-Philbert de Grand-Lieu]]</s> ||align="center"|5 || ''Potentiel T8 – Déplacement à La Réunion'' <s>(si victoire au T7)</s>
+|-
+!scope=row|4
+| [[Angoulême Charente Football Club|Angoulême Charente FC]] ||align="center"|4 || ''Potentiel T8 – Déplacement en Nouvelle-Calédonie'' (si victoire au T7 '''ET''' si <s>victoire du club calédonien au T7</s>)'' <br> '''''T8 – Déplacement à La Réunion'''''
+|-
+! colspan="4" align="center"|''Liste d'attente''
+|-
+!scope=row|1
+| <s>[[Association sportive des PTT Caen|ASPTT Caen]]</s> ||align="center"|5 || 
+|-
+!scope=row|2
+| <s>[[ASPTT Dijon]]</s> ||align="center"|5 || 
+|-
+!scope=row|3
+| [[Amicale du Personnel Municipal Metz Football Club|APM Metz FC]] ||align="center"|5 || 
+|-
+!scope=row|4
+| <s>[[Union Sportive de la Saint-Anne de Vertou|USSA Vertou]]</s> ||align="center"|5 || 
+|-
+!scope=row|5
+| [[Sablé Football Club|Sablé FC]] ||align="center"|5 || 
+|-
+!scope=row|6
+| [[Vannes Olympique Club|Vannes OC]] ||align="center"|5 || 
+|-
+!scope=row|7
+| [[Union sportive Avranches Mont-Saint-Michel|US Avranches MSM]] ||align="center"|4 || 
+|-
+!scope=row|8
+| [[Association sportive et culturelle de Biesheim|ASC Biesheim]] ||align="center"|4 || 
+|-
+!scope=row|9
+| [[Vendée Poiré-sur-Vie Football|Vendée Poiré Football]] ||align="center"|4 || 
+|-
+!scope=row|10
+| [[Riviera Football Club|Riviera FC]] ||align="center"|5 || 
+|-
+!scope=row|11
+| [[Stade athlétique spinalien|SAS Épinal]] ||align="center"|4 || 
+|-
+!scope=row|12
+| [[Association sportive de Saint-Ouen-l'Aumône|AS Saint-Ouen-l'Aumône]] ||align="center"|5 || 
+|}
+<s>Club</s> : club éliminé au {{7e}} tour.
+{{Boîte déroulante/fin}}
+
+Les deux clubs ultramarins se déplaçant en métropole (représentants de Guadeloupe et Martinique) affrontent les clubs de métropole mis en paire avec les clubs qui se déplacent en outre-mer (selon l'ordre du tirage du {{7e}}).
+
+==== Rencontres ====
+
+;''Outre-mer''
+
+*''Match en Guyane''
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|28|11|2026}}
+| heure = 15h30 [[UTC-04:00|UTC-4]]
+| équipe 1 = [[Association sportive Étoile de Matoury|AS Étoile de Matoury]] <small>([[Championnat de Guyane de football|R1 Guyane]])</small>
+| équipe 2 = '''[[Football Club Fleury 91|FC Fleury 91]] <small>(L3)</small>'''
+| score = 2 - 6
+| score mi-temps = 2 - 2
+| buts 1 = Haabo {{but|9}}<br>{{but|19}}
+| buts 2 = {{but|4}} [[Jonathan Rivas|Rivas]]<br>{{but|18}} [[Yoann Le Méhauté|Le Méhauté]]<br>{{but|70}} Benice<br>{{but|77}} [[Souleymane Anne|Anne]]<br>{{but|78||90}} [[Yannis Verdier|Verdier]]
+| cartons 1 = Adam {{sent off|0|15}}<br>Benice {{yel|40}}<br>Coupra {{yel|55}}<br>Galimo {{yel|84}}
+| cartons 2 = {{yel|75}} [[Cyril Khetir|Khetir]]
+| stade = Stade Edmard Lama, [[Rémire-Montjoly]]
+| arbitre = [[Tifenn Leprodhomme]]
+| rapport = [https://epreuves.fff.fr/competition/match/81615173-a-s-et-matoury-fleury-91-f-c Rapport]
+}}
+
+*''Match à La Réunion''
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|29|11|2026}}
+| heure = 15h45 [[UTC+04:00|UTC+4]]
+| équipe 1 = '''[[La Tamponnaise]] <small>([[Championnat de La Réunion de football|R1 La Réunion]])</small>'''
+| équipe 2 = [[Angoulême Charente Football Club|Angoulême Charente FC]] <small>(N1)</small>
+| score = 2 - 1
+| score mi-temps = 2 - 0
+| buts 1 = Haddadou {{but|12||20}}
+| buts 2 = {{but|78}} Testud
+| cartons 1 = Balzanet {{yel|15}}<br>Asselin {{yel|71}}<br>Vaitilingom {{yel|83}}<br>Badé {{yel|90}}
+| cartons 2 = {{yel|33}} Khemis<br>{{yel|81}} Dasquet
+| stade = [[Stade Michel-Volnay]], [[Saint-Pierre (La Réunion)|Saint-Pierre]]
+| arbitre = [[Hakim Ben El Hadj]]
+| rapport = [https://epreuves.fff.fr/competition/match/81615965-la-tamponnaise-angouleme-charente-f-c Rapport]
+}}
+
+;''Métropole''
+
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|28|11|2026}}
+| heure = 15h00
+| équipe 1 = '''[[Club athlétique de Pontarlier|CA Pontarlier]] <small>(N2)</small>'''
+| équipe 2 = [[Association sportive et culturelle Siroco Les Abymes|Siroco Les Abymes]] <small>([[Championnat de Guadeloupe de football|R1 Guadeloupe]]) </small>
+| score = 6 - 1
+| score mi-temps = 3 - 0
+| buts 1 = Renaudin {{but|8||58}}<br>Deniaud {{but|11||23}}<br>Vegran {{but|74}}<br>Chapit {{but|80}}
+| buts 2 = {{but|70}} Boisne
+| cartons 1 = Lebert {{yel|45}}
+| cartons 2 = {{yel|40}} Cysique
+| stade = Stade Paul Robbe, [[Pontarlier]]
+| arbitre = [[Brice Bayour]]
+| rapport = [https://epreuves.fff.fr/competition/match/81615172-c-a-de-pontarlier-siroco-les-abymes Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|28|11|2026}}
+| heure = 16h00
+| équipe 1 = '''[[Aviron bayonnais Football Club|Aviron bayonnais FC]] <small>(N1)</small>'''
+| équipe 2 = [[Club franciscain]] <small>([[Championnat de la Martinique de football|R1 Martinique]])</small>
+| score = 2 - 0
+| score mi-temps = 1 - 0
+| buts 1 = Laprevotte {{but|22}}<br>Andrieu {{but|67}}
+| cartons 1 = Verhaeghe {{yel|25}}<br>Inquel {{yel|77}}<br>Laprevotte {{yel|82}}
+| cartons 2 = {{yel|38}} Narcissot<br>{{yel|38}} Annette
+| stade = Stade Didier Deschamps, [[Bayonne]]
+| arbitre = [[Gaëtan Martin]]
+| rapport = [https://epreuves.fff.fr/competition/match/81615964-aviron-bayonnais-c-franciscain Rapport]
+}}
+*''Groupe A''
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|28|11|2026}}
+| heure = 18h00
+| équipe 1 = '''[[La Saint-Pierre de Milizac|Saint-Pierre de Milizac]] <small>(N2)</small>'''
+| équipe 2 = [[Stade pontivyen]] <small>(R1)</small>
+| score = 3 - 2
+| score mi-temps = 3 - 2
+| buts 1 = Rogel {{but|4}}<br>Jacob {{but|25}}<br>Diao {{but|40}}
+| buts 2 = {{but|9}} Guillemin<br>{{but|29}} Lamour
+| cartons 1 = Diao {{yel|66}}<br>Uguen {{yel|83}}
+| stade = Stade de Pen Ar Guear, [[Milizac-Guipronvel]]
+| arbitre = [[Tom Robert]]
+| rapport = [https://epreuves.fff.fr/competition/match/81615166-la-st-pierre-de-milizac-st-pontivyen Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|28|11|2026}}
+| heure = 19h00
+| équipe 1 = [[Tour d'Auvergne de Rennes|TA Rennes]] <small>(N2)</small>
+| équipe 2 = '''[[Football Club de Rouen 1899|FC Rouen 1899]] <small>(L3)</small>'''
+| score = 1 - 2
+| score mi-temps = 0 - 2
+| buts 1 = Caroff {{but|48}}
+| buts 2 = {{but|9}} Touré<br>{{but|18}} Diaby
+| cartons 1 = Maugan {{yel|45}}<br>Crocq {{yel|55}}<br>Plantet {{sent off|2|57|90}}
+| cartons 2 = {{yel|55}} Touré<br>{{sent off|2|66|81}} Borne
+| stade = Stade Roger Salengro, [[Rennes]]
+| arbitre = [[Mathis Fauchon]]
+| rapport = [https://epreuves.fff.fr/competition/match/81615164-la-tour-d-auvergne-rennes-f-c-de-rouen-1899 Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|28|11|2026}}
+| heure = 19h00
+| équipe 1 = '''[[Lannion Football Club|Lannion FC]] <small>(N2)</small>'''
+| équipe 2 = [[Stade lavallois Mayenne Football Club|Stade lavallois]] <small>(L2)</small>
+| score = 1 - 1
+| score mi-temps = 1 - 0
+| score tab = 5 - 4
+| buts 1 = Le Bonniec {{but|30}}
+| buts 2 = {{but|65}} Souaré
+| cartons 1 = Houlbert {{yel|46}}<br>Davai {{yel|65}}
+| cartons 2 = {{yel|65}} Konaté<br>{{yel|90}} Moussaoui
+| stade = Stade René Guillou, [[Lannion]]
+| arbitre = [[Margaux Dru]]
+| rapport = [https://epreuves.fff.fr/competition/match/81615165-lannion-f-c-st-lavallois-mayenne-f-c Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|28|11|2026}}
+| heure = 20h00
+| équipe 1 = [[Vannes Olympique Club|Vannes OC]] <small>(N2)</small>
+| équipe 2 = '''[[Union sportive concarnoise|US Concarneau]] <small>(L3)</small>'''
+| score = 1 - 4
+| score mi-temps = 0 - 3
+| buts 1 = Bila {{but|60}}
+| buts 2 = {{but|13}} [[Demba Yatera|Yatera]]<br>{{but|25||51}} [[Stan Janno|Janno]]<br>{{but|45}} [[Aly Sidibé|Sidibé]]
+| cartons 1 = Bukasa {{yel|13}}<br>Maintenant {{yel|46}}<br>Bourles {{yel|72}}
+| cartons 2 = {{sent off|2|69|73}} [[Kaïs Benabdelouahed|Benabdelouahed]]<br>{{yel|90}} [[Nabil Homssa|Homssa]]
+| stade = [[Stade de la Rabine]], [[Vannes]]
+| arbitre = [[Alex Laine]]
+| rapport = [https://epreuves.fff.fr/competition/match/81615167-vannes-o-c-u-s-concarnoise-beuzecquoise Rapport]
+}}
+*''Groupe B''
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|28|11|2026}}
+| heure = 17h00
+| équipe 1 = '''[[Union sportive Reipertswiller|US Reipertswiller]] <small>(R1)</small>'''
+| équipe 2 = [[Association Sportive Sundhoffen|AS Sundhoffen]] <small>(R1)</small>
+| score = 6 - 1
+| score mi-temps = 4 - 0
+| buts 1 = Morello {{but|1}}<br>Rosenfelder {{but|25}}<br>Bourgatte {{but|36||39}}<br>Uludag {{but|76||88}}
+| buts 2 = {{but|51}} Keller
+| cartons 1 = Bourgatte {{yel|56}}<br>Banfi {{yel|66}}
+| cartons 2 = {{sent off|2|23|30}} Welschinger<br>{{yel|88}} Fernandes
+| stade = Stade Éric Riffel, [[Reipertswiller]]
+| arbitre = [[Henri Dutech Perez]]
+| rapport = [https://epreuves.fff.fr/competition/match/81615168-u-s-reipertswiller-a-s-sundhoffen Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|29|11|2026}}
+| heure = 13h30
+| équipe 1 = [[Association sportive de Talange|AS Talange]] <small>(R2)</small>
+| équipe 2 = '''[[Oberlauterbach#Sport|US Oberlauterbach-Eberbach]] <small>(R2)</small>'''
+| score = 0 - 4
+| score mi-temps = 0 - 3
+| buts 2 = {{but|7}} Stoltz<br>{{but|14}} Zacher<br>{{but|33}} Bender<br>{{but|75}} Pinto
+| cartons 1 = Djikeng {{yel|26}}<br>Angeletti {{yel|34}}<br>Terzic {{yel|60}}
+| stade = Stade Maurice Baquet, [[Talange]]
+| arbitre = [[Tawbane Kani]]
+| rapport = [https://epreuves.fff.fr/competition/match/81615170-a-s-talange-u-s-oberlauterbach Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|29|11|2026}}
+| heure = 14h00
+| équipe 1 = [[Sports Réunis Saint-Dié Kellermann|SR Saint-Dié Kellermann]] <small>(R1)</small>
+| équipe 2 = '''[[Football Club Sochaux-Montbéliard|FC Sochaux-Montbéliard]] <small>(L2)</small>'''
+| score = 0 - 0
+| score mi-temps = 0 - 0
+| score tab = 1 - 3
+| stade = Stade Émile Jeanpierre, [[Saint-Dié-des-Vosges]]
+| arbitre = [[Ali Diedid]]
+| rapport = [https://epreuves.fff.fr/competition/match/81615171-stades-reunis-st-die-kellermann-f-c-sochaux-montbeliard Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|29|11|2026}}
+| heure = 15h00
+| équipe 1 = [[Association sportive et culturelle de Biesheim|ASC Biesheim]] <small>(N1)</small>
+| équipe 2 = '''[[Racing Besançon]] <small>(N2)</small>'''
+| score = 0 - 0
+| score mi-temps = 0 - 0
+| score tab = 4 - 5
+| cartons 1 = Beradji {{yel|13}}<br>Veron {{yel|60}}<br>Yebra {{yel|66}}
+| cartons 2 = {{yel|6}} Gakou<br>{{yel|60}} Trinita<br>{{yel|66}} Sambo<br>{{yel|75}} Mbae<br>{{yel|90}} Hoggas
+| stade = Stade municipal, [[Biesheim]]
+| arbitre = [[Christophe Tani]]
+| rapport = [https://epreuves.fff.fr/competition/match/81615169-a-s-c-biesheim-racing-besancon Rapport]
+}}
+*''Groupe C''
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|27|11|2026}}
+| heure = 20h00
+| équipe 1 = [[Union Sportive Le Pays du Valois|US Le Pays du Valois]] <small>(N1)</small>
+| équipe 2 = '''[[Valenciennes Football Club|Valenciennes FC]] <small>(L3)</small>'''
+| score = 1 - 2
+| score mi-temps = 0 - 0
+| buts 1 = Mbiagnin {{but|52}}
+| buts 2 = {{but|83||90}} [[Thibault Maréchal|Maréchal]]
+| cartons 1 = Meliande {{yel|36}}<br>Mbiagnin {{yel|60}}<br>Mistoihi {{yel|73}}<br>Coulibaly {{yel|83}}
+| cartons 2 = {{yel|62}} [[Vincent Marcel|Marcel]]
+| stade = Stade Olivier Lovighi, [[Le Plessis-Belleville]]
+| arbitre = [[Gaëtan Deneuve]]
+| rapport = [https://epreuves.fff.fr/competition/match/81615245-union-sportive-le-pays-du-valois-valenciennes-f-c Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|28|11|2026}}
+| heure = 13h30
+| équipe 1 = [[Olympique Charleville Prix Ardenne métropole|Olympique Charleville Prix AM]] <small>(N2)</small>
+| équipe 2 = '''[[Stade de Reims]] <small>(L2)</small>'''
+| score = 0 - 2
+| score mi-temps = 0 - 1
+| buts 2 = {{but|13}} [[Martial Tia|Tia]]<br>{{but|54}} [[Sambou Soumano|Soumano]]
+| cartons 1 = Jeannot {{yel|75}}<br>Kack {{yel|81}}
+| cartons 2 = {{yel|90}} [[John Patrick (football)|Patrick]]
+| stade = [[Stade du Petit-Bois]], [[Charleville-Mézières]]
+| arbitre = [[Pierre Retail]]
+| rapport = [https://epreuves.fff.fr/competition/match/81713213-olympique-charleville-prix-ardenne-metropole-stade-de-reims Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|28|11|2026}}
+| heure = 15h00
+| équipe 1 = '''[[Stade athlétique spinalien|SAS Épinal]] <small>(N1)</small>'''
+| équipe 2 = [[Amiens Sporting Club|Amiens SC]] <small>(L3)</small>
+| score = 2 - 0
+| score mi-temps = 0 - 0
+| buts 1 = Delpech {{but|69}}<br>Umbdenstock {{but|90}}
+| cartons 1 = Bouresas {{yel|63}}
+| cartons 2 = {{yel|13}} [[Alexis Giacomini|Giacomini]]
+| stade = [[Stade de la Colombière]], [[Épinal]]
+| arbitre = [[Baptiste Lambert]]
+| rapport = [https://epreuves.fff.fr/competition/match/81615243-st-a-epinal-amiens-sporting-club-football Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|28|11|2026}}
+| heure = 18h00
+| équipe 1 = [[Union Sportive de Vermelles|US Vermelles]] <small>(R3)</small>
+| équipe 2 = '''[[Entente sportive thaonnaise|ES Thaon]] <small>(N2)</small>'''
+| score = 0 - 2
+| score mi-temps = 0 - 1
+| buts 2 = {{but|45}} Fatmi<br>{{but|57}} Barbason
+| cartons 2 = {{yel|73}} Alves
+| stade = Stade François-Blin{{note|groupe="Note"|nom=Délocalisation}}, [[Avion]]
+| arbitre = [[Louis Flachot]]
+| rapport = [https://epreuves.fff.fr/competition/match/81615244-u-s-vermeloise-ent-s-thaonnaise Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|28|11|2026}}
+| heure = 19h00
+| équipe 1 = [[Association sportive Furiani-Agliani|AS Furiani-Agliani]] <small>(N1)</small>
+| équipe 2 = '''[[Association sportive Nancy-Lorraine|AS Nancy-Lorraine]] <small>(L2)</small>'''
+| score = 0 - 2
+| score mi-temps = 0 - 0
+| buts 2 = {{but|68}} [[Nordine Kandil|Kandil]]<br>{{but|84}} [[Zakaria Fdaouch|Fdaouch]]
+| cartons 1 = Thoumin {{yel|57}}<br>Aankour {{yel|90}}
+| cartons 2 = {{yel|83}} [[Logan Ndenbe|Ndenbe]]<br>{{yel|85}} [[Zakaria Fdaouch|Fdaouch]]
+| stade = Stade Dominique Ventimila, [[Bastia]]
+| arbitre = [[Gaël Angoula]]
+| rapport = [https://epreuves.fff.fr/competition/match/81615248-a-s-furiani-agliani-a-s-nancy-lorraine Rapport]
+}}
+*''Groupe D''
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|27|11|2026}}
+| heure = 20h00
+| équipe 1 = '''[[Union sportive du Pays de Saint-Omer|US Pays de Saint-Omer]] <small>(R1)</small>'''
+| équipe 2 = [[Stade Malherbe Caen|SM Caen]] <small>(L3)</small>
+| score = 1 - 0
+| score mi-temps = 0 - 0
+| buts 1 = Hairion {{but|90}}
+| cartons 1 = Strobbe {{yel|40}}<br>Beaucamp {{yel|59}}<br>Brasseur {{yel|61}}<br>Flahaut {{yel|80}}
+| stade = Stade Gaston Bonnet, [[Saint-Omer (Pas-de-Calais)|Saint-Omer]]
+| arbitre = [[Maxime Jamet]]
+| rapport = [https://epreuves.fff.fr/competition/match/81615417-u-s-du-pays-de-saint-omer-st-malherbe-caen-calv-b-norm Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|28|11|2026}}
+| heure = 17h00
+| équipe 1 = [[Football Club de Loon Plage|FC Loon Plage]] <small>(R1)</small>
+| équipe 2 = '''[[Racing Club de France (football)|Racing CF]] <small>(N1)</small>'''
+| score = 1 - 4
+| score mi-temps = 0 - 3
+| buts 1 = Angélo {{but|60}}
+| buts 2 = {{but|4}} Osinga<br>{{but|25}} Fares<br>{{but|30}} Camara<br>{{but|85}} Ibrahimi
+| cartons 1 = Baude {{yel|69}}
+| cartons 2 = {{yel|73}} Mbandzoulou
+| stade = Stade Marcel Rosseel, [[Loon-Plage]]
+| arbitre = [[Kévin Barbin]]
+| rapport = [https://epreuves.fff.fr/competition/match/81615416-f-c-loon-plage-racing-club-de-france-football Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|28|11|2026}}
+| heure = 18h00
+| équipe 1 = '''[[Association sportive de Saint-Ouen-l'Aumône|AS Saint-Ouen-l'Aumône]] <small>(N2)</small>'''
+| équipe 2 = [[Racing Club de Calais|RC Calais]] <small>(R1)</small>
+| score = 2 - 1
+| score mi-temps = 1 - 1
+| buts 1 = Loungoundji {{but|8}}<br>Mpaka {{but|70}}
+| buts 2 = {{but|29}} Belvalette
+| cartons 1 = Soumaré {{yel|45}}<br>Jacqueray {{yel|90}}
+| cartons 2 = {{sent off|0|}} Ducrocq<br>{{yel|26}} Baalla<br>{{yel|82}} Brame
+| stade = Parc des sports, [[Saint-Ouen-l'Aumône]]
+| arbitre = [[Julien Rouquette]]
+| rapport = [https://epreuves.fff.fr/competition/match/81615413-st-ouen-l-aumone-a-s-racing-club-de-calais Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|28|11|2026}}
+| heure = 18h00
+| équipe 1 = [[Stade Sottevillais Cheminot Club|Stade Sottevillais CC]] <small>(R1)</small>
+| équipe 2 = '''[[Union sportive Quevilly Rouen Métropole|Quevilly Rouen Métropole]] <small>(L3)</small>'''
+| score = 1 - 3
+| score mi-temps = 0 - 1
+| buts 1 = Diop {{but|73}}
+| buts 2 = {{but|9}} [[Mathys Jean-Marie|Jean-Marie]]<br>{{but|66}} [[Mathieu Diaby|Diaby]]<br>{{but|79}} [[Samuel Come Ruiz|Come Ruiz]]
+| cartons 1 = Cissokho {{yel|35}}<br>Diop {{yel|45}}
+| cartons 2 = {{yel|47}} [[Warren Tchimbembé|Tchimbembé]]<br>{{yel|82}} [[Gabin Capuano|Capuano]]<br>{{yel|84}} [[Mathieu Diaby|Diaby]]
+| stade = [[Stade Jean-Adret]], [[Sotteville-lès-Rouen]]
+| arbitre = [[Octave Dhellemmes]]
+| rapport = [https://epreuves.fff.fr/competition/match/81615414-st-sottevillais-cheminots-c-quevilly-rouen-metropole Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|28|11|2026}}
+| heure = 18h00
+| équipe 1 = '''[[Football Club de Chambly Oise|FC Chambly Oise]] <small>(N1)</small>'''
+| équipe 2 = [[Union sportive Avranches Mont-Saint-Michel|US Avranches]] <small>(N1)</small>
+| score = 1 - 0
+| score mi-temps = 0 - 0
+| buts 1 = Marques {{but|90}}
+| cartons 1 = Lavenant {{yel|90}}
+| cartons 2 = {{yel|90}} Herbin
+| stade = [[Stade Walter-Luzi]], [[Chambly (Oise)|Chambly]]
+| arbitre = [[Valentin Cardon]]
+| rapport = [https://epreuves.fff.fr/competition/match/81615415-f-c-chambly-oise-u-s-d-avranches-mont-st-michel Rapport]
+}}
+*''Groupe E''
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|28|11|2026}}
+| heure = 14h00
+| équipe 1 = [[Tremblay Football Club|Tremblay FC]] <small>(R2)</small>
+| équipe 2 = '''[[Red Star Football Club|Red Star FC]] <small>(L2)</small>'''
+| score = 0 - 1
+| buts 2 = {{but|16}} [[Godson Kyeremeh|Kyeremeh]]
+| cartons 1 = Keïta {{yel|42}}<br>Khelf {{yel|90}}
+| cartons 2 = {{yel|28}} [[Bradley Danger|Danger]]<br>{{yel|87}} [[Mahamadou Diawara|Diawara]]
+| stade = Stade Auguste Delaune{{note|groupe="Note"|nom=Délocalisation}}, [[Bobigny]]
+| arbitre = [[Benoît Millot]]
+| rapport = [https://epreuves.fff.fr/competition/match/81615692-tremblay-f-c-red-star-f-c Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|28|11|2026}}
+| heure = 17h00
+| équipe 1 = '''[[Union Cosnoise Sportive|UCS Cosne]] <small>(R1)</small>'''
+| équipe 2 = [[Club sportif Sedan Ardennes|CS Sedan Ardennes]] <small>(R1)</small>
+| score = 3 - 1
+| score mi-temps = 2 - 0
+| buts 1 = Thiombane {{but|17}}<br>Fiogbe {{but|43}}<br>Desmergee {{but|56}}
+| buts 2 = {{but|87}} Ngbakoto
+| cartons 1 = Grebert {{yel|66}}<br>Diene {{yel|87}}
+| cartons 2 = {{yel|81}} Sylla<br>{{yel|87}} Ngbakoto
+| stade = Stade Raphaël Giraux, [[Cosne-Cours-sur-Loire]]
+| arbitre = [[Romain Zamo]]
+| rapport = [https://epreuves.fff.fr/competition/match/81615691-cosne-u-c-s-football-c-s-sedan-ardennes Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|28|11|2026}}
+| heure = 18h00
+| équipe 1 = '''[[Saint-Pryvé Saint-Hilaire Football Club|Saint-Pryvé Saint-Hilaire FC]] <small>(N1)</small>'''
+| équipe 2 = [[Is-Selongey Football]] <small>(N2)</small>
+| score = 3 - 0
+| score mi-temps = 0 - 0
+| buts 1 = Colleaux {{but|66}}<br>Antoine {{but|72}}<br>Locko {{but|78}}
+| cartons 1 = Galas {{yel|54}}<br>Bernasque {{yel|77}}
+| cartons 2 = {{sent off|2|30|66}} Bornot
+| stade = Stade du Grand Clos, [[Saint-Pryvé-Saint-Mesmin]]
+| arbitre = [[Florian Taulier]]
+| rapport = [https://epreuves.fff.fr/competition/match/81615695-st-pryve-st-hilaire-f-c-is-selongey-football Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|28|11|2026}}
+| heure = 19h00
+| équipe 1 = [[Sporting Club de Massay|SC Massay]] <small>(R3)</small>
+| équipe 2 = '''[[Union sportive Orléans Loiret football|US Orléans]] <small>(L3)</small>'''
+| score = 0 - 4
+| score mi-temps = 0 - 1
+| buts 2 = {{but|5}} Ribeiro<br>{{but|52||74}} Prunier<br>{{but|86}} Ba
+| cartons 1 = Bernier {{yel|62}}
+| cartons 2 = {{yel|36}} Ba
+| stade = Stade de Brouhot{{note|groupe="Note"|nom=Délocalisation}}, [[Vierzon]]
+| arbitre = [[Timothé Bonnot]]
+| rapport = [https://epreuves.fff.fr/competition/match/81615693-sp-c-massay-u-s-orleans-loiret-football Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|29|11|2026}}
+| heure = 13h30
+| équipe 1 = '''{{Lien|trad=CO Les Ulis|fr=Club Omnisports des Ulis|texte=CO Les Ulis}} <small>(R1)</small>'''
+| équipe 2 = [[ESA Linas-Montlhéry]] <small>(N2)</small>
+| score = 1 - 0
+| score mi-temps = 1 - 0
+| buts 1 = Dale {{but|8}}
+| cartons 1 = Seck {{yel|68}}<br>Tonzi {{yel|72}}<br>Gatineau {{yel|82}}
+| stade = Stade Jean-Marc Salinier, [[Les Ulis]]
+| arbitre = [[Gaël Gratianne]]
+| rapport = [https://epreuves.fff.fr/competition/match/81615694-ulis-c-o-linas-montlhery-e-s-a Rapport]
+}}
+*''Groupe F''
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|27|11|2026}}
+| heure = 19h00
+| équipe 1 = '''[[Association sportive de Cannes (football)|AS Cannes]] <small>(L3)</small>'''
+| équipe 2 = [[Le Puy-en-Velay Football Club|Le Puy-en-Velay FC]] <small>(L3)</small>
+| score = 1 - 1
+| score mi-temps = 0 - 0
+| score tab = 4 - 3
+| buts 1 = [[Manassé Dié|Dié]] {{but|62}}
+| buts 2 = {{but|55}} [[Florian Boulet|Boulet]]
+| cartons 1 = [[Loup Hervieu|Hervieu]] {{yel|53}}
+| cartons 2 = {{yel|43}} [[Ilan Ducourtioux|Ducourtioux]]<br>{{yel|63}} [[Thomas Ghalem|Ghalem]]
+| stade = [[Stade Pierre-de-Coubertin (Cannes)|Stade Pierre-de-Coubertin]], [[Cannes]]
+| arbitre = [[Azzedine Souifi]]
+| rapport = [https://epreuves.fff.fr/competition/match/81615813-a-s-cannes-le-puy-en-velay-f-c Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|28|11|2026}}
+| heure = 18h00
+| équipe 1 = '''[[Nîmes Olympique]] <small>(N1)</small>'''
+| équipe 2 = [[Grenoble Foot 38]] <small>(L2)</small>
+| score = 1 - 0
+| score mi-temps = 1 - 0
+| buts 1 = Doucouré {{but|33}}
+| cartons 1 = Depres {{yel|81}}<br>Coulibaly {{yel|90}}
+| cartons 2 = {{yel|31}} Kouassi<br>{{yel|51}} Corboz<br>{{yel|61}} Limouri<br>{{yel|89}} Frapolli
+| stade = [[Stade des Antonins]], [[Nîmes]]
+| arbitre = [[Gabriel Henry]]
+| rapport = [https://epreuves.fff.fr/competition/match/81615810-nimes-o-grenoble-foot-38 Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|28|11|2026}}
+| heure = 18h30
+| équipe 1 = [[Avenir Foot Lozère|AFL Mende]] <small>(R2)</small>
+| équipe 2 = '''[[Montpellier Hérault Sport Club|Montpellier HSC]] <small>(L2)</small>'''
+| score = 1 - 2
+| score mi-temps = 0 - 1
+| buts 1 = Zalachas {{but|77}}
+| buts 2 = {{but|9}} [[Nordan Mukiele|Mukiele]]<br>{{but|82}} [[Yassine Benhattab|Benhattab]]
+| cartons 1 = Diatta {{yel|39}}<br>Diallo {{yel|47}}
+| cartons 2 = {{yel|51}} [[Everson Jr]]<br>{{yel|83}} [[Massaoly Diarra|Diarra]]<br>{{yel|89}} [[Yassine Benhattab|Benhattab]]
+| stade = Stade Jean-Jacques Delmas, [[Mende]]
+| arbitre = [[Elisa Daupeux]]
+| rapport = [https://epreuves.fff.fr/competition/match/81615812-avenir-foot-lozere-montpellier-herault-s-c Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|28|11|2026}}
+| heure = 19h00
+| équipe 1 = [[Association Sportive Puissalicon-Magalas|AS Puissalicon-Magalas]] <small>(R3)</small>
+| équipe 2 = '''[[Riviera Football Club|Riviera FC]] <small>(N2)</small>'''
+| score = 1 - 4
+| score mi-temps = 0 - 3
+| buts 1 = Fissouné {{but|88}}
+| buts 2 = {{but|4}} Nkouta<br>{{but|14}} Lahouel<br>{{but|35}} Baranik<br>{{but|90}} Koné
+| stade = [[Stade Raoul-Barrière]]{{note|groupe="Note"|nom=Délocalisation}}, [[Béziers]]
+| arbitre = [[Loris Nery]]
+| rapport = [https://epreuves.fff.fr/competition/match/81615811-a-s-puissalicon-magalas-riviera-football-club Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|29|11|2026}}
+| heure = 15h00
+| équipe 1 = '''[[Union sportive Marseille Endoume Catalans|US Endoume]] <small>(R1)</small>'''
+| équipe 2 = [[Étoile Football Club Fréjus Saint-Raphaël|ÉFC Fréjus Saint-Raphaël]] <small>(N1)</small>
+| score = 2 - 1
+| score mi-temps = 1 - 0
+| buts 1 = de Santi {{but|34}}<br>Diarra {{but|64}}
+| buts 2 = {{but|90}} N'Chobi
+| cartons 1 = Forassassi {{sent off|0|45}}<br>Bisordi {{yel|45}}<br>Diarra {{yel|53}}<br>Pasqualini {{yel|80}}<br>Dutertre {{yel|90}}
+| cartons 2 = {{yel|61}} Abdeldjelil<br>{{yel|63}} Abdallah
+| stade = Stade Malpassé{{note|groupe="Note"|nom=Délocalisation}}, [[Marseille]]
+| arbitre = [[Lucas Fouret]]
+| rapport = [https://epreuves.fff.fr/competition/match/81615814-u-s-marseille-endoume-catalans-et-f-c-frejus-saint-raphael Rapport]
+}}
+*''Groupe G''
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|28|11|2026}}
+| heure = 13h30
+| équipe 1 = [[Football Club 2 Rives 82|FC 2 Rives 82]] <small>(R1)</small>
+| équipe 2 = '''[[Football Club Versailles 78|FC Versailles 78]] <small>(L3)</small>'''
+| score = 0 - 1
+| score mi-temps = 0 - 0
+| buts 2 = {{but|69}} [[Alexis Kabamba|Kabamba]]
+| cartons 1 = Calixte {{yel|9}}<br>Laincer {{yel|56}}<br>Legardeur {{yel|70}}
+| cartons 2 = {{yel|38}} [[Alexis Kabamba|Kabamba]]<br>{{yel|50}} [[Djibril Khouma|Khouma]]<br>{{yel|90}} [[Rubens Adélaïde|Adélaïde]]
+| stade = Stade Paul Lafont, [[Golfech]]
+| arbitre = [[Amara Koné]]
+| rapport = [https://epreuves.fff.fr/competition/match/81615961-fc-2-rives-82-versailles-78-f-c Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|28|11|2026}}
+| heure = 18h30
+| équipe 1 = '''[[Union Sportive Castanéenne|US Castanet]] <small>(N2)</small>'''
+| équipe 2 = [[Pau Football Club|Pau FC]] <small>(L2)</small>
+| score = 0 - 0
+| score mi-temps = 0 - 0
+| cartons 1 = Davaine {{yel|57}}<br>Militzer {{yel|77}}<br>Amara {{yel|83}}<br>Villaescusa {{yel|90}}
+| cartons 2 = {{yel|9}} Baheng<br>{{yel|18}} Debes
+| stade = Complexe sportif de Lautard, [[Castanet-Tolosan]]
+| arbitre = [[Pierre Gaillouste]]
+| rapport = [https://epreuves.fff.fr/competition/match/81615963-u-s-castaneenne-pau-f-c Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|29|11|2026}}
+| heure = 13h30
+| équipe 1 = [[Racing Club de Chambéry|RC Chambéry]] <small>(R2)</small>
+| équipe 2 = '''[[Les Genêts d'Anglet]] <small>(N2)</small>'''
+| score = 0 - 3
+| score mi-temps = 0 - 0
+| buts 2 = {{but|59}} Daguerre<br>{{but|88}} Lavunu<br>{{but|90}} Hervy
+| cartons 1 = Fofana {{yel|53}}<br>Adjadj {{yel|69}}<br>Leclerq {{yel|72}}<br>Latrille {{yel|83}}<br>Lalande {{sent off|0|90}}
+| cartons 2 = {{yel|27}} Gastdorf<br>{{yel|88}} Hervy
+| stade = Stade Pierre Brossolette, [[Villenave-d'Ornon]]
+| arbitre = [[Yassir Touil]]
+| rapport = [https://epreuves.fff.fr/competition/match/81615962-r-c-chambery-les-genets-d-anglet-football Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|29|11|2026}}
+| heure = 13h30
+| équipe 1 = [[Rochefort Football Club|Rochefort FC]] <small>(R2)</small>
+| équipe 2 = '''[[Stade bordelais (football)|Stade bordelais]] <small>(R1)</small>'''
+| score = 1 - 4
+| score mi-temps = 0 - 0
+| buts 1 = de Oliveira Maia {{but|74}}
+| buts 2 = {{but|54}} Dia<br>{{but|58}} Lacroix<br>{{but|69}} Forni<br>{{but|86}} Goubert
+| cartons 1 = Bouard {{yel|26}}<br>de Oliveira Maia {{yel|29}}<br>Omri {{yel|84}}
+| cartons 2 = {{yel|32}} Samb<br>{{yel|60}} Blasco<br>{{yel|71}} Daifi
+| stade = Stade Municipal{{note|groupe="Note"|nom=Délocalisation}}, [[Périgny (Charente-Maritime)|Périgny]]
+| arbitre = [[Robin Hingrand]]
+| rapport = [https://epreuves.fff.fr/competition/match/81616472-rochefort-f-c-stade-bordelais Rapport]
+}}
+*''Groupe H''
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|28|11|2026}}
+| heure = 17h00
+| équipe 1 = [[Vendée Foot Club La Roche-sur-Yon|VFC La Roche-sur-Yon]] <small>(L3)</small>
+| équipe 2 = '''[[Voltigeurs castelbriantais|Voltigeurs de Châteaubriant]] <small>(N1)</small>'''
+| score = 0 - 0
+| score mi-temps = 0 - 0
+| score tab = 4 - 5
+| cartons 1 = Jacob {{yel|82}}
+| cartons 2 = {{yel|21}} Konaté<br>{{yel|28}} Guyon<br>{{yel|45}} Fofana<br>{{yel|87}} Grégoire<br>{{yel|90}} Milon
+| stade = [[Stade Henri-Desgrange]], [[La Roche-sur-Yon]]
+| arbitre = [[Simon Praux]]
+| rapport = [https://epreuves.fff.fr/competition/match/81616590-vendee-foot-club-la-roche-sur-yon-voltigeurs-de-chateaubriant Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|28|11|2026}}
+| heure = 18h00
+| équipe 1 = [[Vendée Poiré-sur-Vie Football|Vendée Poiré Football]] <small>(N1)</small>
+| équipe 2 = '''[[Sablé Football Club|Sablé FC]] <small>(N2)</small>'''
+| score = 3 - 5
+| score mi-temps = 0 - 3
+| buts 1 = Lourdin {{but|54}}<br>Goteni {{but|72||90}}
+| buts 2 = {{but|10||22}} Anzizi<br>{{but|18}} Monnier<br>{{but|63}} Ngampika<br>{{but|82}} Selbonne
+| cartons 1 = Romero {{yel|64}}
+| cartons 2 = {{yel|60}} Coulibaly<br>{{yel|71}} Voirin
+| stade = Stade de l'Idonnière, [[Le Poiré-sur-Vie]]
+| arbitre = [[Jean-Baptiste Esponde]]
+| rapport = [https://epreuves.fff.fr/competition/match/81616591-vendee-poire-sur-vie-football-sable-s-sarthe-f-c Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|28|11|2026}}
+| heure = 19h00
+| équipe 1 = '''[[Football Club de Bressuire|FC Bressuire]] <small>(R1)</small>'''
+| équipe 2 = [[Union Sportive de La Baule - Le Pouliguen|US La Baule-Pouliguen]] <small>(R1)</small>
+| score = 1 - 0
+| score mi-temps = 0 - 0
+| buts 1 = Dabin {{but|72}}
+| cartons 1 = Bonneau {{yel|76}}<br>Gossi {{yel|77}}
+| cartons 2 = {{yel|33}} Lazreg<br>{{yel|45}} Bloyer<br>{{yel|70}} Gomes
+| stade = Stade Alain Metayer, [[Bressuire]]
+| arbitre = [[Louison Olivier]]
+| rapport = [https://epreuves.fff.fr/competition/match/81616588-f-c-bressuire-u-s-la-baule-le-pouliguen Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|28|11|2026}}
+| heure = 19h00
+| équipe 1 = [[Montluçon Football]] <small>(R1)</small>
+| équipe 2 = '''[[Clermont Foot 63]] <small>(L2)</small>'''
+| score = 0 - 2
+| buts 2 = {{but|67}} [[Luís Semedo|Semedo]]<br>{{but|71}} [[Jean Grillot|Grillot]]
+| cartons 1 = Traoré {{yel|56}}<br>Pham {{yel|73}}
+| cartons 2 = {{yel|80}} [[Julien Astic|Astic]]<br>{{yel|90}} [[Enzo Cantero|Cantero]]
+| stade = [[Stade Dunlop]], [[Montluçon]]
+| arbitre = [[Romain Perpinan]]
+| rapport = [https://epreuves.fff.fr/competition/match/81616589-montlucon-football-clermont-foot-63 Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|29|11|2026}}
+| heure = 16h00
+| équipe 1 = '''[[Football Club de Nantes|FC Nantes]] <small>(L2)</small>'''
+| équipe 2 = [[Football Club Nueillaubiers|FC Nueillaubiers]] <small>(R1)</small>
+| score = 3 - 1
+| score mi-temps = 1 - 0
+| buts 1 = [[Antoine Joujou|Joujou]] {{but|43}}<br>[[Fodé Doucouré|Doucouré]] {{but|54}}<br>[[Dehmaine Assoumani|Assoumani]] {{but|58}}
+| buts 2 = {{but|79}} Lavaud
+| cartons 1 = [[Ibrahima Sissoko|Sissoko]] {{yel|86}}
+| cartons 2 = {{yel|30}} Maziere<br>{{yel|85}} Aumond
+| stade = [[Stade de la Beaujoire]]{{note|groupe="Note"|nom=Délocalisation}}, [[Nantes]]
+| arbitre = [[Paul Benito]]
+| rapport = [https://epreuves.fff.fr/competition/match/81616587-f-c-nueillaubiers-f-c-nantes Rapport]
+}}
+*''Groupe I''
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|28|11|2026}}
+| heure = 17h00
+| équipe 1 = [[Union Sportive de Feurs|US Feurs]] <small>(N2)</small>
+| équipe 2 = '''[[Football Club d'Annecy|FC Annecy]] <small>(L2)</small>'''
+| score = 2 - 3
+| score mi-temps = 1 - 3
+| buts 1 = Guechi {{yel|42||57}}
+| buts 2 = {{but|4|csc}} [[Prince Sergio Domingos|Domingos]]<br>{{but|9}} [[Clément Billemaz|Billemaz]]<br>{{but|15}} [[Zépiqueno Redmond|Redmond]]
+| cartons 1 = Canales {{sent off|2|20|90}}<br>Touati {{sent off|0|88}}<br>Bonnepart {{yel|90}}<br>Deschamps {{yel|90}}
+| cartons 2 = {{yel|20}} [[Zépiqueno Redmond|Redmond]]<br>{{yel|27}} [[Pascal Mozie|Mozie]]<br>{{yel|87}} [[Mohamed Koné|Koné]]<br>{{sent off|0|88}} [[Mattéo Veillon|Veillon]]
+| stade = Stade Maurice Rousson, [[Feurs]]
+| arbitre = [[Soulaimane Chamel]]
+| rapport = [https://epreuves.fff.fr/competition/match/81616963-u-s-feurs-f-c-d-annecy Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|28|11|2026}}
+| heure = 18h00
+| équipe 1 = '''[[Football Bourg-en-Bresse Péronnas 01|Bourg-en-Bresse 01]] <small>(L3)</small>'''
+| équipe 2 = [[Union sportive Thionville Lusitanos|US Thionville Lusitanos]] <small>(L3)</small>
+| score = 3 - 0
+| score mi-temps = 2 - 0
+| buts 1 = [[Thibaut Ehling|Ehling]] {{but|13||42}}<br>[[Mounir El Hajjami|El Hajjami]] {{but|65}}
+| cartons 1 = [[Noah Dede-Lhomme|Dede-Lhomme]] {{yel|19}}
+| cartons 2 = {{yel|19}} [[Cachito Wanduka|Wanduka]]<br>{{yel|39}} [[Marly Rampont|Rampont]]<br>{{yel|61}} [[Joseph Atangana|Atangana]]<br>{{yel|74}} [[Samed Kiliç|Kiliç]]<br>{{yel|87}} [[Tahirys Dos Santos|Dos Santos]]
+| stade = [[Stade Marcel-Verchère]], [[Bourg-en-Bresse]]
+| arbitre = [[Abdelatif Kherradji]]
+| rapport = [https://epreuves.fff.fr/competition/match/81616965-f-bourg-en-bresse-peronnas-01-u-s-thionville-lusitanos Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|28|11|2026}}
+| heure = 19h00
+| équipe 1 = '''[[Association sportive de Saint-Étienne|AS Saint-Étienne]] <small>(L2)</small>'''
+| équipe 2 = [[Football Club Villefranche Beaujolais|FC Villefranche Beaujolais]] <small>(L3)</small>
+| score = 5 - 0
+| score mi-temps = 2 - 0
+| buts 1 = [[Zuriko Davitashvili|Davitashvili]] {{but|43}}<br>[[Maxime Bernauer|Bernauer]] {{but|45}}<br>[[Tamar Svetlin|Svetlin]] {{but|49}}<br>[[Mahmoud Jaber|Jaber]] {{but|67}}<br>[[Jakob Breum|Breum]] {{but|71}}
+| cartons 2 = {{yel|37}} [[Mathieu Cachbach|Cachbach]]<br>{{yel|58}} [[Mourad Louzif|Louzif]]
+| stade = [[Stade Geoffroy-Guichard]], [[Saint-Étienne]]
+| arbitre = [[Thomas Vincent (arbitre)|Thomas Vincent]]
+| rapport = [https://epreuves.fff.fr/competition/match/81616707-a-s-st-etienne-f-c-villefranche-beaujolais Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|29|11|2026}}
+| heure = 13h30
+| équipe 1 = '''[[Football Club de Saint-Paul-en-Jarez|FC Saint-Paul-en-Jarez]] <small>(R3)</small>'''
+| équipe 2 = [[Chassieu Décines Football Club|Chassieu Décines FC]] <small>(R1)</small>
+| score = 1 - 0
+| score mi-temps = 0 - 0
+| buts 1 = Chibout {{but|61}}
+| cartons 1 = Giffey {{yel|44}}<br>Dupon {{yel|81}}<br>Schrey {{yel|90}}
+| cartons 2 = {{yel|25}} Berkache<br>{{yel|61}} Diarra<br>{{yel|80}} Ponchel<br>{{yel|86}} Damiani
+| stade = Stade des Fraries, [[Saint-Paul-en-Jarez]]
+| arbitre = [[Guillaume Janin]]
+| rapport = [https://epreuves.fff.fr/competition/match/81616964-f-c-st-paul-en-jarez-chassieu-decines-f-c Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|29|11|2026}}
+| heure = 15h00
+| équipe 1 = '''[[Football Club Limonest Dardilly Saint-Didier|FC Limonest DSD]] <small>(N1)</small>'''
+| équipe 2 = [[Hauts Lyonnais]] <small>(N1)</small>
+| score = 2 - 1
+| score mi-temps = 1 - 1
+| buts 1 = Benhmida {{but|20||61}}
+| buts 2 = {{but|35}} Belaroussi
+| cartons 1 = Roselli {{yel|22}}
+| cartons 2 = {{yel|27}} Deville<br>{{yel|61}} Feneuil<br>{{sent off|0|90}} Belaroussi
+| stade = Stade Courtois Fillot, [[Limonest]]
+| arbitre = [[Pierre Legat]]
+| rapport = [https://epreuves.fff.fr/competition/match/81616962-football-club-limonest-dardilly-saint-didier-hauts-lyonnais Rapport]
+}}
+
+== Phase finale ==
+
+=== Trente-deuxièmes de finale ===
+
+==== Participants ====
+
+Les 46 clubs qualifiés du {{8e}} tour sont rejoints par les 18 clubs de [[Championnat de France de football 2026-2027|Ligue 1]] qui entrent à ce tour.
+
+Le tirage au sort a lieu le {{Date|30|11|2026}} à 19 heures au [[Stade Bollaert-Delelis]] stade du tenant du titre le [[Racing Club de Lens|RC Lens]]<ref>{{Lien web |langue=fr |titre=LE TIRAGE DES 32ES DE FINALE CE LUNDI |url=https://www.fff.fr/article/17866-le-tirage-des-32es-de-finale-ce-lundi.html |accès url=libre |site=fff.fr |date=29 novembre 2026 |consulté le=30 novembre 2026}}</ref>.
+
+{{boîte déroulante/début|arrondi=0.6em|titre=Liste des 18 clubs de L1 et des 46 qualifiés du {{8e}} tour, classés par niveau|contenu=}}
+{| class="wikitable centre" style="font-size:100%"
+!scope=col| Division
+!scope=col| Clubs
+|-
+|'''[[Championnat de France de football 2026-2027|Ligue 1]]''' (18)
+| {{Colonnes|nombre=3|*[[Angers Sporting Club de l'Ouest|Angers SCO]]
+*[[Association de la jeunesse auxerroise|AJ Auxerre]]
+*[[Stade brestois 29]]
+*[[Le Havre Athletic Club (football)|Le Havre AC]]
+*[[Le Mans Football Club|Le Mans FC]]
+*[[Racing Club de Lens|RC Lens]]
+*[[LOSC Lille]]
+*[[Football Club de Lorient|FC Lorient]]
+*[[Olympique lyonnais]]
+*[[Olympique de Marseille]]
+*[[Association sportive de Monaco Football Club|AS Monaco]]
+*[[Olympique Gymnaste Club de Nice|OGC Nice]]
+*[[Paris Football Club|Paris FC]]
+*[[Paris Saint-Germain Football Club|Paris Saint-Germain]]
+*[[Stade rennais Football Club|Stade rennais FC]]
+*[[Racing Club de Strasbourg Alsace|RC Strasbourg]]
+*[[Toulouse Football Club|Toulouse FC]]
+*[[Espérance sportive Troyes Aube Champagne|ESTAC Troyes]]}}
+|-
+|'''[[Championnat de France de football de deuxième division 2026-2027|Ligue 2]]''' (9)
+| {{Colonnes|nombre=3|* [[Football Club d'Annecy|FC Annecy]]
+* [[Clermont Foot 63]]
+* [[Montpellier Hérault Sport Club|Montpellier HSC]]
+* [[Association sportive Nancy-Lorraine|AS Nancy-Lorraine]]
+* [[Football Club de Nantes|FC Nantes]]
+* [[Red Star Football Club|Red Star FC]]
+* [[Stade de Reims]]
+* [[Association sportive de Saint-Étienne|AS Saint-Étienne]]
+* [[Football Club Sochaux-Montbéliard|FC Sochaux-Montbéliard]]}}
+|-
+|'''[[Championnat de France de football de troisième division 2026-2027|Ligue 3]]''' (9)
+| {{Colonnes|nombre=3|* [[Football Bourg-en-Bresse Péronnas 01|Bourg-en-Bresse 01]]
+* [[Association sportive de Cannes (football)|AS Cannes]]
+* [[Union sportive concarnoise|US Concarneau]]
+* [[Football Club Fleury 91|FC Fleury 91]]
+* [[Union sportive Orléans Loiret football|US Orléans]]
+* [[Union sportive Quevilly Rouen Métropole|Quevilly Rouen Métropole]]
+* [[Football Club de Rouen 1899|FC Rouen 1899]]
+* [[Valenciennes Football Club|Valenciennes FC]]
+* [[Football Club Versailles 78|FC Versailles 78]]}}
+|-
+|'''[[Championnat de France de football de quatrième division 2026-2027|National 1]]''' (8)
+| {{Colonnes|nombre=3|* [[Aviron bayonnais Football Club|Aviron bayonnais FC]]
+* [[Football Club de Chambly Oise|FC Chambly Oise]]
+* [[Voltigeurs castelbriantais|Voltigeurs de Châteaubriant]]
+* [[Stade athlétique spinalien|SAS Épinal]]
+* [[Football Club Limonest Dardilly Saint-Didier|FC Limonest DSD]]
+* [[Nîmes Olympique]]
+* [[Racing Club de France (football)|Racing CF]]
+* [[Saint-Pryvé Saint-Hilaire Football Club|Saint-Pryvé Saint-Hilaire FC]]}}
+|-
+|'''[[Championnat de France de football de cinquième division 2026-2027|National 2]]''' (10)
+| {{Colonnes|nombre=3|* [[Les Genêts d'Anglet]]
+* [[Racing Besançon]]
+* [[Union Sportive Castanéenne|US Castanet]]
+* [[Lannion Football Club|Lannion FC]]
+* [[La Saint-Pierre de Milizac|Saint-Pierre de Milizac]]
+* [[Club athlétique de Pontarlier|CA Pontarlier]]
+* [[Riviera Football Club|Riviera FC]]
+* [[Sablé Football Club|Sablé FC]]
+* [[Association sportive de Saint-Ouen-l'Aumône|AS Saint-Ouen-l'Aumône]]
+* [[Entente sportive thaonnaise|ES Thaon]]}}
+|-
+|'''[[Structure des championnats de football en France#Les_divisions_régionales|Régional 1]]''' (7)
+| {{Colonnes|nombre=3|* [[Stade bordelais (football)|Stade bordelais]]
+* [[Football Club de Bressuire|FC Bressuire]]
+* [[Union Cosnoise Sportive|UCS Cosne]]
+* [[Union sportive Marseille Endoume Catalans|US Endoume]]
+* {{Lien|trad=CO Les Ulis|fr=Club Omnisports des Ulis|texte=CO Les Ulis}}
+* [[Union sportive Reipertswiller|US Reipertswiller]]
+* [[Union sportive du Pays de Saint-Omer|US Pays de Saint-Omer]]}}
+|-
+|'''[[Structure des championnats de football en France#Les_divisions_régionales|Régional 2]]''' (1)
+| {{Colonnes|nombre=2|* [[Oberlauterbach#Sport|US Oberlauterbach-Eberbach]]}}
+|-
+|'''[[Structure des championnats de football en France#Les_divisions_régionales|Régional 3]]''' (1)
+| {{Colonnes|nombre=2|* [[Football Club de Saint-Paul-en-Jarez|FC Saint-Paul-en-Jarez]]}}
+|-
+|'''Outre-mer''' (1)
+| {{Colonnes|nombre=2|*[[La Tamponnaise]] <small>([[Championnat de La Réunion de football|R1 La Réunion]])</small>}}
+|-
+|}
+{{Boîte déroulante/fin}}
+
+Les {{nobr|64 équipes}} sont répartis dans trois groupes géographiques et de niveau équilibré<ref>{{Lien web |langue=fr |titre=32ES DE FINALE : LES GROUPES POUR LE TIRAGE |url=https://www.fff.fr/article/17874-32es-de-finale-les-groupes-pour-le-tirage.html |accès url=libre |site=fff.fr |date=30 novembre 2026 |consulté le=30 novembre 2026}}</ref>.
+
+{{boîte déroulante/début|largeur=80%|alignB=center|arrondi=0.6em|titre=Les 3 groupes du tirage au sort|contenu=}}
+{| class="wikitable center toccolours" style="font-size:80%"
+! scope="col" width="200px"|Groupe A
+! scope="col" width="200px"|Groupe B
+! scope="col" width="200px"|Groupe C
+|-
+| {{liste simple|
+*[[Association de la jeunesse auxerroise|AJ Auxerre]] (L1)
+*[[Association sportive de Monaco Football Club|AS Monaco]] (L1)
+*[[Espérance sportive Troyes Aube Champagne|ESTAC Troyes]] (L1)
+*[[Olympique Gymnaste Club de Nice|OGC Nice]] (L1)
+*[[Olympique de Marseille]] (L1)
+*[[Toulouse Football Club|Toulouse FC]] (L1)
+*[[Association sportive de Saint-Étienne|AS Saint-Étienne]] (L2)
+*[[Football Club d'Annecy|FC Annecy]] (L2)
+*[[Montpellier Hérault Sport Club|Montpellier HSC]] (L2)
+*[[Association sportive de Cannes (football)|AS Cannes]] (L3)
+*[[Football Bourg-en-Bresse Péronnas 01|Bourg-en-Bresse 01]] (L3)
+*[[Union sportive Orléans Loiret football|US Orléans]] (L3)
+*[[Football Club Limonest Dardilly Saint-Didier|FC Limonest DSD]] (N1)
+*[[Nîmes Olympique]] (N1)
+*[[Saint-Pryvé Saint-Hilaire Football Club|Saint-Pryvé Saint-Hilaire FC]] (N1)
+*[[Club athlétique de Pontarlier|CA Pontarlier]] (N2)
+*[[Union Sportive Castanéenne|US Castanet]] (N2)
+*[[Riviera Football Club|Riviera FC]] (N2)
+*[[Union Cosnoise Sportive|UCS Cosne]] (R1)
+*[[Union sportive Marseille Endoume Catalans|US Endoume]] (R1)
+*[[Football Club de Saint-Paul-en-Jarez|FC Saint-Paul-en-Jarez]] (R3)
+*[[La Tamponnaise]] (La Réunion)
+}}
+| {{liste simple|
+*[[Angers Sporting Club de l'Ouest|Angers SCO]] (L1)
+*[[Football Club de Lorient|FC Lorient]] (L1)
+*[[Le Mans Football Club|Le Mans FC]] (L1)
+*[[Paris Saint-Germain Football Club|Paris Saint-Germain]] (L1)
+*[[Stade brestois 29]] (L1)
+*[[Stade rennais Football Club|Stade rennais FC]] (L1)
+*[[Clermont Foot 63]] (L2)
+*[[Football Club de Nantes|FC Nantes]] (L2)
+*[[Red Star Football Club|Red Star FC]] (L2)
+*[[Football Club Fleury 91|FC Fleury 91]] (L3)
+*[[Football Club Versailles 78|FC Versailles 78]] (L3)
+*[[Union sportive concarnoise|US Concarneau]] (L3)
+*[[Aviron bayonnais Football Club|Aviron bayonnais FC]] (N1)
+*[[Voltigeurs castelbriantais|Voltigeurs de Châteaubriant]] (N1)
+*[[Les Genêts d'Anglet]] (N2)
+*[[Lannion Football Club|Lannion FC]] (N2)
+*[[La Saint-Pierre de Milizac|Saint-Pierre de Milizac]] (N2)
+*[[Sablé Football Club|Sablé FC]] (N2)
+*[[Football Club de Bressuire|FC Bressuire]] (R1)
+*[[Stade bordelais (football)|Stade bordelais]] (R1)
+<br><br>
+}}
+| {{liste simple|
+*[[Le Havre Athletic Club (football)|Le Havre AC]] (L1)
+*[[LOSC Lille]] (L1)
+*[[Olympique lyonnais]] (L1)
+*[[Paris Football Club|Paris FC]] (L1)
+*[[Racing Club de Lens|RC Lens]] (L1)
+*[[Racing Club de Strasbourg Alsace|RC Strasbourg]] (L1)
+*[[Association sportive Nancy-Lorraine|AS Nancy-Lorraine]] (L2)
+*[[Football Club Sochaux-Montbéliard|FC Sochaux-Montbéliard]] (L2)
+*[[Stade de Reims]] (L2)
+*[[Football Club de Rouen 1899|FC Rouen 1899]] (L3)
+*[[Union sportive Quevilly Rouen Métropole|Quevilly Rouen Métropole]] (L3)
+*[[Valenciennes Football Club|Valenciennes FC]] (L3)
+*[[Football Club de Chambly Oise|FC Chambly Oise]] (N1)
+*[[Racing Club de France (football)|Racing CF]] (N1)
+*[[Stade athlétique spinalien|SAS Épinal]] (N1)
+*[[Entente sportive thaonnaise|ES Thaon]] (N2)
+*[[Racing Besançon]] (N2)
+*[[Association sportive de Saint-Ouen-l'Aumône|AS Saint-Ouen-l'Aumône]] (N2)
+*{{Lien|trad=CO Les Ulis|fr=Club Omnisports des Ulis|texte=CO Les Ulis}} (R1)
+*[[Union sportive du Pays de Saint-Omer|US Pays de Saint-Omer]] (R1)
+*[[Union sportive Reipertswiller|US Reipertswiller]] (R1)
+*[[Oberlauterbach#Sport|US Oberlauterbach-Eberbach]] (R2)
+}}
+|}
+{{Boîte déroulante/fin}}
+
+==== Rencontres ====
+
+*''Groupe A''
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|18|12|2026}}
+| heure = 18h00
+| équipe 1 = '''[[Olympique Gymnaste Club de Nice|OGC Nice]] <small>(1)</small>'''
+| équipe 2 = [[Toulouse Football Club|Toulouse FC]] <small>(1)</small>
+| score = 3 - 1
+| score mi-temps = 1 - 0
+| buts 1 = ({{passe décisive}} [[Mohammed Amoura|Amoura]]) [[Sofiane Diop|Diop]] {{but|41}}<br>({{passe décisive}} [[Jonathan Clauss|Clauss]]) [[Ali Abdi|Abdi]] {{but|71}}<br>({{passe décisive}} [[Hicham Boudaoui|Boudaoui]]) [[Nathan Ngoumou|Ngoumou]] {{but|90+3}}
+| buts 2 = {{but|69}} [[Sion Oppong|Oppong]]
+| cartons 1 = 
+| cartons 2 = 
+| stade = [[Allianz Riviera]], [[Nice]]
+| affluence = 15157
+| diffuseur = [[BeIn Sports (France)|BeIn Sports]]
+| arbitre = [[Jérémie Pignard]]
+| rapport = [https://epreuves.fff.fr/competition/match/82021223-o-g-c-nice-cote-d-azur-toulouse-f-c/match Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|18|12|2026}}
+| heure = 18h00
+| équipe 1 = '''[[Nîmes Olympique]] <small>(4)</small>'''
+| équipe 2 = [[Association sportive de Cannes (football)|AS Cannes]] <small>(3)</small>
+| score = 1 - 1
+| score mi-temps = 1 - 0
+| score tab = 8 - 7
+| buts 1 = ({{passe décisive}} [[Najib Bennour|Bennour]]) [[Othmane Benhamza|Benhamza]] {{but|1}}
+| buts 2 = {{but|56}} [[Raphaël Gerbeaud|Gerbeaud]]
+| cartons 1 = [[Othmane Benhamza|Benhamza]] {{yel|13}}<br>[[Maxime Corain|Corain]] {{yel|90+1}}
+| cartons 2 = {{yel|3}} [[Cheikh N'Doye|N'Doye]]<br>{{yel|13}} [[Malhory Noc|Noc]]<br>{{yel|29}} [[Loup Hervieu|Hervieu]]
+| tirs au but 1 = [[Vincent Pirès|Pirès]] {{pengoal}}<br>[[Karim Tlili|Tlili]] {{pengoal}}<br>[[Othmane Benhamza|Benhamza]] {{pengoal}}<br>[[Evrald Loubacky|Loubacky]] {{pengoal}}<br>[[Clément Depres|Depres]] {{pengoal}}<br>[[Ansoumana Dansokho|Dansokho]] {{pengoal}}<br>[[Pierre Mbemba|Mbemba]] {{pengoal}}<br>[[Diaby Doucouré|Doucouré]] {{pengoal}}
+| tirs au but 2 = {{pengoal}} [[Raphaël Gerbeaud|Gerbeaud]]<br>{{pengoal}} [[Samuel Dié|Dié]]<br>{{pengoal}} [[Yanis Hadjem|Hadjem]]<br>{{pengoal}} [[Cédric Gonçalves|Gonçalves]]<br>{{pengoal}} [[Brice Oggad|Oggad]]<br>{{pengoal}} [[Houssen Abderrahmane|Abderrahmane]]<br>{{pengoal}} [[Loup Hervieu|Hervieu]]<br>{{penmiss}} [[Almike N'Diaye|N'Diaye]]
+| stade = [[Stade des Antonins]], [[Nîmes]]
+| affluence = 6350
+| diffuseur = [[BeIn Sports (France)|BeIn Sports]]
+| arbitre = [[Rémi Landry]]
+| rapport = [https://epreuves.fff.fr/competition/match/82021226-nimes-o-a-s-cannes/match Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|18|12|2026}}
+| heure = 21h00
+| équipe 1 = [[Club athlétique de Pontarlier|CA Pontarlier]] <small>(5)</small>
+| équipe 2 = '''[[Association sportive de Saint-Étienne|AS Saint-Étienne]] <small>(2)</small>'''
+| score = 1 - 2
+| score mi-temps = 0 - 1
+| buts 1 = ({{passe décisive}} [[Émilien Monney|Monney]]) [[Valentin Helfer-Lebert|Helfer-Lebert]] {{but|84}}
+| buts 2 = {{but|45||85}} [[Ben Old|Old]] ({{passe décisive}} [[Jakob Breum|Breum]]
+| cartons 1 = [[Virgil Piechocki|Piechocki]] {{yel|18}}<br>[[Jordan Renaudin|Renaudin]] {{yel|24}}<br>[[Julien Chapit|Chapit]] {{yel|61}}<br>[[Lucas Buisson|Buisson]] {{yel|73}}
+| cartons 2 = {{yel|30}} [[Ben Old|Old]]<br>{{yel|58}} [[Maxime Bernauer|Bernauer]]<br>{{yel|90+1}} [[Jakob Breum|Breum]]
+| stade = [[Stade Léo-Lagrange (Besançon)|Stade Léo-Lagrange]], [[Besançon]] {{note|groupe="Note"|nom=Délocalisation}}
+| affluence = 8298
+| diffuseur = [[BeIn Sports (France)|BeIn Sports]]
+| arbitre = [[Brendan Roffet]]
+| rapport = [https://epreuves.fff.fr/competition/match/82021225-c-a-de-pontarlier-a-s-st-etienne/match Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|19|12|2026}}
+| heure = 15h30
+| équipe 1 = [[Football Club Limonest Dardilly Saint-Didier|FC Limonest DSD]] <small>(4)</small>
+| équipe 2 = '''[[Football Club d'Annecy|FC Annecy]] <small>(2)</small>'''
+| score = 1 - 1
+| score mi-temps = 0 - 1
+| score tab = 2 - 4
+| buts 1 = ({{passe décisive}} [[Maxime Blanc|Blanc]]) [[Théo Braillon|Braillon]] {{but|49}}
+| buts 2 = {{but|18}} [[Clément Billemaz|Billemaz]] ({{passe décisive}} [[Souleymane Fofana|Fofana]])
+| cartons 1 = 
+| cartons 2 = {{yel|37}} [[Souleymane Fofana|Fofana]]
+| tirs au but 1 = [[Alexandre Roselli|Roselli]] {{penmiss}}<br>[[Jordan RadojevićRadojević]] {{penmiss}}<br>[[Florian Raspentino|Raspentino]] {{pengoal}}<br>[[Davis Abanda|Abanda]] {{pengoal}}
+| tirs au but 2 = {{pengoal}} [[Antoine Larose|Larose]]<br>{{pengoal}} [[Thibault Rambaud|Rambaud]]<br>{{penmiss}} [[Paul Venot|Venot]]<br>{{pengoal}} [[Pascal Mozie|Mozie]]<br>{{pengoal}} [[Adam Yahi|Yahi]]
+| stade = [[Parc des sports Courtois Fillot]], [[Limonest]]
+| affluence = 
+| diffuseur = [[BeIn Sports (France)|BeIn Sports]]
+| arbitre = [[Benoît Millot]]
+| rapport = [https://epreuves.fff.fr/competition/match/82021216-football-club-limonest-dardilly-saint-didier-f-c-d-annecy/match Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|19|12|2026}}
+| heure = 15h30
+| équipe 1 = '''[[Montpellier Hérault Sport Club|Montpellier HSC]] <small>(2)</small>'''
+| équipe 2 = [[La Tamponnaise]] <small>(Réunion)</small>
+| score = 4 - 2
+| score mi-temps = 1 - 1
+| buts 1 = ({{passe décisive}} [[Mamadou Camara (football, 2001)|Camara]]) [[Everson Jr|Everson]] {{but|17}}<br>({{passe décisive}} [[Noah Vidal-Cartoux|Vidal-Cartoux]]) [[Mamadou Camara (football, 2001)|Camara]] {{but|68||71|pen}}<br>[[Jérémy Hatchi|Hatchi]]) [[Grégory Ayem|Ayem]] {{but|88}}
+| buts 2 = {{but|5}} [[Loïc Rivière|Rivière]]<br>{{but|75}} [[Mehdi Haddadou|Haddadou]]
+| cartons 1 = [[Massaoly Diarra|Diarra]] {{yel|27}}
+| cartons 2 = {{yel|77}} [[Wilson Dany|Dany]]
+| stade = [[Stade de la Mosson]], [[Montpellier]]
+| affluence = 
+| diffuseur = [[BeIn Sports (France)|BeIn Sports]]
+| arbitre = [[Mickaël Leleu]]
+| rapport = [https://epreuves.fff.fr/competition/match/82021219-montpellier-herault-s-c-la-tamponnaise/match Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|19|12|2026}}
+| heure = 15h30
+| équipe 1 = '''[[Saint-Pryvé Saint-Hilaire Football Club|Saint-Pryvé Saint-Hilaire FC]] <small>(4)</small>'''
+| équipe 2 = [[Union sportive Orléans Loiret football|US Orléans]] <small>(3)</small>
+| score = 1 - 1
+| score mi-temps = 0 - 1
+| score tab = 3 - 1
+| buts 1 = [[Carnejy Antoine|Antoine]] {{but|90+2|pen}}
+| buts 2 = {{but|45+1|pen}} [[Robin Legendre|Legendre]]
+| cartons 1 = [[Thibault Lemesle|Lemesle]] {{sent off|0|27}}<br>[[Younesse Sabri|Sabri]] {{yel|45}}<br>[[Thomas Colléaux|Colléaux]] {{yel|60}}
+| cartons 2 = {{yel|52}} [[Mamadou Sylla|Sylla]]<br>{{yel|60}} [[Mehdi Baaloudj|Baaloudj]]<br>{{yel|90+2}} [[Abou Ba|Ba]]
+| tirs au but 1 = [[Antoine Bernasqué|Bernasqué]] {{pengoal}}<br>[[Mody Doucouré|Doucouré]] {{pengoal}}<br>[[Carnejy Antoine|Antoine]] {{pengoal}}
+| tirs au but 2 = {{penmiss}} [[Guillaume Khous|Khous]]<br>{{pengoal}} [[Mamadou Sylla|Sylla]]<br>{{penmiss}} [[Adham Ribeiro|Ribeiro]]<br>{{penmiss}} [[Mathéo Guiheneuf|Guiheneuf]]
+| stade = Stade du Grand Clos, [[Saint-Pryvé-Saint-Mesmin]]
+| affluence = 
+| diffuseur = [[BeIn Sports (France)|BeIn Sports]]
+| arbitre = [[Jérôme Brisard]]
+| rapport = [https://epreuves.fff.fr/competition/match/82021221-st-pryve-st-hilaire-f-c-u-s-orleans-loiret-football/match Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|19|12|2026}}
+| heure = 18h00
+| équipe 1 = [[Football Club de Saint-Paul-en-Jarez|FC Saint-Paul-en-Jarez]] <small>(8)</small>
+| équipe 2 = '''[[Espérance sportive Troyes Aube Champagne|ESTAC Troyes]] <small>(1)</small>'''
+| score = 0 - 7
+| score mi-temps = 0 - 3
+| buts 1 = 
+| buts 2 = 
+| cartons 1 = 
+| cartons 2 = 
+| stade = [[Stade Geoffroy-Guichard]], [[Saint-Étienne]]{{note|groupe="Note"|nom=Délocalisation}}
+| affluence = 
+| diffuseur = [[BeIn Sports (France)|BeIn Sports]]
+| arbitre = [[Florent Batta]]
+| rapport = [https://epreuves.fff.fr/competition/match/82021220-f-c-st-paul-en-jarez-espe-s-troyes-aube-champagne/match Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|19|12|2026}}
+| heure = 18h00
+| équipe 1 = [[Union Cosnoise Sportive|UCS Cosne]] <small>(6)</small>
+| équipe 2 = '''[[Association de la jeunesse auxerroise|AJ Auxerre]] <small>(1)</small>'''
+| score = 0 - 0
+| score mi-temps = 0 - 0
+| score tab = 4 - 5
+| buts 1 = 
+| buts 2 = 
+| cartons 1 = 
+| cartons 2 = 
+| stade = [[Stade de l'Abbé-Deschamps]], [[Auxerre]]{{note|groupe="Note"|nom=Délocalisation}}
+| affluence = 
+| diffuseur = [[BeIn Sports (France)|BeIn Sports]]
+| arbitre = [[Abdelatif Kherradji]]
+| rapport = [https://epreuves.fff.fr/competition/match/82021224-cosne-u-c-s-football-a-j-auxerre/match Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|20|12|2026}}
+| heure = 14h45
+| équipe 1 = [[Union Sportive Castanéenne|US Castanet]] <small>(5)</small>
+| équipe 2 = [[Olympique de Marseille]] <small>(1)</small>
+| score = 
+| score mi-temps = 
+| buts 1 = 
+| buts 2 = 
+| cartons 1 = 
+| cartons 2 = 
+| stade = [[Stadium de Toulouse|Stadium]], [[Toulouse]]{{note|groupe="Note"|nom=Délocalisation}}
+| affluence = 
+| diffuseur = [[BeIn Sports (France)|BeIn Sports]], [[France 3 Régions]]
+| arbitre = [[Aurélien Petit]]
+| rapport = [https://epreuves.fff.fr/competition/match/82021222-u-s-castaneenne-o-de-marseille-o-m/match Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|20|12|2026}}
+| heure = 17h30
+| équipe 1 = [[Union sportive Marseille Endoume Catalans|US Endoume]] <small>(6)</small>
+| équipe 2 = [[Football Bourg-en-Bresse Péronnas 01|Bourg-en-Bresse 01]] <small>(3)</small>
+| score = 
+| score mi-temps = 
+| buts 1 = 
+| buts 2 = 
+| cartons 1 = 
+| cartons 2 = 
+| stade = Stade Malpassé, [[Marseille]]{{note|groupe="Note"|nom=Délocalisation}}
+| affluence = 
+| diffuseur = [[BeIn Sports (France)|BeIn Sports]]
+| arbitre = [[Gaël Angoula]]
+| rapport = [https://epreuves.fff.fr/competition/match/82021217-u-s-marseille-endoume-catalans-f-bourg-en-bresse-peronnas-01/match Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|20|12|2026}}
+| heure = 17h30
+| équipe 1 = [[Riviera Football Club|Riviera FC]] <small>(5)</small>
+| équipe 2 = [[Association sportive de Monaco Football Club|AS Monaco]] <small>(1)</small>
+| score = 
+| score mi-temps = 
+| buts 1 = 
+| buts 2 = 
+| cartons 1 = 
+| cartons 2 = 
+| stade = [[Stade Charles-Ehrmann]], [[Nice]]{{note|groupe="Note"|nom=Délocalisation}}
+| affluence = 
+| diffuseur = [[BeIn Sports (France)|BeIn Sports]]
+| arbitre = [[Azzedine Souifi]]
+| rapport = [https://epreuves.fff.fr/competition/match/82021218-riviera-football-club-a-s-monaco-f-c/match Rapport]
+}}
+*''Groupe B''
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|18|12|2026}}
+| heure = 20h45
+| équipe 1 = '''[[Clermont Foot 63]] <small>(2)</small>'''
+| équipe 2 = [[Red Star Football Club|Red Star FC]] <small>(2)</small>
+| score = 6 - 1
+| score mi-temps = 2 - 0
+| buts 1 = ({{passe décisive}} [[Maïdine Douane|Douane]]) [[Rominigue Kouamé|R.Kouamé]] {{but|2}}<br>({{passe décisive}} [[Marouane Admar|Admar]]) [[Abdellah Baallal|Baallal]] {{but|45+1||55}}<br>[[Ibrahim Coulibaly (football)|Coulibaly]] {{but|48}}<br>({{passe décisive}} [[Maïdine Douane|Douane]]) [[Enzo Cantero|Cantero]] {{but|89}}<br>({{passe décisive}} [[Maïdine Douane|Douane]]) [[Loïc Kouamé|L.Kouamé]] {{but|90+3}}
+| buts 2 = {{but|70}} [[Kévin Cabral|Cabral]] ({{passe décisive}} [[Kémo Cissé|Cissé]])
+| cartons 1 = [[Florian Bianchini|Bianchini]] {{yel|6}}<br>[[Ivan M'Bahia|M'Bahia]] {{yel|26}}<br>[[Abdellah Baallal|Baallal]] {{yel|39}}<br>[[Jean Grillot|Grillot]] {{yel|72}}
+| cartons 2 = {{yel|39}} [[Islamdine Halifa|Halifa]]<br>{{yel|85}} [[Damien Durand|Durand]]
+| stade = [[Stade Gabriel-Montpied]], [[Clermont-Ferrand]]
+| affluence = 2762
+| diffuseur = [[BeIn Sports (France)|BeIn Sports]]
+| arbitre = [[Hakim Ben El Hadj]]
+| rapport = [https://epreuves.fff.fr/competition/match/82021263-clermont-foot-63-red-star-f-c/match Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|18|12|2026}}
+| heure = 20h45
+| équipe 1 = '''[[Aviron bayonnais Football Club|Aviron bayonnais FC]] <small>(4)</small>'''
+| équipe 2 = [[Angers Sporting Club de l'Ouest|Angers SCO]] <small>(1)</small>
+| score = 3 - 0
+| score mi-temps = 0 - 0
+| buts 1 = [[Mario Fortunato|Fortunato]] {{but|50}}<br>[[Youssouf Koné|Koné]] {{but|78}}<br>({{passe décisive}} [[Youssouf Koné|Koné]]) [[Mehdi Nfati|Nfati]] {{but|88}}
+| buts 2 = 
+| cartons 1 = [[Sacha Inquel|Inquel]] {{yel|45}}
+| cartons 2 = {{yel|18}} [[Lilian Raolisoa|Raolisoa]]<br>{{yel|37}} [[Yassin Belkhdim|Belkhdim]]<br>{{yel|37}} [[Harouna Djibirin|Djibirin]]
+| stade = Stade Didier-Deschamps, [[Bayonne]]
+| affluence = 2214
+| diffuseur = [[BeIn Sports (France)|BeIn Sports]]
+| arbitre = [[Pierre Gaillouste]]
+| rapport = [https://epreuves.fff.fr/competition/match/82021265-aviron-bayonnais-angers-s-c-o/match Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|18|12|2026}}
+| heure = 20h45
+| équipe 1 = '''[[Football Club Versailles 78|FC Versailles 78]] <small>(3)</small>'''
+| équipe 2 = [[Football Club de Nantes|FC Nantes]] <small>(2)</small>
+| score = 3 - 0
+| score mi-temps = 1 - 0
+| buts 1 = ({{passe décisive}} [[Jérémi Santini|Santini]]) [[Cédric Odzoumo|Odzoumo]] {{but|11}}<br>({{passe décisive}} [[Jérémi Santini|Santini]]) [[Shelton Guillaume|Guillaume]] {{but|41}}<br>[[Maxime Dupé|Dupé]] {{but|64|csc}}
+| buts 2 = 
+| cartons 1 = [[Abdourahmane Barry|Barry]] {{yel|16}}<br>[[Emric Goumot|Goumot]] {{yel|58}}
+| cartons 2 = {{yel|37}} [[Johann Lepenant|Lepenant]]<br>{{yel|68}} [[Ibrahima Sissoko|Sissoko]]
+| stade = [[Stade Charléty]], [[Paris]]{{note|groupe="Note"|nom=Délocalisation}}
+| affluence = 6764
+| diffuseur = [[BeIn Sports (France)|BeIn Sports]]
+| arbitre = [[Mathieu Vernice]]
+| rapport = [https://epreuves.fff.fr/competition/match/82021267-versailles-78-f-c-f-c-nantes/match Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|18|12|2026}}
+| heure = 20h45
+| équipe 1 = [[Stade bordelais (football)|Stade bordelais]] <small>(6)</small>
+| équipe 2 = '''[[Football Club de Lorient|FC Lorient]] <small>(1)</small>'''
+| score = 1 - 5
+| score mi-temps = 0 - 3
+| buts 1 = ({{passe décisive}} [[Jordan Pinol|Pinol]]) [[Robin Lavignette|Lavignette]] {{but|70}}
+| buts 2 = {{but|22}} [[Isak Jensen|Jensen]] ({{passe décisive}} [[Mamadou Koné|Koné]])<br>{{but|30||42}} [[Mamadou Koné|Koné]] ({{passe décisive}} [[Théo Le Bris|Le Bris]]) ({{passe décisive}} [[Alec Georgen|Georgen]])<br>{{but|62}} [[Gabin Bernardeau|Bernardeau]] ({{passe décisive}} [[Lucas Leaudais|Leaudais]])<br>{{but|68}} [[Aiyegun Tosin|Tosin]]
+| cartons 1 = [[Gaëtan Lacroix|Lacroix]] {{yel|7}}<br>[[Yassine Daifi|Daifi]] {{yel|44}}
+| cartons 2 = 
+| stade = [[Stade Sainte-Germaine]], [[Le Bouscat]]
+| affluence = 2114
+| diffuseur = [[BeIn Sports (France)|BeIn Sports]]
+| arbitre = [[Pierre Retail]]
+| rapport = [https://epreuves.fff.fr/competition/match/82021268-stade-bordelais-f-c-lorient-bretagne-sud/match Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|19|12|2026}}
+| heure = 18h00
+| équipe 1 = [[Voltigeurs castelbriantais|Voltigeurs de Châteaubriant]] <small>(4)</small>
+| équipe 2 = '''[[Stade brestois 29]] <small>(1)</small>'''
+| score = 0 - 1
+| score mi-temps = 0 - 0
+| buts 1 = 
+| buts 2 = 
+| cartons 1 = 
+| cartons 2 = 
+| stade = Stade de la Ville en Bois, [[Châteaubriant]]
+| affluence = 
+| diffuseur = [[BeIn Sports (France)|BeIn Sports]]
+| arbitre = [[Faouzi Benchabane]]
+| rapport = [https://epreuves.fff.fr/competition/match/82021261-voltigeurs-de-chateaubriant-st-brestois-29/match Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|19|12|2026}}
+| heure = 18h00
+| équipe 1 = [[Lannion Football Club|Lannion FC]] <small>(5)</small>
+| équipe 2 = '''[[Le Mans Football Club|Le Mans FC]] <small>(1)</small>'''
+| score = 0 - 2
+| score mi-temps = 0 - 0
+| buts 1 = 
+| buts 2 = 
+| cartons 1 = 
+| cartons 2 = 
+| stade = Stade René Guillou, [[Lannion]]
+| affluence = 
+| diffuseur = [[BeIn Sports (France)|BeIn Sports]]
+| arbitre = [[Gabriel Henry]]
+| rapport = [https://epreuves.fff.fr/competition/match/82021262-lannion-f-c-le-mans-football-club/match Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|19|12|2026}}
+| heure = 21h00
+| équipe 1 = [[La Saint-Pierre de Milizac|Saint-Pierre de Milizac]] <small>(5)</small>
+| équipe 2 = '''[[Paris Saint-Germain Football Club|Paris Saint-Germain]] <small>(1)</small>
+| score = 0 - 6
+| score mi-temps = 0 - 2
+| buts 1 = 
+| buts 2 = 
+| cartons 1 = 
+| cartons 2 = 
+| stade = [[Stade Francis-Le Blé]], [[Brest]]{{note|groupe="Note"|nom=Délocalisation}}
+| affluence = [[BeIn Sports (France)|BeIn Sports]]
+| arbitre = [[Guillaume Paradis]]
+| rapport = [https://epreuves.fff.fr/competition/match/82021270-la-st-pierre-de-milizac-paris-saint-germain-fc/match Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|20|12|2026}}
+| heure = 14h45
+| équipe 1 = [[Sablé Football Club|Sablé FC]] <small>(5)</small>
+| équipe 2 = [[Stade rennais Football Club|Stade rennais FC]] <small>(1)</small>
+| score = 
+| score mi-temps = 
+| buts 1 = 
+| buts 2 = 
+| cartons 1 = 
+| cartons 2 = 
+| stade = [[Stade Rémy Lambert]], [[Sable-sur-Sarthe]]
+| affluence = 
+| diffuseur = [[BeIn Sports (France)|BeIn Sports]], [[France 3 Régions]]
+| arbitre = [[Jérémy Stinat]]
+| rapport = [https://epreuves.fff.fr/competition/match/82021266-sable-s-sarthe-f-c-st-rennais-f-c/match Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|20|12|2026}}
+| heure = 17h30
+| équipe 1 = [[Football Club de Bressuire|FC Bressuire]] <small>(6)</small>
+| équipe 2 = [[Les Genêts d'Anglet]] <small>(5)</small>
+| score = 
+| score mi-temps = 
+| buts 1 = 
+| buts 2 = 
+| cartons 1 = 
+| cartons 2 = 
+| stade = Stade Alain Métayer, [[Bressuire]]
+| affluence = 
+| diffuseur = [[BeIn Sports (France)|BeIn Sports]]
+| arbitre = [[Mikaël Lesage]]
+| rapport = [https://epreuves.fff.fr/competition/match/82021264-f-c-bressuire-les-genets-d-anglet-football/match Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|20|12|2026}}
+| heure = 17h30
+| équipe 1 = [[Football Club Fleury 91|FC Fleury 91]] <small>(3)</small>
+| équipe 2 = [[Union sportive concarnoise|US Concarneau]] <small>(3)</small>
+| score = 
+| score mi-temps = 
+| buts 1 = 
+| buts 2 = 
+| cartons 1 = 
+| cartons 2 = 
+| stade = [[Essonne Stadium]], [[Fleury-Mérogis]]
+| affluence = 
+| diffuseur = [[BeIn Sports (France)|BeIn Sports]]
+| arbitre = [[Marc Bollengier]]
+| rapport = [https://epreuves.fff.fr/competition/match/82021269-fleury-91-f-c-u-s-concarnoise-beuzecquoise/match Rapport]
+}}
+*''Groupe C''
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|18|12|2026}}
+| heure = 18h00
+| équipe 1 = '''[[Stade de Reims]] <small>(2)</small>'''
+| équipe 2 = [[Football Club de Rouen 1899|FC Rouen 1899]] <small>(3)</small>
+| score = 2 - 2
+| score mi-temps = 0 - 1
+| score tab = 5 - 3
+| buts 1 = ({{passe décisive}} [[Daouda Guindo|Guindo]]) [[Martial Tia|Tia]] {{but|57}}<br>({{passe décisive}} [[Théo Leoni|Leoni]]) [[Papus Ouattara|Ouattara]] {{but|77}}
+| buts 2 = {{but|5}} [[Malik Tchokounté|Tchokounté]] ({{passe décisive}} [[Salim Diaby|Diaby]])<br>{{but|71}} [[Issiaka Karamoko|Karamoko]]
+| cartons 1 = [[Youssef El Kachati|El Kachati]] {{yel|39}}
+| cartons 2 = {{yel|39}} [[Formose Mendy (football, 1993)|Mendy]]<br>{{yel|56}} [[Salim Diaby|Diaby]]
+| tirs au but 1 = [[Théo Leoni|Leoni]] {{pengoal}}<br>[[Sambou Soumano|Soumano]] {{pengoal}}<br>[[Jean-Tryfose Mambuku|Mambuku]] {{pengoal}}<br>[[John Patrick (football)|Patrick]] {{pengoal}}<br>[[Martial Tia|Tia]] {{pengoal}}
+| tirs au but 2 = {{penmiss}} [[Valentin Fuss|Fuss]]<br>{{pengoal}} [[Zakary Lamgahez|Lamgahez]]<br>{{pengoal}} [[Joël Viana|Viana]]<br>{{pengoal}} [[Amara Touré|Touré]]
+| stade = [[Stade Auguste-Delaune]], [[Reims]]
+| affluence = 5385
+| diffuseur = [[BeIn Sports (France)|BeIn Sports]]
+| arbitre = [[Geoffrey Kubler]]
+| rapport = [https://epreuves.fff.fr/competition/match/82021479-stade-de-reims-f-c-de-rouen-1899/match Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|18|12|2026}}
+| heure = 20h45
+| équipe 1 = [[Oberlauterbach#Sport|US Oberlauterbach-Eberbach]] <small>(7)</small>
+| équipe 2 = '''[[Racing Club de Strasbourg Alsace|RC Strasbourg]] <small>(1)</small>
+| score = 0 - 8
+| score mi-temps = 0 - 4
+| buts 1 = 
+| buts 2 = {{but|19|pen|36}} [[Sebastian Nanasi|Nanasi]]<br>{{but|23}} [[Martial Godo|Godo]] ({{passe décisive}} [[Jacobo Ortega|Ortega]])<br>{{nobr|{{but|29||55||60||67}} [[Jacobo Ortega|Ortega]] ({{passe décisive}} [[Sebastian Nanasi|Nanasi]]) ({{passe décisive}} [[Lucas Høgsberg|Høgsberg]]) ({{passe décisive}} [[Mateo Del Blanco|Del Blanco]])}}<br>{{but|85}} [[Yoann Becker|Becker]] ({{passe décisive}} [[Mateo Del Blanco|Del Blanco]])
+| cartons 1 = 
+| cartons 2 = 
+| stade = [[Stade de la Meinau]], [[Strasbourg]]{{note|groupe="Note"|nom=Délocalisation}}
+| affluence = 15857
+| diffuseur = [[BeIn Sports (France)|BeIn Sports]]
+| arbitre = [[Thomas Vincent (arbitre)|Thomas Vincent]]
+| rapport = [https://epreuves.fff.fr/competition/match/82021484-u-s-oberlauterbach-r-c-strasbourg-alsace/match Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|19|12|2026}}
+| heure = 13h00
+| équipe 1 = '''{{Lien|trad=CO Les Ulis|fr=Club Omnisports des Ulis|texte=CO Les Ulis}} <small>(6)</small>'''
+| équipe 2 = [[Association sportive de Saint-Ouen-l'Aumône|AS Saint-Ouen-l'Aumône]] <small>(5)</small>
+| score = 1 - 0
+| score mi-temps = 1 - 0
+| buts 1 = ({{passe décisive}} [[Benito Lukasi|Lukasi]]) [[Coumada Dole|Dole]] {{but|2}}
+| buts 2 = 
+| cartons 1 = 
+| cartons 2 = {{yel|81}} [[Mady Yatabaré|Yatabaré]]<br>{{yel|90}} [[Benoît Onambélé|Onambélé]]
+| stade = [[Stade Jean-Marc Salinier]], [[Les Ulis]]
+| affluence = 
+| diffuseur = [[BeIn Sports (France)|BeIn Sports]]
+| arbitre = [[Karim Abed]]
+| rapport = [https://epreuves.fff.fr/competition/match/82021482-ulis-c-o-st-ouen-l-aumone-a-s/match Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|19|12|2026}}
+| heure = 15h30
+| équipe 1 = '''[[Football Club de Chambly Oise|FC Chambly Oise]] <small>(4)</small>
+| équipe 2 = [[Stade athlétique spinalien|SAS Épinal]] <small>(4)</small>
+| score = 4 - 0
+| score mi-temps = 2 - 0
+| buts 1 = {{passe décisive}} [[Pierre Lavenant|Lavenant]]) [[Anthony George|George]] {{but|45||74}}<br>({{passe décisive}} [[Anthony George|George]]) [[Jared Khasa|Khasa]] {{but|45+1}}<br>[[Léon Delpech|Delpech]] {{but|61}}
+| buts 2 = 
+| cartons 1 = [[Théo Trinker|Trinker]] {{yel|28}}<br>[[Ababacar Paye|Paye]] {{yel|35}}<br>[[Anderson Goncalves|Goncalves]] {{yel|52}}<br>[[Andrea Marques|Marques]] {{yel|66}}
+| cartons 2 = {{yel|52}} [[Milan Corvino|Corvino]]<br>{{yel|63}} [[Lenny Nangis|Nangis]]<br>{{yel|77}} [[Adel Mahamoud|Mahamoud]]
+| stade = [[Stade Walter Luzi]], [[Chambly (Oise)|Chambly]]
+| affluence = 
+| diffuseur = [[BeIn Sports (France)|BeIn Sports]]
+| arbitre = [[Tifenn Leprodhomme]]
+| rapport = [https://epreuves.fff.fr/competition/match/82021375-f-c-chambly-oise-st-a-epinal/match Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|19|12|2026}}
+| heure = 15h30
+| équipe 1 = '''[[Entente sportive thaonnaise|ES Thaon]] <small>(5)</small>'''
+| équipe 2 = [[Union sportive Quevilly Rouen Métropole|Quevilly Rouen Métropole]] <small>(3)</small>
+| score = 2 - 1
+| score mi-temps = 0 - 1
+| buts 1 = ({{passe décisive}} [[Noah Pesin|Pesin]]) [[Thibaut Barbason|Barbason]] {{but|53}}<br>[[Matt Condi|Condi]] {{but|62}}
+| buts 2 = {{but|2}} [[Djibril Sarr|Sarr]] ({{passe décisive}} [[Mathys Jean-Marie|Jean-Marie]])
+| cartons 1 = [[Diego Alves|Alves]] {{yel|37}}<br>[[Alexandre Leroy|Leroy]] {{yel|46}}<br>[[Théo Florentin|Florentin]] {{yel|90+1}}
+| cartons 2 = {{yel|23}} [[Billal El Kaddouri|El Kaddouri]]<br>{{yel|37}} [[Gabin Capuano|Capuano]]<br>{{sent off|0|37}} [[Mathys Jean-Marie|Jean-Marie]]<br>{{yel|90+1}} [[Youssef Gazzaoui|Gazzaoui]]
+| stade = [[Stade Robert Sayer]], [[Thaon-les-Vosges]]
+| affluence = 
+| diffuseur = [[BeIn Sports (France)|BeIn Sports]]
+| arbitre = [[Antoine Valnet]]
+| rapport = [https://epreuves.fff.fr/competition/match/82021373-ent-s-thaonnaise-quevilly-rouen-metropole/match Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|19|12|2026}}
+| heure = 18h00
+| équipe 1 = [[Racing Club de France (football)|Racing CF]] <small>(4)</small>
+| équipe 2 = '''[[Le Havre Athletic Club (football)|Le Havre AC]] <small>(1)</small>'''
+| score = 1 - 2
+| score mi-temps = 0 - 0
+| buts 1 = 
+| buts 2 = 
+| cartons 1 = 
+| cartons 2 = 
+| stade = [[Stade Léo-Lagrange (Poissy)|Stade Léo-Lagrange]], [[Poissy]]
+| affluence = 
+| diffuseur = [[BeIn Sports (France)|BeIn Sports]]
+| arbitre = [[François Letexier]]
+| rapport = [https://epreuves.fff.fr/competition/match/82021481-racing-club-de-france-football-le-havre-a-c/match Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|20|12|2026}}
+| heure = 14h45
+| équipe 1 = [[Olympique lyonnais]] <small>(1)</small>
+| équipe 2 = [[Association sportive Nancy-Lorraine|AS Nancy-Lorraine]] <small>(2)</small>
+| score = 
+| score mi-temps = 
+| buts 1 = 
+| buts 2 = 
+| cartons 1 = 
+| cartons 2 = 
+| stade = [[Parc Olympique lyonnais|Groupama Stadium]], [[Décines-Charpieu]]
+| affluence = 
+| diffuseur = [[BeIn Sports (France)|BeIn Sports]], [[France 3 Régions]]
+| arbitre = [[Romain Lissorgue]]
+| rapport = [https://epreuves.fff.fr/competition/match/82021480-olympique-lyonnais-a-s-nancy-lorraine/match Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|20|12|2026}}
+| heure = 14h45
+| équipe 1 = [[Valenciennes Football Club|Valenciennes FC]] <small>(3)</small>
+| équipe 2 = [[LOSC Lille]] <small>(1)</small>
+| score = 
+| score mi-temps = 
+| buts 1 = 
+| buts 2 = 
+| cartons 1 = 
+| cartons 2 = 
+| stade = [[Stade du Hainaut]], [[Valenciennes]]
+| affluence = 
+| diffuseur = [[BeIn Sports (France)|BeIn Sports]], [[France 3 Régions]]
+| arbitre = [[Ruddy Buquet]]
+| rapport = [https://epreuves.fff.fr/competition/match/82021483-valenciennes-f-c-losc-lille-association/match Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|20|12|2026}}
+| heure = 14h45
+| équipe 1 = [[Paris Football Club|Paris FC]] <small>(1)</small>
+| équipe 2 = [[Football Club Sochaux-Montbéliard|FC Sochaux-Montbéliard]] <small>(2)</small>
+| score = 
+| score mi-temps = 
+| buts 1 = 
+| buts 2 = 
+| cartons 1 = 
+| cartons 2 = 
+| stade = [[Stade Jean-Bouin (Paris)|Stade Jean-Bouin]], [[Paris]]
+| affluence = 
+| diffuseur = [[BeIn Sports (France)|BeIn Sports]], [[France 3 Régions]]
+| arbitre = [[Willy Delajod]]
+| rapport = [https://epreuves.fff.fr/competition/match/82021485-paris-f-c-f-c-sochaux-montbeliard/match Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|20|12|2026}}
+| heure = 17h30
+| équipe 1 = [[Union sportive du Pays de Saint-Omer|US Pays de Saint-Omer]] <small>(6)</small>
+| équipe 2 = [[Racing Besançon]] <small>(5)</small>
+| score = 
+| score mi-temps = 
+| buts 1 = 
+| buts 2 = 
+| cartons 1 = 
+| cartons 2 = 
+| stade = Stade Gaston Bonnet, [[Saint-Omer (Pas-de-Calais)|Saint-Omer]]
+| affluence = 
+| diffuseur = [[BeIn Sports (France)|BeIn Sports]]
+| arbitre = [[Eddy Rosier]]
+| rapport = [https://epreuves.fff.fr/competition/match/82021376-u-s-du-pays-de-saint-omer-racing-besancon/match Rapport]
+}}
+----{{Feuille de match
+| enroulée = oui
+| date = {{Date|20|12|2026}}
+| heure = 21h00
+| équipe 1 = [[Racing Club de Lens|RC Lens]] <small>(1)</small>
+| équipe 2 = [[Union sportive Reipertswiller|US Reipertswiller]] <small>(6)</small>
+| score = 
+| score mi-temps = 
+| buts 1 = 
+| buts 2 = 
+| cartons 1 = 
+| cartons 2 = 
+| stade = [[Stade Bollaert-Delelis]], [[Lens (Pas-de-Calais)|Lens]]
+| affluence = 
+| diffuseur = [[BeIn Sports (France)|BeIn Sports]]
+| arbitre = [[Bastien Dechepy]]
+| rapport = [https://epreuves.fff.fr/competition/match/82021374-r-c-lens-u-s-reipertswiller/match Rapport]
+}}
+
+=== Seizièmes de finale ===
+Le tirage au sort a lieu le {{date|20 décembre 2026}} à 19h45 avant la rencontre entre le RC Lens et l'US Reipertswiller. Il est diffusé sur la chaîne [[BeIn Sports (France)|beIN Sports]]<ref>{{Lien web |langue=fr |titre=LA PROGRAMMATION TV DES 32ES DE FINALE |url=https://www.fff.fr/article/17886-la-programmation-tv-des-32es-de-finale.html |accès url=libre |site=fff.fr |date=2 décembre 2026 |consulté le=2 décembre 2026}}</ref>.
+
+==== Participants ====
+
+{{boîte déroulante/début|arrondi=0.6em|titre=Liste des 32 clubs qualifiés pour les {{16es}} de finale, classés par niveau|contenu=}}
+{| class="wikitable centre" style="font-size:90%"
+!scope=col| Division
+!scope=col| Clubs
+|-
+|'''[[Championnat de France de football 2026-2027|Ligue 1]]''' (≥ 9)
+| {{Colonnes|nombre=2|
+*[[Association de la jeunesse auxerroise|AJ Auxerre]]
+*[[Espérance sportive Troyes Aube Champagne|ESTAC Troyes]]
+*[[Football Club de Lorient|FC Lorient]]
+*[[Le Havre Athletic Club (football)|Le Havre AC]]
+*[[Le Mans Football Club|Le Mans FC]]
+*[[Olympique Gymnaste Club de Nice|OGC Nice]]
+*[[Racing Club de Strasbourg Alsace|RC Strasbourg]]
+*[[Stade brestois 29]]
+}}
+|-
+|'''[[Championnat de France de football de deuxième division 2026-2027|Ligue 2]]''' (≥ 5)
+| {{Colonnes|nombre=2|*[[Football Club d'Annecy|FC Annecy]]
+*[[Clermont Foot 63]]
+*[[Montpellier Hérault Sport Club|Montpellier HSC]]
+*[[Stade de Reims]]
+*[[Association sportive de Saint-Étienne|AS Saint-Étienne]]}}
+|-
+|'''[[Championnat de France de football de troisième division 2026-2027|Ligue 3]]''' (≥ 2)
+| {{Colonnes|nombre=2|*[[Football Club Versailles 78|FC Versailles 78]]}}
+|-
+|'''[[Championnat de France de football de quatrième division 2026-2027|National 1]]''' (≥ 4)
+| {{Colonnes|nombre=2|*[[Aviron bayonnais Football Club|Aviron bayonnais FC]]
+*[[Football Club de Chambly Oise|FC Chambly Oise]]
+*[[Nîmes Olympique]]
+*[[Saint-Pryvé Saint-Hilaire Football Club|Saint-Pryvé Saint-Hilaire FC]]}}
+|-
+|'''[[Championnat de France de football de cinquième division 2026-2027|National 2]]''' (≥ 1)
+| {{Colonnes|nombre=2|*[[Entente sportive thaonnaise|ES Thaon]]}}
+|-
+|'''[[Structure des championnats de football en France#Les_divisions_régionales|Régional 1]]''' (≥ 1)
+| {{Colonnes|nombre=2|*{{Lien|trad=CO Les Ulis|fr=Club Omnisports des Ulis|texte=CO Les Ulis}}}}
+|}
+{{Boîte déroulante/fin}}
+
+==== Rencontres ====
+----{{Feuille de match|enroulée = oui|date = ''9 ou {{Date|10|1|2027}}'' | heure = |équipe 1 = |équipe 2 = |score =  - |stade = |rapport = [ Rapport]}}
+----{{Feuille de match|enroulée = oui|date = ''9 ou {{Date|10|1|2027}}'' | heure = |équipe 1 = |équipe 2 = |score =  - |stade = |rapport = [ Rapport]}}
+----{{Feuille de match|enroulée = oui|date = ''9 ou {{Date|10|1|2027}}'' | heure = |équipe 1 = |équipe 2 = |score =  - |stade = |rapport = [ Rapport]}}
+----{{Feuille de match|enroulée = oui|date = ''9 ou {{Date|10|1|2027}}'' | heure = |équipe 1 = |équipe 2 = |score =  - |stade = |rapport = [ Rapport]}}
+----{{Feuille de match|enroulée = oui|date = ''9 ou {{Date|10|1|2027}}'' | heure = |équipe 1 = |équipe 2 = |score =  - |stade = |rapport = [ Rapport]}}
+----{{Feuille de match|enroulée = oui|date = ''9 ou {{Date|10|1|2027}}'' | heure = |équipe 1 = |équipe 2 = |score =  - |stade = |rapport = [ Rapport]}}
+----{{Feuille de match|enroulée = oui|date = ''9 ou {{Date|10|1|2027}}'' | heure = |équipe 1 = |équipe 2 = |score =  - |stade = |rapport = [ Rapport]}}
+----{{Feuille de match|enroulée = oui|date = ''9 ou {{Date|10|1|2027}}'' | heure = |équipe 1 = |équipe 2 = |score =  - |stade = |rapport = [ Rapport]}}
+----{{Feuille de match|enroulée = oui|date = ''9 ou {{Date|10|1|2027}}'' | heure = |équipe 1 = |équipe 2 = |score =  - |stade = |rapport = [ Rapport]}}
+----{{Feuille de match|enroulée = oui|date = ''9 ou {{Date|10|1|2027}}'' | heure = |équipe 1 = |équipe 2 = |score =  - |stade = |rapport = [ Rapport]}}
+----{{Feuille de match|enroulée = oui|date = ''9 ou {{Date|10|1|2027}}'' | heure = |équipe 1 = |équipe 2 = |score =  - |stade = |rapport = [ Rapport]}}
+----{{Feuille de match|enroulée = oui|date = ''9 ou {{Date|10|1|2027}}'' | heure = |équipe 1 = |équipe 2 = |score =  - |stade = |rapport = [ Rapport]}}
+----{{Feuille de match|enroulée = oui|date = ''9 ou {{Date|10|1|2027}}'' | heure = |équipe 1 = |équipe 2 = |score =  - |stade = |rapport = [ Rapport]}}
+----{{Feuille de match|enroulée = oui|date = ''9 ou {{Date|10|1|2027}}'' | heure = |équipe 1 = |équipe 2 = |score =  - |stade = |rapport = [ Rapport]}}
+----{{Feuille de match|enroulée = oui|date = ''9 ou {{Date|10|1|2027}}'' | heure = |équipe 1 = |équipe 2 = |score =  - |stade = |rapport = [ Rapport]}}
+----{{Feuille de match|enroulée = oui|date = ''9 ou {{Date|10|1|2027}}'' | heure = |équipe 1 = |équipe 2 = |score =  - |stade = |rapport = [ Rapport]}}
+
+=== Huitièmes de finale ===
+
+==== Participants ====
+
+{{boîte déroulante/début|arrondi=0.6em|titre=Liste des 16 clubs qualifiés pour les {{8es}} de finale|contenu=}}
+{| class="wikitable centre" style="font-size:90%"
+!scope=col| Division
+!scope=col| Clubs
+|-
+|'''[[Championnat de France de football 2026-2027|Ligue 1]]''' (...)
+| {{Colonnes|nombre=2|
+}}
+|-
+|'''[[Championnat de France de football de deuxième division 2026-2027|Ligue 2]]''' (...)
+| {{Colonnes|nombre=2|
+}}
+|}
+{{Boîte déroulante/fin}}
+
+==== Rencontres ====
+----{{Feuille de match|enroulée = oui|date = ''{{Date|3|2|2027}}'' | heure = |équipe 1 = |équipe 2 = |score =  - |stade = |rapport = [ Rapport]}}
+----{{Feuille de match|enroulée = oui|date = ''{{Date|3|2|2027}}'' | heure = |équipe 1 = |équipe 2 = |score =  - |stade = |rapport = [ Rapport]}}
+----{{Feuille de match|enroulée = oui|date = ''{{Date|3|2|2027}}'' | heure = |équipe 1 = |équipe 2 = |score =  - |stade = |rapport = [ Rapport]}}
+----{{Feuille de match|enroulée = oui|date = ''{{Date|3|2|2027}}'' | heure = |équipe 1 = |équipe 2 = |score =  - |stade = |rapport = [ Rapport]}}
+----{{Feuille de match|enroulée = oui|date = ''{{Date|3|2|2027}}'' | heure = |équipe 1 = |équipe 2 = |score =  - |stade = |rapport = [ Rapport]}}
+----{{Feuille de match|enroulée = oui|date = ''{{Date|3|2|2027}}'' | heure = |équipe 1 = |équipe 2 = |score =  - |stade = |rapport = [ Rapport]}}
+----{{Feuille de match|enroulée = oui|date = ''{{Date|3|2|2027}}'' | heure = |équipe 1 = |équipe 2 = |score =  - |stade = |rapport = [ Rapport]}}
+----{{Feuille de match|enroulée = oui|date = ''{{Date|3|2|2027}}'' | heure = |équipe 1 = |équipe 2 = |score =  - |stade = |rapport = [ Rapport]}}
+
+=== Quarts de finale ===
+
+==== Participants ====
+
+{{boîte déroulante/début|arrondi=0.6em|titre=Liste des 8 clubs qualifiés pour les quarts de finale|contenu=}}
+{| class="wikitable centre" style="font-size:90%"
+!scope=col| Division
+!scope=col| Clubs
+|-
+|'''[[Championnat de France de football 2026-2027|Ligue 1]]''' (...)
+| {{Colonnes|nombre=2|
+*
+}}
+|}
+{{Boîte déroulante/fin}}
+
+==== Rencontres ====
+----{{Feuille de match|enroulée = oui|date = ''{{Date|3|3|2027}}'' | heure = |équipe 1 = |équipe 2 = |score =  - |stade = |rapport = [ Rapport]}}
+----{{Feuille de match|enroulée = oui|date = ''{{Date|3|3|2027}}'' | heure = |équipe 1 = |équipe 2 = |score =  - |stade = |rapport = [ Rapport]}}
+----{{Feuille de match|enroulée = oui|date = ''{{Date|3|3|2027}}'' | heure = |équipe 1 = |équipe 2 = |score =  - |stade = |rapport = [ Rapport]}}
+----{{Feuille de match|enroulée = oui|date = ''{{Date|3|3|2027}}'' | heure = |équipe 1 = |équipe 2 = |score =  - |stade = |rapport = [ Rapport]}}
+
+=== Demi-finales ===
+
+{{boîte déroulante/début|arrondi=0.6em|titre=Liste des 4 clubs qualifiés pour les demi-finales|contenu=}}
+{| class="wikitable centre" style="font-size:90%"
+!scope=col| Division
+!scope=col| Clubs
+|-
+|'''[[Championnat de France de football 2026-2027|Ligue 1]]''' (...)
+| {{Colonnes|nombre=2|
+}}
+|}
+{{Boîte déroulante/fin}}
+
+----{{Feuille de match|enroulée = oui|date = ''{{Date|21|4|2027}}'' | heure = |équipe 1 = |équipe 2 = |score =  - |stade = |rapport = [ Rapport]}}
+----{{Feuille de match|enroulée = oui|date = ''{{Date|21|4|2027}}'' | heure = |équipe 1 = |équipe 2 = |score =  - |stade = |rapport = [ Rapport]}}
+
+=== Finale ===
+{{Article détaillé|Finale de la Coupe de France de football 2026-2027}}
+----{{Feuille de match
+| titre = Finale
+| date = samedi 15 mai 2027
+| heure = 
+| équipe 1 = 
+| équipe 2 = 
+| score = 
+| score mi-temps = 
+| buts 1 = 
+| buts 2 = 
+| cartons 1 = 
+| cartons 2 = 
+| stade = [[Stade de France]], [[Saint-Denis (Seine-Saint-Denis)|Saint-Denis]]
+| affluence = 
+| arbitre = 
+| arbitre video = 
+| rapport = 
+| diffuseur = 
+}}
+
+== Localisation des clubs ==
+
+{{Location map+|France|width=750|float=center|caption=Localisation des clubs métropolitains (hors [[Ligue de Paris Île-de-France de football|Île-de-France]])|places=
+<!--France-->
+<!--Clubs de Ligue 1-->
+{{Location map~|France|lat=47.47|long=-0.55|label={{petit|[[Angers Sporting Club de l'Ouest|Angers SCO]]}}|mark=Brown pog.svg|position=bottom}}
+{{Location map~|France|lat=47.79|long=3.567|label={{petit|[[Association de la jeunesse auxerroise|AJ Auxerre]]}}|mark=Red ff0000 pog.svg|position=right}}
+{{Location map~|France|lat=48.39|long=-4.48|label={{petit|[[Stade brestois 29|Stade brestois]]}}|mark=Red ff0000 pog.svg|position=right}}
+{{Location map~|France|lat=49.49|long=0.107|label={{petit|[[Le Havre Athletic Club (football)|Le Havre AC]]}}|mark=Red ff0000 pog.svg|position=left}}
+{{Location map~|France|lat=48.00|long=0.190|label={{petit|[[Le Mans Football Club|Le Mans FC]]}}|mark=Red ff0000 pog.svg|position=top}}
+{{Location map~|France|lat=50.43|long=2.833|label={{petit|[[Racing Club de Lens|RC Lens]]}}|mark=Brown pog.svg|position=left}}
+{{Location map~|France|lat=50.63|long=3.063|label={{petit|[[LOSC Lille]]}}|mark=Brown pog.svg|position=right}}
+{{Location map~|France|lat=47.74|long=-3.36|label={{petit|[[Football Club de Lorient|FC Lorient]]}}|mark=Red ff0000 pog.svg|position=bottom}}
+{{Location map~|France|lat=43.73|long=7.420|label={{petit|[[Association sportive de Monaco Football Club|AS Monaco]]}}|mark=Brown pog.svg|position=right}}
+{{Location map~|France|lat=48.11|long=-1.67|label={{petit|[[Stade rennais Football Club|Stade rennais FC]]}}|mark=Brown pog.svg|position=top}}
+{{Location map~|France|lat=48.57|long=7.750|label={{petit|[[Racing Club de Strasbourg Alsace|RC Strasbourg]]}}|mark=Red ff0000 pog.svg|position=right}}
+{{Location map~|France|lat=43.60|long=1.443|label={{petit|[[Toulouse Football Club|Toulouse FC]]}}|mark=Brown pog.svg|position=left}}
+{{Location map~|France|lat=48.29|long=4.070|label={{petit|[[Espérance sportive Troyes Aube Champagne|ESTAC Troyes]]}}|mark=Red ff0000 pog.svg|position=top}}
+<!--Clubs de Ligue 2-->
+{{Location map~|France|lat=45.916|long=6.133|label={{petit|[[Football Club d'Annecy|FC Annecy]]}}|mark=Red ff0000 pog.svg|position=bottom}}
+{{Location map~|France|lat=45.775882|long=3.082285|label={{petit|[[Clermont Foot 63]]}}|mark=Red ff0000 pog.svg|position=left}}
+{{Location map~|France|lat=43.6108|long=3.8767|label={{petit|[[Montpellier Hérault Sport Club|Montpellier HSC]]}}|mark=Red ff0000 pog.svg|position=left}}
+{{Location map~|France|lat=48.6921|long=6.1844|label={{nobr|{{petit|[[AS Nancy-Lorraine]]}}}}|mark=Brown pog.svg|position=left}}
+{{Location map~|France|lat=49.26278|long=4.03472|label={{petit|[[Stade de Reims]]}}|mark=Red ff0000 pog.svg|position=right}}
+{{Location map~|France|lat=45.4397|long=4.3872|label={{petit|[[Association sportive de Saint-Étienne|AS Saint-Étienne]]}}|mark=Red ff0000 pog.svg|position=left}}
+{{Location map~|France|lat=47.51027|long=6.79888|label={{nobr|{{petit|[[Football Club Sochaux-Montbéliard|FC Sochaux-Montbéliard]]}}}}|mark=Brown pog.svg|position=top}}
+{{Location map~|France|lat=47.21608|long=-1.547974|label={{nobr|{{petit|[[Football Club de Nantes|FC Nantes]]}}}}|mark=Brown pog.svg|position=top}}
+<!--Clubs de Ligue 3-->
+{{Location map~|France|lat=46.2052|long=5.2255|label={{nobr|{{petit|[[Football Bourg-en-Bresse Péronnas 01|Bourg-en-Bresse 01]]}}}}|mark=Brown pog.svg|position=top}}
+{{Location map~|France|lat=43.55|long=7.016|label={{petit|[[Association sportive de Cannes (football)|AS Cannes]]}}|mark=Brown pog.svg|position=left}}
+{{Location map~|France|lat=47.8736|long=-3.917|label={{petit|[[Union sportive concarnoise|US Concarneau]]}}|mark=Brown pog.svg|position=left}}
+{{Location map~|France|lat=50.36|long=3.516|label={{petit|[[Valenciennes Football Club|Valenciennes FC]]}}|mark=Brown pog.svg|position=right}}
+<!--Clubs de National 1-->
+{{Location map~|France|lat=43.51|long=-1.46|label={{petit|[[Aviron bayonnais Football Club|Aviron bayonnais]]}}|mark=Red ff0000 pog.svg|position=top}}
+{{Location map~|France|lat=49.1667|long=2.25|label={{petit|[[Football Club de Chambly Oise|FC Chambly Oise]]}}|mark=Red ff0000 pog.svg|position=top}}
+{{Location map~|France|lat=47.71778|long=-1.375|label={{nobr|{{petit|[[Voltigeurs castelbriantais|V.Châteaubriant]]}}}}|mark=Brown pog.svg|position=top}}
+{{Location map~|France|lat=48.1744|long=6.4512|label={{petit|[[Stade athlétique spinalien|SAS Épinal]]}}|mark=Brown pog.svg|position=right}}
+{{Location map~|France|lat=43.8367|long=4.3601|label={{petit|[[Nîmes Olympique]]}}|mark=Red ff0000 pog.svg|position=top}}
+<!--Clubs de National 2-->
+{{Location map~|France|lat=43.46|long=-1.57|label={{petit|[[Les Genêts d'Anglet|Genêts d'Anglet]]}}|mark=Brown pog.svg|position=bottom}}
+{{Location map~|France|lat=43.5167|long=1.4999|label={{petit|[[Union Sportive Castanéenne|US Castanet]]}}|mark=Brown pog.svg|position=bottom}}
+{{Location map~|France|lat=48.7326|long=-3.4592|label={{petit|[[Lannion Football Club|Lannion FC]]}}|mark=Brown pog.svg|position=top}}
+{{Location map~|France|lat=48.491111|long=-4.573056|label={{petit|[[La Saint-Pierre de Milizac|SP Milizac]]}}|mark=Brown pog.svg|position=left}}
+{{Location map~|France|lat=46.9066|long=6.35555|label={{petit|[[Club athlétique de Pontarlier|CA Pontarlier]]}}|mark=Brown pog.svg|position=left}}
+{{Location map~|France|lat=47.8396|long=-0.335|label={{petit|[[Sablé Football Club|Sablé FC]]}}|mark=Brown pog.svg|position=bottom}}
+{{Location map~|France|lat=48.250507|long=6.419456|label={{petit|[[Entente sportive thaonnaise|ES Thaon]]}}|mark=Red ff0000 pog.svg|position=left}}
+{{Location map~|France|lat=47.247|long=6.007|label={{petit|[[Racing Besançon]]}}|mark=Brown pog.svg|position=left}}
+<!--Clubs de Régional 1-->
+{{Location map~|France|lat=44.8369|long=-0.5801|label={{petit|[[Stade bordelais (football)|Stade bordelais]]}}|mark=Brown pog.svg|position=top}}
+{{Location map~|France|lat=46.8397|long=-0.4883|label={{petit|[[Football Club de Bressuire|FC Bressuire]]}}|mark=Brown pog.svg|position=right}}
+{{Location map~|France|lat=47.41222|long=2.9275|label={{petit|[[Union Cosnoise Sportive|UCS Cosne]]}}|mark=Brown pog.svg|position=right}}
+{{Location map~|France|lat=48.9328|long=7.4656|label={{petit|[[Union sportive Reipertswiller|US Reipertswiller]]}}|mark=Brown pog.svg|position=left}}
+{{Location map~|France|lat=50.75|long=2.25|label={{petit|[[Union sportive du Pays de Saint-Omer|USP St-Omer]]}}|mark=Brown pog.svg|position=left}}
+<!--Clubs de Régional 2-->
+{{Location map~|France|lat=48.94|long=8.0683|label={{petit|{{nobr|[[Union Sportive Oberlauterbach-Eberbach|US Oberlauterbach]]}}}}|mark=Brown pog.svg|position=right}}
+<!--Clubs de Régional 3-->
+{{Location map~|France|lat=45.483|long=4.5730490|label={{petit|{{nobr|[[Football Club de Saint-Paul-en-Jarez|FC St-Paul-en-Jarez]]}}}}|mark=Brown pog.svg|position=right}}
+<!--Villes/Métropoles ayant plusieurs clubs-->
+{{Location map~|France|lat=45.75|long=4.832|label={{petit|{{nobr|'''[[Métropole de Lyon]]'''}}}}|mark=Location dot black.svg|position=top}}
+{{Location map~|France|lat=43.2862|long=5.3861|label={{petit|{{nobr|'''[[Marseille]]'''}}}}|mark=Location dot black.svg|position=top}}
+{{Location map~|France|lat=43.69|long=7.271|label={{petit|{{nobr|'''[[Métropole Nice Côte d'Azur|Métropole Nice]]'''}}}}|mark=Location dot black.svg|position=left}}
+{{Location map~|France|lat=47.8803|long=1.8678|label={{petit|{{nobr|'''[[Orléans Métropole]]'''}}}}|mark=Location dot black.svg|position=top}}
+{{Location map~|France|lat=49.426|long=1.08330|label={{petit|{{nobr|'''[[Rouen]]'''}}}}||mark=Location dot black.svg|position=top}}
+{{Location map~|France|mark=TransparentPlaceholder.png|marksize=1|lat=47.0|long=-5.5|label=<div style="font-size:75%;">{{nobr|'''Villes/Métropoles ayant<br>plusieurs clubs :'''}}<br>
+{{nobr|'''''[[Métropole de Lyon]]'''''}}<br>
+{{nobr|[[Fichier:Brown pog.svg|8px]] [[Football Club Limonest Dardilly Saint-Didier|FC Limonest DSD]]<br />
+[[Fichier:Brown pog.svg|8px]] [[Olympique lyonnais]]}}
+<br>
+{{nobr|'''''[[Marseille]]'''''}}<br>
+{{nobr|[[Fichier:Brown pog.svg|8px]] [[Olympique de Marseille]]<br />
+[[Fichier:Brown pog.svg|8px]] [[Union sportive Marseille Endoume Catalans|US Endoume]]}}
+<br>
+{{nobr|'''''[[Métropole Nice Côte d'Azur]]'''''}}<br>
+{{nobr|[[Fichier:Red ff0000 pog.svg|8px]] [[Olympique Gymnaste Club Nice Côte d'Azur|OGC Nice]]<br />
+[[Fichier:Brown pog.svg|8px]] [[Riviera Football Club|Riviera FC]]}}
+<br>
+{{nobr|'''''[[Orléans Métropole]]'''''}}<br>
+{{nobr|[[Fichier:Red ff0000 pog.svg|8px]] [[Saint-Pryvé Saint-Hilaire Football Club|St-Pryvé St-Hilaire FC]]<br />
+[[Fichier:Brown pog.svg|8px]] [[Union sportive Orléans Loiret football|US Orléans]]}}
+<br>
+{{nobr|'''''[[Paris]]'''''}}<br>
+{{nobr|[[Fichier:Brown pog.svg|8px]] [[Paris Football Club|Paris FC]]<br />
+[[Fichier:Red ff0000 pog.svg|8px]] [[Paris Saint-Germain Football Club|Paris SG]]}}
+<br>
+{{nobr|'''''[[Métropole Rouen Normandie|Rouen]]'''''}}<br>
+{{nobr|[[Fichier:Brown pog.svg|8px]] [[Football Club de Rouen 1899|FC Rouen 1899]]<br />
+[[Fichier:Brown pog.svg|8px]] [[Union sportive Quevilly Rouen Métropole|Quevilly Rouen Métropole]]}}
+</div>|position=right}}
+}}
+
+{| class="wikitable center"
+|-
+|{{col-début}}
+{{col-2}}
+{{Location map+|Île-de-France|width=250|float=center|caption=Localisation des clubs d'[[Ligue de Paris Île-de-France de football|Île-de-France]]|places=
+{{Location map~|Île-de-France|lat=48.6333|long=2.3667|label={{petit|[[Football Club Fleury 91|FC Fleury 91]]}}|mark=Brown pog.svg|position=right}}
+{{Location map~|Île-de-France|lat=48.9236|long=2.25222|label={{petit|[[Racing Club de France (football)|Racing CF]]}}|mark=Brown pog.svg|position=left}}
+{{Location map~|Île-de-France|lat=48.67952|long=2.1709|label={{petit|CO Les Ulis}}|mark=Red ff0000 pog.svg|position=left}}
+{{Location map~|Île-de-France|lat=48.843|long=2.350|label={{petit|{{nobr|'''[[Paris]]'''}}}}||mark=Location dot black.svg|position=right}}
+{{Location map~|Île-de-France|lat=48.912149|long=2.334251|label={{petit|[[Red Star Football Club|Red Star FC]]}}|mark=Brown pog.svg|position=right}}
+{{Location map~|Île-de-France|lat=49.0500|long=2.1167|label={{nobr|{{petit|[[Association sportive de Saint-Ouen-l'Aumône|AS Saint-Ouen-l'Aumône]]}}}}|mark=Brown pog.svg|position=top}}
+{{Location map~|Île-de-France|lat=48.8053|long=2.135|label={{petit|[[Football Club Versailles 78|FC Versailles]]}}|mark=Red ff0000 pog.svg|position=left}}
+}}
+{{col-2}}
+{{Location map+|La Réunion|width=217|float=center|caption=Localisation du club de [[Ligue réunionnaise de football|La Réunion]]|places=
+{{Location map~|La Réunion|lat=-21.28|long=55.52|label={{petit|[[La Tamponnaise]]}}|mark=Brown pog.svg|position=top}}
+}}
+{{col-2}}
+{{col-fin}}
+|}
+
+{| class="wikitable" style="font-size: 90%" align="center"
+|-
+| align="center" |'''Légende'''<br>[[Fichier:Brown pog.svg|8px]] {{32es}} de finale [[Fichier:Red ff0000 pog.svg|8px]] {{16es}} de finale [[Fichier:Orange pog.svg|8px]] {{8es}} de finale [[Fichier:Green pog.svg|8px]] Quarts de finale [[Fichier:Blue pog.svg|8px]] Demi-finales [[Fichier:Pink pog.svg|8px]] Finaliste [[Fichier:Yellow pog.svg|8px]] Vainqueur
+|}
+
+== Synthèse ==
+
+=== Nombre d'équipes par division et par tour ===
+
+{| class="wikitable center" style="text-align: center;font-size:90%"
+! scope="col" width="12%" rowspan="3" | Tours ➤<br><br>Divisions<br>⮟
+!scope=col colspan="8" |Phase préliminaire
+!scope=col rowspan="2" colspan="7" style="border-left:2px dotted black;" |Phase finale
+|-
+!scope=col colspan="6" |Phase régionale
+!scope=col colspan="2" style="border-left:2px dotted black;" |Phase fédérale
+|-
+! scope="col" width=40 | T1
+! scope="col" width=40 | T2
+! scope="col" width=40 | T3
+! scope="col" width=40 | T4
+! scope="col" width=40 | T5
+! scope="col" width=40 | T6
+! scope="col" width=40 style="border-left:2px dotted black;" |T7
+! scope="col" width=40 | T8
+! scope="col" width=40 style="border-left:2px dotted black;" |1/32
+! scope="col" width=40 | 1/16
+! scope="col" width=40 | 1/8
+! scope="col" width=40 | 1/4
+! scope="col" width=40 | 1/2
+! scope="col" width=40 | F
+! scope="col" width=40 | V
+|-
+! scope="row" |[[Championnat de France de football 2026-2027|L1]] <small>(1)</small>
+| colspan="8" style="background-color:var(--couleur-fond-gris-alternance); color: var(--color-disabled)" |ø || style="border-left:2px dotted black;" | 18 || ≥ 9 || ||  ||  ||  || 
+|-
+! scope="row" |[[Championnat de France de football de deuxième division 2026-2027|L2]] <small>(2)</small>
+| colspan="6" style="background-color:var(--couleur-fond-gris-alternance); color: var(--color-disabled)" |ø || style="border-left:2px dotted black;" | 18 || 12 || style="border-left:2px dotted black;" | 9 || ≥ 5 || ||  ||  ||  || 
+|-
+! scope="row" |[[Championnat de France de football de troisième division 2026-2027|L3]] <small>(3)</small>
+| colspan="4" style="background-color:var(--couleur-fond-gris-alternance); color: var(--color-disabled)" |ø || 18 || 17 || style="border-left:2px dotted black;" | 16 || 15 || style="border-left:2px dotted black;" | 9 || ≥ 2 || ||  ||  ||  || 
+|-
+! scope="row" |[[Championnat de France de football de quatrième division 2026-2027|N1]] <small>(4)</small>
+| colspan="3" style="background-color:var(--couleur-fond-gris-alternance); color: var(--color-disabled)" |ø || 47 || 42 || 30 || style="border-left:2px dotted black;" | 22 || 16 || style="border-left:2px dotted black;" |  8 || 4 || ||  ||  ||  || 
+|-
+! scope="row" |[[Championnat de France de football de cinquième division 2026-2027|N2]] <small>(5)</small>
+| colspan="2" style="background-color:var(--couleur-fond-gris-alternance); color: var(--color-disabled)" |ø || 82 || 78 || 60 || 50 || style="border-left:2px dotted black;" | 32 || 16 || style="border-left:2px dotted black;" | 10 ||  ≥ 1  || ||  ||  ||  || 
+|-
+! scope="row" |R1 <small>(6)</small>
+|  ||  ||  ||  || 142 || 87 || style="border-left:2px dotted black;" | 47 || 19 || style="border-left:2px dotted black;" | 7 || ≥ 1 || ||  ||  ||  ||
+|-
+! scope="row" |R2 <small>(7)</small>
+|  ||  ||  ||  || 160 || 73 || style="border-left:2px dotted black;" | 23 || 6 || style="border-left:2px dotted black;" | 1 || colspan="6" style="background-color:var(--couleur-fond-gris-alternance); color: var(--color-disabled)" |ø
+|-
+! scope="row" |R3 <small>(8)</small>
+|  ||  ||  ||  || 111 || 34 || style="border-left:2px dotted black;" | 14 || 4 || style="border-left:2px dotted black;" | 1 || colspan="6" style="background-color:var(--couleur-fond-gris-alternance); color: var(--color-disabled)" |ø
+|-
+! scope="row" |R4 <small>(9)</small>{{note|groupe=grec|nom=Corse|texte=Le ''Régional 4'' existe seulement en Corse en tant que dernier niveau : il n'y a pas de championnat départementaux (voir [[Structure des championnats de football en France#Les divisions régionales|Structure du football en France]]).}}
+|colspan="1" style="background-color:var(--couleur-fond-gris-alternance); color: var(--color-disabled)" |ø || 5 || 2 || colspan="12" style="background-color:var(--couleur-fond-gris-alternance); color: var(--color-disabled)" |ø
+|-
+! scope="row" |D1 <small>(9)</small>
+|  ||  ||  ||  || 55 || 9 || colspan="9" style="border-left:2px dotted black;background-color:var(--couleur-fond-gris-alternance); color: var(--color-disabled)" |ø
+|-
+! scope="row" |D2 <small>(10)</small>
+|  ||  ||  ||  || 24 || 10 || style="border-left:2px dotted black;" | 1 || colspan="8" style="background-color:var(--couleur-fond-gris-alternance); color: var(--color-disabled)" |ø
+|-
+! scope="row" |D3 <small>(11)</small>
+|  ||  ||  ||  || 6 || colspan="10" style="background-color:var(--couleur-fond-gris-alternance); color: var(--color-disabled)" |ø
+|-
+! scope="row" |D4 <small>(12)</small>
+|  ||  ||  ||  || colspan="11" style="background-color:var(--couleur-fond-gris-alternance); color: var(--color-disabled)" |ø
+|-
+! scope="row" |D5 <small>(13)</small>
+|  ||  ||  ||  || 2 || colspan="10" style="background-color:var(--couleur-fond-gris-alternance); color: var(--color-disabled)" |ø
+|-
+! scope="row" |D6 <small>(14)</small>
+| 61 || 17 || 3 || 1 || colspan="11" style="background-color:var(--couleur-fond-gris-alternance); color: var(--color-disabled)" |ø
+|-
+! scope="row" |D7 <small>(15)</small>
+| 16 || colspan="14" style="background-color:var(--couleur-fond-gris-alternance); color: var(--color-disabled)" |ø
+|-
+! scope="row" |D8 <small>(16)</small>
+| 2 || 1 || colspan="13" style="background-color:var(--couleur-fond-gris-alternance); color: var(--color-disabled)" |ø
+|-
+! scope="row" |Outre-mer
+| colspan="2" style="background-color:var(--couleur-fond-gris-alternance); color: var(--color-disabled)" |ø || ''+1''{{note|groupe=grec|nom=OM1|texte=Entrée d'un club ultramarin : représentant de [[Ligue de football de Saint-Pierre-et-Miquelon|Saint-Pierre-et-Miquelon]].}} || style="background-color:var(--couleur-fond-gris-alternance); color: var(--color-disabled)" |ø || style="background-color:var(--couleur-fond-gris-alternance); color: var(--color-disabled)" |ø || style="background-color:var(--couleur-fond-gris-alternance); color: var(--color-disabled)" |ø || style="border-left:2px dotted black;" |''0+3''{{note|groupe=grec|nom=OM7|texte=Entrée de 3 clubs ultramarins : représentants de [[Ligue mahoraise de football|Mayotte]], de [[Fédération calédonienne de football|Nouvelle-Calédonie]] et de [[Fédération tahitienne de football|Polynésie]].}} ||''0+4''{{note|groupe=grec|nom=OM|texte=Entrée de 4 clubs ultramarins : représentants de [[Ligue guadeloupéenne de football|Guadeloupe]], de [[Ligue de football de la Guyane française|Guyane]], de [[Ligue réunionnaise de football|La Réunion]] et de [[Ligue de football de la Martinique|Martinique]].}} || style="border-left:2px dotted black;" | 1 || colspan="6" style="background-color:var(--couleur-fond-gris-alternance); color: var(--color-disabled)" |ø
+|- class="sortbottom" style="font-weight:bold;"
+! scope="row" |Total
+! scope="row" |4 661
+! scope="row" |3 796
+! scope="row" |2 128
+! scope="row" |1 204
+! scope="row" |620
+! scope="row" |310
+! scope="row" style="border-left:2px dotted black;" |176
+! scope="row" |92
+! scope="row" style="border-left:2px dotted black;" |64
+! scope="row" |32
+! scope="row" |16
+! scope="row" |8
+! scope="row" |4
+! scope="row" |2
+! scope="row" |1
+|}
+{{Références|groupe=grec}}
+
+=== Nombre d'équipes par Ligue et par tour ===
+
+{| class="wikitable center" style="text-align: center;font-size:90%"
+! scope="col" width="12%" rowspan="3" |Tours ➤<br><br>Ligue régionale<br>⮟
+! colspan="8" |Phase préliminaire
+! rowspan="2" colspan="7" style="border-left:2px dotted black;" |Phase finale
+|-
+! colspan="6" |Phase régionale
+! colspan="2" style="border-left:2px dotted black;" |Phase fédérale
+|-
+! scope="col" width=40 | T1
+! scope="col" width=40 | T2
+! scope="col" width=40 | T3
+! scope="col" width=40 | T4
+! scope="col" width=40 | T5
+! scope="col" width=40 | T6
+! scope="col" width=40 style="border-left:2px dotted black;" |T7
+! scope="col" width=40 | T8
+! scope="col" width=40 style="border-left:2px dotted black;" |1/32
+! scope="col" width=40 | 1/16
+! scope="col" width=40 | 1/8
+! scope="col" width=40 | 1/4
+! scope="col" width=40 | 1/2
+! scope="col" width=40 | F
+! scope="col" width=40 | V
+|-
+! scope="row" |[[Ligue Auvergne-Rhône-Alpes de football|Auvergne-Rhône-Alpes]]
+| 642 || 532 || 294 || 154 || 80 || 40 || style="border-left:2px dotted black;" | 24 || 14 || style="border-left:2px dotted black;" | 7 || ≥ 3 || || || || ||
+|-
+! scope="row" |{{nobr|[[Ligue de Bourgogne-Franche-Comté de football (2016)|Bourgogne-Franche-Comté]]}}
+| 246 || 270 || 144 || 72 || 36 || 18 || style="border-left:2px dotted black;" | 11 || 5 || style="border-left:2px dotted black;" | 5 || ≥ 1 || || || || ||
+|-
+! scope="row" |[[Ligue de Bretagne de football|Bretagne]]
+| 265 || 388 || 226 || 118 || 60 || 30 || style="border-left:2px dotted black;" | 16 || 6 || style="border-left:2px dotted black;" | 6 || ≥ 2 || || || || ||
+|-
+! scope="row" |[[Ligue du Centre-Val de Loire de football|Centre-Val de Loire]]
+| 218 || 156 || 82 || 46 || 24 || 12 || style="border-left:2px dotted black;" | 6 || 3 || style="border-left:2px dotted black;" | 2 || 1 || || || || ||
+|-
+! scope="row" |[[Ligue corse de football|Corse]]
+| style="background-color:var(--couleur-fond-gris-alternance); color: var(--color-disabled)" |ø || 14 || 24 || 14 || 8 || 4 || style="border-left:2px dotted black;" | 2 || 1 || colspan="7" style="border-left:2px dotted black;background-color:var(--couleur-fond-gris-alternance); color: var(--color-disabled)" | ø 
+|-
+! scope="row" |[[Ligue du Grand-Est de football|Grand-Est]]
+| 672 || 538 || 308 || 158 || 80 || 40 || style="border-left:2px dotted black;" | 23 || 13|| style="border-left:2px dotted black;" | 8 || ≥ 4 || || || || ||
+|-
+! scope="row" |[[Ligue de football des Hauts-de-France|Hauts-de-France]]
+| 760 || 580 || 159 || 164 || 84 || 42 || style="border-left:2px dotted black;" | 23 || 8 || style="border-left:2px dotted black;" | 5 || ≥ 1 || || || || ||
+|-
+! scope="row" |[[Ligue de la Méditerranée de football|Méditerranée]]
+| 218 || 116 || 64 || 36 || 20 || 10 || style="border-left:2px dotted black;" | 5 || 4 || style="border-left:2px dotted black;" | 6 || ≥ 1 || || || || ||
+|-
+! scope="row" |[[Ligue de football de Normandie|Normandie]]
+| 326 || 202 || 126 || 66 || 36 || 18 || style="border-left:2px dotted black;" | 9 || 5 || style="border-left:2px dotted black;" | 3 || ≥ 1 || || || || ||
+|-
+! scope="row" |[[Ligue de football Nouvelle-Aquitaine|Nouvelle-Aquitaine]]
+| 578 || 400 || 234 || 120 || 60 || 30 || style="border-left:2px dotted black;" | 16 || 8 || style="border-left:2px dotted black;" | 4 || ≥ 1 || || || || ||
+|-
+! scope="row" |[[Ligue de football d'Occitanie|Occitanie]]
+| 318 || 324 || 170 || 88 || 44 || 22 || style="border-left:2px dotted black;" | 13 || 6 || style="border-left:2px dotted black;" | 4 || ≥ 2 || || || || ||
+|-
+! scope="row" |[[Ligue de Paris Île-de-France de football|Paris Île-de-France]]
+| colspan="2" style="background-color:var(--couleur-fond-gris-alternance); color: var(--color-disabled)" | ø || 132 || 82 || 44 || 22 || style="border-left:2px dotted black;" | 12 || 8 || style="border-left:2px dotted black;" | 8 || ≥ 2 || || || || ||
+|-
+! scope="row" |[[Ligue de football des Pays de la Loire|Pays de la Loire]]
+| 418 || 276 || 164 || 86 || 44 || 22 || style="border-left:2px dotted black;" | 13 || 7 || style="border-left:2px dotted black;" | 5 || ≥ 1 || || || || ||
+|-
+! scope="row" |Outre-mer
+| colspan="2" style="background-color:var(--couleur-fond-gris-alternance); color: var(--color-disabled)" |ø || ''+1''{{note|groupe=grec|nom=OM1|texte=Entrée d'un club ultramarin : représentant de [[Ligue de football de Saint-Pierre-et-Miquelon|Saint-Pierre-et-Miquelon]], l'{{abréviation|AS Miquelonnaise|Association Sportive Miquelonnaise}}.}} || colspan="3" style="background-color:var(--couleur-fond-gris-alternance); color: var(--color-disabled)" |ø || style="border-left:2px dotted black;" |''0+3''{{note|groupe=grec|nom=OM7|texte=Entrée de 3 clubs ultramarins : représentants de [[Ligue mahoraise de football|Mayotte]], de [[Fédération calédonienne de football|Nouvelle-Calédonie]] et de [[Fédération tahitienne de football|Polynésie]].}} ||''0+4''{{note|groupe=grec|nom=OM|texte=Entrée de 4 clubs ultramarins : représentants de [[Ligue guadeloupéenne de football|Guadeloupe]], de [[Ligue de football de la Guyane française|Guyane]], de [[Ligue réunionnaise de football|La Réunion]] et de [[Ligue de football de la Martinique|Martinique]].}} || style="border-left:2px dotted black;" | 1 || colspan="6" style="background-color:var(--couleur-fond-gris-alternance); color: var(--color-disabled)" |ø
+|-
+! scope="row" |Total
+! scope="row" |4 661
+! scope="row" |3 796
+! scope="row" |2 128
+! scope="row" |1 204
+! scope="row" |620
+! scope="row" |310
+! scope="row" style="border-left:2px dotted black;" |176
+! scope="row" |92
+! scope="row" style="border-left:2px dotted black;" |64
+! scope="row" |32
+! scope="row" |16
+! scope="row" |8
+! scope="row" |4
+! scope="row" |2
+! scope="row" |1
+|}
+{{Références|groupe=grec}}
+
+=== Parcours des clubs professionnels ===
+
+* Les clubs de '''[[Championnat de France de football de troisième division|Ligue 3]]''' font leur entrée dans la compétition lors du '''{{5e}} tour'''.
+* Les clubs de '''[[Championnat de France de football de deuxième division|Ligue 2]]''' font leur entrée dans la compétition lors du '''{{7e}} tour'''.
+* Les clubs de '''[[Championnat de France de football|Ligue 1]]''' font leur entrée dans la compétition lors des '''{{32es}} de finale'''.
+
+{| class="wikitable gauche" style="text-align: center;font-size:90%"
+|+Parcours des clubs de L1
+! scope="col" width="160" |Clubs
+! scope="col" width="150" |Parcours [[Coupe de France de football 2025-2026|précédent]]
+! scope="col" width="150" |Parcours 2026-2027
+|-
+|'''[[Angers sporting club de l'Ouest|Angers SCO]]'''
+|1/16 de finale
+|1/32 de finale
+|-
+|'''[[Association de la jeunesse auxerroise|AJ Auxerre]]'''
+|1/32 de finale
+|
+|-
+|'''[[Stade brestois 29]]'''
+|1/32 de finale
+|
+|-
+|'''[[Le Havre Athletic Club (football)|Le Havre AC]]'''
+|1/32 de finale
+|
+|-
+|'''[[Le Mans Football Club|Le Mans FC]]'''
+|1/8 de finale
+|
+|-
+|'''[[Racing Club de Lens|RC Lens]]'''
+|bgcolor="{{Fc|or}}" |'''Vainqueur'''
+|
+|-
+|'''[[LOSC Lille]]'''
+|1/16 de finale
+|
+|-
+|'''[[Football Club de Lorient|FC Lorient]]'''
+|1/4 de finale
+|
+|-
+|'''[[Olympique lyonnais]]'''
+|1/4 de finale
+|
+|-
+|'''{{nobr|[[Olympique de Marseille]]}}'''
+|1/4 de finale
+|
+|-
+|'''[[Association sportive de Monaco Football Club|AS Monaco]]'''
+|1/8 de finale
+|
+|-
+|'''[[Olympique Gymnaste Club Nice|OGC Nice]]'''
+|bgcolor="{{Fc|argent}}" |'''Finaliste'''
+|
+|-
+|'''[[Paris Football Club|Paris FC]]'''
+|1/8 de finale
+|
+|-
+|'''[[Paris Saint-Germain Football Club|Paris Saint-Germain]]'''
+|1/16 de finale
+|
+|-
+|'''[[Stade rennais Football Club|Stade rennais FC]]'''
+|1/8 de finale
+|
+|-
+|'''[[Racing Club de Strasbourg Alsace|RC Strasbourg Alsace]]'''
+|bgcolor="{{Fc|bronze}}"|'''1/2 finale'''
+|
+|-
+|'''[[Toulouse Football Club|Toulouse FC]]'''
+|bgcolor="{{Fc|bronze}}"|'''1/2 finale'''
+|1/32 de finale
+|-
+|'''[[Espérance sportive Troyes Aube Champagne|ESTAC Troyes]]'''
+|1/8 de finale
+|
+|}
+{| class="wikitable gauche" style="text-align: center;font-size:90%"
+|+Parcours des clubs de L2
+! scope="col" width="160" |Clubs
+! scope="col" width="150" |Parcours [[Coupe de France de football 2025-2026|précédent]]
+! scope="col" width="150" |Parcours 2026-2027
+|-
+|'''[[Football Club d'Annecy|FC Annecy]]'''
+|{{8e|tour}}
+|
+|-
+|'''[[Union sportive Boulogne Côte d'Opale|US Boulogne]]'''
+|{{7e|tour}}
+|{{7e|tour}}
+|-
+|'''[[Clermont Foot 63]]'''
+|{{7e|tour}}
+|
+|-
+|'''[[Dijon Football Côte-d'Or|Dijon FCO]]'''
+|{{6e|tour}}
+|{{7e|tour}}
+|-
+|'''[[Union sportive du littoral de Dunkerque|USL Dunkerque]]'''
+|1/32 de finale
+|{{7e|tour}}
+|-
+|'''[[Grenoble Foot 38]]'''
+|1/32 de finale
+|{{8e|tour}}
+|-
+|'''[[En avant de Guingamp|EA Guingamp]]'''
+|1/32 de finale
+|{{7e|tour}}
+|-
+|'''[[Stade lavallois Mayenne Football Club|Stade lavallois]]'''
+|1/8 de finale
+|{{8e|tour}}
+|-
+|'''[[Football Club de Metz|FC Metz]]'''
+|1/16 de finale
+|{{7e|tour}}
+|-
+|'''[[Montpellier Hérault Sport Club|Montpellier HSC]]'''
+|1/8 de finale
+|
+|-
+|'''[[Association sportive Nancy-Lorraine|AS Nancy-Lorraine]]'''
+|1/16 de finale
+|
+|-
+|'''[[Football Club de Nantes|FC Nantes]]'''
+|1/16 de finale
+|1/32 de finale
+|-
+|'''[[Pau Football Club|Pau FC]]'''
+|{{8e|tour}}
+|{{8e|tour}}
+|-
+|'''[[Red Star Football Club|Red Star FC]]'''
+|{{8e|tour}}
+|1/32 de finale
+|-
+|'''[[Stade de Reims]]'''
+|1/4 de finale
+|
+|-
+|'''[[Rodez Aveyron Football|Rodez AF]]'''
+|{{8e|tour}}
+|{{7e|tour}}
+|-
+|'''[[Association sportive de Saint-Étienne|AS Saint-Étienne]]'''
+|1/32 de finale
+|
+|-
+|'''[[Football Club Sochaux-Montbéliard|FC Sochaux-Montbéliard]]'''
+|1/16 de finale
+|
+|}
+{| class="wikitable gauche" style="text-align: center;font-size:90%"
+|+Parcours des clubs de L3
+! scope="col" width="160" |Clubs
+! scope="col" width="150" |Parcours [[Coupe de France de football 2025-2026|précédent]]
+! scope="col" width="150" |Parcours 2026-2027
+|-
+|'''[[Amiens Sporting Club|Amiens SC]]'''
+|1/8 de finale
+|{{8e|tour}}
+|-
+|'''[[Sporting Club Aubagne Air-Bel|SC Aubagne Air-Bel]]'''
+|{{7e|tour}}
+|{{5e|tour}}
+|-
+|'''[[Sporting Club de Bastia|SC Bastia]]'''
+|1/16 de finale
+|{{6e|tour}}
+|-
+|'''[[Football Bourg-en-Bresse Péronnas 01|Bourg-en-Bresse 01]]'''
+|1/32 de finale
+|
+|-
+|'''[[Stade Malherbe Caen|SM Caen]]'''
+|{{7e|tour}}
+|{{8e|tour}}
+|-
+|'''[[Association sportive de Cannes (football)|AS Cannes]]'''
+|{{7e|tour}}
+|1/32 de finale
+|-
+|'''[[Union sportive concarnoise|US Concarneau]]'''
+|1/32 de finale
+|
+|-
+|'''[[Football Club Fleury 91|FC Fleury 91]]'''
+|{{7e|tour}}
+|
+|-
+|'''[[Vendée Foot Club La Roche-sur-Yon|VFC La Roche-sur-Yon]]'''
+|{{6e|tour}}
+|{{8e|tour}}
+|-
+|'''[[Le Puy-en-Velay Football Club|Le Puy-en-Velay FC]]'''
+|1/16 de finale
+|{{8e|tour}}
+|-
+|'''[[Union sportive Orléans Loiret football|US Orléans]]'''
+|1/16 de finale
+|1/32 de finale
+|-
+|'''[[Paris 13 Atletico]]'''
+|{{7e|tour}}
+|{{7e|tour}}
+|-
+|'''[[Union sportive Quevilly Rouen Métropole|Quevilly RM]]'''
+|{{7e|tour}}
+|1/32 de finale
+|-
+|'''[[Football Club de Rouen 1899|FC Rouen]]'''
+|{{5e|tour}}
+|1/32 de finale
+|-
+|'''[[Union sportive Thionville Lusitanos|US Thionville Lusitanos]]'''
+|{{7e|tour}}
+|{{8e|tour}}
+|-
+|'''[[Valenciennes Football Club|Valenciennes FC]]'''
+|{{5e|tour}}
+|
+|-
+|'''[[Football Club Versailles 78|FC Versailles]]'''
+|{{5e|tour}}
+|
+|-
+|'''[[Football Club Villefranche Beaujolais|FC Villefranche Beaujolais]]'''
+|{{5e|tour}}
+|{{8e|tour}}
+|}
+{{-}}
+
+=== Clubs professionnels éliminés par des clubs amateurs ===
+{| class="wikitable alternance center" style="font-size:90%"
+! scope="col" |Tour
+! scope="col" |Club professionnel
+! scope="col" |Club amateur
+! scope="col" |{{abréviation|Écart|Écart de division}}
+|-
+| align="center" |T5
+|[[Sporting Club Aubagne Air-Bel|SC Aubagne Air-Bel]] <small>(L3)</small>
+|[[Istres Football Club|Istres FC]] <small>(N1)</small>
+| align="center" |1
+|-
+| align="center" |T6
+|[[Sporting Club de Bastia|SC Bastia]] <small>(L3)</small>
+|[[Association sportive Furiani-Agliani|AS Furiani-Agliani]] <small>(N1)</small>
+| align="center" |1
+|-
+| align="center" |T7
+|[[Union sportive Boulogne Côte d'Opale|US Boulogne Côte d'Opale]] <small>(L2)</small>
+|[[Association sportive de Saint-Ouen-l'Aumône|AS Saint-Ouen-l'Aumône]] <small>(N2)</small>
+| align="center" |3
+|-
+| align="center" |T7
+|[[En avant de Guingamp|EA Guingamp]] <small>(L2)</small>
+|[[Lannion Football Club|Lannion FC]] <small>(N2)</small>
+| align="center" |3
+|-
+| align="center" |T7
+|[[Football Club de Metz|FC Metz]] <small>(L2)</small>
+|[[Sports Réunis Saint-Dié Kellermann|SR Saint-Dié Kellermann]] <small>(R1)</small>
+| align="center" |4
+|-
+| align="center" |T8
+|[[Stade Malherbe Caen|SM Caen]] <small>(L3)</small>
+|[[Union sportive du Pays de Saint-Omer|US Pays de Saint-Omer]] <small>(R1)</small>
+| align="center" |3
+|-
+| align="center" |T8
+|[[Amiens Sporting Club|Amiens SC]] <small>(L3)</small>
+|[[Stade athlétique spinalien|SAS Épinal]] <small>(N1)</small>
+| align="center" |1
+|-
+| align="center" |T8
+|[[Vendée Foot Club La Roche-sur-Yon|VFC La Roche-sur-Yon]] <small>(L3)</small>
+|[[Voltigeurs castelbriantais|Voltigeurs de Châteaubriant]] <small>(N1)</small>
+| align="center" |1
+|-
+| align="center" |T8
+|[[Grenoble Foot 38]] <small>(L2)</small>
+|[[Nîmes Olympique]] <small>(N1)</small>
+| align="center" |2
+|-
+| align="center" |T8
+|[[Pau Football Club|Pau FC]] <small>(L2)</small>
+|[[Union Sportive Castanéenne|US Castanet]] <small>(N2)</small>
+| align="center" |3
+|-
+| align="center" |T8
+|[[Stade lavallois Mayenne Football Club|Stade lavallois]] <small>(L2)</small>
+|[[Lannion Football Club|Lannion FC]] <small>(N2)</small>
+| align="center" |3
+|-
+| align="center" |1/32
+|[[Association sportive de Cannes (football)|AS Cannes]] <small>(L3)</small>
+|[[Nîmes Olympique]] <small>(N1)</small>
+| align="center" |1
+|-
+| align="center" |1/32
+|[[Angers Sporting Club de l'Ouest|Angers SCO]] <small>(L1)</small>
+|[[Aviron bayonnais Football Club|Aviron bayonnais FC]] <small>(N1)</small>
+| align="center" |3
+|-
+| align="center" |1/32
+|[[Union sportive Quevilly Rouen Métropole|Quevilly Rouen Métropole]] <small>(L3)</small>
+|[[Entente sportive thaonnaise|ES Thaon]] <small>(N2)</small>
+| align="center" |2
+|-
+| align="center" |1/32
+|[[Union sportive Orléans Loiret football|US Orléans]] <small>(L3)</small>
+|[[Saint-Pryvé Saint-Hilaire Football Club|St-Pryvé St-Hilaire FC]] <small>(N1)</small>
+| align="center" |1
+|}
+
+== Notes et références ==
+
+=== Notes ===
+{{ références | groupe="Note" }}
+
+=== Références ===
+{{Références}}
+
+== Liens externes ==
+* {{site officiel|https://epreuves.fff.fr/competition/engagement/12-coupe-de-france-credit-agricole/}}
+
+{{Palette|Coupe de France de football|Football en France 2026-2027|Coupes Football 2026-27}}
+{{Portail|football|France|années 2020}}
+
+[[Catégorie:Coupe de France de football|2026-2027]]
+[[Catégorie:Saison 2026-2027 de football en France|Coupe M]]
+[[Catégorie:Coupe de France 2026-2027|Football M]]
+[[Catégorie:Coupe nationale de football 2026-2027]]

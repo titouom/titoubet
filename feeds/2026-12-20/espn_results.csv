@@ -1,0 +1,24 @@
+espn,date_us,start_utc,home,away,home_score,away_score,state,status,detail
+soccer/fra.coupe_de_france,2026-12-19,2026-12-19T12:00Z,Les Ulis,St-Ouen L'Aumone,1,0,post,STATUS_FULL_TIME,FT
+soccer/fra.coupe_de_france,2026-12-19,2026-12-19T14:30Z,ES Thaon,US Quevilly,2,1,post,STATUS_FULL_TIME,FT
+soccer/fra.coupe_de_france,2026-12-19,2026-12-19T14:30Z,FC Chambly,Epinal,4,0,post,STATUS_FULL_TIME,FT
+soccer/fra.coupe_de_france,2026-12-19,2026-12-19T14:30Z,FC Limonest,Annecy,1,1,post,STATUS_FINAL_PEN,FT-Pens
+soccer/fra.coupe_de_france,2026-12-19,2026-12-19T14:30Z,Montpellier,La Tamponnaise,4,2,post,STATUS_FULL_TIME,FT
+soccer/fra.coupe_de_france,2026-12-19,2026-12-19T14:30Z,Saint-Pryvé Saint Hilaire,Orléans,1,1,post,STATUS_FINAL_PEN,FT-Pens
+soccer/fra.coupe_de_france,2026-12-19,2026-12-19T17:00Z,Chateaubriant,Brest,0,1,post,STATUS_FULL_TIME,FT
+soccer/fra.coupe_de_france,2026-12-19,2026-12-19T17:00Z,Lannion,Le Mans,0,2,post,STATUS_FULL_TIME,FT
+soccer/fra.coupe_de_france,2026-12-19,2026-12-19T17:00Z,Racing Club de France,Le Havre AC,1,2,post,STATUS_FULL_TIME,FT
+soccer/fra.coupe_de_france,2026-12-19,2026-12-19T17:00Z,St Paul en Jarez,Troyes,0,7,post,STATUS_FULL_TIME,FT
+soccer/fra.coupe_de_france,2026-12-19,2026-12-19T17:00Z,Union Cosnoise,AJ Auxerre,0,0,post,STATUS_FINAL_PEN,FT-Pens
+soccer/fra.coupe_de_france,2026-12-19,2026-12-19T20:00Z,Saint-Pierre Milizac,Paris Saint-Germain,0,6,post,STATUS_FULL_TIME,FT
+soccer/fra.coupe_de_france,2026-12-20,2026-12-20T13:45Z,Castanet,Marseille,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/fra.coupe_de_france,2026-12-20,2026-12-20T13:45Z,Lyon,AS Nancy Lorraine,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/fra.coupe_de_france,2026-12-20,2026-12-20T13:45Z,Paris FC,Sochaux,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/fra.coupe_de_france,2026-12-20,2026-12-20T13:45Z,Sablé FC,Stade Rennais,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/fra.coupe_de_france,2026-12-20,2026-12-20T13:45Z,Valenciennes,Lille,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/fra.coupe_de_france,2026-12-20,2026-12-20T16:30Z,Bressuire,Anglet Genets,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/fra.coupe_de_france,2026-12-20,2026-12-20T16:30Z,FC Fleury 91,Concarneau,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/fra.coupe_de_france,2026-12-20,2026-12-20T16:30Z,Pays de Saint-Omer,Racing Besancon,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/fra.coupe_de_france,2026-12-20,2026-12-20T16:30Z,Riviera,AS Monaco,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/fra.coupe_de_france,2026-12-20,2026-12-20T16:30Z,US Marseille Endoume,Bourg-Peronnas,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/fra.coupe_de_france,2026-12-20,2026-12-20T20:00Z,Lens,Reipertswiller,0,0,pre,STATUS_SCHEDULED,Scheduled

@@ -1,0 +1,12 @@
+espn,date_us,start_utc,home,away,home_score,away_score,state,status,detail
+soccer/fra.coupe_de_france,2026-12-20,2026-12-20T13:45Z,Castanet,Marseille,0,5,post,STATUS_FULL_TIME,FT
+soccer/fra.coupe_de_france,2026-12-20,2026-12-20T13:45Z,Lyon,AS Nancy Lorraine,2,2,post,STATUS_FINAL_PEN,FT-Pens
+soccer/fra.coupe_de_france,2026-12-20,2026-12-20T13:45Z,Paris FC,Sochaux,2,3,post,STATUS_FULL_TIME,FT
+soccer/fra.coupe_de_france,2026-12-20,2026-12-20T13:45Z,Sablé FC,Stade Rennais,0,6,post,STATUS_FULL_TIME,FT
+soccer/fra.coupe_de_france,2026-12-20,2026-12-20T13:45Z,Valenciennes,Lille,1,3,post,STATUS_FULL_TIME,FT
+soccer/fra.coupe_de_france,2026-12-20,2026-12-20T16:30Z,Bressuire,Anglet Genets,2,3,post,STATUS_FULL_TIME,FT
+soccer/fra.coupe_de_france,2026-12-20,2026-12-20T16:30Z,FC Fleury 91,Concarneau,1,2,post,STATUS_FULL_TIME,FT
+soccer/fra.coupe_de_france,2026-12-20,2026-12-20T16:30Z,Pays de Saint-Omer,Racing Besancon,1,3,post,STATUS_FULL_TIME,FT
+soccer/fra.coupe_de_france,2026-12-20,2026-12-20T16:30Z,Riviera,AS Monaco,0,6,post,STATUS_FULL_TIME,FT
+soccer/fra.coupe_de_france,2026-12-20,2026-12-20T16:30Z,US Marseille Endoume,Bourg-Peronnas,1,0,post,STATUS_FULL_TIME,FT
+soccer/fra.coupe_de_france,2026-12-20,2026-12-20T20:00Z,Lens,Reipertswiller,2,0,post,STATUS_FULL_TIME,FT

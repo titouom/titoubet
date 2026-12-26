@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21T09:26:43+01:00",
+ "ok": [
+  "football-data F1 (126 matchs)",
+  "football-data E0 (150 matchs)",
+  "football-data SP1 (162 matchs)",
+  "football-data I1 (150 matchs)",
+  "football-data D1 (117 matchs)",
+  "football-data P1 (125 matchs)",
+  "football-data T1 (135 matchs)",
+  "football-data G1 (97 matchs)",
+  "football-data fixtures",
+  "ESPN soccer/fra.1",
+  "ESPN soccer/fra.coupe_de_france",
+  "ESPN classement Ligue 1",
+  "ESPN calendrier soccer/fra.1 (9 matchs sur 21 jours, 0 échecs, 76 dates au calendrier)",
+  "ESPN calendrier soccer/fra.coupe_de_france (0 matchs sur 1 jours, 0 échecs, 1 dates au calendrier)",
+  "ESPN feuilles de match Ligue 1 : 126 en cache (+0)",
+  "Wikipedia Coupe_de_France_de_football_2026-2027 (198073 caractères)",
+  "football-data F2 (Ligue 2)"
+ ],
+ "errors": [
+  {
+   "source": "Understat",
+   "error": "joueurs indisponibles (getLeagueData HTTP 200, 26719 octets ; page sans données)"
+  }
+ ],
+ "odds_api": {
+  "key_present": false,
+  "credits_used_today": 0,
+  "calls": [],
+  "disabled": true
+ }
+}
