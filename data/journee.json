@@ -1,6 +1,12 @@
 {
  "competition": "Ligue 1",
  "label": "15e journée",
+ "generated_at": "2026-12-31T18:41:22+00:00",
+ "dates": [
+  "2027-01-02",
+  "2027-01-03"
+ ],
+ "notes": "Reprise après la trêve : compositions probables pas encore publiées ; absents tirés de la presse du 27 au 31/12 pour 6 matchs (rien de trouvé pour Monaco–Nice, Toulouse–Angers et Paris FC–Le Havre). Pas de cotes de référence du marché : fiabilité faible.",
  "matches": [
   {
    "home": "Brest",
@@ -738,8 +744,8 @@
     }
    ],
    "start": "2027-01-02T17:00:00+01:00",
-   "analysis": "Brest (9e, 21 pts, 9 pts sur les 5 derniers matchs) reçoit Marseille (2e, 27 pts, 12 pts sur 5). Buts attendus 1,45 – 1,61, environ 9,3 corners et 4,0 cartons ; reprise après trois semaines de trêve. Pronostic le plus probable : Plus de 1,5 buts (82 %).",
-   "press": ""
+   "analysis": "Brest (9e, 21 pts, 9 pts sur les 5 derniers matchs) reçoit Marseille (2e, 27 pts, 12 pts sur 5). Buts attendus 1,45 – 1,61, environ 9,3 corners et 4,0 cartons ; reprise après trois semaines de trêve. Pronostic le plus probable : Plus de 1,5 buts (82 %). Côté OM, Cornelius manque et Garcia est incertain : deux défenseurs, peu d'effet sur le modèle.",
+   "press": "Le Phocéen, 31/12 : Derek Cornelius (hanche) toujours absent, Ulisses Garcia (adducteurs) incertain, groupe « quasiment au complet » ; Mediasportif, 31/12 : échéance « trop proche » pour les deux."
   },
   {
    "home": "Monaco",
@@ -780,8 +786,8 @@
     ],
     "stats_only": [
      0.537,
-     0.258,
-     0.205
+     0.257,
+     0.206
     ]
    },
    "markets": [
@@ -2216,8 +2222,8 @@
     }
    ],
    "start": "2027-01-02T21:00:00+01:00",
-   "analysis": "Lorient (7e, 22 pts, 10 pts sur les 5 derniers matchs) reçoit Auxerre (16e, 13 pts, 3 pts sur 5). Buts attendus 1,47 – 0,77, environ 9,8 corners et 3,4 cartons ; reprise après trois semaines de trêve. Pronostic le plus probable : Plus de 0,5 buts (88 %).",
-   "press": ""
+   "analysis": "Lorient (7e, 22 pts, 10 pts sur les 5 derniers matchs) reçoit Auxerre (16e, 13 pts, 3 pts sur 5). Buts attendus 1,47 – 0,77, environ 9,8 corners et 3,4 cartons ; reprise après trois semaines de trêve. Pronostic le plus probable : Plus de 0,5 buts (88 %). Baldé (Lorient) forfait, exclu des buteurs.",
+   "press": "Ouest-France, 31/12 : Ibrahima Baldé (talon) forfait pour plusieurs semaines."
   },
   {
    "home": "Toulouse",
@@ -2257,8 +2263,8 @@
      0.75
     ],
     "stats_only": [
-     0.675,
-     0.201,
+     0.676,
+     0.2,
      0.124
     ]
    },
@@ -2997,7 +3003,7 @@
     ],
     "stats_only": [
      0.155,
-     0.206,
+     0.205,
      0.639
     ]
    },
@@ -3605,65 +3611,65 @@
     {
      "family": "Buteur",
      "label": "Esteban Lepaul (Rennes) marque",
-     "prob": 0.5115,
-     "fair_odd": 1.96,
-     "min_odd": 2.25,
+     "prob": 0.5166,
+     "fair_odd": 1.94,
+     "min_odd": 2.23,
      "note": "12 but(s) en 830 min cette saison, ~57 min attendues"
     },
     {
      "family": "Premier buteur",
      "label": "Esteban Lepaul (Rennes) 1er buteur",
-     "prob": 0.1727,
-     "fair_odd": 5.79,
-     "min_odd": 6.66,
+     "prob": 0.1753,
+     "fair_odd": 5.7,
+     "min_odd": 6.56,
      "note": ""
     },
     {
      "family": "Buteur",
      "label": "Boulaye Dia (Rennes) marque",
-     "prob": 0.4561,
-     "fair_odd": 2.19,
-     "min_odd": 2.52,
+     "prob": 0.4609,
+     "fair_odd": 2.17,
+     "min_odd": 2.49,
      "note": "7 but(s) en 603 min cette saison, ~75 min attendues"
     },
     {
      "family": "Premier buteur",
      "label": "Boulaye Dia (Rennes) 1er buteur",
-     "prob": 0.1468,
-     "fair_odd": 6.81,
-     "min_odd": 7.83,
+     "prob": 0.149,
+     "fair_odd": 6.71,
+     "min_odd": 7.72,
      "note": ""
     },
     {
      "family": "Buteur",
      "label": "Sebastian Szymanski (Rennes) marque",
-     "prob": 0.2132,
-     "fair_odd": 4.69,
-     "min_odd": 5.4,
+     "prob": 0.2159,
+     "fair_odd": 4.63,
+     "min_odd": 5.33,
      "note": "4 but(s) en 834 min cette saison, ~70 min attendues"
     },
     {
      "family": "Premier buteur",
      "label": "Sebastian Szymanski (Rennes) 1er buteur",
-     "prob": 0.0578,
-     "fair_odd": 17.3,
-     "min_odd": 19.89,
+     "prob": 0.0587,
+     "fair_odd": 17.05,
+     "min_odd": 19.6,
      "note": ""
     },
     {
      "family": "Buteur",
      "label": "Eliezer Mayenda (Rennes) marque",
-     "prob": 0.145,
-     "fair_odd": 6.9,
-     "min_odd": 7.93,
+     "prob": 0.147,
+     "fair_odd": 6.8,
+     "min_odd": 7.82,
      "note": "2 but(s) en 358 min cette saison, ~40 min attendues"
     },
     {
      "family": "Premier buteur",
      "label": "Eliezer Mayenda (Rennes) 1er buteur",
-     "prob": 0.0378,
-     "fair_odd": 26.47,
-     "min_odd": 30.45,
+     "prob": 0.0383,
+     "fair_odd": 26.09,
+     "min_odd": 30.0,
      "note": ""
     }
    ],
@@ -3694,8 +3700,8 @@
     }
    ],
    "start": "2027-01-02T21:00:00+01:00",
-   "analysis": "Troyes (14e, 14 pts, 6 pts sur les 5 derniers matchs) reçoit Rennes (6e, 23 pts, 7 pts sur 5). Buts attendus 1,57 – 2,48, environ 9,7 corners et 4,7 cartons ; reprise après trois semaines de trêve. Pronostic le plus probable : Plus de 0,5 but en 1re mi-temps (83 %).",
-   "press": ""
+   "analysis": "Troyes (14e, 14 pts, 6 pts sur les 5 derniers matchs) reçoit Rennes (6e, 23 pts, 7 pts sur 5). Buts attendus 1,57 – 2,48, environ 9,7 corners et 4,7 cartons ; reprise après trois semaines de trêve. Pronostic le plus probable : Plus de 0,5 but en 1re mi-temps (83 %). Rennes sans son gardien titulaire Samba : défense rennaise à surveiller, fiabilité faible.",
+   "press": "Ouest-France, 31/12 : Brice Samba (gardien, hanche), Quentin Merlin (adducteurs) et Henrick Do Marcolino (cheville) forfaits ; Mahdi Camara et Nordin de retour."
   },
   {
    "home": "Le Mans",
@@ -4433,8 +4439,8 @@
     }
    ],
    "start": "2027-01-03T15:00:00+01:00",
-   "analysis": "Le Mans (13e, 15 pts, 8 pts sur les 5 derniers matchs) reçoit Lyon (4e, 23 pts, 6 pts sur 5). Buts attendus 1,07 – 1,48, environ 9,7 corners et 3,3 cartons ; reprise après trois semaines de trêve. Pronostic le plus probable : Moins de 4,5 buts (88 %).",
-   "press": ""
+   "analysis": "Le Mans (13e, 15 pts, 8 pts sur les 5 derniers matchs) reçoit Lyon (4e, 23 pts, 6 pts sur 5). Buts attendus 1,07 – 1,48, environ 9,7 corners et 3,3 cartons ; reprise après trois semaines de trêve. Pronostic le plus probable : Moins de 4,5 buts (88 %). Lyon se présente avec une infirmerie chargée (au moins cinq absents, dont Openda), ce qui renforce l'idée d'un match fermé.",
+   "press": "Foot Sur 7, 30/12 et Mediasportif, 29/12 : à l'OL, Loïs Openda (péroné), Tyler Morton, Pavel Sulc, Mohamed Ouédraogo et Rémy Descamps absents ; Mads Bidstrup incertain (retour espéré au Mans), Ernest Nuamah, Clinton Mata et Alejandro Gomes Rodriguez incertains. Rien de publié côté Le Mans."
   },
   {
    "home": "Lille",
@@ -5083,65 +5089,65 @@
     {
      "family": "Buteur",
      "label": "Conrad Harder (Strasbourg) marque",
-     "prob": 0.1506,
-     "fair_odd": 6.64,
-     "min_odd": 7.64,
+     "prob": 0.1566,
+     "fair_odd": 6.38,
+     "min_odd": 7.34,
      "note": "3 but(s) en 683 min cette saison, ~63 min attendues"
     },
     {
      "family": "Premier buteur",
      "label": "Conrad Harder (Strasbourg) 1er buteur",
-     "prob": 0.0598,
-     "fair_odd": 16.71,
-     "min_odd": 19.22,
+     "prob": 0.0625,
+     "fair_odd": 16.01,
+     "min_odd": 18.41,
      "note": ""
     },
     {
      "family": "Buteur",
      "label": "Gessime Yassine (Strasbourg) marque",
-     "prob": 0.1293,
-     "fair_odd": 7.73,
-     "min_odd": 8.89,
+     "prob": 0.1345,
+     "fair_odd": 7.43,
+     "min_odd": 8.55,
      "note": "4 but(s) en 1132 min cette saison, ~73 min attendues"
     },
     {
      "family": "Premier buteur",
      "label": "Gessime Yassine (Strasbourg) 1er buteur",
-     "prob": 0.0508,
-     "fair_odd": 19.7,
-     "min_odd": 22.65,
+     "prob": 0.053,
+     "fair_odd": 18.87,
+     "min_odd": 21.71,
      "note": ""
     },
     {
      "family": "Buteur",
      "label": "Martial Godo (Strasbourg) marque",
-     "prob": 0.0988,
-     "fair_odd": 10.12,
-     "min_odd": 11.64,
+     "prob": 0.1029,
+     "fair_odd": 9.72,
+     "min_odd": 11.18,
      "note": "1 but(s) en 478 min cette saison, ~80 min attendues"
     },
     {
      "family": "Premier buteur",
      "label": "Martial Godo (Strasbourg) 1er buteur",
-     "prob": 0.0381,
-     "fair_odd": 26.22,
-     "min_odd": 30.15,
+     "prob": 0.0398,
+     "fair_odd": 25.12,
+     "min_odd": 28.89,
      "note": ""
     },
     {
      "family": "Buteur",
      "label": "Samir El Mourabet (Strasbourg) marque",
-     "prob": 0.0808,
-     "fair_odd": 12.37,
-     "min_odd": 14.23,
+     "prob": 0.0842,
+     "fair_odd": 11.87,
+     "min_odd": 13.66,
      "note": "1 but(s) en 748 min cette saison, ~88 min attendues"
     },
     {
      "family": "Premier buteur",
      "label": "Samir El Mourabet (Strasbourg) 1er buteur",
-     "prob": 0.0309,
-     "fair_odd": 32.36,
-     "min_odd": 37.21,
+     "prob": 0.0323,
+     "fair_odd": 31.0,
+     "min_odd": 35.65,
      "note": ""
     }
    ],
@@ -5172,8 +5178,8 @@
     }
    ],
    "start": "2027-01-03T17:15:00+01:00",
-   "analysis": "Lille (8e, 22 pts, 4 pts sur les 5 derniers matchs) reçoit Strasbourg (15e, 13 pts, 3 pts sur 5). Buts attendus 1,53 – 0,94, environ 8,5 corners et 3,4 cartons ; reprise après trois semaines de trêve. Pronostic le plus probable : Moins de 4,5 buts (90 %).",
-   "press": ""
+   "analysis": "Lille (8e, 22 pts, 4 pts sur les 5 derniers matchs) reçoit Strasbourg (15e, 13 pts, 3 pts sur 5). Buts attendus 1,53 – 0,94, environ 8,5 corners et 3,4 cartons ; reprise après trois semaines de trêve. Pronostic le plus probable : Moins de 4,5 buts (90 %). Strasbourg (8 défaites en 11 matchs selon Le Petit Lillois) arrive diminué, Lille quasiment au complet.",
+   "press": "Le Petit Lillois, 27/12 : à Strasbourg, Dário Essugo (genou) et Genesis Antwi (cuisse) absents, Joaquín Panichelli « trop juste », Ismaël Doukouré et Fabio Baldé incertains ; Oso et Jeyland Mitchell de retour. Le Petit Lillois, 30/12 : Lille « presque au complet »."
   },
   {
    "home": "Paris FC",
@@ -5952,7 +5958,7 @@
      1.83
     ],
     "stats_only": [
-     0.234,
+     0.233,
      0.241,
      0.525
     ]
@@ -6561,65 +6567,65 @@
     {
      "family": "Buteur",
      "label": "Ferran Torres (Paris SG) marque",
-     "prob": 0.2704,
-     "fair_odd": 3.7,
-     "min_odd": 4.25,
+     "prob": 0.2811,
+     "fair_odd": 3.56,
+     "min_odd": 4.09,
      "note": "6 but(s) en 869 min cette saison, ~56 min attendues"
     },
     {
      "family": "Premier buteur",
      "label": "Ferran Torres (Paris SG) 1er buteur",
-     "prob": 0.0986,
-     "fair_odd": 10.14,
-     "min_odd": 11.67,
+     "prob": 0.1032,
+     "fair_odd": 9.69,
+     "min_odd": 11.14,
      "note": ""
     },
     {
      "family": "Buteur",
      "label": "Senny Mayulu (Paris SG) marque",
-     "prob": 0.2316,
-     "fair_odd": 4.32,
-     "min_odd": 4.97,
+     "prob": 0.241,
+     "fair_odd": 4.15,
+     "min_odd": 4.77,
      "note": "4 but(s) en 445 min cette saison, ~62 min attendues"
     },
     {
      "family": "Premier buteur",
      "label": "Senny Mayulu (Paris SG) 1er buteur",
-     "prob": 0.0824,
-     "fair_odd": 12.14,
-     "min_odd": 13.96,
+     "prob": 0.0862,
+     "fair_odd": 11.59,
+     "min_odd": 13.33,
      "note": ""
     },
     {
      "family": "Buteur",
      "label": "Mika Godts (Paris SG) marque",
-     "prob": 0.1531,
-     "fair_odd": 6.53,
-     "min_odd": 7.51,
+     "prob": 0.1597,
+     "fair_odd": 6.26,
+     "min_odd": 7.2,
      "note": "2 but(s) en 649 min cette saison, ~74 min attendues"
     },
     {
      "family": "Premier buteur",
      "label": "Mika Godts (Paris SG) 1er buteur",
-     "prob": 0.052,
-     "fair_odd": 19.24,
-     "min_odd": 22.13,
+     "prob": 0.0544,
+     "fair_odd": 18.38,
+     "min_odd": 21.14,
      "note": ""
     },
     {
      "family": "Buteur",
      "label": "Achraf Hakimi (Paris SG) marque",
-     "prob": 0.1347,
-     "fair_odd": 7.42,
-     "min_odd": 8.54,
+     "prob": 0.1406,
+     "fair_odd": 7.11,
+     "min_odd": 8.18,
      "note": "3 but(s) en 839 min cette saison, ~54 min attendues"
     },
     {
      "family": "Premier buteur",
      "label": "Achraf Hakimi (Paris SG) 1er buteur",
-     "prob": 0.0452,
-     "fair_odd": 22.1,
-     "min_odd": 25.42,
+     "prob": 0.0474,
+     "fair_odd": 21.11,
+     "min_odd": 24.28,
      "note": ""
     }
    ],
@@ -6650,8 +6656,8 @@
     }
    ],
    "start": "2027-01-03T20:45:00+01:00",
-   "analysis": "Lens (10e, 20 pts, 7 pts sur les 5 derniers matchs) reçoit Paris SG (1er, 35 pts, 15 pts sur 5). Buts attendus 1,18 – 1,83, environ 9,1 corners et 3,2 cartons ; reprise après trois semaines de trêve. Pronostic le plus probable : Paris SG marque au moins 1 but (84 %).",
-   "press": ""
+   "analysis": "Lens (10e, 20 pts, 7 pts sur les 5 derniers matchs) reçoit Paris SG (1er, 35 pts, 15 pts sur 5). Buts attendus 1,18 – 1,83, environ 9,1 corners et 3,2 cartons ; reprise après trois semaines de trêve. Pronostic le plus probable : Paris SG marque au moins 1 but (84 %). Paris privé de Doué et Kvaratskhelia selon la presse, exclus des buteurs ; le PSG reste net favori du modèle.",
+   "press": "Foot Sur 7 (repris par 1001rss), 30/12 : au PSG, Désiré Doué et Khvicha Kvaratskhelia forfaits (ligaments croisés) ; à Lens, Maik Nawrocki (ligaments croisés) absent et Odsonne Édouard (aine) incertain."
   }
  ],
  "top5": [
@@ -6705,11 +6711,5 @@
    "match": "Toulouse – Angers",
    "match_index": 3
   }
- ],
- "generated_at": "2026-12-29T08:56:36+00:00",
- "dates": [
-  "2027-01-02",
-  "2027-01-03"
- ],
- "notes": "Reprise après la trêve : compositions probables, blessés et suspendus pas encore publiés par la presse (mise à jour prévue vendredi et samedi matin). Pas de cotes de référence du marché pour cette journée : fiabilité faible."
+ ]
 }
