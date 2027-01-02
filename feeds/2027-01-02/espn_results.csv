@@ -1,0 +1,6 @@
+espn,date_us,start_utc,home,away,home_score,away_score,state,status,detail
+soccer/fra.1,2027-01-02,2027-01-02T16:00Z,Brest,Marseille,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/fra.1,2027-01-02,2027-01-02T20:00Z,AS Monaco,Nice,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/fra.1,2027-01-02,2027-01-02T20:00Z,Lorient,AJ Auxerre,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/fra.1,2027-01-02,2027-01-02T20:00Z,Toulouse,Angers,0,0,pre,STATUS_SCHEDULED,Scheduled
+soccer/fra.1,2027-01-02,2027-01-02T20:00Z,Troyes,Stade Rennais,0,0,pre,STATUS_SCHEDULED,Scheduled
