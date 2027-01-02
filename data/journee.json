@@ -1,12 +1,6 @@
 {
  "competition": "Ligue 1",
  "label": "15e journée",
- "generated_at": "2027-01-01T08:57:30+00:00",
- "dates": [
-  "2027-01-02",
-  "2027-01-03"
- ],
- "notes": "Mise à jour du 1er janvier : cotes de référence du marché désormais disponibles (fiabilité normale sauf Troyes–Rennes, sans Samba). Compositions probables pas encore publiées ; rien trouvé dans la presse pour Paris FC–Le Havre ni côté Le Mans.",
  "matches": [
   {
    "home": "Brest",
@@ -591,65 +585,65 @@
     {
      "family": "Buteur",
      "label": "Ludovic Ajorque (Brest) marque",
-     "prob": 0.3284,
-     "fair_odd": 3.05,
-     "min_odd": 3.5,
+     "prob": 0.3544,
+     "fair_odd": 2.82,
+     "min_odd": 3.25,
      "note": "6 but(s) en 1252 min cette saison, ~90 min attendues"
     },
     {
      "family": "Premier buteur",
      "label": "Ludovic Ajorque (Brest) 1er buteur",
-     "prob": 0.125,
-     "fair_odd": 8.0,
-     "min_odd": 9.2,
+     "prob": 0.1374,
+     "fair_odd": 7.28,
+     "min_odd": 8.37,
      "note": ""
     },
     {
      "family": "Buteur",
      "label": "Noah Edjouma (Brest) marque",
-     "prob": 0.2019,
-     "fair_odd": 4.95,
-     "min_odd": 5.7,
+     "prob": 0.2195,
+     "fair_odd": 4.55,
+     "min_odd": 5.24,
      "note": "3 but(s) en 321 min cette saison, ~51 min attendues"
     },
     {
      "family": "Premier buteur",
      "label": "Noah Edjouma (Brest) 1er buteur",
-     "prob": 0.0708,
-     "fair_odd": 14.12,
-     "min_odd": 16.24,
+     "prob": 0.0778,
+     "fair_odd": 12.85,
+     "min_odd": 14.77,
      "note": ""
     },
     {
      "family": "Buteur",
      "label": "Kamory Doumbia (Brest) marque",
-     "prob": 0.1238,
-     "fair_odd": 8.07,
-     "min_odd": 9.29,
+     "prob": 0.1352,
+     "fair_odd": 7.39,
+     "min_odd": 8.5,
      "note": "4 but(s) en 976 min cette saison, ~50 min attendues"
     },
     {
      "family": "Premier buteur",
      "label": "Kamory Doumbia (Brest) 1er buteur",
-     "prob": 0.0415,
-     "fair_odd": 24.09,
-     "min_odd": 27.7,
+     "prob": 0.0456,
+     "fair_odd": 21.92,
+     "min_odd": 25.2,
      "note": ""
     },
     {
      "family": "Buteur",
-     "label": "Pathé Mboup (Brest) marque",
-     "prob": 0.123,
-     "fair_odd": 8.13,
-     "min_odd": 9.35,
-     "note": "2 but(s) en 953 min cette saison, ~48 min attendues"
+     "label": "Lucas Tousart (Brest) marque",
+     "prob": 0.1157,
+     "fair_odd": 8.64,
+     "min_odd": 9.94,
+     "note": "1 but(s) en 946 min cette saison, ~90 min attendues"
     },
     {
      "family": "Premier buteur",
-     "label": "Pathé Mboup (Brest) 1er buteur",
-     "prob": 0.0412,
-     "fair_odd": 24.26,
-     "min_odd": 27.9,
+     "label": "Lucas Tousart (Brest) 1er buteur",
+     "prob": 0.0386,
+     "fair_odd": 25.89,
+     "min_odd": 29.77,
      "note": ""
     },
     {
@@ -743,8 +737,8 @@
      "note": ""
     }
    ],
-   "analysis": "Brest (9e, 21 pts, 9 pts sur les 5 derniers matchs) reçoit Marseille (2e, 27 pts, 12 pts sur 5). Buts attendus 1,5 – 1,49, environ 9,3 corners et 4 cartons ; reprise après trois semaines de trêve. Pronostic le plus probable : Moins de 4,5 buts (82 %). Côté OM, Cornelius manque et Garcia est incertain : deux défenseurs, peu d'effet sur le modèle.",
-   "press": "Le Phocéen, 31/12 : Derek Cornelius (hanche) toujours absent, Ulisses Garcia (adducteurs) incertain, groupe « quasiment au complet » ; Mediasportif, 31/12 : échéance « trop proche » pour les deux.",
+   "analysis": "Brest (9e, 21 pts, 9 pts sur les 5 derniers matchs) reçoit Marseille (2e, 27 pts, 12 pts sur 5). Buts attendus 1,5 – 1,49, environ 9,3 corners et 4 cartons ; reprise après trois semaines de trêve. Pronostic le plus probable : Moins de 4,5 buts (82 %). Brest est privé de Pathé Mboup (suspendu), Diambou est incertain ; côté OM, Cornelius et Emerson manquent, Garcia incertain : surtout des défenseurs, peu d'effet sur le modèle.",
+   "press": "Sports Mole, 30/12 et Afrik-Foot, 31/12 : Pathé Mboup suspendu, Mamady Diambou incertain (jambe), Mama Baldé et Kamory Doumbia touchés ; à l'OM, Derek Cornelius (hanche) probablement absent, Ulisses Garcia incertain. Foot01, 01/01 : Genesio « composera sans Emerson ou Cornelius ».",
    "start": "2027-01-02T17:00:00+01:00"
   },
   {
@@ -2221,7 +2215,7 @@
      "note": ""
     }
    ],
-   "analysis": "Lorient (7e, 22 pts, 10 pts sur les 5 derniers matchs) reçoit Auxerre (16e, 13 pts, 3 pts sur 5). Buts attendus 1,58 – 0,84, environ 9,8 corners et 3,4 cartons ; reprise après trois semaines de trêve. Pronostic le plus probable : Moins de 5,5 cartons jaunes (87 %). Auxerre n'a pris que 3 points sur ses 5 derniers matchs.",
+   "analysis": "Lorient (7e, 22 pts, 10 pts sur les 5 derniers matchs) reçoit Auxerre (16e, 13 pts, 3 pts sur 5). Buts attendus 1,58 – 0,84, environ 9,8 corners et 3,4 cartons ; reprise après trois semaines de trêve. Pronostic le plus probable : Moins de 5,5 cartons jaunes (87 %). Auxerre n'a pris que 3 points sur ses 5 derniers matchs ; Lorient sans Ibrahima Baldé.",
    "press": "Ouest-France, 31/12 : Ibrahima Baldé (talon) forfait pour plusieurs semaines.",
    "start": "2027-01-02T21:00:00+01:00"
   },
@@ -2808,65 +2802,65 @@
     {
      "family": "Buteur",
      "label": "Casper Tengstedt (Toulouse) marque",
-     "prob": 0.4609,
-     "fair_odd": 2.17,
-     "min_odd": 2.5,
+     "prob": 0.4728,
+     "fair_odd": 2.12,
+     "min_odd": 2.43,
      "note": "6 but(s) en 945 min cette saison, ~90 min attendues"
     },
     {
      "family": "Premier buteur",
      "label": "Casper Tengstedt (Toulouse) 1er buteur",
-     "prob": 0.1991,
-     "fair_odd": 5.02,
-     "min_odd": 5.77,
+     "prob": 0.2063,
+     "fair_odd": 4.85,
+     "min_odd": 5.57,
      "note": ""
     },
     {
      "family": "Buteur",
      "label": "Thomas Jørgensen (Toulouse) marque",
-     "prob": 0.2808,
-     "fair_odd": 3.56,
-     "min_odd": 4.1,
+     "prob": 0.2893,
+     "fair_odd": 3.46,
+     "min_odd": 3.97,
      "note": "4 but(s) en 1238 min cette saison, ~89 min attendues"
     },
     {
      "family": "Premier buteur",
      "label": "Thomas Jørgensen (Toulouse) 1er buteur",
-     "prob": 0.1062,
-     "fair_odd": 9.41,
-     "min_odd": 10.82,
+     "prob": 0.1101,
+     "fair_odd": 9.08,
+     "min_odd": 10.45,
      "note": ""
     },
     {
      "family": "Buteur",
      "label": "Jacen Russell-Rowe (Toulouse) marque",
-     "prob": 0.2186,
-     "fair_odd": 4.57,
-     "min_odd": 5.26,
+     "prob": 0.2255,
+     "fair_odd": 4.43,
+     "min_odd": 5.1,
      "note": "3 but(s) en 883 min cette saison, ~56 min attendues"
     },
     {
      "family": "Premier buteur",
      "label": "Jacen Russell-Rowe (Toulouse) 1er buteur",
-     "prob": 0.0795,
-     "fair_odd": 12.58,
-     "min_odd": 14.46,
+     "prob": 0.0824,
+     "fair_odd": 12.14,
+     "min_odd": 13.96,
      "note": ""
     },
     {
      "family": "Buteur",
      "label": "Sion Oppong (Toulouse) marque",
-     "prob": 0.1677,
-     "fair_odd": 5.96,
-     "min_odd": 6.86,
+     "prob": 0.1732,
+     "fair_odd": 5.77,
+     "min_odd": 6.64,
      "note": "2 but(s) en 481 min cette saison, ~63 min attendues"
     },
     {
      "family": "Premier buteur",
      "label": "Sion Oppong (Toulouse) 1er buteur",
-     "prob": 0.0592,
-     "fair_odd": 16.9,
-     "min_odd": 19.43,
+     "prob": 0.0613,
+     "fair_odd": 16.31,
+     "min_odd": 18.76,
      "note": ""
     },
     {
@@ -3699,7 +3693,7 @@
      "note": ""
     }
    ],
-   "analysis": "Troyes (14e, 14 pts, 6 pts sur les 5 derniers matchs) reçoit Rennes (6e, 23 pts, 7 pts sur 5). Buts attendus 1,46 – 1,99, environ 9,7 corners et 4,7 cartons ; reprise après trois semaines de trêve. Pronostic le plus probable : Plus de 1,5 buts (87 %). Rennes sans son gardien titulaire Brice Samba : fiabilité abaissée.",
+   "analysis": "Troyes (14e, 14 pts, 6 pts sur les 5 derniers matchs) reçoit Rennes (6e, 23 pts, 7 pts sur 5). Buts attendus 1,46 – 1,99, environ 9,7 corners et 4,7 cartons ; reprise après trois semaines de trêve. Pronostic le plus probable : Plus de 1,5 buts (87 %). Rennes sans son gardien titulaire Brice Samba ni Merlin : fiabilité abaissée.",
    "press": "Ouest-France, 31/12 : Brice Samba (gardien, hanche), Quentin Merlin (adducteurs) et Henrick Do Marcolino (cheville) forfaits ; Mahdi Camara et Nordin de retour.",
    "start": "2027-01-02T21:00:00+01:00"
   },
@@ -4438,8 +4432,8 @@
      "note": ""
     }
    ],
-   "analysis": "Le Mans (13e, 15 pts, 8 pts sur les 5 derniers matchs) reçoit Lyon (4e, 23 pts, 6 pts sur 5). Buts attendus 1 – 1,62, environ 9,7 corners et 3,3 cartons ; reprise après trois semaines de trêve. Pronostic le plus probable : Moins de 5,5 cartons jaunes (88 %). L'OL est privé d'Openda et de plusieurs milieux ; Le Mans encaisse 1,6 but par match sur 10 matchs.",
-   "press": "Foot Sur 7, 30/12 et Mediasportif, 29/12 : à l'OL, Loïs Openda (péroné), Tyler Morton, Pavel Sulc, Mohamed Ouédraogo et Rémy Descamps absents ; Mads Bidstrup, Ernest Nuamah, Clinton Mata et Alejandro Gomes Rodriguez incertains. Rien de publié côté Le Mans.",
+   "analysis": "Le Mans (13e, 15 pts, 8 pts sur les 5 derniers matchs) reçoit Lyon (4e, 23 pts, 6 pts sur 5). Buts attendus 1 – 1,62, environ 9,7 corners et 3,3 cartons ; reprise après trois semaines de trêve. Pronostic le plus probable : Moins de 5,5 cartons jaunes (88 %). L'OL est privé de Sulc, Morton, Ouédraogo et sans doute Openda ; au Mans, Sidibé est forfait et Bourabaa peu probable.",
+   "press": "Sports Mole, 31/12 : au Mans, Djibril Sidibé (métatarse) absent, Adil Bourabaa (cheville) peu probable, Raul Torente (genou) incertain, Harold Voyer (pied) touché ; à l'OL, Pavel Sulc et Mohamed Ouédraogo (genou), Tyler Morton (aine) absents, Loïs Openda incertain, Clinton Mata et Mads Bidstrup touchés.",
    "start": "2027-01-03T15:00:00+01:00"
   },
   {
@@ -5177,7 +5171,7 @@
      "note": ""
     }
    ],
-   "analysis": "Lille (8e, 22 pts, 4 pts sur les 5 derniers matchs) reçoit Strasbourg (15e, 13 pts, 3 pts sur 5). Buts attendus 1,53 – 1,06, environ 8,5 corners et 3,4 cartons ; reprise après trois semaines de trêve. Pronostic le plus probable : Moins de 4,5 buts (88 %). Strasbourg (3 pts sur 5 matchs) est privé d'Essugo, Antwi et Panichelli.",
+   "analysis": "Lille (8e, 22 pts, 4 pts sur les 5 derniers matchs) reçoit Strasbourg (15e, 13 pts, 3 pts sur 5). Buts attendus 1,53 – 1,06, environ 8,5 corners et 3,4 cartons ; reprise après trois semaines de trêve. Pronostic le plus probable : Moins de 4,5 buts (88 %). Strasbourg (3 pts sur 5 matchs) est privé d'Essugo et Antwi, Panichelli est juste.",
    "press": "Le Petit Lillois, 27/12 : à Strasbourg, Dário Essugo (genou) et Genesis Antwi (cuisse) absents, Joaquín Panichelli « trop juste », Ismaël Doukouré et Fabio Baldé incertains ; Le Petit Lillois, 30/12 : Lille « presque au complet ».",
    "start": "2027-01-03T17:15:00+01:00"
   },
@@ -5916,8 +5910,8 @@
      "note": ""
     }
    ],
-   "analysis": "Paris FC (3e, 24 pts, 7 pts sur les 5 derniers matchs) reçoit Le Havre (18e, 8 pts, 6 pts sur 5). Buts attendus 2,26 – 0,64, environ 8,1 corners et 4 cartons ; reprise après trois semaines de trêve. Pronostic le plus probable : Paris FC marque au moins 1 but (90 %). Le Havre, 18e, encaisse 2,4 buts par match sur ses 10 derniers ; aucune info d'effectif trouvée dans la presse.",
-   "press": "",
+   "analysis": "Paris FC (3e, 24 pts, 7 pts sur les 5 derniers matchs) reçoit Le Havre (18e, 8 pts, 6 pts sur 5). Buts attendus 2,26 – 0,64, environ 8,1 corners et 4 cartons ; reprise après trois semaines de trêve. Pronostic le plus probable : Paris FC marque au moins 1 but (90 %). Le Havre, 18e, est privé de son gardien Mpasi et de Pembélé ; au Paris FC, Chergui et Camara sont incertains.",
+   "press": "Rue des Joueurs, 24/12 : au Havre, Yanis Mpasi (gardien), Timothée Pembélé, Étienne Mambimbi et Issa Zagadou absents ; au Paris FC, Chergui et Camara incertains. Info de plus d'une semaine, à confirmer.",
    "start": "2027-01-03T17:15:00+01:00"
   },
   {
@@ -6711,5 +6705,11 @@
    "match": "Toulouse – Angers",
    "match_index": 3
   }
- ]
+ ],
+ "generated_at": "2027-01-02T08:56:28+00:00",
+ "dates": [
+  "2027-01-02",
+  "2027-01-03"
+ ],
+ "notes": "Mise à jour du 2 janvier (jour de match) : presse des 48 h ajoutée pour Brest–Marseille et Le Mans–Lyon, absences du Havre ajoutées. Compositions officielles pas encore connues ; rien de récent trouvé pour Lens–Paris SG."
 }
